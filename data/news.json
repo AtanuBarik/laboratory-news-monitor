@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-11-29T13:28:46.780138+05:30",
-  "generated_at_display": "29 Nov 2026, 1:28 PM IST",
-  "item_count": 509,
-  "raw_relevant_item_count": 636,
-  "duplicates_merged": 74,
+  "generated_at": "2026-11-30T02:26:51.503426+05:30",
+  "generated_at_display": "30 Nov 2026, 2:26 AM IST",
+  "item_count": 506,
+  "raw_relevant_item_count": 646,
+  "duplicates_merged": 59,
   "failures": [],
   "items": [
+    {
+      "id": "65f901ff40bdf68a73d4",
+      "company": "Sonic Healthcare",
+      "title": "Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWlWTnpLVzJYcEFNd2xIRU16SklKamktVTVXNDJ0M1hXb1IwOS0xS3UwcDM4WndiS0doRlYtck10dHVhSXltalpzeGJMdFpTRkZBd0FRLTd1NTg3TUlrUnZSaUthNUxhdjhtM285bXRKYzJqdE94ZmV3ZWZFUEpPU00tVnBhZU1QUzdDcGdqbmthRkFaMXJoOWxqbEUxTXdtbzVCellqYXVaalUxQmwwSG94eFdCTHR6Qnc?oc=5",
+      "description": "Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month JournalArta",
+      "source": "JournalArta",
+      "source_url": "https://journalarta.com",
+      "source_domain": "journalarta.com",
+      "published_at": "2026-11-29T18:50:22+00:00",
+      "published_display": "29 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWlWTnpLVzJYcEFNd2xIRU16SklKamktVTVXNDJ0M1hXb1IwOS0xS3UwcDM4WndiS0doRlYtck10dHVhSXltalpzeGJMdFpTRkZBd0FRLTd1NTg3TUlrUnZSaUthNUxhdjhtM285bXRKYzJqdE94ZmV3ZWZFUEpPU00tVnBhZU1QUzdDcGdqbmthRkFaMXJoOWxqbEUxTXdtbzVCellqYXVaalUxQmwwSG94eFdCTHR6Qnc?oc=5",
+          "domain": "journalarta.com",
+          "published_at": "2026-11-29T18:50:22+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "changed friday little month price share"
+    },
     {
       "id": "d1f106bc8edb1ea90370",
       "company": "Quest Diagnostics",
@@ -15134,114 +15158,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 earnings frame guidance outlook steady stock"
-    },
-    {
-      "id": "b2fb6b3d5db51177f621",
-      "company": "Labcorp",
-      "title": "Labcorp stock outlook constrained as data and earnings context stay unclear",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3NqTkpNQXdZM3duUllTSW1MOURZMFpFMFA3eFV4N1Q0U0tXX180UWE0UjM4a3hOY3ZYOU9OVmdyYWxTazlxbTMzT0JEVU1YQ2hyc2ZrNVdpUmhFWjF2ZGxpVm1NUkdvRHpkN0hFemwxUnU1cF9zcHBnV2pEZXRMNFZlRXZySWF1dUZrcm5mUkhaaHNId0JiUnhfckh4cmEwY2NIbko4U0pVU08xcUJmMVRaZWJPRXU1eXVzbWQ3VGVYWHdk?oc=5",
-      "description": "Labcorp stock outlook constrained as data and earnings context stay unclear ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-08-31T17:40:46+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3NqTkpNQXdZM3duUllTSW1MOURZMFpFMFA3eFV4N1Q0U0tXX180UWE0UjM4a3hOY3ZYOU9OVmdyYWxTazlxbTMzT0JEVU1YQ2hyc2ZrNVdpUmhFWjF2ZGxpVm1NUkdvRHpkN0hFemwxUnU1cF9zcHBnV2pEZXRMNFZlRXZySWF1dUZrcm5mUkhaaHNId0JiUnhfckh4cmEwY2NIbko4U0pVU08xcUJmMVRaZWJPRXU1eXVzbWQ3VGVYWHdk?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-08-31T17:40:46+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "constrained context data earnings outlook stay stock unclear"
-    },
-    {
-      "id": "fdbcfbe8cc5bac321180",
-      "company": "Labcorp",
-      "title": "Labcorp Announces Enhanced Global Trial Connect Platform for Sponsors, Investigator Sites",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVEtmQmlsN3pYLVRkU1pBcnFYMVYzN0RTbDRDWmM0NDVSS08tdE9PeHh3QjFkVm9nTVg0Mzh6Y2h0QzdKeWRsaDI1VXc2blZXNC1yUUtrclhnM1JDZGhuQVdyQWtFdS1BWThMQjhSMWp3Tm9SSS1DMlRpR2JSNm9yRnd1dzlldWxYcXBBMjU1di15d2RxUUFWN3BsSkNnZDdOMks4MDBvSHMwc0FNNVY0UDVHTmVvMUF3Q29LWUZweHVnOTNoSU1mUnNWQWh3WnJBVmRia1JmQTU?oc=5",
-      "description": "Labcorp Announces Enhanced Global Trial Connect Platform for Sponsors, Investigator Sites marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-08-31T11:59:45+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVEtmQmlsN3pYLVRkU1pBcnFYMVYzN0RTbDRDWmM0NDVSS08tdE9PeHh3QjFkVm9nTVg0Mzh6Y2h0QzdKeWRsaDI1VXc2blZXNC1yUUtrclhnM1JDZGhuQVdyQWtFdS1BWThMQjhSMWp3Tm9SSS1DMlRpR2JSNm9yRnd1dzlldWxYcXBBMjU1di15d2RxUUFWN3BsSkNnZDdOMks4MDBvSHMwc0FNNVY0UDVHTmVvMUF3Q29LWUZweHVnOTNoSU1mUnNWQWh3WnJBVmRia1JmQTU?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-08-31T11:59:45+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "connect enhanced global investigator platform sites sponsors trial"
-    },
-    {
-      "id": "bc36f82aefb416cc2725",
-      "company": "Labcorp",
-      "title": "Labcorp announces enhancements to Labcorp Global Trial Connect",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOek1XRDZsZmdtZXByeTZVU0Fuc2Z1UTlTTXZNT1labWxXRTEtcjl6eHloSXJteFFPZ19jdkFLcVA5QjJLbmJicHloMnNCN1NGcHBub09TNkhPNllaenVjMlFpMzBIRTltTk1zUlJlZzBtU0pMZm55R1psN01jQ1o4OWxCazVPQTZ5Wl95YWJYUGtZd2NWUVAzSnJ0alBjeXFPSnhQUFJaaXFTSDhSX1JjcHVn?oc=5",
-      "description": "Labcorp announces enhancements to Labcorp Global Trial Connect tipranks.com",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "source_domain": "tipranks.com",
-      "published_at": "2026-08-31T11:58:31+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOek1XRDZsZmdtZXByeTZVU0Fuc2Z1UTlTTXZNT1labWxXRTEtcjl6eHloSXJteFFPZ19jdkFLcVA5QjJLbmJicHloMnNCN1NGcHBub09TNkhPNllaenVjMlFpMzBIRTltTk1zUlJlZzBtU0pMZm55R1psN01jQ1o4OWxCazVPQTZ5Wl95YWJYUGtZd2NWUVAzSnJ0alBjeXFPSnhQUFJaaXFTSDhSX1JjcHVn?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-08-31T11:58:31+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "connect enhancements global trial"
-    },
-    {
-      "id": "b7601bce9d24af12b2cf",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock holds steady as investors await fresh earnings catalysts",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkhFaTN3dGpJOGdvMmlXNnctVkR6eERSTko3blRBZldsYVhid0M1Q1JlWk5yQ3g1Vk80c25ycFdqQmtTSU9VNWJ0N1p3SGtOT3Q3cXhDSjlqWjdHaWxSRVhmLWZPQ3g3Vl8yTGo3MEJvbTdVei1aOGhNS2NIdGZTWWtDMTdSVGxkLU95WVhKN2hiTUZCTzVUUFo1V3A1OUE1OXZfZDBvaU15eXlyUng4aG4ydGlWMmVid3ZmRFhkbTZ3VTJUWWctYklfWTUtZw?oc=5",
-      "description": "Quest Diagnostics stock holds steady as investors await fresh earnings catalysts ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-08-31T08:12:09+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkhFaTN3dGpJOGdvMmlXNnctVkR6eERSTko3blRBZldsYVhid0M1Q1JlWk5yQ3g1Vk80c25ycFdqQmtTSU9VNWJ0N1p3SGtOT3Q3cXhDSjlqWjdHaWxSRVhmLWZPQ3g3Vl8yTGo3MEJvbTdVei1aOGhNS2NIdGZTWWtDMTdSVGxkLU95WVhKN2hiTUZCTzVUUFo1V3A1OUE1OXZfZDBvaU15eXlyUng4aG4ydGlWMmVid3ZmRFhkbTZ3VTJUWWctYklfWTUtZw?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-08-31T08:12:09+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQTQta0lnSzUxMEoya0RDcG8tNUE1SWhXVjR6TFh3ckc1V0tEVUlSS3l0VXkxRHRSdWV3MmlTUl9yeVZ1WlhweXF0RnRhX29uaXJCc3hrcWlEb053X043WV9fcWJIWXZoVnY4TU4yVFdDcko1WjM3ZTAyWG1KTEFHLXFxVXNJa24tLVdibDhJTmVVVlhWNDBQSG5sU2NVZmdVSGhmR3BLaEVPY0h4a1J5UDRUR0hWa2FWQnRLSWdGUEtVNUtZd1ZacURWaDA?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-06T10:01:24+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "await catalysts earnings fresh holds investors steady stock"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 81,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-11-29T18:17:00+05:30",
-  "next_update_display": "29 Nov 2026, 6:17 PM IST",
+  "next_update_at": "2026-11-30T06:17:00+05:30",
+  "next_update_display": "30 Nov 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
