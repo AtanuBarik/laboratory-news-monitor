@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-29T02:46:30.862455+05:30",
-  "checked_at_display": "29 Nov 2026, 2:46 AM IST",
+  "checked_at": "2026-11-29T14:51:45.684790+05:30",
+  "checked_at_display": "29 Nov 2026, 2:51 PM IST",
   "status": "awaiting_chatgpt_summaries",
-  "ranked_candidate_count": 506,
+  "ranked_candidate_count": 504,
   "low_value_dismissed_count": 0,
   "attempted_summary_count": 80,
   "verified_summary_count": 0,
@@ -19,7 +19,6 @@
     "5e4a85c93e79e4486964",
     "79cbee2d4c81e730dec7",
     "8fd1c8a473789e7407ee",
-    "1ba2a749f89c055a8e66",
     "d159ac3bf676d817d4fa",
     "4c8f64ad00c9c8db03ff",
     "3638ad910e3db09e6b2e",
@@ -62,7 +61,6 @@
     "2d09aef4d9ea5d23e24c",
     "7b39da611e35474f17ea",
     "c0dd83030e2a3cae140a",
-    "620b0ba2841e5b3b2c6b",
     "d44080bf571ff3e8b6ba",
     "1cd02feddf682e601d02",
     "a5e13e2e7feec30eb4f8",
@@ -86,7 +84,9 @@
     "7bea16f053e3e8005045",
     "e6b5055323d51073541a",
     "c64e662f2d0aff88c259",
-    "2ac6d9e17c2f14002a2a"
+    "2ac6d9e17c2f14002a2a",
+    "5fcc5a2f037d10b1924d",
+    "51733e45eda803926fe1"
   ],
   "gemini_quota_exhausted": false,
   "gemini_error": "",
@@ -109,7 +109,6 @@
     "5e4a85c93e79e4486964",
     "79cbee2d4c81e730dec7",
     "8fd1c8a473789e7407ee",
-    "1ba2a749f89c055a8e66",
     "d159ac3bf676d817d4fa",
     "4c8f64ad00c9c8db03ff",
     "3638ad910e3db09e6b2e",
@@ -152,7 +151,6 @@
     "2d09aef4d9ea5d23e24c",
     "7b39da611e35474f17ea",
     "c0dd83030e2a3cae140a",
-    "620b0ba2841e5b3b2c6b",
     "d44080bf571ff3e8b6ba",
     "1cd02feddf682e601d02",
     "a5e13e2e7feec30eb4f8",
@@ -176,7 +174,9 @@
     "7bea16f053e3e8005045",
     "e6b5055323d51073541a",
     "c64e662f2d0aff88c259",
-    "2ac6d9e17c2f14002a2a"
+    "2ac6d9e17c2f14002a2a",
+    "5fcc5a2f037d10b1924d",
+    "51733e45eda803926fe1"
   ],
   "primary_summary_provider": "Awaiting ChatGPT Scheduled Task"
 }
