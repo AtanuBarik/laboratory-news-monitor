@@ -1,6 +1,6 @@
 # Sonic Healthcare News
 
-- **Repository generated:** 29 Nov 2026, 2:06 AM IST
+- **Repository generated:** 29 Nov 2026, 1:28 PM IST
 - **Distinct events in this file:** 27
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -68,7 +68,7 @@
 ## 6. Sonic Healthcare Says FY27 EBITDA Guidance Reaffirmed
 
 - **Company:** Sonic Healthcare
-- **Publication date:** 19 Nov 2026
+- **Publication date:** 18 Nov 2026
 - **Category:** Financials
 - **Coverage count:** 2
 - **Official source involved:** No

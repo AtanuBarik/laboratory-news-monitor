@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 29 Nov 2026, 2:06 AM IST
+- **Repository generated:** 29 Nov 2026, 1:28 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -216,19 +216,7 @@
 
 **Feed description:** Blank Rome Advises MH Parent, LLC in its Sale of Millennium Health, LLC to Labcorp Blank Rome LLP
 
-## 18. Labcorp buys specialty drug testing lab company for $375M
-
-- **Company:** Labcorp
-- **Publication date:** 10 Nov 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - HealthExec: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5
-
-**Feed description:** Labcorp buys specialty drug testing lab company for $375M HealthExec
-
-## 19. Labcorp acquires Millennium Health for $375M
+## 18. Labcorp acquires Millennium Health for $375M
 
 - **Company:** Labcorp
 - **Publication date:** 10 Nov 2026
@@ -240,20 +228,19 @@
 
 **Feed description:** Labcorp acquires Millennium Health for $375M Becker's Hospital Review
 
-## 20. Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach
+## 19. Labcorp buys specialty drug testing lab company for $375M
 
 - **Company:** Labcorp
-- **Publication date:** 09 Nov 2026
+- **Publication date:** 10 Nov 2026
 - **Category:** Other
-- **Coverage count:** 2
+- **Coverage count:** 1
 - **Official source involved:** No
 - **Sources:**
-  - Legal 500: https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0dXcV82T3ZydHVzRzV3REo2RWdxNWsxcGZwdVlVS2pHMHllbVR3VVhraW9uZjRtUkVBQmY5Z3NUSEh3d2JVc2EwdmJVdDkyN2Y3aGViZklUWktsLTFHVjB3dlhNQTdvY2FWT0xKcGRiMFN5SzBqLUlwQzlkWjJETVJQOFZfaTBpLS1PdFdqVDdsUmRVdTRUcnV6cmdJRlBCNXRaSWVMMFl0N2JtSlp1em9mSkVKcndUYk1jVkx0YXU5VWRnT0UyLThQbzVnNk9YNlZoRG9UUm1zdFA2NG54Z05ja1NyQjh4cVU3R09ZWTdBYWUwam5ZT3Z5bFJZY2ttYTlCV3B5UjA?oc=5
-  - Legal 500: https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbFVnVTRadktUWDJEYkx4RkFfbHplb2dtcHZTZVF3Wk1EbVRTTHZpdUllWk9FQzBkbm1oWGhpWXZ4dmliVWlYLVVSVG05VDh1Q0puVjkxMTR1RlpiRkJjLVgyWjFEa3RsRkpnUXZKb05RZ0VudGMzQll5M0xQbTltamdSLUxENVJhaWt2WHlFYnhWcVpTV2NlY2p3NWtSbHFQQVVXMTdvenVjUVhqVUtPTFhRTnVyOEVIOUpKZHVQdlNUT1JVazlPQlBlUV9HZ2ItUkliR1RSSWk5NTBsMDVxQ0d1aGZKY3VmeVJBYUtESlA3MnZzZEk2dnN0ZUxPUnhpNkVQTjdpdXFmLVU?oc=5
+  - HealthExec: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5
 
-**Feed description:** Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach Legal 500
+**Feed description:** Labcorp buys specialty drug testing lab company for $375M HealthExec
 
-## 21. Labcorp completes $375M Millennium Health takeover
+## 20. Labcorp completes $375M Millennium Health takeover
 
 - **Company:** Labcorp
 - **Publication date:** 09 Nov 2026
@@ -265,6 +252,19 @@
   - Yahoo Finance: https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWk1NThjVm1KS3lhT1N6Y3hlRU5IMkxqS1VJdDZrYUNsdDJnc2Z3V05LWGQxMjFaNUJ2c3ZUaDZUdFZOZkNTWjI2MHZCMzJSZVpsMmpGWURuMnBrWThCN1JwXzhXWmtGUTFWNDIzU0ZxZ2FWZXZBaWM5VWxNVFdJSUVUY1VvR0FqNUt6NDF5OVZBQll1SFVSckFWNXUwNEFaTE8w?oc=5
 
 **Feed description:** Labcorp completes $375M Millennium Health takeover Yahoo Finance
+
+## 21. Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach
+
+- **Company:** Labcorp
+- **Publication date:** 09 Nov 2026
+- **Category:** Other
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Legal 500: https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0dXcV82T3ZydHVzRzV3REo2RWdxNWsxcGZwdVlVS2pHMHllbVR3VVhraW9uZjRtUkVBQmY5Z3NUSEh3d2JVc2EwdmJVdDkyN2Y3aGViZklUWktsLTFHVjB3dlhNQTdvY2FWT0xKcGRiMFN5SzBqLUlwQzlkWjJETVJQOFZfaTBpLS1PdFdqVDdsUmRVdTRUcnV6cmdJRlBCNXRaSWVMMFl0N2JtSlp1em9mSkVKcndUYk1jVkx0YXU5VWRnT0UyLThQbzVnNk9YNlZoRG9UUm1zdFA2NG54Z05ja1NyQjh4cVU3R09ZWTdBYWUwam5ZT3Z5bFJZY2ttYTlCV3B5UjA?oc=5
+  - Legal 500: https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbFVnVTRadktUWDJEYkx4RkFfbHplb2dtcHZTZVF3Wk1EbVRTTHZpdUllWk9FQzBkbm1oWGhpWXZ4dmliVWlYLVVSVG05VDh1Q0puVjkxMTR1RlpiRkJjLVgyWjFEa3RsRkpnUXZKb05RZ0VudGMzQll5M0xQbTltamdSLUxENVJhaWt2WHlFYnhWcVpTV2NlY2p3NWtSbHFQQVVXMTdvenVjUVhqVUtPTFhRTnVyOEVIOUpKZHVQdlNUT1JVazlPQlBlUV9HZ2ItUkliR1RSSWk5NTBsMDVxQ0d1aGZKY3VmeVJBYUtESlA3MnZzZEk2dnN0ZUxPUnhpNkVQTjdpdXFmLVU?oc=5
+
+**Feed description:** Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach Legal 500
 
 ## 22. Regulatory Hurdles Put Myriad Genetics’ $210 Million Prenatal Health Sale to LabCorp at Risk
 

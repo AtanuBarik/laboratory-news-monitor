@@ -1,17 +1,35 @@
 {
-  "generated_at": "2026-11-29T02:06:05.953500+05:30",
-  "generated_at_display": "29 Nov 2026, 2:06 AM IST",
-  "item_count": 511,
-  "raw_relevant_item_count": 511,
-  "duplicates_merged": 0,
-  "failures": [
-    "Labcorp: HTTP Error 503: Service Unavailable",
-    "Quest Diagnostics: HTTP Error 503: Service Unavailable",
-    "ARUP Laboratories: HTTP Error 503: Service Unavailable",
-    "Mayo Clinic Laboratories: HTTP Error 503: Service Unavailable",
-    "Sonic Healthcare: HTTP Error 503: Service Unavailable"
-  ],
+  "generated_at": "2026-11-29T13:28:46.780138+05:30",
+  "generated_at_display": "29 Nov 2026, 1:28 PM IST",
+  "item_count": 509,
+  "raw_relevant_item_count": 636,
+  "duplicates_merged": 74,
+  "failures": [],
   "items": [
+    {
+      "id": "d1f106bc8edb1ea90370",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xNURScExFNjFGZzQxdVU3cGtPcXlzM0dEbUEyZGEtdXdzY01DWHVJWVpSalkxcTBEdGVPUTNsWWdqVjVTN0g5MEctMVQ1cHNRd1RfX2VidTAwbzBaclNLQ1c4NVRSY1JjZ0oyZWk2aw?oc=5",
+      "description": "Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained 2-Spyware",
+      "source": "2-Spyware",
+      "source_url": "https://www.2-spyware.com",
+      "source_domain": "2-spyware.com",
+      "published_at": "2026-11-28T10:52:34+00:00",
+      "published_display": "28 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "2-Spyware",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xNURScExFNjFGZzQxdVU3cGtPcXlzM0dEbUEyZGEtdXdzY01DWHVJWVpSalkxcTBEdGVPUTNsWWdqVjVTN0g5MEctMVQ1cHNRd1RfX2VidTAwbzBaclNLQ1c4NVRSY1JjZ0oyZWk2aw?oc=5",
+          "domain": "2-spyware.com",
+          "published_at": "2026-11-28T10:52:34+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2019 2026 breaches explained hacked"
+    },
     {
       "id": "b8d1788755f95534877d",
       "company": "Labcorp",
@@ -145,6 +163,30 @@
       "event_signature": "2026 breaks down hlth partnership patrick plewman whoop"
     },
     {
+      "id": "3ac8481334ce5f092586",
+      "company": "Quest Diagnostics",
+      "title": "DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03WEx0cjVtRS1xVEFUcHY4bkdEbXFmTVFmWEVfNDk4cXhYVkkyMjFZeTY1UlU4dnhsYXVHU0I2aWxIRGxESXNTWg?oc=5",
+      "description": "DGX: Quest Diagnostics, Inc. Latest Stock Price, Analysis, News and Trading Ideas Stocktwits",
+      "source": "Stocktwits",
+      "source_url": "https://stocktwits.com",
+      "source_domain": "stocktwits.com",
+      "published_at": "2026-11-26T01:06:56+00:00",
+      "published_display": "26 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03WEx0cjVtRS1xVEFUcHY4bkdEbXFmTVFmWEVfNDk4cXhYVkkyMjFZeTY1UlU4dnhsYXVHU0I2aWxIRGxESXNTWg?oc=5",
+          "domain": "stocktwits.com",
+          "published_at": "2026-11-26T01:06:56+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "analysis ideas price stock trading"
+    },
+    {
       "id": "47d8012fccb63e7ecf14",
       "company": "Labcorp",
       "title": "Labcorp Draws Heavy Volume as Third Quarter Results, Higher 2026 Guidance and Medicare Fee Schedule Remarks Emerge",
@@ -259,9 +301,15 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TzlLTVNWSXd0V1BRelFwNU4tNlljc1ZxSVRyZGJNS214UFB3Z0FWcEpYWm5Zemgtekk1bFJyUUEzVHRIbHRtNVMtVDZ4OVNBc3ZEc1lvbjF4VW5mNW9Z?oc=5",
           "domain": "flightradar24.com",
           "published_at": "2026-11-25T08:00:00+00:00"
+        },
+        {
+          "name": "Flightradar24",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sOTI1SUxicWxGN0xrYnE0cE0xYVZHSkpLYWhFX2hBbWdHQ1lpWnpXcFFiVFo3SDlnYW0wUnp5QWJoelVkUUJ5LVo0aXdmTFpwY1JFUm5sazFwMkVmWm9r?oc=5",
+          "domain": "flightradar24.com",
+          "published_at": "2026-11-28T07:56:14+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "n399sa pilatus"
     },
     {
@@ -379,19 +427,25 @@
       "event_signature": "biomarker cancer florida otraces prostate taps testing trial"
     },
     {
-      "id": "76ed350ea4fc0865d1c0",
+      "id": "cc497ffe9dd3be36d4a8",
       "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock hits all-time high at 263.26 USD",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkh3ZmFXNUQ1TGNTRU1DYXI3Rm1LUnVDX0JvWndlN0pncEhGQWtnb0dtS1YzQ3htOVhPUzVYSmNLSjJFeGJMc2NFSG5FU3c1OUJ4dV9IV1gyNVdwbGF2SE1xRHRPaDU5VlVTZzZCd3ptakF6dURNVGhsSFRDb2lHR01VWDdULW1qcWl1dHEyY20yMHplRVVGWHc2SGRjdG1xNGc4ZjNnTWF5eFZCaWNuUw?oc=5",
-      "description": "Quest Diagnostics stock hits all-time high at 263.26 USD Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-11-23T15:37:04+00:00",
+      "title": "Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmJaQXg2OG4zVy1VSnpGN2ZWaDdPTm5lSDl3eTNVODFFT0VEY21XMi1Ja084clVpY29VVnM5YmFnSUpiUVRpZ2RvQkhnZ2dvenMzMy00bFZhRV9pcHJTeEE1cXNzYTNvTGFMT2ZRNDJSUHdDYk1SM1EwX0FhM3VQZ2Y0ZVRnSDR5ZEJqMGhuYjZ3T1FyeFhLSUU3eXJVZUo2SzQyc0VCcUF5S2QxcUhXR2Qwb3N5dw?oc=5",
+      "description": "Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com Investing.com UK",
+      "source": "Investing.com UK",
+      "source_url": "https://uk.investing.com",
+      "source_domain": "uk.investing.com",
+      "published_at": "2026-11-23T15:36:00+00:00",
       "published_display": "23 Nov 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmJaQXg2OG4zVy1VSnpGN2ZWaDdPTm5lSDl3eTNVODFFT0VEY21XMi1Ja084clVpY29VVnM5YmFnSUpiUVRpZ2RvQkhnZ2dvenMzMy00bFZhRV9pcHJTeEE1cXNzYTNvTGFMT2ZRNDJSUHdDYk1SM1EwX0FhM3VQZ2Y0ZVRnSDR5ZEJqMGhuYjZ3T1FyeFhLSUU3eXJVZUo2SzQyc0VCcUF5S2QxcUhXR2Qwb3N5dw?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-11-23T15:36:00+00:00"
+        },
         {
           "name": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkh3ZmFXNUQ1TGNTRU1DYXI3Rm1LUnVDX0JvWndlN0pncEhGQWtnb0dtS1YzQ3htOVhPUzVYSmNLSjJFeGJMc2NFSG5FU3c1OUJ4dV9IV1gyNVdwbGF2SE1xRHRPaDU5VlVTZzZCd3ptakF6dURNVGhsSFRDb2lHR01VWDdULW1qcWl1dHEyY20yMHplRVVGWHc2SGRjdG1xNGc4ZjNnTWF5eFZCaWNuUw?oc=5",
@@ -399,8 +453,8 @@
           "published_at": "2026-11-23T15:37:04+00:00"
         }
       ],
-      "coverage_count": 1,
-      "event_signature": "263 all high hits stock time usd"
+      "coverage_count": 2,
+      "event_signature": "263 all com high hits investing stock time usd"
     },
     {
       "id": "55295c492a23cc8ea449",
@@ -613,36 +667,6 @@
       "event_signature": "2026 agm all approval resolutions secures unanimous"
     },
     {
-      "id": "fc41e595290d9c4de265",
-      "company": "Sonic Healthcare",
-      "title": "Sonic Healthcare Says FY27 EBITDA Guidance Reaffirmed",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2NMVzYwSkQxTVZxNE9vcjNPZ3JMTkhEdEJKdEVqb1FyZGtxVGJ2Q3N2dXVfNnctV0JKend5NERIWDg4Z09UdVBCS0lJcTZnaklwMDNvdVNTc0xCU29qQ3FqTk1adW5ib2RYNlhnY2VhSEl6WElCVTRFekE4OXBtblRkdUxPelZZX2ZFR3dvMTkyODF2ekVPdUNQRkRCYWFUODBTY0dwdDlXaGNCRkVLTWx2ejM0emowX0ZkNHBORHg?oc=5",
-      "description": "Sonic Healthcare Limited (ASX: SHL) — FY26 Earnings Growth Sustained with FY27 EBITDA Guidance Reaffirmed After Four Months of Trading Kalkine",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-11-19T00:59:00+00:00",
-      "published_display": "19 Nov 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2NMVzYwSkQxTVZxNE9vcjNPZ3JMTkhEdEJKdEVqb1FyZGtxVGJ2Q3N2dXVfNnctV0JKend5NERIWDg4Z09UdVBCS0lJcTZnaklwMDNvdVNTc0xCU29qQ3FqTk1adW5ib2RYNlhnY2VhSEl6WElCVTRFekE4OXBtblRkdUxPelZZX2ZFR3dvMTkyODF2ekVPdUNQRkRCYWFUODBTY0dwdDlXaGNCRkVLTWx2ejM0emowX0ZkNHBORHg?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-11-19T00:59:00+00:00"
-        },
-        {
-          "name": "Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdWNMWmlUNWUwSjM4VGRYRnVfWUJYWk93WXpOaXRGUjQyR3dIdWc1ZHo0eFJ5RFRDWkNwZnlLdkstdXFqbmQ1VnNwaUVQdUZoY0YyOVVlWGRhOHlOaVNia0hVWnpmbW9iR2hlRG0zdzk5UXRBQTA0Ymx3NjBXck1OM0dKbXFWdG9BeUtDdG02aHZ4X05qNmhMZjJwMDcyTEc3VERQaUhEV0FWZkFGdDk2NERQem9PSVhGUVFTZWtuV0JDa1VrUHIzV0YwRk1GYVNmOXc2UWJSYzhwa1REWEsxSXUzNk1sb0x1YUh4bEpwZGdjMHFHSTJyamkwWWo?oc=5",
-          "domain": "kalkine.com.au",
-          "published_at": "2026-11-19T04:37:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "ebitda fy27 guidance reaffirmed"
-    },
-    {
       "id": "5c602dda4615105a6022",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Shares: Volume, Earnings and Technical Readings",
@@ -749,6 +773,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "rest services stocks teardown testing"
+    },
+    {
+      "id": "fc41e595290d9c4de265",
+      "company": "Sonic Healthcare",
+      "title": "Sonic Healthcare Says FY27 EBITDA Guidance Reaffirmed",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2NMVzYwSkQxTVZxNE9vcjNPZ3JMTkhEdEJKdEVqb1FyZGtxVGJ2Q3N2dXVfNnctV0JKend5NERIWDg4Z09UdVBCS0lJcTZnaklwMDNvdVNTc0xCU29qQ3FqTk1adW5ib2RYNlhnY2VhSEl6WElCVTRFekE4OXBtblRkdUxPelZZX2ZFR3dvMTkyODF2ekVPdUNQRkRCYWFUODBTY0dwdDlXaGNCRkVLTWx2ejM0emowX0ZkNHBORHg?oc=5",
+      "description": "Sonic Healthcare Limited (ASX: SHL) — FY26 Earnings Growth Sustained with FY27 EBITDA Guidance Reaffirmed After Four Months of Trading Kalkine",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "published_display": "18 Nov 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2NMVzYwSkQxTVZxNE9vcjNPZ3JMTkhEdEJKdEVqb1FyZGtxVGJ2Q3N2dXVfNnctV0JKend5NERIWDg4Z09UdVBCS0lJcTZnaklwMDNvdVNTc0xCU29qQ3FqTk1adW5ib2RYNlhnY2VhSEl6WElCVTRFekE4OXBtblRkdUxPelZZX2ZFR3dvMTkyODF2ekVPdUNQRkRCYWFUODBTY0dwdDlXaGNCRkVLTWx2ejM0emowX0ZkNHBORHg?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-11-18T08:00:00+00:00"
+        },
+        {
+          "name": "Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdWNMWmlUNWUwSjM4VGRYRnVfWUJYWk93WXpOaXRGUjQyR3dIdWc1ZHo0eFJ5RFRDWkNwZnlLdkstdXFqbmQ1VnNwaUVQdUZoY0YyOVVlWGRhOHlOaVNia0hVWnpmbW9iR2hlRG0zdzk5UXRBQTA0Ymx3NjBXck1OM0dKbXFWdG9BeUtDdG02aHZ4X05qNmhMZjJwMDcyTEc3VERQaUhEV0FWZkFGdDk2NERQem9PSVhGUVFTZWtuV0JDa1VrUHIzV0YwRk1GYVNmOXc2UWJSYzhwa1REWEsxSXUzNk1sb0x1YUh4bEpwZGdjMHFHSTJyamkwWWo?oc=5",
+          "domain": "kalkine.com.au",
+          "published_at": "2026-11-19T04:37:00+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "ebitda fy27 guidance reaffirmed"
     },
     {
       "id": "96477de8e0a85943227c",
@@ -1447,30 +1501,6 @@
       "event_signature": "2027 dividend holders jan keeps payable quarterly record share"
     },
     {
-      "id": "78ce9d11b35677a7efb3",
-      "company": "Labcorp",
-      "title": "Labcorp buys specialty drug testing lab company for $375M",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5",
-      "description": "Labcorp buys specialty drug testing lab company for $375M HealthExec",
-      "source": "HealthExec",
-      "source_url": "https://healthexec.com",
-      "source_domain": "healthexec.com",
-      "published_at": "2026-11-10T22:23:08+00:00",
-      "published_display": "10 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "HealthExec",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5",
-          "domain": "healthexec.com",
-          "published_at": "2026-11-10T22:23:08+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "375m buys drug lab specialty testing"
-    },
-    {
       "id": "3d633495fbea88298309",
       "company": "Quest Diagnostics",
       "title": "Form SCHEDULE 13G QUEST DIAGNOSTICS Filed by: STATE STREET",
@@ -1567,6 +1597,30 @@
       "event_signature": "375m acquires health millennium"
     },
     {
+      "id": "78ce9d11b35677a7efb3",
+      "company": "Labcorp",
+      "title": "Labcorp buys specialty drug testing lab company for $375M",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5",
+      "description": "Labcorp buys specialty drug testing lab company for $375M HealthExec",
+      "source": "HealthExec",
+      "source_url": "https://healthexec.com",
+      "source_domain": "healthexec.com",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "published_display": "10 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "HealthExec",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5",
+          "domain": "healthexec.com",
+          "published_at": "2026-11-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "375m buys drug lab specialty testing"
+    },
+    {
       "id": "37089756ddfe7878a492",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics CFO to speak at Evercore Heal...",
@@ -1649,36 +1703,6 @@
       ],
       "coverage_count": 2,
       "event_signature": "conference global jefferies london speak"
-    },
-    {
-      "id": "167fb6dcb462f0096527",
-      "company": "Labcorp",
-      "title": "Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0dXcV82T3ZydHVzRzV3REo2RWdxNWsxcGZwdVlVS2pHMHllbVR3VVhraW9uZjRtUkVBQmY5Z3NUSEh3d2JVc2EwdmJVdDkyN2Y3aGViZklUWktsLTFHVjB3dlhNQTdvY2FWT0xKcGRiMFN5SzBqLUlwQzlkWjJETVJQOFZfaTBpLS1PdFdqVDdsUmRVdTRUcnV6cmdJRlBCNXRaSWVMMFl0N2JtSlp1em9mSkVKcndUYk1jVkx0YXU5VWRnT0UyLThQbzVnNk9YNlZoRG9UUm1zdFA2NG54Z05ja1NyQjh4cVU3R09ZWTdBYWUwam5ZT3Z5bFJZY2ttYTlCV3B5UjA?oc=5",
-      "description": "Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach Legal 500",
-      "source": "Legal 500",
-      "source_url": "https://www.legal500.com",
-      "source_domain": "legal500.com",
-      "published_at": "2026-11-09T09:03:27+00:00",
-      "published_display": "09 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0dXcV82T3ZydHVzRzV3REo2RWdxNWsxcGZwdVlVS2pHMHllbVR3VVhraW9uZjRtUkVBQmY5Z3NUSEh3d2JVc2EwdmJVdDkyN2Y3aGViZklUWktsLTFHVjB3dlhNQTdvY2FWT0xKcGRiMFN5SzBqLUlwQzlkWjJETVJQOFZfaTBpLS1PdFdqVDdsUmRVdTRUcnV6cmdJRlBCNXRaSWVMMFl0N2JtSlp1em9mSkVKcndUYk1jVkx0YXU5VWRnT0UyLThQbzVnNk9YNlZoRG9UUm1zdFA2NG54Z05ja1NyQjh4cVU3R09ZWTdBYWUwam5ZT3Z5bFJZY2ttYTlCV3B5UjA?oc=5",
-          "domain": "legal500.com",
-          "published_at": "2026-11-09T09:03:27+00:00"
-        },
-        {
-          "name": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbFVnVTRadktUWDJEYkx4RkFfbHplb2dtcHZTZVF3Wk1EbVRTTHZpdUllWk9FQzBkbm1oWGhpWXZ4dmliVWlYLVVSVG05VDh1Q0puVjkxMTR1RlpiRkJjLVgyWjFEa3RsRkpnUXZKb05RZ0VudGMzQll5M0xQbTltamdSLUxENVJhaWt2WHlFYnhWcVpTV2NlY2p3NWtSbHFQQVVXMTdvenVjUVhqVUtPTFhRTnVyOEVIOUpKZHVQdlNUT1JVazlPQlBlUV9HZ2ItUkliR1RSSWk5NTBsMDVxQ0d1aGZKY3VmeVJBYUtESlA3MnZzZEk2dnN0ZUxPUnhpNkVQTjdpdXFmLVU?oc=5",
-          "domain": "legal500.com",
-          "published_at": "2026-11-09T14:15:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "attorneys breach collector data debt general over reaches settlement"
     },
     {
       "id": "7713c289ba1506420f74",
@@ -1817,6 +1841,36 @@
       ],
       "coverage_count": 3,
       "event_signature": "board ceo nominates stryker"
+    },
+    {
+      "id": "167fb6dcb462f0096527",
+      "company": "Labcorp",
+      "title": "Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0dXcV82T3ZydHVzRzV3REo2RWdxNWsxcGZwdVlVS2pHMHllbVR3VVhraW9uZjRtUkVBQmY5Z3NUSEh3d2JVc2EwdmJVdDkyN2Y3aGViZklUWktsLTFHVjB3dlhNQTdvY2FWT0xKcGRiMFN5SzBqLUlwQzlkWjJETVJQOFZfaTBpLS1PdFdqVDdsUmRVdTRUcnV6cmdJRlBCNXRaSWVMMFl0N2JtSlp1em9mSkVKcndUYk1jVkx0YXU5VWRnT0UyLThQbzVnNk9YNlZoRG9UUm1zdFA2NG54Z05ja1NyQjh4cVU3R09ZWTdBYWUwam5ZT3Z5bFJZY2ttYTlCV3B5UjA?oc=5",
+      "description": "Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach Legal 500",
+      "source": "Legal 500",
+      "source_url": "https://www.legal500.com",
+      "source_domain": "legal500.com",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "published_display": "09 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNb0dXcV82T3ZydHVzRzV3REo2RWdxNWsxcGZwdVlVS2pHMHllbVR3VVhraW9uZjRtUkVBQmY5Z3NUSEh3d2JVc2EwdmJVdDkyN2Y3aGViZklUWktsLTFHVjB3dlhNQTdvY2FWT0xKcGRiMFN5SzBqLUlwQzlkWjJETVJQOFZfaTBpLS1PdFdqVDdsUmRVdTRUcnV6cmdJRlBCNXRaSWVMMFl0N2JtSlp1em9mSkVKcndUYk1jVkx0YXU5VWRnT0UyLThQbzVnNk9YNlZoRG9UUm1zdFA2NG54Z05ja1NyQjh4cVU3R09ZWTdBYWUwam5ZT3Z5bFJZY2ttYTlCV3B5UjA?oc=5",
+          "domain": "legal500.com",
+          "published_at": "2026-11-09T08:00:00+00:00"
+        },
+        {
+          "name": "Legal 500",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbFVnVTRadktUWDJEYkx4RkFfbHplb2dtcHZTZVF3Wk1EbVRTTHZpdUllWk9FQzBkbm1oWGhpWXZ4dmliVWlYLVVSVG05VDh1Q0puVjkxMTR1RlpiRkJjLVgyWjFEa3RsRkpnUXZKb05RZ0VudGMzQll5M0xQbTltamdSLUxENVJhaWt2WHlFYnhWcVpTV2NlY2p3NWtSbHFQQVVXMTdvenVjUVhqVUtPTFhRTnVyOEVIOUpKZHVQdlNUT1JVazlPQlBlUV9HZ2ItUkliR1RSSWk5NTBsMDVxQ0d1aGZKY3VmeVJBYUtESlA3MnZzZEk2dnN0ZUxPUnhpNkVQTjdpdXFmLVU?oc=5",
+          "domain": "legal500.com",
+          "published_at": "2026-11-09T14:15:00+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "attorneys breach collector data debt general over reaches settlement"
     },
     {
       "id": "9fe1c8e10ddaf89a4263",
@@ -2413,36 +2467,6 @@
       "event_signature": "buy hsbc momentum raised"
     },
     {
-      "id": "c3d4327858b2f466b279",
-      "company": "ARUP Laboratories",
-      "title": "GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOMkdYankxYVE4OXkwQXVRcGtUcWhCMzJ4SmNRNzIwNi1mR2o1S0hlVnl3SlhOUDFsQ0dnQkM4dDlXaHBQQWVYNEZJYjh1ZmdHLXpucDBNTGhPMHdnU3FOaFBDWUFQNjFVWHFWcXpiM245N1l1VUNwaUdDbF9VbFVUUEsyc2FyRFl5cWNPUWsxMTZRWEMyS1pKbUZhejh5Rk5uRGdMQlNFYmtrSWlIRnVvT2Y4aHF4M0FDeDJvOV9aamRNdnBaWDc4aFpualcxUmJ4WkZjTjR6TmNtWE04VDlraGNadWFyR0VJYmZqUHNwNHZhOURxVm43YkJ1dDNqVWU5SkhZNGYzSGFIc3kwcFdPb2JJaWdadEtXRVV2UUJEX1o0NDdqRGkxYlQxeXdqMGpMZkpZeWNzb2V5UdIBvwJBVV95cUxOa212MFU5N2NqNUF0Zmxlb3hDR0pJcHdpQmNBVGE3VHUzMHZubnp0ZGNoblVXWTNtRG5xcUlnSUtXREptZHM1NU8taE02S2lkNXFkNFFEU2dtZG05LXNIc0xaMEVtZ3dJbDhNckEzbWVfdVhLbjJwM19wM0JyZ0lUSFFtMHFnVDRMeGlwZmtvajZUQnU3aG5BYlphdlA2QzJfdlhQWGJ0eER0TW5MUTc1S0Jzazk0V3d5V3hRLXJ0Tm1tTGUtUENjMmcySExqMTdBcVdXWEQ0d2VRRWUyZ0JIajQtS2NPQnQyODhCaS1WSHJFSEgxTWh5N3Fwbldud3JPNmlFaWtOcjFrcEE2SzE2WWpnRk8xRFhjVEtRcWlORklRZTNYbEhtTzBtcEhwUngydnpxMGJOb1NrelNUVkZR?oc=5",
-      "description": "GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement The Manila Times",
-      "source": "The Manila Times",
-      "source_url": "https://www.manilatimes.net",
-      "source_domain": "manilatimes.net",
-      "published_at": "2026-11-05T14:53:31+00:00",
-      "published_display": "05 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOMkdYankxYVE4OXkwQXVRcGtUcWhCMzJ4SmNRNzIwNi1mR2o1S0hlVnl3SlhOUDFsQ0dnQkM4dDlXaHBQQWVYNEZJYjh1ZmdHLXpucDBNTGhPMHdnU3FOaFBDWUFQNjFVWHFWcXpiM245N1l1VUNwaUdDbF9VbFVUUEsyc2FyRFl5cWNPUWsxMTZRWEMyS1pKbUZhejh5Rk5uRGdMQlNFYmtrSWlIRnVvT2Y4aHF4M0FDeDJvOV9aamRNdnBaWDc4aFpualcxUmJ4WkZjTjR6TmNtWE04VDlraGNadWFyR0VJYmZqUHNwNHZhOURxVm43YkJ1dDNqVWU5SkhZNGYzSGFIc3kwcFdPb2JJaWdadEtXRVV2UUJEX1o0NDdqRGkxYlQxeXdqMGpMZkpZeWNzb2V5UdIBvwJBVV95cUxOa212MFU5N2NqNUF0Zmxlb3hDR0pJcHdpQmNBVGE3VHUzMHZubnp0ZGNoblVXWTNtRG5xcUlnSUtXREptZHM1NU8taE02S2lkNXFkNFFEU2dtZG05LXNIc0xaMEVtZ3dJbDhNckEzbWVfdVhLbjJwM19wM0JyZ0lUSFFtMHFnVDRMeGlwZmtvajZUQnU3aG5BYlphdlA2QzJfdlhQWGJ0eER0TW5MUTc1S0Jzazk0V3d5V3hRLXJ0Tm1tTGUtUENjMmcySExqMTdBcVdXWEQ0d2VRRWUyZ0JIajQtS2NPQnQyODhCaS1WSHJFSEgxTWh5N3Fwbldud3JPNmlFaWtOcjFrcEE2SzE2WWpnRk8xRFhjVEtRcWlORklRZTNYbEhtTzBtcEhwUngydnpxMGJOb1NrelNUVkZR?oc=5",
-          "domain": "manilatimes.net",
-          "published_at": "2026-11-05T14:53:31+00:00"
-        },
-        {
-          "name": "The Manila Times",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOa212MFU5N2NqNUF0Zmxlb3hDR0pJcHdpQmNBVGE3VHUzMHZubnp0ZGNoblVXWTNtRG5xcUlnSUtXREptZHM1NU8taE02S2lkNXFkNFFEU2dtZG05LXNIc0xaMEVtZ3dJbDhNckEzbWVfdVhLbjJwM19wM0JyZ0lUSFFtMHFnVDRMeGlwZmtvajZUQnU3aG5BYlphdlA2QzJfdlhQWGJ0eER0TW5MUTc1S0Jzazk0V3d5V3hRLXJ0Tm1tTGUtUENjMmcySExqMTdBcVdXWEQ0d2VRRWUyZ0JIajQtS2NPQnQyODhCaS1WSHJFSEgxTWh5N3Fwbldud3JPNmlFaWtOcjFrcEE2SzE2WWpnRk8xRFhjVEtRcWlORklRZTNYbEhtTzBtcEhwUngydnpxMGJOb1NrelNUVkZR0gG_AkFVX3lxTE5rbXYwVTk3Y2o1QXRmbGVveENHSklwd2lCY0FUYTdUdTMwdm5uenRkY2huVVdZM21EbnFxSWdJS1dESm1kczU1Ty1oTTZLaWQ1cWQ0UURTZ21kbTktc0hzTFowRW1nd0lsOE1yQTNtZV91WEtuMnAzX3AzQnJnSVRIUW0wcWdUNEx4aXBma29qNlRCdTdobkFiWmF2UDZDMl92WFBYYnR4RHRNbkxRNzVLQnNrOTRXd3lXeFEtcnRObW1MZS1QQ2MyZzJITGoxN0FxV1dYRDR3ZVFFZTJnQkhqNC1LY09CdDI4OEJpLVZIckVISDFNaHk3cXBuV253ck82aUVpa05yMWtwQTZLMTZZamdGTzFEWGNUS1FxaU5GSVFlM1hsSG1PMG1wSHBSeDJ2enEwYk5vU2t6U1RWRlE?oc=5",
-          "domain": "manilatimes.net",
-          "published_at": "2026-11-05T14:53:31+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "agreement exclusive genomoncology integrates jalapheno matching multiyear pathology phenotype tool under workbench"
-    },
-    {
       "id": "5e2d8240334d9a8bb8f2",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock hits all-time high at 258.74 USD",
@@ -2501,6 +2525,36 @@
       ],
       "coverage_count": 2,
       "event_signature": "48m doherty evp sells shares"
+    },
+    {
+      "id": "c3d4327858b2f466b279",
+      "company": "ARUP Laboratories",
+      "title": "GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOMkdYankxYVE4OXkwQXVRcGtUcWhCMzJ4SmNRNzIwNi1mR2o1S0hlVnl3SlhOUDFsQ0dnQkM4dDlXaHBQQWVYNEZJYjh1ZmdHLXpucDBNTGhPMHdnU3FOaFBDWUFQNjFVWHFWcXpiM245N1l1VUNwaUdDbF9VbFVUUEsyc2FyRFl5cWNPUWsxMTZRWEMyS1pKbUZhejh5Rk5uRGdMQlNFYmtrSWlIRnVvT2Y4aHF4M0FDeDJvOV9aamRNdnBaWDc4aFpualcxUmJ4WkZjTjR6TmNtWE04VDlraGNadWFyR0VJYmZqUHNwNHZhOURxVm43YkJ1dDNqVWU5SkhZNGYzSGFIc3kwcFdPb2JJaWdadEtXRVV2UUJEX1o0NDdqRGkxYlQxeXdqMGpMZkpZeWNzb2V5UdIBvwJBVV95cUxOa212MFU5N2NqNUF0Zmxlb3hDR0pJcHdpQmNBVGE3VHUzMHZubnp0ZGNoblVXWTNtRG5xcUlnSUtXREptZHM1NU8taE02S2lkNXFkNFFEU2dtZG05LXNIc0xaMEVtZ3dJbDhNckEzbWVfdVhLbjJwM19wM0JyZ0lUSFFtMHFnVDRMeGlwZmtvajZUQnU3aG5BYlphdlA2QzJfdlhQWGJ0eER0TW5MUTc1S0Jzazk0V3d5V3hRLXJ0Tm1tTGUtUENjMmcySExqMTdBcVdXWEQ0d2VRRWUyZ0JIajQtS2NPQnQyODhCaS1WSHJFSEgxTWh5N3Fwbldud3JPNmlFaWtOcjFrcEE2SzE2WWpnRk8xRFhjVEtRcWlORklRZTNYbEhtTzBtcEhwUngydnpxMGJOb1NrelNUVkZR?oc=5",
+      "description": "GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement The Manila Times",
+      "source": "The Manila Times",
+      "source_url": "https://www.manilatimes.net",
+      "source_domain": "manilatimes.net",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "published_display": "05 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOMkdYankxYVE4OXkwQXVRcGtUcWhCMzJ4SmNRNzIwNi1mR2o1S0hlVnl3SlhOUDFsQ0dnQkM4dDlXaHBQQWVYNEZJYjh1ZmdHLXpucDBNTGhPMHdnU3FOaFBDWUFQNjFVWHFWcXpiM245N1l1VUNwaUdDbF9VbFVUUEsyc2FyRFl5cWNPUWsxMTZRWEMyS1pKbUZhejh5Rk5uRGdMQlNFYmtrSWlIRnVvT2Y4aHF4M0FDeDJvOV9aamRNdnBaWDc4aFpualcxUmJ4WkZjTjR6TmNtWE04VDlraGNadWFyR0VJYmZqUHNwNHZhOURxVm43YkJ1dDNqVWU5SkhZNGYzSGFIc3kwcFdPb2JJaWdadEtXRVV2UUJEX1o0NDdqRGkxYlQxeXdqMGpMZkpZeWNzb2V5UdIBvwJBVV95cUxOa212MFU5N2NqNUF0Zmxlb3hDR0pJcHdpQmNBVGE3VHUzMHZubnp0ZGNoblVXWTNtRG5xcUlnSUtXREptZHM1NU8taE02S2lkNXFkNFFEU2dtZG05LXNIc0xaMEVtZ3dJbDhNckEzbWVfdVhLbjJwM19wM0JyZ0lUSFFtMHFnVDRMeGlwZmtvajZUQnU3aG5BYlphdlA2QzJfdlhQWGJ0eER0TW5MUTc1S0Jzazk0V3d5V3hRLXJ0Tm1tTGUtUENjMmcySExqMTdBcVdXWEQ0d2VRRWUyZ0JIajQtS2NPQnQyODhCaS1WSHJFSEgxTWh5N3Fwbldud3JPNmlFaWtOcjFrcEE2SzE2WWpnRk8xRFhjVEtRcWlORklRZTNYbEhtTzBtcEhwUngydnpxMGJOb1NrelNUVkZR?oc=5",
+          "domain": "manilatimes.net",
+          "published_at": "2026-11-05T08:00:00+00:00"
+        },
+        {
+          "name": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOa212MFU5N2NqNUF0Zmxlb3hDR0pJcHdpQmNBVGE3VHUzMHZubnp0ZGNoblVXWTNtRG5xcUlnSUtXREptZHM1NU8taE02S2lkNXFkNFFEU2dtZG05LXNIc0xaMEVtZ3dJbDhNckEzbWVfdVhLbjJwM19wM0JyZ0lUSFFtMHFnVDRMeGlwZmtvajZUQnU3aG5BYlphdlA2QzJfdlhQWGJ0eER0TW5MUTc1S0Jzazk0V3d5V3hRLXJ0Tm1tTGUtUENjMmcySExqMTdBcVdXWEQ0d2VRRWUyZ0JIajQtS2NPQnQyODhCaS1WSHJFSEgxTWh5N3Fwbldud3JPNmlFaWtOcjFrcEE2SzE2WWpnRk8xRFhjVEtRcWlORklRZTNYbEhtTzBtcEhwUngydnpxMGJOb1NrelNUVkZR0gG_AkFVX3lxTE5rbXYwVTk3Y2o1QXRmbGVveENHSklwd2lCY0FUYTdUdTMwdm5uenRkY2huVVdZM21EbnFxSWdJS1dESm1kczU1Ty1oTTZLaWQ1cWQ0UURTZ21kbTktc0hzTFowRW1nd0lsOE1yQTNtZV91WEtuMnAzX3AzQnJnSVRIUW0wcWdUNEx4aXBma29qNlRCdTdobkFiWmF2UDZDMl92WFBYYnR4RHRNbkxRNzVLQnNrOTRXd3lXeFEtcnRObW1MZS1QQ2MyZzJITGoxN0FxV1dYRDR3ZVFFZTJnQkhqNC1LY09CdDI4OEJpLVZIckVISDFNaHk3cXBuV253ck82aUVpa05yMWtwQTZLMTZZamdGTzFEWGNUS1FxaU5GSVFlM1hsSG1PMG1wSHBSeDJ2enEwYk5vU2t6U1RWRlE?oc=5",
+          "domain": "manilatimes.net",
+          "published_at": "2026-11-05T14:53:31+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "agreement exclusive genomoncology integrates jalapheno matching multiyear pathology phenotype tool under workbench"
     },
     {
       "id": "4bb917d3c4095a32c5b5",
@@ -15182,180 +15236,12 @@
       ],
       "coverage_count": 2,
       "event_signature": "await catalysts earnings fresh holds investors steady stock"
-    },
-    {
-      "id": "1ba2a749f89c055a8e66",
-      "company": "Labcorp",
-      "title": "Labcorp Launches Next Generation of Labcorp Global Trial Connect™ to Help Sponsors and Investigator Sites Navigate Clinical Trial Complexity",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOaUNkWlFDQ25Ja0trQjRKeDJmUTdWZkdLV2lBNXNGVnFyUjdBc3pJTVpJR0dwR2F0RmZWSjlhRFlIci05MTBhM3NabUN1d1lMOVhzd0Q1WW5JYkV0dllrcjFkNDEwZDhmZk04SVhvRk9tbmJTX1BWNUU1emVsV3U0eE93YUJ5RTZzQ25JZnRwa1FkMElEMnBBSU1OWXoxajFKeG9KYVB4Y3R0dXRiWk5XeXlmdXBVMlhMTlU2M3NLTGxCLWpJbGdlNjJ1UUY4UzhfLXNSdzhFNzAyTDhlR0p1VlowSkpYOC1vSzRCMWpLeXY4RWdITEhubGNYNFpDTXo2NURyUDlfLTU2OUdsLU54V1ZZZlRzS3dfQmNIOC1reGk?oc=5",
-      "description": "Labcorp Launches Next Generation of Labcorp Global Trial Connect™ to Help Sponsors and Investigator Sites Navigate Clinical Trial Complexity marketscreener.com",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-08-31T07:00:00+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOaUNkWlFDQ25Ja0trQjRKeDJmUTdWZkdLV2lBNXNGVnFyUjdBc3pJTVpJR0dwR2F0RmZWSjlhRFlIci05MTBhM3NabUN1d1lMOVhzd0Q1WW5JYkV0dllrcjFkNDEwZDhmZk04SVhvRk9tbmJTX1BWNUU1emVsV3U0eE93YUJ5RTZzQ25JZnRwa1FkMElEMnBBSU1OWXoxajFKeG9KYVB4Y3R0dXRiWk5XeXlmdXBVMlhMTlU2M3NLTGxCLWpJbGdlNjJ1UUY4UzhfLXNSdzhFNzAyTDhlR0p1VlowSkpYOC1vSzRCMWpLeXY4RWdITEhubGNYNFpDTXo2NURyUDlfLTU2OUdsLU54V1ZZZlRzS3dfQmNIOC1reGk?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-08-31T07:00:00+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ2tpMGtkYklrTGFKM2htdFVhUjVSV3pPQllfYUdFajRBeWx2MFlwckoyUnZwMWx0MTMwNlJTeGluQ0xCY3JhX01MNHdOdWxidDJ1X3pKRm9HZmpDMklYY2VGWThLaHJ3TFUteDZNOGE5X0VSRFJ4ckpKQ0NtV3FrektZcUViWnhCV3ZQTGJ6X1ROTFM0Y1hfWC1ZRzdrOGVCSURKRTcxcHh5YU4wS1hNcnNWdGgyRFpkZGpkbHlrYk5iaFJWYktfc3ZrRDJQNXdGLTVrcXc1QjJFWHo5ZGIyeUJxT241QQ?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-08-31T11:01:12+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWmR1bFJqY3drVk1NTlBfTWU5ZGRIVXIzaVNVUXZ2ZjlHZDFpcy0zdmdINl84ZThLWk9wZVVDejhwRUFSem9xd1VCallTVG15ZGRCSFB6NFFlQk5rdkhXN18zcXU0UGFQTkpCUGtjbDU5a0lHWjhPcWw2VVpXU2FvSTFpcUtSM1RPZUlNT1dZUWxpTC1WRk82TEl4Zkg4X05RWndSRDdSU2FXQjl1d3hrUEtiSk9lZ2d2MDRBSTJLWmtZTklNVFBfT0tOckFDc2VrQ01aOFRjV1ZvZFNwd05BVzhLUG56ZWVC?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-08-31T13:38:32+00:00"
-        },
-        {
-          "name": "finance.yahoo.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOenF0S1pPRWxFSkNkVVpNN2xkWVY4QXE1dXdZTDVQMHM0V2dYWC1uUWtCSjlDcWN0N00wSmNwNlZ1RDh4ZnI1Zk1wZ0FlSEJzZUNLU29DM1YzSmNWMEhNY0VicFRpNVBVVkE0dmZyUktRR1lXVHRGdHcyN0NyeFkzdFY1T25fUVhPZldYdVNsRXgtT0UwRDVmczBlVzc4STVaemE0?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-08-31T11:00:00+00:00"
-        },
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONEpZaTM0SVU1UUdVRFZJdnFLMWo4SFpzMHBvaHZ5TTNvdS11YVVFNHpqTmxzMnY5cG1rS2IxRGVwTWlVVmRVLVFCbC1zSzF4MGtKcmpxS1BJLUNwWVYtTE5VME1TSHR0WkYwYlM0Ri1GZXVsWXFPZW1ISXNxbmRvU2ZabGhHQzZxaWVXODliR0ZpNWZqRHY4WDVqUkdhY2dyWE9vaTFmWTVwMUJrLWxmQWRaaGlGaTZPOWtkdXZmQ200SFJmM21kN0dDTmg?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-09-01T00:35:19+00:00"
-        },
-        {
-          "name": "Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNS1FnWXBXQUd6MFhRTlZadjlnVWFfZEJTeFdvVTNZV0ZaYXRIdHB4TnNRS1RPS2RhSTdVRk83MXQwOUhxY29xbGM2azdNNWt5c2lOZkpLa1VzTXpEc2s2eVF5Z0w1NGYtVEdxOUJYTHNwQzVvWnJjbmRnU0Q4YndSQ0dvT0dTQ1QtZ0x5RnpweGNHR2J4TEVzTDcwbnp2RWd4Y1djVkdNUnplUkp4YjZhY1E5d2lhVmI5aFlTMzg0T2I4aTl1NWc2b1NfVlFfX0owUy0wSlk3LTdOb3EwdnkydGtLNzlDZDBaMEVyc1c4OFYxbEpTVDdiT1lZQVRRUW1lQi1DVGxNMWw3Q1Bfd1RRSm9zWWxLQQ?oc=5",
-          "domain": "barchart.com",
-          "published_at": "2026-08-31T11:00:00+00:00"
-        }
-      ],
-      "coverage_count": 6,
-      "event_signature": "clinical complexity connect generation global help investigator launches navigate next sites sponsors trial"
-    },
-    {
-      "id": "c5cdd429fd894599a60c",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics SVP & general counsel sells $5.5m in shares",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXBhYmdSMl85eW5HOTZYWGhtdDNpSFNDczNqY0I4RjRXWi1NVU02YWFwOU9MQkhSNGR3VHZ6SnN4RFBBeVhBbHVuTURqSmVtdnVzaXJJRGo1LWoxd0VpUmNFanY1YjUzRjI1UVp4c3d0SnJqZ0taRUk2aUtQcDc3UzdEMm56SEtOV1lMSE40bEZMcy1SRDUyQ1g1Ym1GNVY0Q2NNY2MzTGt2N1BhNUVLODlPMENzSlU5S2hNNFRRRnY?oc=5",
-      "description": "Quest Diagnostics SVP & general counsel sells $5.5m in shares By Investing.com Investing.com Australia",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-08-31T07:00:00+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXBhYmdSMl85eW5HOTZYWGhtdDNpSFNDczNqY0I4RjRXWi1NVU02YWFwOU9MQkhSNGR3VHZ6SnN4RFBBeVhBbHVuTURqSmVtdnVzaXJJRGo1LWoxd0VpUmNFanY1YjUzRjI1UVp4c3d0SnJqZ0taRUk2aUtQcDc3UzdEMm56SEtOV1lMSE40bEZMcy1SRDUyQ1g1Ym1GNVY0Q2NNY2MzTGt2N1BhNUVLODlPMENzSlU5S2hNNFRRRnY?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-08-31T07:00:00+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa0Q1U1pHbXJ3cVdtOFJEOU1GdnJObUFoU3BtV3llN0hrY2hhQmZXQnVfY29ZQlR6YnhGYllIYTlwMGZoN2YtcHZBS244ems1YUlsZWZrcEp5Y3BPUkZlSk9IVUdSSVh5SEFhMUJwUGxhUEx4MWhoN3duYzhzbk1ZWElLM3dzVEw1UFI2WTBDYzNqLTFEZGptblNzbU9GTXJGOTFiZWJYSzUyVDl6MzBkQ0VhMVllbjA2UG5ObjlNUHJNblJuaFUweHRXdw?oc=5",
-          "domain": "m.investing.com",
-          "published_at": "2026-08-31T21:01:00+00:00"
-        },
-        {
-          "name": "Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaDFTMDN5eTROcEJDMlNnTnJMV3FiREJqdlZ5NF91RTZ0eUFSTVJ0NnRISnFGeHZnMUpnSWVjV01EemlXMVBpdUhyalNJcWE5bkx0QW12QlJUdTY1a0hwbmVZaURuMFBnek1wZWliUXFDd3V5SE1WaU5wbGk1ZTJObERXMEhWRzc2UHJLeVlCNU5pUnhTTVhRQ3o5MXJyT0k2SC1pQ0xBRlFxNU5WZks1YTVaVkYwblVLUWxfVjZtRkM3SVNnejd2S0w0NA?oc=5",
-          "domain": "m.au.investing.com",
-          "published_at": "2026-09-01T02:49:25+00:00"
-        },
-        {
-          "name": "Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXpfQlNTekJ0QjA0TjdQX09CZTJ5V0FrSFFSU3czNzIwXy1rNzRzMDlucjBZTnE0SXEwT2k2RjZ3VDhLX3JDVW9wWWNiMU5oQnY1Ynd3ODc2bzRPX3dxZUtsc05OaTE5bnlreVVkcDRDWmtiUGpiZHlmZFF0RnJCUHBHVVpzdTJ2VGN2VGxZd1E0azVJQlVUZGd4WHluTTRETGVhUW1LZzBnUlI2Sk1yUk1mNzRFV3lPSmZj?oc=5",
-          "domain": "au.investing.com",
-          "published_at": "2026-08-31T22:25:57+00:00"
-        },
-        {
-          "name": "Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY21qbFJ4NkFXdW9ScDNCRWVTOFJfZkVibVJwVXE1eTFUcHZMN2g3ZlR5WWtoNUJMSTFGYjdFLVZ6WmpYYThuNmJ2RVZ6ejJJcDhlbG9PYjYwVE1VbUxlcDdFV2NEOHJJTnhJZGN0amtPLXhkeTZITUtYemx1OFhBeFI0LU1ieGwzWnlGUEpBRlk4aDBLZS1fdkF0bFpQenZaR3R1Nm03NUNwbnZnQ3g3YVVWVFdWSDJmckZJ?oc=5",
-          "domain": "ng.investing.com",
-          "published_at": "2026-08-31T22:25:43+00:00"
-        }
-      ],
-      "coverage_count": 5,
-      "event_signature": "counsel general sells shares svp"
-    },
-    {
-      "id": "61b4b995f736881bc704",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock underperforms Monday when compared to competitors",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVEwzLVRNelFQdjR4dDBVZXZNSXY3QXBEWmlLQ0ljYXJ5cThBTi03WkhTXzRzZlZWbmx0ZFZ6UkpYYkRpVXFJcElLNnlqSlVYMXAySXg2dHk2YXFEOUpIQjlVbFMyTE9kV1hPY0poVnVWTWU1WC05aWRWQzVWamV6c05XSFZ3alNNTjBjNkwzY1N2RUhVN0xWYkVZaFQ1UnduTExtRVl1SVAzNDNrajJfdE1ZMEpHUGE4dTR5WW55amlST0RiU084QlJYMXJJSVZ3bkdz?oc=5",
-      "description": "Quest Diagnostics Inc. stock underperforms Tuesday when compared to competitors marketwatch.com",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "source_domain": "marketwatch.com",
-      "published_at": "2026-08-31T07:00:00+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVEwzLVRNelFQdjR4dDBVZXZNSXY3QXBEWmlLQ0ljYXJ5cThBTi03WkhTXzRzZlZWbmx0ZFZ6UkpYYkRpVXFJcElLNnlqSlVYMXAySXg2dHk2YXFEOUpIQjlVbFMyTE9kV1hPY0poVnVWTWU1WC05aWRWQzVWamV6c05XSFZ3alNNTjBjNkwzY1N2RUhVN0xWYkVZaFQ1UnduTExtRVl1SVAzNDNrajJfdE1ZMEpHUGE4dTR5WW55amlST0RiU084QlJYMXJJSVZ3bkdz?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-08-31T07:00:00+00:00"
-        },
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQlhqRDB3ODRiVkx4TWFzX2xyVl9NbF9mTWlhZjQ2aktQdXlobDdZbHV1YWNrd1hwUGRGSjZZa3lGLTNkc2xJSzNPQ25ZUXhLd0JWRE9jbzNxTEpMeXV4NnBGVVNfY3FjYkJwMjYxcWNXTjY0bDAyTVJYQ09qd0RhaWZzdTZPVWR4N0ZZZFE4d185c0I3a3FVNDd5TkE0ZlQtcGRpTmN0NkpYTEVSOVMzVXV6U1htYkJHU21iMngyRVRVZmdmbXViU2ExeVJpZ2RJMDVkR3Jxc2FoeFdtc3Rsa21RQWpKRkJwV1Vj?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-08-31T21:00:00+00:00"
-        },
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVTdTSGFsOGFla1NPcDQzSEI1NVBfOVNrQ28yQlJ6aWdWYjhWa05RbEJjbkpBS000TUJZdUlrMk9KbnNYMXRUU1FoNk9qRWtCMnFfVVZNdG5yTGFNY2tWWmFNSGRERkZkaElYMVZhakVEY2Mzc1VvckktbHBTdEV3dGRjYVRNTXlwUUxWcG9xQUZSUzd3R0NRaTViOGFfUUZ0M0lUOFgwV0VwNzB1MmgzMWhUS0NnZ2d6RXhYWllXV1kyY0djcU1CSFRpeHVuYmJrMXZXZFpyWDhZOF8yYk1oRXFIM0M0Sk1nZi1HdA?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-01T20:59:00+00:00"
-        },
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb05la2t0dDRFM1lFM0tDbE5HS3hXclMxcVh0ZmlLeTZITE9samxPazYzcFEyOW94MF9GOFhOaXRJcnZoY2hDX2g5SGdZaXZhdWI0ZWJrLTRyT3EzM0UzOXhlNHJIMVd4a3dZdERyYnloZG1VYW45UHNUakUzY2VNWm95Zl9vZjRxY1ZKQl9kdllsU0E1ekdWLS1zLXZ0U0NjcU14UEVGUWxsc2syV2xiUmN2aXZLZlh2djRTZFlwOUZhNjNtTXgyX0dfYjR3TmRqQTExYQ?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-01T20:59:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "compared competitors monday stock underperforms when"
-    },
-    {
-      "id": "620b0ba2841e5b3b2c6b",
-      "company": "Labcorp",
-      "title": "Labcorp upgrades Global Trial Connect platform to streamline clinical trial management and speed decision-making",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGRJbmotMUk1WFdNSkZjaVJMVkF0cVZPNG56VjlaV0JucHNIelkwbGtYZk5obVlRNHhhQ3BuOWg0VjZyM2JzTENQRHNEa2FNY1BHNkxOWGRLeGpPNzduZWlzOWFla1hxZmtSOFp3RnVRWG5yX1hmLXZGVkQ1LURVZjk2TVVCQ24tLUhhYw?oc=5",
-      "description": "Labcorp upgrades Global Trial Connect platform to streamline clinical trial management and speed decision-making pluang.com",
-      "source": "Pluang",
-      "source_url": "https://pluang.com",
-      "source_domain": "pluang.com",
-      "published_at": "2026-08-31T07:00:00+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSGRJbmotMUk1WFdNSkZjaVJMVkF0cVZPNG56VjlaV0JucHNIelkwbGtYZk5obVlRNHhhQ3BuOWg0VjZyM2JzTENQRHNEa2FNY1BHNkxOWGRLeGpPNzduZWlzOWFla1hxZmtSOFp3RnVRWG5yX1hmLXZGVkQ1LURVZjk2TVVCQ24tLUhhYw?oc=5",
-          "domain": "pluang.com",
-          "published_at": "2026-08-31T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "clinical connect decision global making management platform speed streamline trial upgrades"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 53,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-11-29T06:17:00+05:30",
-  "next_update_display": "29 Nov 2026, 6:17 AM IST",
+  "next_update_at": "2026-11-29T18:17:00+05:30",
+  "next_update_display": "29 Nov 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
