@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T02:26:51.503426+05:30",
-  "generated_at_display": "30 Nov 2026, 2:26 AM IST",
-  "item_count": 506,
-  "raw_relevant_item_count": 646,
-  "duplicates_merged": 59,
+  "generated_at": "2026-11-30T14:33:21.346432+05:30",
+  "generated_at_display": "30 Nov 2026, 2:33 PM IST",
+  "item_count": 500,
+  "raw_relevant_item_count": 663,
+  "duplicates_merged": 81,
   "failures": [],
   "items": [
     {
@@ -455,7 +455,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVmJaQXg2OG4zVy1VSnpGN2ZWaDdPTm5lSDl3eTNVODFFT0VEY21XMi1Ja084clVpY29VVnM5YmFnSUpiUVRpZ2RvQkhnZ2dvenMzMy00bFZhRV9pcHJTeEE1cXNzYTNvTGFMT2ZRNDJSUHdDYk1SM1EwX0FhM3VQZ2Y0ZVRnSDR5ZEJqMGhuYjZ3T1FyeFhLSUU3eXJVZUo2SzQyc0VCcUF5S2QxcUhXR2Qwb3N5dw?oc=5",
-      "description": "Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com Investing.com UK",
+      "description": "Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com Investing.com Australia",
       "source": "Investing.com UK",
       "source_url": "https://uk.investing.com",
       "source_domain": "uk.investing.com",
@@ -475,9 +475,15 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkh3ZmFXNUQ1TGNTRU1DYXI3Rm1LUnVDX0JvWndlN0pncEhGQWtnb0dtS1YzQ3htOVhPUzVYSmNLSjJFeGJMc2NFSG5FU3c1OUJ4dV9IV1gyNVdwbGF2SE1xRHRPaDU5VlVTZzZCd3ptakF6dURNVGhsSFRDb2lHR01VWDdULW1qcWl1dHEyY20yMHplRVVGWHc2SGRjdG1xNGc4ZjNnTWF5eFZCaWNuUw?oc=5",
           "domain": "investing.com",
           "published_at": "2026-11-23T15:37:04+00:00"
+        },
+        {
+          "name": "Investing.com Australia",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkQ4X0ozZUMyaGNvaXY0aHA0dFkyMk1EdUhzSTVNcjBSbGlvWXhJMy1xeUVJczNQcHE0UFhMLUYyZF9MWG16dy1ld3RjWG1VY0g1anFvWkdmN3QzaWRYMmxsdy04bk5KYzlPc0VPQ25uNFRXcENXaVdHN0w3VVgtWEN4cUJxcS1KZHdtZEdEdzNpUDBRT0o3R1JnZXMtQXNaUGhucmdzZjhNUUdmcW0tWC1rckdMQQ?oc=5",
+          "domain": "au.investing.com",
+          "published_at": "2026-11-23T15:38:17+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "263 all com high hits investing stock time usd"
     },
     {
@@ -1643,6 +1649,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "375m buys drug lab specialty testing"
+    },
+    {
+      "id": "1159287dbc84613c0eec",
+      "company": "Quest Diagnostics",
+      "title": "List of Investments by Quest Diagnostics (Nov, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
+      "description": "List of Investments by Quest Diagnostics (Nov, 2026) Tracxn",
+      "source": "Tracxn",
+      "source_url": "https://tracxn.com",
+      "source_domain": "tracxn.com",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "published_display": "10 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Tracxn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
+          "domain": "tracxn.com",
+          "published_at": "2026-11-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 investments list nov"
     },
     {
       "id": "37089756ddfe7878a492",
@@ -14975,195 +15005,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "agreement dkd enter expand kidneyintelx renalytix states testing united"
-    },
-    {
-      "id": "b4b79bfc42c23fa2447b",
-      "company": "Quest Diagnostics",
-      "title": "Renalytix signs multi-year Quest Diagnostics agreement for U.S. kidneyintelX.dkd rollout",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2cwU1lWSllmb1gweGlCM2phNEp3RXRscWw1c3N5T1lraGk0V2YwVUZ1NlRwYzFDd05uU1JsRUpkMExORzd4ZWxHQkxOTW5xbEdDV0g0NXZHSnRJQXhheDMwSHpLbG1nV1hPSHF5c2ZuclA5Q2FtNk1GUEFtSzhfeFp5WDhleEpPSGx4dnhndW4tQQ?oc=5",
-      "description": "Renalytix signs multi-year Quest Diagnostics agreement for U.S. kidneyintelX.dkd rollout uk.finance.yahoo.com",
-      "source": "Yahoo Finance UK",
-      "source_url": "https://uk.finance.yahoo.com",
-      "source_domain": "uk.finance.yahoo.com",
-      "published_at": "2026-09-01T07:00:00+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2cwU1lWSllmb1gweGlCM2phNEp3RXRscWw1c3N5T1lraGk0V2YwVUZ1NlRwYzFDd05uU1JsRUpkMExORzd4ZWxHQkxOTW5xbEdDV0g0NXZHSnRJQXhheDMwSHpLbG1nV1hPSHF5c2ZuclA5Q2FtNk1GUEFtSzhfeFp5WDhleEpPSGx4dnhndW4tQQ?oc=5",
-          "domain": "uk.finance.yahoo.com",
-          "published_at": "2026-09-01T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "agreement dkd kidneyintelx multi renalytix rollout signs year"
-    },
-    {
-      "id": "aebd1c26176c4525ccb3",
-      "company": "Labcorp",
-      "title": "List of 33 Acquisitions by LabCorp (Sep 2026)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEU1QzEtVjRHTFc5U2VwTDFYQjJuenZQblJranFkYThnblZKOWJBa1I4R2U5NEtuYTRKMF8xaWRYczY0dmVzczBJTkVha1gtUjkwUGEybjFESDhUM21JSUotLTVyZkowcmdpc1FYa04wX1B1a0gtVmhVMW5sbEk0MmNCd3pUNVRfc1pYUE5rdjVScVM1OG5yWkl2dmtYZFNGeFlkS3ZB?oc=5",
-      "description": "List of 33 Acquisitions by LabCorp (Sep 2026) Tracxn",
-      "source": "Tracxn",
-      "source_url": "https://tracxn.com",
-      "source_domain": "tracxn.com",
-      "published_at": "2026-09-01T07:00:00+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Tracxn",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdEU1QzEtVjRHTFc5U2VwTDFYQjJuenZQblJranFkYThnblZKOWJBa1I4R2U5NEtuYTRKMF8xaWRYczY0dmVzczBJTkVha1gtUjkwUGEybjFESDhUM21JSUotLTVyZkowcmdpc1FYa04wX1B1a0gtVmhVMW5sbEk0MmNCd3pUNVRfc1pYUE5rdjVScVM1OG5yWkl2dmtYZFNGeFlkS3ZB?oc=5",
-          "domain": "tracxn.com",
-          "published_at": "2026-09-01T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 acquisitions list sep"
-    },
-    {
-      "id": "ceb779dc820a6490b2a9",
-      "company": "Quest Diagnostics",
-      "title": "List of 22 Acquisitions by Quest Diagnostics (Sep 2026)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hEUFAzM25FZndBSGhEa00xS29MLXpxaEZQVExlVkNHeS0wWnFKMUV3RFM3ZW9GSFVXelppdDZTUFN4enFnakRDZkpNdE1GM3R6S3dLZl9QREJEam5pOGVTNmh4RlpMUzRaMUNQNmhPLTVmTUxqOFlLMGYtWVVUNVoxN1M0MzlFYk5jMGhIeTR3S2NJZmhDM0FBdkJjMUhkUkV6NDVPc1pwNllrRFVMbnFtZw?oc=5",
-      "description": "The queued Tracxn item concerns Quest Diagnostics' acquisition history. Because the Google News redirect did not expose the Tracxn body, the acquisition count and recent deal terms were independently verified against an accessible M&A database and Quest's filings. Multiples.vc counts 22 Quest acquisitions as of July 2026, with Spectra Laboratories, OhioHealth, LifeLabs and PathAI among recent entries; its database lists LifeLabs at $1 billion and PathAI at $100 million. Quest's 2025 Form 10-K provides transaction-level support for the recent acquisition program. It says Quest paid $84 million in aggregate for select clinical-testing and dialysis water-testing assets of Fresenius Medical Care's Spectra Laboratories, closing the clinical assets in August 2025 and water-testing assets in November 2025. The filing also records 2024 purchases of Lenco assets for $111 million, PathAI Diagnostics assets for $100 million, LifeLabs for about C$1.35 billion, or approximately US$1 billion, Allina Health outreach assets for $230 million, laboratories of three New York physician groups for $300 million, OhioHealth outreach assets for $200 million and University Hospitals' outreach business for $183 million. Quest states that acquisitions are intended to contribute roughly 1%-2% annual revenue growth and are screened for strategic fit, value creation, return on invested capital and earnings impact.",
-      "source": "Tracxn",
-      "source_url": "https://tracxn.com",
-      "source_domain": "tracxn.com",
-      "published_at": "2026-09-01T06:01:43+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Tracxn",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0hEUFAzM25FZndBSGhEa00xS29MLXpxaEZQVExlVkNHeS0wWnFKMUV3RFM3ZW9GSFVXelppdDZTUFN4enFnakRDZkpNdE1GM3R6S3dLZl9QREJEam5pOGVTNmh4RlpMUzRaMUNQNmhPLTVmTUxqOFlLMGYtWVVUNVoxN1M0MzlFYk5jMGhIeTR3S2NJZmhDM0FBdkJjMUhkUkV6NDVPc1pwNllrRFVMbnFtZw?oc=5",
-          "domain": "tracxn.com",
-          "published_at": "2026-09-01T06:01:43+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 acquisitions list sep",
-      "source_description": "List of 22 Acquisitions by Quest Diagnostics (Sep 2026) Tracxn",
-      "chatgpt_summary": "The queued Tracxn item concerns Quest Diagnostics' acquisition history. Because the Google News redirect did not expose the Tracxn body, the acquisition count and recent deal terms were independently verified against an accessible M&A database and Quest's filings. Multiples.vc counts 22 Quest acquisitions as of July 2026, with Spectra Laboratories, OhioHealth, LifeLabs and PathAI among recent entries; its database lists LifeLabs at $1 billion and PathAI at $100 million. Quest's 2025 Form 10-K provides transaction-level support for the recent acquisition program. It says Quest paid $84 million in aggregate for select clinical-testing and dialysis water-testing assets of Fresenius Medical Care's Spectra Laboratories, closing the clinical assets in August 2025 and water-testing assets in November 2025. The filing also records 2024 purchases of Lenco assets for $111 million, PathAI Diagnostics assets for $100 million, LifeLabs for about C$1.35 billion, or approximately US$1 billion, Allina Health outreach assets for $230 million, laboratories of three New York physician groups for $300 million, OhioHealth outreach assets for $200 million and University Hospitals' outreach business for $183 million. Quest states that acquisitions are intended to contribute roughly 1%-2% annual revenue growth and are screened for strategic fit, value creation, return on invested capital and earnings impact.",
-      "summary_provider": "ChatGPT Scheduled Task",
-      "summary_verification": "verified",
-      "summary_updated_at": "2026-08-13T18:38:44+05:30",
-      "summary_evidence": [
-        "https://docs.multiples.vc/public-comps/quest-diagnostics-valuation-multiples",
-        "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000015/dgx-20251231.htm"
-      ]
-    },
-    {
-      "id": "c0dd83030e2a3cae140a",
-      "company": "Quest Diagnostics",
-      "title": "REG - Renalytix - Collaboration with Quest Diagnostics",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTY0Ry16T3hINHFnREVQb1BHbC12cVhqWXJHcWlNclg3eDNLVEV1bVBGUXdCTXZ4RmVrd1RsTGhRT3RVbnFrNkRGRTNGS0MxUEd5UmhnRVQ3MUs1LV92Y3kxVUlfLWFqV3VaMk91bFNMRTI4ZGVxMUs2ZkhaUklka1J5YThwMGs5VlM0QktzRDBwOXFETWl1djFSTkI0NVdkQ2NpaEtGTjhWZ1JheFc1OFJKdDhqMWxwVjEzRzk1YWtENnZLNlRMUWVn?oc=5",
-      "description": "REG - Renalytix PLC - Collaboration with Quest Diagnostics tradingview.com",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-09-01T06:00:00+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTY0Ry16T3hINHFnREVQb1BHbC12cVhqWXJHcWlNclg3eDNLVEV1bVBGUXdCTXZ4RmVrd1RsTGhRT3RVbnFrNkRGRTNGS0MxUEd5UmhnRVQ3MUs1LV92Y3kxVUlfLWFqV3VaMk91bFNMRTI4ZGVxMUs2ZkhaUklka1J5YThwMGs5VlM0QktzRDBwOXFETWl1djFSTkI0NVdkQ2NpaEtGTjhWZ1JheFc1OFJKdDhqMWxwVjEzRzk1YWtENnZLNlRMUWVn?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-01T06:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZExSWUI5by1IN2dKYlQzU0tnZzRLOGhTQTJLLUdOaFZPNXhucnpmTzZJOTBLMUtXNnA5TVRGeVM4b2N4THVvblJRa0NpTTlxLWlOMnJXc3pqRWlqcE5jLVY0UWRIOEJQVTI2VC1wMi1faXFUSDNzS25LcEo0N28?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-01T06:00:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "collaboration reg renalytix"
-    },
-    {
-      "id": "e0eaa14e16f8cec46476",
-      "company": "Sonic Healthcare",
-      "title": "Why Is Sonic Healthcare in Focus as It Reaches guidance as synergies build?",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEx2YjFncTNnR1lPbnUzNDVBOWhHSWVtN3hzYUNXR2dJVUFGUWYwWnBKalJTVWJ3bUtqc0MyWmVkb2NTY3piMHppOHdZRWVnOEQ2RlJwWGNSZ3Zmdm4tWU5oSUxDblJBTDYzSlJQeWJzeTY2YTdJaHBieUhzR3pESnRmYzNJNDBoak9nd0M4OWFhTnNXX3prcDZVb01nTlhsTzZHemR3MDNiNnkwUU9ZLXI2MWotOHRuODdaLUNZQWVTb3NET1E?oc=5",
-      "description": "Why Is Sonic Healthcare (ASX:SHL) in Focus as It Reaches guidance as synergies build? kalkinemedia.com",
-      "source": "Kalkine Media",
-      "source_url": "https://kalkinemedia.com",
-      "source_domain": "kalkinemedia.com",
-      "published_at": "2026-09-01T04:52:00+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEx2YjFncTNnR1lPbnUzNDVBOWhHSWVtN3hzYUNXR2dJVUFGUWYwWnBKalJTVWJ3bUtqc0MyWmVkb2NTY3piMHppOHdZRWVnOEQ2RlJwWGNSZ3Zmdm4tWU5oSUxDblJBTDYzSlJQeWJzeTY2YTdJaHBieUhzR3pESnRmYzNJNDBoak9nd0M4OWFhTnNXX3prcDZVb01nTlhsTzZHemR3MDNiNnkwUU9ZLXI2MWotOHRuODdaLUNZQWVTb3NET1E?oc=5",
-          "domain": "kalkinemedia.com",
-          "published_at": "2026-09-01T04:52:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "build focus guidance reaches synergies why"
-    },
-    {
-      "id": "8c9b015ba4214fd6a787",
-      "company": "Labcorp",
-      "title": "Labcorp Redesigns Global Trial Connect to Streamline Sponsor and Investigator Workflows",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjI1bG1UTF9QVmdPZFVXNUtaeG5zNWlqdnhCeS1icVhidHJFUWR0Q2RPOVJFU19tczlIWmViWkx4aTB0WHJzTkFlY01EdGhBaVJ5RVhIUHh0S2tHZG1ZaEFkSnNLMDNETmJCYUlUcUxxVFVEV29rTFNfTjlFMmw4TmRJaFU3NEx0R3YzdUcya0hiRElDeUxtZ01fU3VWdjlwdnI3WTh5SVBRZ3B4ZUtKY052NTBIbXhsQXNmS3ZzSkE?oc=5",
-      "description": "Labcorp Redesigns Global Trial Connect to Streamline Sponsor and Investigator Workflows hitconsultant.net",
-      "source": "HIT Consultant",
-      "source_url": "https://hitconsultant.net",
-      "source_domain": "hitconsultant.net",
-      "published_at": "2026-08-31T22:30:37+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "HIT Consultant",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjI1bG1UTF9QVmdPZFVXNUtaeG5zNWlqdnhCeS1icVhidHJFUWR0Q2RPOVJFU19tczlIWmViWkx4aTB0WHJzTkFlY01EdGhBaVJ5RVhIUHh0S2tHZG1ZaEFkSnNLMDNETmJCYUlUcUxxVFVEV29rTFNfTjlFMmw4TmRJaFU3NEx0R3YzdUcya0hiRElDeUxtZ01fU3VWdjlwdnI3WTh5SVBRZ3B4ZUtKY052NTBIbXhsQXNmS3ZzSkE?oc=5",
-          "domain": "hitconsultant.net",
-          "published_at": "2026-08-31T22:30:37+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "connect global investigator redesigns sponsor streamline trial workflows"
-    },
-    {
-      "id": "b2e6cd18ee19d336fb01",
-      "company": "Labcorp",
-      "title": "Labcorp stock steady as guidance and earnings frame 2026 outlook",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR2cyR05LbmhPcWViaWgxTUF5Nmt2alFxdllLN3lsTV9JU0EybE9hUkg1NGlpdEZ3REVtUGlBSzAzZGF2b1M5V1o2RUwtNFJwcjNqaFg1ekFBbk5oQWdqMUtIUl9IZUk0WmR3c0tZdGNYSlJfQnZ5Ty1JS1hieUYtbVI0NWw5bGJ5b0NyeUMxUnpQZzQ2NE51d1FMUXZJclN5Tjl5RWhiSk8wWjc4a1BscEZaOV9XY0hqc09RM3FqZHE5bjluZUE?oc=5",
-      "description": "Labcorp stock steady as guidance and earnings frame 2026 outlook ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-08-31T21:12:01+00:00",
-      "published_display": "31 Aug 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOR2cyR05LbmhPcWViaWgxTUF5Nmt2alFxdllLN3lsTV9JU0EybE9hUkg1NGlpdEZ3REVtUGlBSzAzZGF2b1M5V1o2RUwtNFJwcjNqaFg1ekFBbk5oQWdqMUtIUl9IZUk0WmR3c0tZdGNYSlJfQnZ5Ty1JS1hieUYtbVI0NWw5bGJ5b0NyeUMxUnpQZzQ2NE51d1FMUXZJclN5Tjl5RWhiSk8wWjc4a1BscEZaOV9XY0hqc09RM3FqZHE5bjluZUE?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-08-31T21:12:01+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 earnings frame guidance outlook steady stock"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 82,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-11-30T06:17:00+05:30",
-  "next_update_display": "30 Nov 2026, 6:17 AM IST",
+  "next_update_at": "2026-11-30T18:17:00+05:30",
+  "next_update_display": "30 Nov 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
