@@ -1,11 +1,131 @@
 {
-  "generated_at": "2026-11-30T14:33:21.346432+05:30",
-  "generated_at_display": "30 Nov 2026, 2:33 PM IST",
-  "item_count": 500,
-  "raw_relevant_item_count": 663,
-  "duplicates_merged": 81,
+  "generated_at": "2026-12-01T08:43:42.374426+05:30",
+  "generated_at_display": "01 Dec 2026, 8:43 AM IST",
+  "item_count": 502,
+  "raw_relevant_item_count": 626,
+  "duplicates_merged": 65,
   "failures": [],
   "items": [
+    {
+      "id": "b83385725c2f40db3616",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics SVP sells $265,150 in common stock",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
+      "description": "Quest Diagnostics SVP sells $265,150 in common stock Investing.com",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-01T01:53:03+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-01T01:53:03+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "150 265 common sells stock svp"
+    },
+    {
+      "id": "d772e0397095fe0cad07",
+      "company": "Quest Diagnostics",
+      "title": "Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWTkzbklyTXFhb0pzOWhscm5MN2Z3UXhFQmhQcEdnZU5PS0E5Qzg5ZWNNbWFHQ09Vb1pPV1Y4X01wRW5PLW1zcEV1dEJTelpGZ1J3X25ncS1RNndhR0VNY05Sb2JiTnV2dUozdkhucElYanhDVWdraDRtQWVURjRxZ0ViQ0wyNnhiVHQzV2loUndub0xXQ1VzQzVuNGVmRHJsTnhldjZrMVNQTkkzNG84bGpBVjZSSGdLdXdiZVAwN05UNFhTbklCMGsydXNZcnBqbzdKbEtkTWhjVlNaOUFLZkQweW1Sd0U?oc=5",
+      "description": "Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November Investing.com Canada",
+      "source": "Investing.com Canada",
+      "source_url": "https://ca.investing.com",
+      "source_domain": "ca.investing.com",
+      "published_at": "2026-12-01T01:52:40+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWTkzbklyTXFhb0pzOWhscm5MN2Z3UXhFQmhQcEdnZU5PS0E5Qzg5ZWNNbWFHQ09Vb1pPV1Y4X01wRW5PLW1zcEV1dEJTelpGZ1J3X25ncS1RNndhR0VNY05Sb2JiTnV2dUozdkhucElYanhDVWdraDRtQWVURjRxZ0ViQ0wyNnhiVHQzV2loUndub0xXQ1VzQzVuNGVmRHJsTnhldjZrMVNQTkkzNG84bGpBVjZSSGdLdXdiZVAwN05UNFhTbklCMGsydXNZcnBqbzdKbEtkTWhjVlNaOUFLZkQweW1Sd0U?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-12-01T01:52:40+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "clinical form karthik kuppusamy november orporated solutions svp"
+    },
+    {
+      "id": "7642d1115cd8bcd15104",
+      "company": "Quest Diagnostics",
+      "title": "Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREc0WXphMEZtSWNqa0lOS1ZxQjBIYWNEUHV2dzh1OVIwTGl5Q2FheGhKRjVOcEYxUUVYMkVXcEJONXlTd1h0VEFEaTZSU0V6d0Z3c19FODNiX0NrUkU3Y18xaE5NUUNNQll2eFpoUnhQYXBkQjVXUG1Ia0FoUV90ZzhrRVNCLTVVQ29heWtCMTRncTA1RE1xTDlWR2xqNEoxY19hajE0akFHVkdkekxIOGFwQnN6Tk9kYXA2Z2VrY091Sk5mc2NFMjFibXRlb2Zh?oc=5",
+      "description": "Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November Investing.com India",
+      "source": "Investing.com India",
+      "source_url": "https://in.investing.com",
+      "source_domain": "in.investing.com",
+      "published_at": "2026-12-01T01:42:14+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREc0WXphMEZtSWNqa0lOS1ZxQjBIYWNEUHV2dzh1OVIwTGl5Q2FheGhKRjVOcEYxUUVYMkVXcEJONXlTd1h0VEFEaTZSU0V6d0Z3c19FODNiX0NrUkU3Y18xaE5NUUNNQll2eFpoUnhQYXBkQjVXUG1Ia0FoUV90ZzhrRVNCLTVVQ29heWtCMTRncTA1RE1xTDlWR2xqNEoxY19hajE0akFHVkdkekxIOGFwQnN6Tk9kYXA2Z2VrY091Sk5mc2NFMjFibXRlb2Zh?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-12-01T01:42:14+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "director form november orporated ring timothy"
+    },
+    {
+      "id": "bf68299d13f127427703",
+      "company": "Labcorp",
+      "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
+      "description": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings Fierce Biotech",
+      "source": "Fierce Biotech",
+      "source_url": "https://www.fiercebiotech.com",
+      "source_domain": "fiercebiotech.com",
+      "published_at": "2026-11-30T20:46:22+00:00",
+      "published_display": "30 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
+          "domain": "fiercebiotech.com",
+          "published_at": "2026-11-30T20:46:22+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "assets boost diagnostic lab mako medical offerings select snaps"
+    },
+    {
+      "id": "fe28f527d0c0c05ea2b8",
+      "company": "Labcorp",
+      "title": "Labcorp Acquiring Select Assets of Clinical Lab Mako Medical",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5",
+      "description": "Labcorp Acquiring Select Assets of Clinical Lab Mako Medical GenomeWeb",
+      "source": "GenomeWeb",
+      "source_url": "https://www.genomeweb.com",
+      "source_domain": "genomeweb.com",
+      "published_at": "2026-11-30T14:58:00+00:00",
+      "published_display": "30 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5",
+          "domain": "genomeweb.com",
+          "published_at": "2026-11-30T14:58:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "acquiring assets clinical lab mako medical select"
+    },
     {
       "id": "65f901ff40bdf68a73d4",
       "company": "Sonic Healthcare",
@@ -559,36 +679,6 @@
       "event_signature": "2027 ebitda estimate fiscal guidance jefferies line"
     },
     {
-      "id": "8e73127a2ff1f6309730",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlU0UHhnaG5jVXowZG9LRThIU0djbU95Q2NvQ2pfemR1c0RrNDR0b2R2dG9RaG1CQmo5Q0QzSUU2NkFNWmNsczRrN3Z0bm13b3pDS0M5eVEyWnJOT29xU0psZzlWZzdJdTYtVTJVbTZJX0xmTDdQQnhaTjU5MkotMUtQTFRoVlNTa2hhWTNQN3Z0RWxmUW9NbFhEVjNUZw?oc=5",
-      "description": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-11-22T04:12:00+00:00",
-      "published_display": "22 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlU0UHhnaG5jVXowZG9LRThIU0djbU95Q2NvQ2pfemR1c0RrNDR0b2R2dG9RaG1CQmo5Q0QzSUU2NkFNWmNsczRrN3Z0bm13b3pDS0M5eVEyWnJOT29xU0psZzlWZzdJdTYtVTJVbTZJX0xmTDdQQnhaTjU5MkotMUtQTFRoVlNTa2hhWTNQN3Z0RWxmUW9NbFhEVjNUZw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-11-22T04:12:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0hXeVBEelQ0R1VhTXR4UkVFZGVTcUFINDliZHFKN3o0TmV0ZjF1bVQ3OUZoZEk3T3VJTjQ1S1RVZlkwejFvZ1FZRmFaUjhEX1lMU1ZEYkJzbVYxa2o3SW41TE1mU2xqd2hSVVI3bjdjTThuVEVuZ1FwVWtQUy0yTXQwbWVUbjdpNTlmMEJrcEo5ellkWERDamEtQkhMLWdkUzUyQnZuLWFVRDBDVVVfMjdyNmljYkxpOU84SlFSamRJSk5ielR5Xy1zRQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-11-22T04:12:10+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2027 cuts deal growth hospital loom medicare sees"
-    },
-    {
       "id": "988678a9a4e83b83be7c",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock price, news, quote and history",
@@ -623,6 +713,36 @@
       ],
       "coverage_count": 3,
       "event_signature": "history price quote stock"
+    },
+    {
+      "id": "8e73127a2ff1f6309730",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlU0UHhnaG5jVXowZG9LRThIU0djbU95Q2NvQ2pfemR1c0RrNDR0b2R2dG9RaG1CQmo5Q0QzSUU2NkFNWmNsczRrN3Z0bm13b3pDS0M5eVEyWnJOT29xU0psZzlWZzdJdTYtVTJVbTZJX0xmTDdQQnhaTjU5MkotMUtQTFRoVlNTa2hhWTNQN3Z0RWxmUW9NbFhEVjNUZw?oc=5",
+      "description": "Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "published_display": "21 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUlU0UHhnaG5jVXowZG9LRThIU0djbU95Q2NvQ2pfemR1c0RrNDR0b2R2dG9RaG1CQmo5Q0QzSUU2NkFNWmNsczRrN3Z0bm13b3pDS0M5eVEyWnJOT29xU0psZzlWZzdJdTYtVTJVbTZJX0xmTDdQQnhaTjU5MkotMUtQTFRoVlNTa2hhWTNQN3Z0RWxmUW9NbFhEVjNUZw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-11-21T08:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0hXeVBEelQ0R1VhTXR4UkVFZGVTcUFINDliZHFKN3o0TmV0ZjF1bVQ3OUZoZEk3T3VJTjQ1S1RVZlkwejFvZ1FZRmFaUjhEX1lMU1ZEYkJzbVYxa2o3SW41TE1mU2xqd2hSVVI3bjdjTThuVEVuZ1FwVWtQUy0yTXQwbWVUbjdpNTlmMEJrcEo5ellkWERDamEtQkhMLWdkUzUyQnZuLWFVRDBDVVVfMjdyNmljYkxpOU84SlFSamRJSk5ielR5Xy1zRQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-11-22T04:12:10+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "2027 cuts deal growth hospital loom medicare sees"
     },
     {
       "id": "0b0bfbceef8575b29649",
@@ -14921,96 +15041,12 @@
       ],
       "coverage_count": 2,
       "event_signature": "200 427 according filing insider recent sec shares sold worth"
-    },
-    {
-      "id": "041ed096f5697608ade2",
-      "company": "Labcorp",
-      "title": "Labcorp stock holds near its yearly high",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmlnYmJXeU1wQWNpUEdtLTFjendpampaSGFmUDlPZkEza2tKYTlNUjNvZFZkSUgyYzVPdmM1SVN3VkRDaXQ3T2Fva2xpeEt0bVZnNkVyZFZxUWlNNkRyb0hFNGVJTkxXYUc3TWV4ZmxDRk1XVl9jWHhudzlVQW8xZmIzXzJOd1Fhemgwa1hQVVZRM3hQclA5aTJPM3AwZVB6TlBJak53?oc=5",
-      "description": "Labcorp stock holds steady near yearly high as investors watch recent diagnostics momentum ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-01T16:25:14+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmlnYmJXeU1wQWNpUEdtLTFjendpampaSGFmUDlPZkEza2tKYTlNUjNvZFZkSUgyYzVPdmM1SVN3VkRDaXQ3T2Fva2xpeEt0bVZnNkVyZFZxUWlNNkRyb0hFNGVJTkxXYUc3TWV4ZmxDRk1XVl9jWHhudzlVQW8xZmIzXzJOd1Fhemgwa1hQVVZRM3hQclA5aTJPM3AwZVB6TlBJak53?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-01T16:25:14+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSnhUbk80aW1HeXpzY3N5dDlUVFNXOWkySjFxU1VzbjNadkkzUHBybVJtSHQ5NUcwNHFzNVlfSTlQM3JuMV91THZsanh2SVI3N2Y4YUN1QnFfT0YxS21XbUllbm5DVDhST2hsel8zU0NfQlM5WkVUd09jRWZzUnlNaUJyd1RCeklKRldEVkwxNGx1QTlJdGtIRzZDSWxHVnc5dVRTNEVFVF9fUmFVbFRsRDJXajNPSXB5RFhzNU4tTkZ3U2kxcjB6RjAyLTQ?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-02T07:11:23+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "high holds near stock yearly"
-    },
-    {
-      "id": "08dbf9065b8794da6148",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock trades near 52-week high on new kidney testing deal",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREY1OHRVU2doanlSNXptWHRmOFlMa3JXZk5tTDZRRW1RT2xtLWR0SUxmeDVQZ3JOQWJOWHNQUklzZ2FuWnBIbEhUSGRLYm9LUnpzVkh4QzBLN0Jvd1FGZzM2ZHp5ZF9lNExHU3JMVG9KcjFPc21BOUdMd1E0SnA1V1VwU2l5MHpNRllmUm5vdzhYS1VIa2V5SlBGTmNPVlZUbFFmU3FjWmJxT085cEJTRFNTZTg4SHZyaE00Q0FRdEM3b3FSalhXbENBOEZsdw?oc=5",
-      "description": "Quest Diagnostics stock trades near 52-week high as kidney testing deal lifts valuation ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-01T16:23:13+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPREY1OHRVU2doanlSNXptWHRmOFlMa3JXZk5tTDZRRW1RT2xtLWR0SUxmeDVQZ3JOQWJOWHNQUklzZ2FuWnBIbEhUSGRLYm9LUnpzVkh4QzBLN0Jvd1FGZzM2ZHp5ZF9lNExHU3JMVG9KcjFPc21BOUdMd1E0SnA1V1VwU2l5MHpNRllmUm5vdzhYS1VIa2V5SlBGTmNPVlZUbFFmU3FjWmJxT085cEJTRFNTZTg4SHZyaE00Q0FRdEM3b3FSalhXbENBOEZsdw?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-01T16:23:13+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNGR1c0RHSGJGZ0M5S21WTll4TTdIRk5PNHVWN1FqS3RydzE2RkxMT3NUOUdRZ0VHVGhINzcxMjdNUGZBY1Nua1VOb2FJRE5vLU1pemkwRHVmZXBHa3ZWazE1a1RUT3U5Nndtd0dXZ2k3OFZLa1JEcVBzbGNNelczdDVodTJlZEd2eC00bGJlemlmcEtGZVVUV1hwWG1aZmtNbjFCRWRYUDJmM1ctZlBQYjZJUHdobEtFY3ZES18wRHdzWDZyMm9kd0VSQlEtbm8?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-02T06:37:15+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "deal high kidney near stock testing trades week"
-    },
-    {
-      "id": "865eaad19fc1f858fac7",
-      "company": "Quest Diagnostics",
-      "title": "Renalytix and Quest Diagnostics Enter Agreement to Expand Kidneyintelx.Dkd Testing in the United States",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWjJfcUk2Z1JuRi1uNzhpdHR3YnM1clBYQ2VUMDhDRV9EdVVUUmt5MzhtYTUybWFLbzNRU0lMRjVxOFhIdUpldndfSnpqdFU5V01hNXg3MjdOMDR4dFlhU2FJb3B3alZ4WGRONWFTYnc3Nk1hU0NkemR6VUljUmZPZDJBTV9aVkc4OTBlcUthMTduMDBTYW9tQTU5UGpPeXR2QVhoSVYtbmQ0TEV5Z1o5OUJ1VC1jenlKcDljVkdvQzJTMWtwcVdNNFZoTmRhQm1wM2wyYThFeW5maXRHZDNCbUJ0aEMtV0pq?oc=5",
-      "description": "Renalytix plc and Quest Diagnostics Enter Agreement to Expand Kidneyintelx.Dkd Testing in the United States marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-09-01T09:22:10+00:00",
-      "published_display": "01 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWjJfcUk2Z1JuRi1uNzhpdHR3YnM1clBYQ2VUMDhDRV9EdVVUUmt5MzhtYTUybWFLbzNRU0lMRjVxOFhIdUpldndfSnpqdFU5V01hNXg3MjdOMDR4dFlhU2FJb3B3alZ4WGRONWFTYnc3Nk1hU0NkemR6VUljUmZPZDJBTV9aVkc4OTBlcUthMTduMDBTYW9tQTU5UGpPeXR2QVhoSVYtbmQ0TEV5Z1o5OUJ1VC1jenlKcDljVkdvQzJTMWtwcVdNNFZoTmRhQm1wM2wyYThFeW5maXRHZDNCbUJ0aEMtV0pq?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-01T09:22:10+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "agreement dkd enter expand kidneyintelx renalytix states testing united"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 59,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-11-30T18:17:00+05:30",
-  "next_update_display": "30 Nov 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-01T12:17:00+05:30",
+  "next_update_display": "01 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
