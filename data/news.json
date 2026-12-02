@@ -1,11 +1,161 @@
 {
-  "generated_at": "2026-12-01T08:43:42.374426+05:30",
-  "generated_at_display": "01 Dec 2026, 8:43 AM IST",
-  "item_count": 502,
-  "raw_relevant_item_count": 626,
-  "duplicates_merged": 65,
+  "generated_at": "2026-12-02T09:08:09.479190+05:30",
+  "generated_at_display": "02 Dec 2026, 9:08 AM IST",
+  "item_count": 508,
+  "raw_relevant_item_count": 638,
+  "duplicates_merged": 74,
   "failures": [],
   "items": [
+    {
+      "id": "ce0b93c3438e8c01bd43",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUd4Q21TN00tR0tfbzhoQ2l5ZkR4cXNreVJVMzU1cXVVYUVYaS14UjUxOEFkei1IeU1ZTC1Ua09MWVBTZ3U4MFAxUkxPbWFNRmdHUWhjSkpqaTlnYjY2bFBpVXJvX3NTdWRJenlqam0zTEgtMDNoRDhkZGZwellKVHprNFltRXpHTWNaX1MtazlybGpMM3J1LTFkLTdUN3Z2c0tUdkNjYTNHQ2VUX0kxWXdyRkhzY29pRTBKRGNDZVc4TzA?oc=5",
+      "description": "Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk Investing.com",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-01T20:59:51+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUd4Q21TN00tR0tfbzhoQ2l5ZkR4cXNreVJVMzU1cXVVYUVYaS14UjUxOEFkei1IeU1ZTC1Ua09MWVBTZ3U4MFAxUkxPbWFNRmdHUWhjSkpqaTlnYjY2bFBpVXJvX3NTdWRJenlqam0zTEgtMDNoRDhkZGZwellKVHprNFltRXpHTWNaX1MtazlybGpMM3J1LTFkLTdUN3Z2c0tUdkNjYTNHQ2VUX0kxWXdyRkhzY29pRTBKRGNDZVc4TzA?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-01T20:59:51+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "evercore growth healthconx isi meets policy risk"
+    },
+    {
+      "id": "7494af9c8c3e33c05b79",
+      "company": "Labcorp",
+      "title": "Labcorp to Acquire Select Mako Medical Assets in NC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
+      "description": "Labcorp to Acquire Select Mako Medical Assets in NC Hoodline",
+      "source": "Hoodline",
+      "source_url": "https://hoodline.com",
+      "source_domain": "hoodline.com",
+      "published_at": "2026-12-01T20:28:07+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
+          "domain": "hoodline.com",
+          "published_at": "2026-12-01T20:28:07+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "acquire assets mako medical select"
+    },
+    {
+      "id": "dc170fffadee5f7dc72b",
+      "company": "Quest Diagnostics",
+      "title": "Operating margin % of Quest Diagnostics – HAM:QDI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeU5BZkp2SFR1QWZsM1VZRzRGVWdnM1k0RW1MTWR0N012SHpiMXVQd1dpWjhaUWFfLUZfQTFOdEs4b1hmZUVVYVNpbERia3BRVm9ZVGZ5RHVUMjFVMHZVcUZkdmw0YVhXb3ZRdkhPUXJNSlpiMllkMVU2OUswbUpTenkydjhrM2NueHE0VU5tOVNWVW5XT0lLYmlR?oc=5",
+      "description": "Operating margin % of Quest Diagnostics Incorporated – HAM:QDI TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-01T16:55:14+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeU5BZkp2SFR1QWZsM1VZRzRGVWdnM1k0RW1MTWR0N012SHpiMXVQd1dpWjhaUWFfLUZfQTFOdEs4b1hmZUVVYVNpbERia3BRVm9ZVGZ5RHVUMjFVMHZVcUZkdmw0YVhXb3ZRdkhPUXJNSlpiMllkMVU2OUswbUpTenkydjhrM2NueHE0VU5tOVNWVW5XT0lLYmlR?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-01T16:55:14+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ham margin operating qdi"
+    },
+    {
+      "id": "9a74720c6ff760c9a6f3",
+      "company": "Labcorp",
+      "title": "Labcorp targets Mako Medical assets in latest expansion deal",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5",
+      "description": "Labcorp targets Mako Medical assets in latest expansion deal Greensboro News and Record",
+      "source": "Greensboro News and Record",
+      "source_url": "https://greensboro.com",
+      "source_domain": "greensboro.com",
+      "published_at": "2026-12-01T16:00:00+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Organizational Updates",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Greensboro News and Record",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5",
+          "domain": "greensboro.com",
+          "published_at": "2026-12-01T16:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "assets deal expansion mako medical targets"
+    },
+    {
+      "id": "61a30a98e93857b7d59b",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdUVDUUtmcnRjbXM0a1BUTWJia2hWYUVURUxvNWJXdG8wT2prNzdFZXNfa2s0Y01yZTFZbjJvak9zdFFRYkI5djd6SnZ4QUR5TEx5d0R6cWNhMTY2TmxEMHpZTkZIQUFZd3Zoek9HMlowQ0RNaE5zLTBQempHZ09MazZhbmNqQlMzSGVoV1NzTGp1bnh0THZkc05qN3lHZFMzR0Y5TmQxVjRJZzF2bVBGZmVn?oc=5",
+      "description": "Quest Diagnostics (DGX) Expands Access to IsoPSA Prostate Cancer Blood Test GuruFocus",
+      "source": "GuruFocus",
+      "source_url": "https://www.gurufocus.com",
+      "source_domain": "gurufocus.com",
+      "published_at": "2026-12-01T14:36:39+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdUVDUUtmcnRjbXM0a1BUTWJia2hWYUVURUxvNWJXdG8wT2prNzdFZXNfa2s0Y01yZTFZbjJvak9zdFFRYkI5djd6SnZ4QUR5TEx5d0R6cWNhMTY2TmxEMHpZTkZIQUFZd3Zoek9HMlowQ0RNaE5zLTBQempHZ09MazZhbmNqQlMzSGVoV1NzTGp1bnh0THZkc05qN3lHZFMzR0Y5TmQxVjRJZzF2bVBGZmVn?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-12-01T14:36:39+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access blood cancer expands isopsa prostate test"
+    },
+    {
+      "id": "f6cbe252140540549a07",
+      "company": "Quest Diagnostics",
+      "title": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVjJPeUdJVVN5TFNOc29uNjVQVzhOR0ZZbkZPVndHOU84MzlNdWhRR2d6RVltMng5ekN6RGVERnNRRDlIVE1SNUUyRXFpelc5WE1QTmQxcTBweUh4Sm5MNTk0dGJVdDRiWEoyV2FxWmdLOU1OTEhxYmRnOHhsajNWdjJYNFRKUThZTEUyTWNnUXgtZkFZQzBjdVlGNnFmVi14dEtiMmkySjgwV0J0SnV2eHdwVTVtVzJCTlNRRFFzLWZvTmJtVTJ6WTNYOEtxMVpOdFF2Y3ZrNEVXTy1OMC0tOHU1VHd4bDNybkF0Z1F2dVB4OWJEcFpFbjRnUjVuSm1NMndIdEk0UmxkRUpYYXQ1NVdB?oc=5",
+      "description": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA Business Wire",
+      "source": "Business Wire",
+      "source_url": "https://www.businesswire.com",
+      "source_domain": "businesswire.com",
+      "published_at": "2026-12-01T13:40:00+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVjJPeUdJVVN5TFNOc29uNjVQVzhOR0ZZbkZPVndHOU84MzlNdWhRR2d6RVltMng5ekN6RGVERnNRRDlIVE1SNUUyRXFpelc5WE1QTmQxcTBweUh4Sm5MNTk0dGJVdDRiWEoyV2FxWmdLOU1OTEhxYmRnOHhsajNWdjJYNFRKUThZTEUyTWNnUXgtZkFZQzBjdVlGNnFmVi14dEtiMmkySjgwV0J0SnV2eHdwVTVtVzJCTlNRRFFzLWZvTmJtVTJ6WTNYOEtxMVpOdFF2Y3ZrNEVXTy1OMC0tOHU1VHd4bDNybkF0Z1F2dVB4OWJEcFpFbjRnUjVuSm1NMndIdEk0UmxkRUpYYXQ1NVdB?oc=5",
+          "domain": "businesswire.com",
+          "published_at": "2026-12-01T13:40:00+00:00"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBVZW5WTTBwcVNzbU1WMGlyV2luLVVCb0JXWUZqN3VaVENpSHQzdjdSdzZXV0tPQ194YkFOWVFlUFNRbzBwUzFIcy1pUEJBZHFGRmZnZnZGNm1PV0JlbjhiVU5SYW9FenlXM0VnMlVHc0FqZ1hXaWZhckx6UklaREQ0eDhRc2pKNFhvckpvdjlBaDZNR0dTNWU3LVhub1ZrYUFFQ19YbEI0OGFNaHRF?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-01T13:45:33+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "approved bring cleveland collaboration expand fda isopsa"
+    },
     {
       "id": "b83385725c2f40db3616",
       "company": "Quest Diagnostics",
@@ -73,9 +223,15 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREc0WXphMEZtSWNqa0lOS1ZxQjBIYWNEUHV2dzh1OVIwTGl5Q2FheGhKRjVOcEYxUUVYMkVXcEJONXlTd1h0VEFEaTZSU0V6d0Z3c19FODNiX0NrUkU3Y18xaE5NUUNNQll2eFpoUnhQYXBkQjVXUG1Ia0FoUV90ZzhrRVNCLTVVQ29heWtCMTRncTA1RE1xTDlWR2xqNEoxY19hajE0akFHVkdkekxIOGFwQnN6Tk9kYXA2Z2VrY091Sk5mc2NFMjFibXRlb2Zh?oc=5",
           "domain": "in.investing.com",
           "published_at": "2026-12-01T01:42:14+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdG4tLWNsR1hYSDA5Y1hhNVVlSkhiZDFQcUVOYmpfUmc2ZC1fdl94NXRyQW9Ec1FQOWVwaFlyZkFVMGZjVU9hcUJBd3Y1QVVOOExDQi1KcER2LUhaZmNmRHZnZUhPdXlfOXk2MEpBdW5ZZnVlUk1UcjFLankxLVR3XzZ5V0hFMmRqdTZqYUN3R0ZiQ2V1OXRuUkc2VUs5dFEwY0gtTTFXLWtjblRrMmFLU2FfTlJSM3RncmVaekV4Vkptb3RVS2p3VDRmQ00yUkgt?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-01T02:15:32+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "director form november orporated ring timothy"
     },
     {
@@ -865,42 +1021,6 @@
       "event_signature": "brazil clinical deal expands fleury grupo trials via"
     },
     {
-      "id": "4c8f64ad00c9c8db03ff",
-      "company": "Labcorp",
-      "title": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSGpxVlQ0bXpTZlhXc3BWbW5JSGpTM3VScm9STGJPbFVOWHphQ2I5ejN4R3ZwbVQ2ZkZyVmJ0SENhODhfM1cweVFvVXp4cTA5VzhzVnpWSDdHOWE0c1pweG9yeDd0ZkdMOXJvWm9tdEpObHU2OV9XclJLTTF6YmdQNk9QMmx2YUF1MElOdFdWbzhBQkt3dXZEYVFxT2NTNml0VEpkUlRsSE02c1ZBRTlkNDZoODM0aXJrdDEzZy1SMncybGIxVEtBZ3lBcjZtZXdmYi1QNTNXNHVMeU9GZFhTbEpZbkZsUG00Y1B5WTZXaS1Mb09UbEM2SldBOHRQRVo0VEkwVUdqbHZ5TDVfN3JTQ0prY3Q?oc=5",
-      "description": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study GlobeNewswire",
-      "source": "GlobeNewswire",
-      "source_url": "https://www.globenewswire.com",
-      "source_domain": "globenewswire.com",
-      "published_at": "2026-11-18T13:30:00+00:00",
-      "published_display": "18 Nov 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GlobeNewswire",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSGpxVlQ0bXpTZlhXc3BWbW5JSGpTM3VScm9STGJPbFVOWHphQ2I5ejN4R3ZwbVQ2ZkZyVmJ0SENhODhfM1cweVFvVXp4cTA5VzhzVnpWSDdHOWE0c1pweG9yeDd0ZkdMOXJvWm9tdEpObHU2OV9XclJLTTF6YmdQNk9QMmx2YUF1MElOdFdWbzhBQkt3dXZEYVFxT2NTNml0VEpkUlRsSE02c1ZBRTlkNDZoODM0aXJrdDEzZy1SMncybGIxVEtBZ3lBcjZtZXdmYi1QNTNXNHVMeU9GZFhTbEpZbkZsUG00Y1B5WTZXaS1Mb09UbEM2SldBOHRQRVo0VEkwVUdqbHZ5TDVfN3JTQ0prY3Q?oc=5",
-          "domain": "globenewswire.com",
-          "published_at": "2026-11-18T13:30:00+00:00"
-        },
-        {
-          "name": "Mugglehead Investment Magazine",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMF9lMXh3eUxibHdKWk5rQ3ZjalVQcHZPQTk3S3RTR3VMVVJhcm1ramF5bkZqTElyMlJ6dDJEaWwtU2RSVEhFYlV2ZXM0TFlLNUZPekl4bkM0Qi1ua0pRNzQycXVOTGJwTjVncmpyY3ktNGJzLXFIcnpURFNsOEtqWURwelRSQQ?oc=5",
-          "domain": "mugglehead.com",
-          "published_at": "2026-11-18T14:52:10+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1RyM04xTW5YZ05QVHNWU1Y3Yllza3lmM3hxMjBTZ2NhcXppTFdMQ29fczJRajNPUFVhWkxtUGZuek1ZTlRYeE81YnNSOXZDeUhDNFl2QzU1aTlPSTZsc0VnWTRETW1Ib3BBUnBkQjdLWXVqOWhMaFlfdlROaHV5c1A1SUJFbXFaeWxGejBpS21tZl9tM3pSWWR2WW54QjdVYklhcg?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-11-18T13:30:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "biomarker cancer department florida funded health otraces perform prostate selects study testing"
-    },
-    {
       "id": "1cd02feddf682e601d02",
       "company": "Labcorp",
       "title": "Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest",
@@ -953,6 +1073,42 @@
       ],
       "coverage_count": 2,
       "event_signature": "ebitda fy27 guidance reaffirmed"
+    },
+    {
+      "id": "4c8f64ad00c9c8db03ff",
+      "company": "Labcorp",
+      "title": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSGpxVlQ0bXpTZlhXc3BWbW5JSGpTM3VScm9STGJPbFVOWHphQ2I5ejN4R3ZwbVQ2ZkZyVmJ0SENhODhfM1cweVFvVXp4cTA5VzhzVnpWSDdHOWE0c1pweG9yeDd0ZkdMOXJvWm9tdEpObHU2OV9XclJLTTF6YmdQNk9QMmx2YUF1MElOdFdWbzhBQkt3dXZEYVFxT2NTNml0VEpkUlRsSE02c1ZBRTlkNDZoODM0aXJrdDEzZy1SMncybGIxVEtBZ3lBcjZtZXdmYi1QNTNXNHVMeU9GZFhTbEpZbkZsUG00Y1B5WTZXaS1Mb09UbEM2SldBOHRQRVo0VEkwVUdqbHZ5TDVfN3JTQ0prY3Q?oc=5",
+      "description": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study GlobeNewswire",
+      "source": "GlobeNewswire",
+      "source_url": "https://www.globenewswire.com",
+      "source_domain": "globenewswire.com",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "published_display": "18 Nov 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSGpxVlQ0bXpTZlhXc3BWbW5JSGpTM3VScm9STGJPbFVOWHphQ2I5ejN4R3ZwbVQ2ZkZyVmJ0SENhODhfM1cweVFvVXp4cTA5VzhzVnpWSDdHOWE0c1pweG9yeDd0ZkdMOXJvWm9tdEpObHU2OV9XclJLTTF6YmdQNk9QMmx2YUF1MElOdFdWbzhBQkt3dXZEYVFxT2NTNml0VEpkUlRsSE02c1ZBRTlkNDZoODM0aXJrdDEzZy1SMncybGIxVEtBZ3lBcjZtZXdmYi1QNTNXNHVMeU9GZFhTbEpZbkZsUG00Y1B5WTZXaS1Mb09UbEM2SldBOHRQRVo0VEkwVUdqbHZ5TDVfN3JTQ0prY3Q?oc=5",
+          "domain": "globenewswire.com",
+          "published_at": "2026-11-18T08:00:00+00:00"
+        },
+        {
+          "name": "Mugglehead Investment Magazine",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMF9lMXh3eUxibHdKWk5rQ3ZjalVQcHZPQTk3S3RTR3VMVVJhcm1ramF5bkZqTElyMlJ6dDJEaWwtU2RSVEhFYlV2ZXM0TFlLNUZPekl4bkM0Qi1ua0pRNzQycXVOTGJwTjVncmpyY3ktNGJzLXFIcnpURFNsOEtqWURwelRSQQ?oc=5",
+          "domain": "mugglehead.com",
+          "published_at": "2026-11-18T14:52:10+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1RyM04xTW5YZ05QVHNWU1Y3Yllza3lmM3hxMjBTZ2NhcXppTFdMQ29fczJRajNPUFVhWkxtUGZuek1ZTlRYeE81YnNSOXZDeUhDNFl2QzU1aTlPSTZsc0VnWTRETW1Ib3BBUnBkQjdLWXVqOWhMaFlfdlROaHV5c1A1SUJFbXFaeWxGejBpS21tZl9tM3pSWWR2WW54QjdVYklhcg?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-11-18T13:30:00+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "biomarker cancer department florida funded health otraces perform prostate selects study testing"
     },
     {
       "id": "96477de8e0a85943227c",
@@ -1913,7 +2069,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXlzQlFjbUZRZ2NjSjlBMGR2dnVwdG5GeDVQZWpuaEYwU2F3OS1IWm5ZcVhSNGg3bElMT05OeUhhMlpLdkVSQTZIVDFJQ0dPX2JrUnVTVWRTMWlodU12dm1pU3UzVm41MlZVNkF2aE5LQkhoai10NVlpdGF4OHl3VmZTREVaRnV5QkNBSFFJSHlUTVVjV3ZqMHpzRThzeVJLU1JnZ29BcFJFT1luQTl2eTRfeDBGczlfS2llcEcxdjIyTlhIR0hjT0Qwaw?oc=5",
-      "description": "Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference PR Newswire",
+      "description": "Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference Yahoo Finance",
       "source": "PR Newswire",
       "source_url": "https://www.prnewswire.com",
       "source_domain": "prnewswire.com",
@@ -1927,9 +2083,15 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXlzQlFjbUZRZ2NjSjlBMGR2dnVwdG5GeDVQZWpuaEYwU2F3OS1IWm5ZcVhSNGg3bElMT05OeUhhMlpLdkVSQTZIVDFJQ0dPX2JrUnVTVWRTMWlodU12dm1pU3UzVm41MlZVNkF2aE5LQkhoai10NVlpdGF4OHl3VmZTREVaRnV5QkNBSFFJSHlUTVVjV3ZqMHpzRThzeVJLU1JnZ29BcFJFT1luQTl2eTRfeDBGczlfS2llcEcxdjIyTlhIR0hjT0Qwaw?oc=5",
           "domain": "prnewswire.com",
           "published_at": "2026-11-09T08:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM1BjS2pIZXR1UmVPQ1BLNnRPamxMOHZVUXlnbk5LaGZIcURKQjhSd25yZ2o1UHVqd1BySkgwNGg4UGN3MFNFNWRUTTRkakZvUWk1Qm5Rd1lNZ3V1QlBZbGJYSDQxd2wtRFRLQWx2Tk1XT05IaFFoay10dy1ncjN1bTNqcWdYTE5Cd3lTdWVoaFNBZWxuNUJyNmJSRQ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-11-09T08:00:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "9th annual conference evercore speak"
     },
     {
@@ -15043,10 +15205,10 @@
       "event_signature": "200 427 according filing insider recent sec shares sold worth"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 56,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-01T12:17:00+05:30",
-  "next_update_display": "01 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-02T12:17:00+05:30",
+  "next_update_display": "02 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T09:40:12.977036+05:30",
-  "generated_at_display": "01 Dec 2026, 9:40 AM IST",
+  "generated_at": "2026-12-02T09:08:14.607835+05:30",
+  "generated_at_display": "02 Dec 2026, 9:08 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 502,
+  "remaining_unsummarized_count": 508,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,48 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7494af9c8c3e33c05b79",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp to Acquire Select Mako Medical Assets in NC",
+      "source": "Hoodline",
+      "description": "Labcorp to Acquire Select Mako Medical Assets in NC Hoodline",
+      "published_at": "2026-12-01T20:28:07+00:00",
+      "published_display": "01 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "f6cbe252140540549a07",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA",
+      "source": "Business Wire",
+      "description": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA Business Wire",
+      "published_at": "2026-12-01T13:40:00+00:00",
+      "published_display": "01 Dec 2026",
+      "official_source": false,
+      "coverage_count": 2,
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVjJPeUdJVVN5TFNOc29uNjVQVzhOR0ZZbkZPVndHOU84MzlNdWhRR2d6RVltMng5ekN6RGVERnNRRDlIVE1SNUUyRXFpelc5WE1QTmQxcTBweUh4Sm5MNTk0dGJVdDRiWEoyV2FxWmdLOU1OTEhxYmRnOHhsajNWdjJYNFRKUThZTEUyTWNnUXgtZkFZQzBjdVlGNnFmVi14dEtiMmkySjgwV0J0SnV2eHdwVTVtVzJCTlNRRFFzLWZvTmJtVTJ6WTNYOEtxMVpOdFF2Y3ZrNEVXTy1OMC0tOHU1VHd4bDNybkF0Z1F2dVB4OWJEcFpFbjRnUjVuSm1NMndIdEk0UmxkRUpYYXQ1NVdB?oc=5",
+      "sources": [
+        {
+          "name": "Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVjJPeUdJVVN5TFNOc29uNjVQVzhOR0ZZbkZPVndHOU84MzlNdWhRR2d6RVltMng5ekN6RGVERnNRRDlIVE1SNUUyRXFpelc5WE1QTmQxcTBweUh4Sm5MNTk0dGJVdDRiWEoyV2FxWmdLOU1OTEhxYmRnOHhsajNWdjJYNFRKUThZTEUyTWNnUXgtZkFZQzBjdVlGNnFmVi14dEtiMmkySjgwV0J0SnV2eHdwVTVtVzJCTlNRRFFzLWZvTmJtVTJ6WTNYOEtxMVpOdFF2Y3ZrNEVXTy1OMC0tOHU1VHd4bDNybkF0Z1F2dVB4OWJEcFpFbjRnUjVuSm1NMndIdEk0UmxkRUpYYXQ1NVdB?oc=5"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBVZW5WTTBwcVNzbU1WMGlyV2luLVVCb0JXWUZqN3VaVENpSHQzdjdSdzZXV0tPQ194YkFOWVFlUFNRbzBwUzFIcy1pUEJBZHFGRmZnZnZGNm1PV0JlbjhiVU5SYW9FenlXM0VnMlVHc0FqZ1hXaWZhckx6UklaREQ0eDhRc2pKNFhvckpvdjlBaDZNR0dTNWU3LVhub1ZrYUFFQ19YbEI0OGFNaHRF?oc=5"
         }
       ]
     },
@@ -585,72 +627,6 @@
         {
           "name": "Fierce Biotech",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWVpNGlhNFdiWnlGTVE3bzM4YTA5dldhcmdmRUZWWWpUZDdWb2MzTVdJNG00VW9VWHdaeE1wVlNZSnFZSDl3bDZ2cXg0OTVBYzk2ekZmYVkzNEtxYnZ1RHpYcF9YWkpUTDdiUFVnYXFRM1RvMWJMZVNKWHpnSk44dnhlS1JIZ3MwVVVMNXRyOG1yb2lHT2hEQ2dCWXZwR2R1?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "51733e45eda803926fe1",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "NC Life Sciences News: Labcorp’s $722M Acquisition, IQVIA’s Veeva Partnership & More",
-      "source": "BioBuzz",
-      "description": "NC Life Sciences News: Labcorp’s $722M Acquisition, IQVIA’s Veeva Partnership & More BioBuzz",
-      "published_at": "2026-10-16T07:00:00+00:00",
-      "published_display": "16 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeG83QzR4UjBxWm15ZWVzUmNkbXBlVGEtNTZxdEREbDdRSWo3YnNrZDNLaW03TGppMm52Z19Ec294S0JNVFpULUJTZ0Y1X210N3ZyYjl6ejZIUl82eE9qbm1Qa0JxSUs1WDFqVkpodjVwX2lKT092dGktZ3Zna1ZMMVRhNXVBUVhxcnNqNUp4VnlwSE1mTW15cVlyZnpNdVlCMW9rWQ?oc=5",
-      "sources": [
-        {
-          "name": "BioBuzz",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeG83QzR4UjBxWm15ZWVzUmNkbXBlVGEtNTZxdEREbDdRSWo3YnNrZDNLaW03TGppMm52Z19Ec294S0JNVFpULUJTZ0Y1X210N3ZyYjl6ejZIUl82eE9qbm1Qa0JxSUs1WDFqVkpodjVwX2lKT092dGktZ3Zna1ZMMVRhNXVBUVhxcnNqNUp4VnlwSE1mTW15cVlyZnpNdVlCMW9rWQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "bbca103390cd5e1f31d3",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp to Acquire Select BioReference Health Assets for $722M",
-      "source": "Clinical Lab Products",
-      "description": "Burlington’s Labcorp to Acquire Select BioReference Health Assets From OPKO Health for $722 Million BioBuzz",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "published_display": "15 Oct 2026",
-      "official_source": false,
-      "coverage_count": 15,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGgtdkVTY3puWV9NaGZ4SjNXM1B6S05WVERZeDNiMzI1NGJPQzA0TXdSME14MkVLSGMzYTBpVUVYdy1LTmM1ZE1ZcmtfcVRXYUs1UWpfdGRKSWFxLWxHb0xXdUZaRkUxa21Ca0hBSUJMc19HWXNqeDNuMEhhX0VGQUd3ZzRYSkRtWDFBRGtkMmJwWnMyZ295ZG55WTRvLS1NVDg1X0NmZw?oc=5",
-      "sources": [
-        {
-          "name": "Clinical Lab Products",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaGgtdkVTY3puWV9NaGZ4SjNXM1B6S05WVERZeDNiMzI1NGJPQzA0TXdSME14MkVLSGMzYTBpVUVYdy1LTmM1ZE1ZcmtfcVRXYUs1UWpfdGRKSWFxLWxHb0xXdUZaRkUxa21Ca0hBSUJMc19HWXNqeDNuMEhhX0VGQUd3ZzRYSkRtWDFBRGtkMmJwWnMyZ295ZG55WTRvLS1NVDg1X0NmZw?oc=5"
-        },
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ0JpY1hwWFBuUzRvSDU5QVNSN3AtZUhNYXIxZTJxZFRBMTg5MmN2eUJvUDBqYzFKZncwUkJaeGd6QkRnV2NzMkpKajcxZjg0TDFBa3dzU1duY1p3RF9vbDViZjRNamUxWmFZRG5RekljOVdxREFHMzNKMGlqSzZCMDN6eXp6WXdsT3pMRThRdXFvb3RndXByVmRhY0llNGx2cmJWYlk4Wjh2WmFra3FpcVl4U0lFN01aMDZZOTBacTMyblRGZHAxbUt5VlNkcGxyT051Y2p4MDE5cjVyNzVwQ0JaSFA?oc=5"
-        },
-        {
-          "name": "citybiz",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbmxrbGdaVDdFZkM2XzZsVkp0VnozWW5UUmlQa3YxTHhoT2J3VDJIZkYyUGI1U2dUVHppSXFTYV9ZR2dxZFBCMXJtMXdGWWtPd0k1X2VIbThjQzUtYjh5R09lbWg5R0VoSF9MT3F4VUpveUhuRlJmTXFOcnMwZkdkd1lBeGR5c3NjTUdUbnRaMmRGeGlzZHc2OTBzZVpMazh3TmpJY1FBb1dGN1VmNUxhMVNidTl6bGs?oc=5"
-        },
-        {
-          "name": "GenomeWeb",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjJ4X3pvNXVLZHlfS3k3YjJ0QkJoQXJYa0paUDVGQ2R3NnUtSlRFb28zd0VzY2hfZ2lhbjNVVjBMLUFOME5zcFp5TG0ydzAwOEdLMmJQNkg3QktaVkxkUXJyZFVvVzV3SEc4TVp5LVRFSm5yb2lidnBBU1RzZno0aENIaXRxOUUtWnBhSDhZMk1pVTItWEl3VXdMNC10R1IxUlQzdHYtcWJ2QURERk1nX1VR?oc=5"
-        },
-        {
-          "name": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRkExS1ZFeUwxMFAyUGFMYlA3cmhtVnF4UlJCUzBsRzRlaV9MUTJPQ3lMa2JJMHFJbXZqbGQwQW5wT01Nc3F4Tm1waDdrWVVLZThBZVRERTBhd1pLN1lINUx5RGQ5X3BwaVZGdjdPWUR4cmZVc25Oc0UwLWgxaWVzOXZEOUgybDdFTEtUNzh3WkQ1TDlPaFg0VG1VQTM5MnF3dEtUOFVCaXBTVnN0a0luOTh2OUJTbW5uQnd4S0J3dw?oc=5"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlpoY2xDSVlCQ2pCc19yTzhGb3FkMWwwOWJwa2FBNk9yeFVLb2tKUW9nMWgwSm9uUjlOZUZCTVBZRm1qV2hUVlczMmpGS3R1ci0zMHMyVW1wc2ZrSGRuU1E5bTI2dWdlMDJfUktVU2Rnc2xiTVgzR2pxMTNkNDdvQnppYzA5VTMtWWpqNUdXUEhsc1lxd1kxN3dqQk1fQTVTanc?oc=5"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTTBIZ2VnbENoQVdKRHg1ZnM0dkhpTXpBSnpBcE96aEVMcFpSUjlUTmtob1daMnRTQ3B2dVpPWFBad2gxTlRaOHNpUTJOMlFadEpUX2k4VGZNMHF4NjdBeHlMeWtNSEpQRFM2ZDVlSXhvRlpjN0FqcWdoNlZaaGlnM0RudzY2clM1NjBmLTBTNlh5eDRheDN2blRDanZ4NXRiaWJtaTZxMGthdHNNOXpBYTZOZkVTQVdiSEE?oc=5"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOE5wUEhVcDdvazRIblpTM0dFRWVxa0EyN011VWNLVE5RVkZyTVVCc002bUN3OF9rQ1Nhd0lNLW1yM083R19TMGlCdHd1NFBJTlVNTHFKRWVSMDdIQXFHckVjaDhkLXFuMjdBcTVrR04zVVl5WWcwQWN6cXphS1FEOWd1clJaN1JxMGx4M3l6QVEwVHA5UzB0QmZmdXphbzJDaHc?oc=5"
         }
       ]
     }
