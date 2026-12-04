@@ -1,11 +1,83 @@
 {
-  "generated_at": "2026-12-03T13:48:42.512016+05:30",
-  "generated_at_display": "03 Dec 2026, 1:48 PM IST",
-  "item_count": 514,
-  "raw_relevant_item_count": 659,
-  "duplicates_merged": 80,
+  "generated_at": "2026-12-04T13:41:11.644062+05:30",
+  "generated_at_display": "04 Dec 2026, 1:41 PM IST",
+  "item_count": 516,
+  "raw_relevant_item_count": 664,
+  "duplicates_merged": 81,
   "failures": [],
   "items": [
+    {
+      "id": "d817939e777c0809b5e0",
+      "company": "Quest Diagnostics",
+      "title": "N589QD - Pilatus PC-12/45 - Quest Diagnostics",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QeHRsajNRdnA4UWlSSzhETmRTVVRieGFhUGxDYWdMaDFXdEdRQ0pwdzlmM3pCUnhkbExXOGhQOU9SR2tNcHhQMGpJUEpjaWY2WWZ5cDdUUktqYUlscUtv?oc=5",
+      "description": "N589QD - Pilatus PC-12/45 - Quest Diagnostics Flightradar24",
+      "source": "Flightradar24",
+      "source_url": "https://www.flightradar24.com",
+      "source_domain": "flightradar24.com",
+      "published_at": "2026-12-04T04:01:43+00:00",
+      "published_display": "04 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Flightradar24",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QeHRsajNRdnA4UWlSSzhETmRTVVRieGFhUGxDYWdMaDFXdEdRQ0pwdzlmM3pCUnhkbExXOGhQOU9SR2tNcHhQMGpJUEpjaWY2WWZ5cDdUUktqYUlscUtv?oc=5",
+          "domain": "flightradar24.com",
+          "published_at": "2026-12-04T04:01:43+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "n589qd pilatus"
+    },
+    {
+      "id": "3cd4f4ae2ac58be8f90f",
+      "company": "Labcorp",
+      "title": "Form 4 Labcorp: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 December",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdERvSEplUHgzZUtadnp5bWFPSS1ZVWYyZUpLT3NyNUdQdFZWOXcwTXV1anZ4LThSWV9hQXA4STFqaDZ6T2JsdU5BdWpMQ3AyV2YxNU1FcUZlSFEydFBhZlQ2T01hSC03aFRvV1JVN3RGdDdIUXRtQmFTbmtGLTh5cjRMYlVLSWZ0Y2JqWDU3ZmVReUoySGpSb0JxRHpsREpPb2dwSXF4bmdoRkIyQ2QwOThCVG9aSElVVi1vbWdMRzY3Nzd4ZDNLd3pMMktMOU5OejR3dURZN0IzOTJ5QzRlTHhB?oc=5",
+      "description": "Form 4 Labcorp Holdings Inc: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 December Investing.com Canada",
+      "source": "Investing.com Canada",
+      "source_url": "https://ca.investing.com",
+      "source_domain": "ca.investing.com",
+      "published_at": "2026-12-03T15:43:58+00:00",
+      "published_display": "03 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdERvSEplUHgzZUtadnp5bWFPSS1ZVWYyZUpLT3NyNUdQdFZWOXcwTXV1anZ4LThSWV9hQXA4STFqaDZ6T2JsdU5BdWpMQ3AyV2YxNU1FcUZlSFEydFBhZlQ2T01hSC03aFRvV1JVN3RGdDdIUXRtQmFTbmtGLTh5cjRMYlVLSWZ0Y2JqWDU3ZmVReUoySGpSb0JxRHpsREpPb2dwSXF4bmdoRkIyQ2QwOThCVG9aSElVVi1vbWdMRzY3Nzd4ZDNLd3pMMktMOU5OejR3dURZN0IzOTJ5QzRlTHhB?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-12-03T15:43:58+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "bryan december evp form president vaughn"
+    },
+    {
+      "id": "ecfad29e0582e3dbb819",
+      "company": "Labcorp",
+      "title": "Triad-based Labcorp reaches $145k settlement over disability discrimination allegations",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTUFSamJaS2NyT2JXV0l5Umw0NnFYdzAxSHBFNkJwOVhWajhNdEcwQThzVU8wV3FMcFdFUkF3UGRvVE1GR1c2MG5maENUNnE2Q2Jqa3ltaGl6OWNURUJ2b19KSVNyRlVrTkNIdEM2cjl2THd2S0NzbEpiWXJiZTcwSkhYMkQ5MHN2Q0hteDVHakdHWnJ3QllsNEpFempOVmNsMTltRlFSN3Z5dTJtOHBIVkhyaVRsa0VEZHFjYUpHV3A2WGVWdG1fZkVTTEdCQWw4WmtmU1ln0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5",
+      "description": "Triad-based Labcorp reaches $145k settlement over disability discrimination allegations FOX8 WGHP",
+      "source": "FOX8 WGHP",
+      "source_url": "https://myfox8.com",
+      "source_domain": "myfox8.com",
+      "published_at": "2026-12-03T11:18:02+00:00",
+      "published_display": "03 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "FOX8 WGHP",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTUFSamJaS2NyT2JXV0l5Umw0NnFYdzAxSHBFNkJwOVhWajhNdEcwQThzVU8wV3FMcFdFUkF3UGRvVE1GR1c2MG5maENUNnE2Q2Jqa3ltaGl6OWNURUJ2b19KSVNyRlVrTkNIdEM2cjl2THd2S0NzbEpiWXJiZTcwSkhYMkQ5MHN2Q0hteDVHakdHWnJ3QllsNEpFempOVmNsMTltRlFSN3Z5dTJtOHBIVkhyaVRsa0VEZHFjYUpHV3A2WGVWdG1fZkVTTEdCQWw4WmtmU1ln0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5",
+          "domain": "myfox8.com",
+          "published_at": "2026-12-03T11:18:02+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "145k allegations based disability discrimination over reaches settlement triad"
+    },
     {
       "id": "519130802d6d7b89ec32",
       "company": "Sonic Healthcare",
@@ -73,9 +145,21 @@
           "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVEgwc0VXd19CS0hxeHRwNW00dTdQeGg0THVUVWxtTEloSHR6Vk5KOW55eEVxUHlRVC1xOUJpYmk2OWdsbzlkLTJkWGdWaW44YWs2NXp3NmRJa1BsMWxYS2REdDRjNlZsdkRSR3ZOMWdxd3Q0R3pjUEx2ZThrUmJlSEZCN0ZjY0pxeEhZSXVXeFp4amR4WkNZa3dNMEZ2V3pvaWZuOTdCZFhFbE9HYVRKMkZGZTN6akxoVnpDaFR5NnlvRWowaFRIRDh4VHNGbl8tV1NzUUxiWkZhc21IZ2Nvei1CeWxsbzJxU2c4WllUUS00VDVZM2V3bmNCczQ2Ylkwdy1PWDVGY2xpZw?oc=5",
           "domain": "marketwatch.com",
           "published_at": "2026-12-02T21:59:00+00:00"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVmN0YXNyXzhlem44ZkNuMGZYWlZ0RXBwTjFTbDVhZEZ3YThKQWJ1ZWR5QzBncHppbE40UjFlbUo2RXpPNm5mV2M3WkR0dTBHeERYX3VwZjVIeFQtdVB6aXhSWDhxaERhSWJSakRlenNiUTFyemN0VllFQ240aGxqcmxRTzdoYzNCMTJ0bWlMdkFtdS03NmhUZ2VET1R1MnVlZGQ4cnNwQUtXZUljdDV4cnZMZU9BcnJJNWtuN1FrNTN6bVNhZy15eVE2SkZ0TFRNSmJOZkpoSkI4SUEzLUdDZldMS3h5NTJhY0RjSk0ydTBxVndOMktOZ1BpMC1Eb2FSVFJtZGlMTWpNQQ?oc=5",
+          "domain": "marketwatch.com",
+          "published_at": "2026-12-02T21:59:00+00:00"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeTE1Z2NCVkg5bG5IWWJILVp6c1VKQ3E4U3FKTXJyVDN3MkZKdG1MVE9zNUJQandoWjhQLXlyc0NlbnVrQ3dIcFFtR3UtMFJOdFJldWVpUzJKNWJYVElGMGJjOEE5clhiSklxakRsZkJIV1VhM21haHFtd1VHdDdxU0ctcmRoYXhOWkFQNXJ2NTJ1V0VCV3lJOG50aHBBMkNudjlCU29iOV9hLWctV1B0dGxFTXFyc1VMZ0VGTWxhTzREcTdDOVdQVjZSNEpKZWQ1OVNCS29MMWFBMVNqMnB2Sm5GUkVTQndtdHhUcjRB?oc=5",
+          "domain": "marketwatch.com",
+          "published_at": "2026-12-03T22:00:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 3,
       "event_signature": "compared competitors daily despite gains stock underperforms wednesday when"
     },
     {
@@ -103,9 +187,15 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVBFZ0otQVV1OVNWUTg0U2xpVmV1bE16d015b3lhZV9yTzNTUFgtTmhYdXNrbk1UZ095VmlSdkQwSTduTkU0MklieXVfal8yVkxwdlcwWTJ2dDJKNEIxWUJDbHdXVjJGejFyeDJVbGFoWU5Yby1XYnd1UVZYb3U2YXJ3WHV2dnVaOUEyaUdFOGJNbmZIYzBvaS1zOEFrNUl6ZS1kX05VTGxmZw?oc=5",
           "domain": "zacks.com",
           "published_at": "2026-12-02T14:31:17+00:00"
+        },
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-02T14:15:00+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "driving gains over past rise stock what year"
     },
     {
@@ -205,19 +295,25 @@
       "event_signature": "approved brings cancer fda nationwide prostate risk test"
     },
     {
-      "id": "ce0b93c3438e8c01bd43",
+      "id": "8c766825093db088eb81",
       "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUd4Q21TN00tR0tfbzhoQ2l5ZkR4cXNreVJVMzU1cXVVYUVYaS14UjUxOEFkei1IeU1ZTC1Ua09MWVBTZ3U4MFAxUkxPbWFNRmdHUWhjSkpqaTlnYjY2bFBpVXJvX3NTdWRJenlqam0zTEgtMDNoRDhkZGZwellKVHprNFltRXpHTWNaX1MtazlybGpMM3J1LTFkLTdUN3Z2c0tUdkNjYTNHQ2VUX0kxWXdyRkhzY29pRTBKRGNDZVc4TzA?oc=5",
+      "title": "Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2hycHItYTFGV1p1SWhvb182WTdjSjhIaTFRZGhhNmpsMTNfNDNOUHFBUVhpdkZzMldBTVdPR2FVdVNEUEdXWVRqUnZBZmlEbWtBbmY5bzIzdWk5X042THYzekplZktnSXgzTExnbk9ZY2hCNnZqNkREZGtQU2hoT3RfZnFQUnpscUJlOW9YR3FhNkdnZXNpTVB4cmtkSUhGZjNZdWpMLVpPUXhyM0lidlFVX1d4cW5PZkltNmktRk5MS1lzRGo3UFF3?oc=5",
       "description": "Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com Investing.com Australia",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-12-01T20:59:51+00:00",
+      "source": "Investing.com India",
+      "source_url": "https://in.investing.com",
+      "source_domain": "in.investing.com",
+      "published_at": "2026-12-01T20:44:33+00:00",
       "published_display": "01 Dec 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR2hycHItYTFGV1p1SWhvb182WTdjSjhIaTFRZGhhNmpsMTNfNDNOUHFBUVhpdkZzMldBTVdPR2FVdVNEUEdXWVRqUnZBZmlEbWtBbmY5bzIzdWk5X042THYzekplZktnSXgzTExnbk9ZY2hCNnZqNkREZGtQU2hoT3RfZnFQUnpscUJlOW9YR3FhNkdnZXNpTVB4cmtkSUhGZjNZdWpMLVpPUXhyM0lidlFVX1d4cW5PZkltNmktRk5MS1lzRGo3UFF3?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-12-01T20:44:33+00:00"
+        },
         {
           "name": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUd4Q21TN00tR0tfbzhoQ2l5ZkR4cXNreVJVMzU1cXVVYUVYaS14UjUxOEFkei1IeU1ZTC1Ua09MWVBTZ3U4MFAxUkxPbWFNRmdHUWhjSkpqaTlnYjY2bFBpVXJvX3NTdWRJenlqam0zTEgtMDNoRDhkZGZwellKVHprNFltRXpHTWNaX1MtazlybGpMM3J1LTFkLTdUN3Z2c0tUdkNjYTNHQ2VUX0kxWXdyRkhzY29pRTBKRGNDZVc4TzA?oc=5",
@@ -231,8 +327,8 @@
           "published_at": "2026-12-01T23:48:58+00:00"
         }
       ],
-      "coverage_count": 2,
-      "event_signature": "evercore growth healthconx isi meets policy risk"
+      "coverage_count": 3,
+      "event_signature": "com evercore growth healthconx investing isi meets policy risk"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -679,30 +775,6 @@
       "event_signature": "144 com form investing november"
     },
     {
-      "id": "d44080bf571ff3e8b6ba",
-      "company": "Quest Diagnostics",
-      "title": "HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFdORGwzYl95R0E0SFA3ZDRRenR0SFlwb2NHdlNjenpJSEs0RDlXRmJwRm1fWUZWcGZkcEU3RWtVV0lvRjZ6YXg1SnlFbEdnWDctUWE3X1RKaklVeW5CYmFMRTZxamJqUWYwZ3ZNSFdzMlBYbjFGWmtRMzFYdUNaMnZhZ3ZZdXVqNXc?oc=5",
-      "description": "HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-11-26T04:02:00+00:00",
-      "published_display": "26 Nov 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFdORGwzYl95R0E0SFA3ZDRRenR0SFlwb2NHdlNjenpJSEs0RDlXRmJwRm1fWUZWcGZkcEU3RWtVV0lvRjZ6YXg1SnlFbEdnWDctUWE3X1RKaklVeW5CYmFMRTZxamJqUWYwZ3ZNSFdzMlBYbjFGWmtRMzFYdUNaMnZhZ3ZZdXVqNXc?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-11-26T04:02:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 breaks down hlth partnership patrick plewman whoop"
-    },
-    {
       "id": "3ac8481334ce5f092586",
       "company": "Quest Diagnostics",
       "title": "DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas",
@@ -857,6 +929,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "n399sa pilatus"
+    },
+    {
+      "id": "d44080bf571ff3e8b6ba",
+      "company": "Quest Diagnostics",
+      "title": "HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFdORGwzYl95R0E0SFA3ZDRRenR0SFlwb2NHdlNjenpJSEs0RDlXRmJwRm1fWUZWcGZkcEU3RWtVV0lvRjZ6YXg1SnlFbEdnWDctUWE3X1RKaklVeW5CYmFMRTZxamJqUWYwZ3ZNSFdzMlBYbjFGWmtRMzFYdUNaMnZhZ3ZZdXVqNXc?oc=5",
+      "description": "HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "published_display": "25 Nov 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFdORGwzYl95R0E0SFA3ZDRRenR0SFlwb2NHdlNjenpJSEs0RDlXRmJwRm1fWUZWcGZkcEU3RWtVV0lvRjZ6YXg1SnlFbEdnWDctUWE3X1RKaklVeW5CYmFMRTZxamJqUWYwZ3ZNSFdzMlBYbjFGWmtRMzFYdUNaMnZhZ3ZZdXVqNXc?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-11-25T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 breaks down hlth partnership patrick plewman whoop"
     },
     {
       "id": "368b59536bd0a536925b",
@@ -1381,54 +1477,6 @@
       "event_signature": "boost brazil clinical collaborate fleury grupo operations trial"
     },
     {
-      "id": "c1999e9f29fc6b75460c",
-      "company": "Labcorp",
-      "title": "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPN3BkN2tlbmV6WHhJRU1yN3RFelFTU1pBY0dsSEtZYTkteGxUTEQ0d0FrYUM0S3ptQmJTN3FCQVZycm9mbUpxdGpHYUtaSTBBaFZOT1RSN1VDMkZPMUo4R3NId19HT2VucXR0UVhsQlZKMHFqajNGUEJYd0w2SWZycHRyY21aekRZY3pCOTVCZW9tX2d5eVlsbDlFM0JmTkQ5MHY4VEJpMEozYXNNeGJGaFRjQUF0UXduUmJvYklSQ0tvWGRMT2tBNnctQmZnYTBXaXl3TGNINU81eHJtQUkxWmRacHRSS0Q3VzVyOWc3QmNnOFVLM1psQzNfSFA5UWlSTU9BeGd4NjktRUFnN3VCMjJ6cldzSzBieHhZQWJCbUNSaG1kX3RVbFBfT1pqSjBVQ3BLbg?oc=5",
-      "description": "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury PR Newswire",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-11-17T21:30:00+00:00",
-      "published_display": "17 Nov 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPN3BkN2tlbmV6WHhJRU1yN3RFelFTU1pBY0dsSEtZYTkteGxUTEQ0d0FrYUM0S3ptQmJTN3FCQVZycm9mbUpxdGpHYUtaSTBBaFZOT1RSN1VDMkZPMUo4R3NId19HT2VucXR0UVhsQlZKMHFqajNGUEJYd0w2SWZycHRyY21aekRZY3pCOTVCZW9tX2d5eVlsbDlFM0JmTkQ5MHY4VEJpMEozYXNNeGJGaFRjQUF0UXduUmJvYklSQ0tvWGRMT2tBNnctQmZnYTBXaXl3TGNINU81eHJtQUkxWmRacHRSS0Q3VzVyOWc3QmNnOFVLM1psQzNfSFA5UWlSTU9BeGd4NjktRUFnN3VCMjJ6cldzSzBieHhZQWJCbUNSaG1kX3RVbFBfT1pqSjBVQ3BLbg?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-11-17T21:30:00+00:00"
-        },
-        {
-          "name": "StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcHRudkktZHRnRVFXUGxFaV9ROE5HZGZpZGpqb0RkTm1kREJfQkY1TVNnajhTU3NVWm5jX05YaEhWakM4QXRlU2ZpNjhQOXNlWFlsZE5zZmtUekpHb2JZUXYxVUVxUEk4VTZLWE9zU1ZoTEhiOUNlUk5DMkVYOWZ1X3p0bGlFS2l0ZDBpMzFTdlJtMlZpT3FNUWJjT2RUdjFpVFVmX3lJN0dYNkhrWHg3VlVQdjBCX1hkc2FTYlV5NTdPX0VCMWc?oc=5",
-          "domain": "streetinsider.com",
-          "published_at": "2026-11-17T21:30:58+00:00"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1FCZnBFRU9RWkhqNVBGeHFsZ3JNNjZCS2Z4UnJneGlaVFJDdnVBQ29JczRzT3M4SXBOcnI3Z3VVVjhUV0JoQWlmWVo4Z25VVENiQ19ITDRXdXNvODFadGdUa19aUlFYQTVuWm1ONFpzV0M3RUdnQkNLUXIyZjdrZm03MDlPYi02dGU3MnF5a0lNSHJJNWFYLUNvOEJ5bDZuWFBDR3NVR1A0X1k4dW9yMURHakdMaDNMTmQzSzQ2dw?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-11-17T22:49:07+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcTVES1haT1BIeE90bFJ0Q0JlUmtNbXFEaFpfMnRjcFJPNkNvbU1FUWdMcm5ScDVzcWN2WGhlX2w0MjJaQzJ1cWtMZ3k1aUdUWExhSFhpS09nVU5Ia2dObm1lRmxoMFJMbHN6YUFKazl1SzlhOXNEeW84cDV3MlZERUVTOTFidVh2TDhHemNWaXBwX2RXVkwyQVJPSWtCbUF6X19fNzA2TVI0SllnV2t0TjZXcmpZRHdXN0wyamxWUlI2QkQwREVmQkc4M1k5ODZ1cEpqWWtGSHQ?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-11-17T22:01:13+00:00"
-        },
-        {
-          "name": "Gotrade",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnRWWTF3OXAwZ0hUQXV4QmFZMXRFc21qZDdmU3pTeHVzRWkwQ3FtaUhYYS10ekNtV1Nad0hwLVhhWDJVeWVCTWdBX1d6dVlOb3dXd3IyNzR1NjlSVE82ZEVyam1ZaldLRXJVZC1XQWFuVEhaOUg0YUJ1OFV6RkZBcnpoZkY5OWJjZzRnSjdaMEdseW9CcGZr?oc=5",
-          "domain": "heygotrade.com",
-          "published_at": "2026-11-18T04:40:31+00:00"
-        }
-      ],
-      "coverage_count": 5,
-      "event_signature": "assembly brazil clinical collaboration dedicated expand fleury future grupo kit operations through trial"
-    },
-    {
       "id": "6c684ad86d15f3365420",
       "company": "Labcorp",
       "title": "Labcorp Expands Clinical Trial Operations In Brazil With Dedicated Kit Assembly And Future Laboratory Operations",
@@ -1553,6 +1601,54 @@
       ],
       "coverage_count": 2,
       "event_signature": "cmo council experts fesko former founding industry launches leadership mammogen member names survivors unite yuri"
+    },
+    {
+      "id": "c1999e9f29fc6b75460c",
+      "company": "Labcorp",
+      "title": "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPN3BkN2tlbmV6WHhJRU1yN3RFelFTU1pBY0dsSEtZYTkteGxUTEQ0d0FrYUM0S3ptQmJTN3FCQVZycm9mbUpxdGpHYUtaSTBBaFZOT1RSN1VDMkZPMUo4R3NId19HT2VucXR0UVhsQlZKMHFqajNGUEJYd0w2SWZycHRyY21aekRZY3pCOTVCZW9tX2d5eVlsbDlFM0JmTkQ5MHY4VEJpMEozYXNNeGJGaFRjQUF0UXduUmJvYklSQ0tvWGRMT2tBNnctQmZnYTBXaXl3TGNINU81eHJtQUkxWmRacHRSS0Q3VzVyOWc3QmNnOFVLM1psQzNfSFA5UWlSTU9BeGd4NjktRUFnN3VCMjJ6cldzSzBieHhZQWJCbUNSaG1kX3RVbFBfT1pqSjBVQ3BLbg?oc=5",
+      "description": "Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury PR Newswire",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com",
+      "source_domain": "prnewswire.com",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "published_display": "17 Nov 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPN3BkN2tlbmV6WHhJRU1yN3RFelFTU1pBY0dsSEtZYTkteGxUTEQ0d0FrYUM0S3ptQmJTN3FCQVZycm9mbUpxdGpHYUtaSTBBaFZOT1RSN1VDMkZPMUo4R3NId19HT2VucXR0UVhsQlZKMHFqajNGUEJYd0w2SWZycHRyY21aekRZY3pCOTVCZW9tX2d5eVlsbDlFM0JmTkQ5MHY4VEJpMEozYXNNeGJGaFRjQUF0UXduUmJvYklSQ0tvWGRMT2tBNnctQmZnYTBXaXl3TGNINU81eHJtQUkxWmRacHRSS0Q3VzVyOWc3QmNnOFVLM1psQzNfSFA5UWlSTU9BeGd4NjktRUFnN3VCMjJ6cldzSzBieHhZQWJCbUNSaG1kX3RVbFBfT1pqSjBVQ3BLbg?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-11-17T08:00:00+00:00"
+        },
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcHRudkktZHRnRVFXUGxFaV9ROE5HZGZpZGpqb0RkTm1kREJfQkY1TVNnajhTU3NVWm5jX05YaEhWakM4QXRlU2ZpNjhQOXNlWFlsZE5zZmtUekpHb2JZUXYxVUVxUEk4VTZLWE9zU1ZoTEhiOUNlUk5DMkVYOWZ1X3p0bGlFS2l0ZDBpMzFTdlJtMlZpT3FNUWJjT2RUdjFpVFVmX3lJN0dYNkhrWHg3VlVQdjBCX1hkc2FTYlV5NTdPX0VCMWc?oc=5",
+          "domain": "streetinsider.com",
+          "published_at": "2026-11-17T21:30:58+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa1FCZnBFRU9RWkhqNVBGeHFsZ3JNNjZCS2Z4UnJneGlaVFJDdnVBQ29JczRzT3M4SXBOcnI3Z3VVVjhUV0JoQWlmWVo4Z25VVENiQ19ITDRXdXNvODFadGdUa19aUlFYQTVuWm1ONFpzV0M3RUdnQkNLUXIyZjdrZm03MDlPYi02dGU3MnF5a0lNSHJJNWFYLUNvOEJ5bDZuWFBDR3NVR1A0X1k4dW9yMURHakdMaDNMTmQzSzQ2dw?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-11-17T22:49:07+00:00"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcTVES1haT1BIeE90bFJ0Q0JlUmtNbXFEaFpfMnRjcFJPNkNvbU1FUWdMcm5ScDVzcWN2WGhlX2w0MjJaQzJ1cWtMZ3k1aUdUWExhSFhpS09nVU5Ia2dObm1lRmxoMFJMbHN6YUFKazl1SzlhOXNEeW84cDV3MlZERUVTOTFidVh2TDhHemNWaXBwX2RXVkwyQVJPSWtCbUF6X19fNzA2TVI0SllnV2t0TjZXcmpZRHdXN0wyamxWUlI2QkQwREVmQkc4M1k5ODZ1cEpqWWtGSHQ?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-11-17T22:01:13+00:00"
+        },
+        {
+          "name": "Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWnRWWTF3OXAwZ0hUQXV4QmFZMXRFc21qZDdmU3pTeHVzRWkwQ3FtaUhYYS10ekNtV1Nad0hwLVhhWDJVeWVCTWdBX1d6dVlOb3dXd3IyNzR1NjlSVE82ZEVyam1ZaldLRXJVZC1XQWFuVEhaOUg0YUJ1OFV6RkZBcnpoZkY5OWJjZzRnSjdaMEdseW9CcGZr?oc=5",
+          "domain": "heygotrade.com",
+          "published_at": "2026-11-18T04:40:31+00:00"
+        }
+      ],
+      "coverage_count": 5,
+      "event_signature": "assembly brazil clinical collaboration dedicated expand fleury future grupo kit operations through trial"
     },
     {
       "id": "100cc99052fb1ea99c41",
@@ -2347,9 +2443,15 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM1BjS2pIZXR1UmVPQ1BLNnRPamxMOHZVUXlnbk5LaGZIcURKQjhSd25yZ2o1UHVqd1BySkgwNGg4UGN3MFNFNWRUTTRkakZvUWk1Qm5Rd1lNZ3V1QlBZbGJYSDQxd2wtRFRLQWx2Tk1XT05IaFFoay10dy1ncjN1bTNqcWdYTE5Cd3lTdWVoaFNBZWxuNUJyNmJSRQ?oc=5",
           "domain": "finance.yahoo.com",
           "published_at": "2026-11-09T08:00:00+00:00"
+        },
+        {
+          "name": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdCOXZSWkdWcXpmd0owMGFaRW14a1c1Wk02STYzUGRBUE5aYk9zOURtNVR2MXNxemEwNlV2YVVOOVpOYXEzdVA5RkJWTGVKLV95eUw3RlhsNFU1RGxydzhucnNzbmVkN1pkTndRVnNZdnNHZEF6NGtTMXNOak9Oa3FZYVRnaHlXYWtlR05NYmN2RXVvX0w1UWJJTlhGazVtbmtTMW9jVkM2Y0gzUlo3SjVBTFVzckJYZ3VBRUdQaEpOTTF2M2U3UkdwdWdUb2Y4a3c?oc=5",
+          "domain": "morningstar.com",
+          "published_at": "2026-11-09T08:00:00+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "9th annual conference evercore speak"
     },
     {
@@ -15347,36 +15449,12 @@
       ],
       "coverage_count": 2,
       "event_signature": "after edges growth highs lower near solid stock week"
-    },
-    {
-      "id": "5acf9dc9cae8899bd7dc",
-      "company": "Quest Diagnostics",
-      "title": "Man Group takes new $495K stake in Quest Diagnostics as stock nears record high",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlB6ZG1WZjk5V0FabEJvaERBSTQ3Z1RfT0dJMDZEYWhNbllEWTVGN1hOaXFSWWg3OVQ2V282QlNLU1RiaXUwc0E3RFNIN2U2N0s0XzRiVWM2Vl9jNzJ4SmZFQjdjMjBJY0ZOSjFNRnh0VmJMRllhVGpDVmNCcTIxUDFWaGx2a3JFbDNMSll3ZHAybVFfZTdpU1NiUDBSdWxMZ25zcC1fbF9ycFctcnBRYnln?oc=5",
-      "description": "Man Group takes new $495K stake in Quest Diagnostics as stock nears record high app.dealroom.co",
-      "source": "Dealroom",
-      "source_url": "https://app.dealroom.co",
-      "source_domain": "app.dealroom.co",
-      "published_at": "2026-09-05T03:10:43+00:00",
-      "published_display": "05 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRlB6ZG1WZjk5V0FabEJvaERBSTQ3Z1RfT0dJMDZEYWhNbllEWTVGN1hOaXFSWWg3OVQ2V282QlNLU1RiaXUwc0E3RFNIN2U2N0s0XzRiVWM2Vl9jNzJ4SmZFQjdjMjBJY0ZOSjFNRnh0VmJMRllhVGpDVmNCcTIxUDFWaGx2a3JFbDNMSll3ZHAybVFfZTdpU1NiUDBSdWxMZ25zcC1fbF9ycFctcnBRYnln?oc=5",
-          "domain": "app.dealroom.co",
-          "published_at": "2026-09-05T03:10:43+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "495k high man nears record stake stock takes"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 67,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-03T18:17:00+05:30",
-  "next_update_display": "03 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-04T18:17:00+05:30",
+  "next_update_display": "04 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
