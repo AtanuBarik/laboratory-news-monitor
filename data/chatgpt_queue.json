@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T13:52:14.893263+05:30",
-  "generated_at_display": "04 Dec 2026, 1:52 PM IST",
+  "generated_at": "2026-12-05T02:43:03.557702+05:30",
+  "generated_at_display": "05 Dec 2026, 2:43 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 516,
+  "remaining_unsummarized_count": 510,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,25 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "fca906bd7fa84bc97cd5",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp COO Meltzer acquired 440 shares",
+      "source": "Quantisnow",
+      "description": "Labcorp Holdings (LH) COO Meltzer acquired 440 shares Quantisnow",
+      "published_at": "2026-12-04T11:44:22+00:00",
+      "published_display": "04 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVNJQVNNdUE4UFhpTUxzUHVRUjRmQkMyTnJqeExITEwxWU8xQVdDSXRQcS1mSTRWeW9sbV9JU0thQUx1Zi00LXRmUTlyZzY1UGtiY1YwRG85eHlHSVVwYjJBcm5HWDJZemtYWkxwYjJXX25RYmNkWVlGY1BncVRtMnZMYnhKVi0xb014Q0FNUnoxQThhS2tsdEdJZnB2aWI0cTZUTm1n?oc=5",
+      "sources": [
+        {
+          "name": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVNJQVNNdUE4UFhpTUxzUHVRUjRmQkMyTnJqeExITEwxWU8xQVdDSXRQcS1mSTRWeW9sbV9JU0thQUx1Zi00LXRmUTlyZzY1UGtiY1YwRG85eHlHSVVwYjJBcm5HWDJZemtYWkxwYjJXX25RYmNkWVlGY1BncVRtMnZMYnhKVi0xb014Q0FNUnoxQThhS2tsdEdJZnB2aWI0cTZUTm1n?oc=5"
         }
       ]
     },
@@ -608,29 +627,6 @@
         {
           "name": "Traders Union",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGkxZll6UFFKWExxX0cta3EtdnRPYjVkcGVHbkFseUZ6bEdzVXlGRElQdG9WZXRmcTh6dkVrRTgySTRGZ3JvX0dfczEyQXl3WndVbmVnWUhBN0dQOVBUZkt2d2ctMi1sSk5xV0JoNXNmTGdNY3dFZjRXMVdrN19rZFUtZDEzSk5tY3BnQm5OeHFoRVBD?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ab1b70a1e29eb2d0c1aa",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp acquisition spree continues",
-      "source": "BioWorld News",
-      "description": "Labcorp continues acquisition spree as it buys up Millennium Health Fierce Biotech",
-      "published_at": "2026-10-20T16:00:00+00:00",
-      "published_display": "20 Oct 2026",
-      "official_source": false,
-      "coverage_count": 2,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHFlVE1HSXNSc0hDdkNna0lBSENfWi1XcFhtLTF2REs0eTk5VHM2THdQQnItNEo4dWQ1b0V2a1g2S3ROTWFKYmlDeFJ0RERZeUlXdFV6NTdEcXhEdjF6MXAyYXM2MTRUQmRzRUExcDN1VGhXSEFsaFBsemdSMHRmaGZR?oc=5",
-      "sources": [
-        {
-          "name": "BioWorld News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHFlVE1HSXNSc0hDdkNna0lBSENfWi1XcFhtLTF2REs0eTk5VHM2THdQQnItNEo4dWQ1b0V2a1g2S3ROTWFKYmlDeFJ0RERZeUlXdFV6NTdEcXhEdjF6MXAyYXM2MTRUQmRzRUExcDN1VGhXSEFsaFBsemdSMHRmaGZR?oc=5"
-        },
-        {
-          "name": "Fierce Biotech",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbWVpNGlhNFdiWnlGTVE3bzM4YTA5dldhcmdmRUZWWWpUZDdWb2MzTVdJNG00VW9VWHdaeE1wVlNZSnFZSDl3bDZ2cXg0OTVBYzk2ekZmYVkzNEtxYnZ1RHpYcF9YWkpUTDdiUFVnYXFRM1RvMWJMZVNKWHpnSk44dnhlS1JIZ3MwVVVMNXRyOG1yb2lHT2hEQ2dCWXZwR2R1?oc=5"
         }
       ]
     }

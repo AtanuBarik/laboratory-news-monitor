@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-04T13:41:11.644062+05:30",
-  "generated_at_display": "04 Dec 2026, 1:41 PM IST",
-  "item_count": 516,
-  "raw_relevant_item_count": 664,
-  "duplicates_merged": 81,
+  "generated_at": "2026-12-05T02:42:58.801739+05:30",
+  "generated_at_display": "05 Dec 2026, 2:42 AM IST",
+  "item_count": 510,
+  "raw_relevant_item_count": 700,
+  "duplicates_merged": 100,
   "failures": [],
   "items": [
+    {
+      "id": "fca906bd7fa84bc97cd5",
+      "company": "Labcorp",
+      "title": "Labcorp COO Meltzer acquired 440 shares",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVNJQVNNdUE4UFhpTUxzUHVRUjRmQkMyTnJqeExITEwxWU8xQVdDSXRQcS1mSTRWeW9sbV9JU0thQUx1Zi00LXRmUTlyZzY1UGtiY1YwRG85eHlHSVVwYjJBcm5HWDJZemtYWkxwYjJXX25RYmNkWVlGY1BncVRtMnZMYnhKVi0xb014Q0FNUnoxQThhS2tsdEdJZnB2aWI0cTZUTm1n?oc=5",
+      "description": "Labcorp Holdings (LH) COO Meltzer acquired 440 shares Quantisnow",
+      "source": "Quantisnow",
+      "source_url": "https://www.quantisnow.com",
+      "source_domain": "quantisnow.com",
+      "published_at": "2026-12-04T11:44:22+00:00",
+      "published_display": "04 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbVNJQVNNdUE4UFhpTUxzUHVRUjRmQkMyTnJqeExITEwxWU8xQVdDSXRQcS1mSTRWeW9sbV9JU0thQUx1Zi00LXRmUTlyZzY1UGtiY1YwRG85eHlHSVVwYjJBcm5HWDJZemtYWkxwYjJXX25RYmNkWVlGY1BncVRtMnZMYnhKVi0xb014Q0FNUnoxQThhS2tsdEdJZnB2aWI0cTZUTm1n?oc=5",
+          "domain": "quantisnow.com",
+          "published_at": "2026-12-04T11:44:22+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "440 acquired coo meltzer shares"
+    },
     {
       "id": "d817939e777c0809b5e0",
       "company": "Quest Diagnostics",
@@ -73,9 +97,15 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTUFSamJaS2NyT2JXV0l5Umw0NnFYdzAxSHBFNkJwOVhWajhNdEcwQThzVU8wV3FMcFdFUkF3UGRvVE1GR1c2MG5maENUNnE2Q2Jqa3ltaGl6OWNURUJ2b19KSVNyRlVrTkNIdEM2cjl2THd2S0NzbEpiWXJiZTcwSkhYMkQ5MHN2Q0hteDVHakdHWnJ3QllsNEpFempOVmNsMTltRlFSN3Z5dTJtOHBIVkhyaVRsa0VEZHFjYUpHV3A2WGVWdG1fZkVTTEdCQWw4WmtmU1ln0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5",
           "domain": "myfox8.com",
           "published_at": "2026-12-03T11:18:02+00:00"
+        },
+        {
+          "name": "FOX8 WGHP",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0phS0p1SmtPeGJNM3R4QXk4aW5CV2I0UnY5OWx5QlE0cHhwTHdueE11UG5UcXgzQ25DM3h2UW5LTFJIUjNOZXJnaEVienZZS3lzbFdhaTRvYm1rMHdQY3RsejlveWVBRlFvYkh1d2d6Y0QyVnA4V0Z0NXoxV3ItVk54aHVUR0pFWWo4anBkZTduV1JvdW5LSms1SEFZOHFxUGRhSWdKa01HRFdMQ2J3R2V6bWJWd1JLVl9qcHFaWC1vU09ROVdJejI0TnQ0MDVV0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5",
+          "domain": "myfox8.com",
+          "published_at": "2026-12-03T16:18:02+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "145k allegations based disability discrimination over reaches settlement triad"
     },
     {
@@ -1243,6 +1273,30 @@
       "event_signature": "2027 cuts deal growth hospital loom medicare sees"
     },
     {
+      "id": "c951c2db4368d6f1001c",
+      "company": "Labcorp",
+      "title": "Labcorp reaches $2.3M multistate settlement over 2019 data breach",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQkctSUNPcGRnTnlGUGFhUlg5aEw3MVk2S294dU51QThOaVV5aldoQ053V1RLUjhUelgwYmxKRkt2VFZPWmxuNWFVY1hnUlU2NHoxOG1vSGlRMkZ2N285SDVDOXRwR2JMY3U0YkFWZFhPM3FuZFl6dGRiWERzY1lvX3Q5dHBGcmpCT2pqbi1hSjNaZVRkNWpPM2wzQlAzRzFRUkRKYUtnNVZSU0NtV0hVeGF5NWtYVWktQmtySnBZTGZvMnk4cmtBdmMtRktxdUtVeW94akRDNGs5ZTQ?oc=5",
+      "description": "Labcorp reaches $2.3M multistate settlement over 2019 data breach CoastTV",
+      "source": "CoastTV",
+      "source_url": "https://www.coasttv.com",
+      "source_domain": "coasttv.com",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "published_display": "21 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "CoastTV",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQkctSUNPcGRnTnlGUGFhUlg5aEw3MVk2S294dU51QThOaVV5aldoQ053V1RLUjhUelgwYmxKRkt2VFZPWmxuNWFVY1hnUlU2NHoxOG1vSGlRMkZ2N285SDVDOXRwR2JMY3U0YkFWZFhPM3FuZFl6dGRiWERzY1lvX3Q5dHBGcmpCT2pqbi1hSjNaZVRkNWpPM2wzQlAzRzFRUkRKYUtnNVZSU0NtV0hVeGF5NWtYVWktQmtySnBZTGZvMnk4cmtBdmMtRktxdUtVeW94akRDNGs5ZTQ?oc=5",
+          "domain": "coasttv.com",
+          "published_at": "2026-11-21T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2019 breach data multistate over reaches settlement"
+    },
+    {
       "id": "0b0bfbceef8575b29649",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally?",
@@ -1877,6 +1931,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "125 growth lab looms million reimbursement risk surges"
+    },
+    {
+      "id": "6dab19fd42d81e2ee046",
+      "company": "Labcorp",
+      "title": "Labcorp Raises Guidance as Revenue Hits $3.8 Billion",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEdTU1ViRmNMajdfYXZuWFNOV3dpdlBkeGp2V3BJMWhwM0pIODhuQXBrSE5fU2EtZUtiNjJrOGtiTXJ5V1NMNU1tdlQtaFA0al9kY3ZHNHlVS3MzSFpWVWk1S0UyQ0p5eVlnN0tJTV9tT2Q4WlBBLWdTUnp0eVV1UzAzbWtJX2tEekc2MkRQQmw?oc=5",
+      "description": "Labcorp Raises Guidance as Revenue Hits $3.8 Billion Wisevoter",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com",
+      "source_domain": "wisevoter.com",
+      "published_at": "2026-11-13T08:00:00+00:00",
+      "published_display": "13 Nov 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEdTU1ViRmNMajdfYXZuWFNOV3dpdlBkeGp2V3BJMWhwM0pIODhuQXBrSE5fU2EtZUtiNjJrOGtiTXJ5V1NMNU1tdlQtaFA0al9kY3ZHNHlVS3MzSFpWVWk1S0UyQ0p5eVlnN0tJTV9tT2Q4WlBBLWdTUnp0eVV1UzAzbWtJX2tEekc2MkRQQmw?oc=5",
+          "domain": "wisevoter.com",
+          "published_at": "2026-11-13T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "billion guidance hits raises revenue"
     },
     {
       "id": "42484681328b6126c37f",
@@ -3139,30 +3217,6 @@
       "event_signature": "businesses form november orporated ramachandran regional subu svp"
     },
     {
-      "id": "9c95d8ad0bea776c555d",
-      "company": "Labcorp",
-      "title": "Labcorp raised to Buy at HSBC on M&A and diagnostics momentum",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTEVnWWx3aWVaTDJxTDA3N3FlSW5QMEZuZndMLWs0aUgxNWxVdjdiZkdFanVOWEtMWjJJNEduc0F1emt3d2FUQmpCSGh4WGlHcjFnN1pGX3JaRGJ6Z0s1UTBxU3c3YXlHdXB0QmFDd2diU0VmWFFGUlBjZG1oRHRXVXA2MWpEZVRVeUo4U2NBVW9JQlVZbVc2WFQtUU5Va3QySmUxb2E5b2trVnJ2YzZSWjFVSkY2WElEVVRVa3VyaUZMQQ?oc=5",
-      "description": "Labcorp raised to Buy at HSBC on M&A and diagnostics momentum TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-11-05T15:10:25+00:00",
-      "published_display": "05 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTEVnWWx3aWVaTDJxTDA3N3FlSW5QMEZuZndMLWs0aUgxNWxVdjdiZkdFanVOWEtMWjJJNEduc0F1emt3d2FUQmpCSGh4WGlHcjFnN1pGX3JaRGJ6Z0s1UTBxU3c3YXlHdXB0QmFDd2diU0VmWFFGUlBjZG1oRHRXVXA2MWpEZVRVeUo4U2NBVW9JQlVZbVc2WFQtUU5Va3QySmUxb2E5b2trVnJ2YzZSWjFVSkY2WElEVVRVa3VyaUZMQQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-11-05T15:10:25+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "buy hsbc momentum raised"
-    },
-    {
       "id": "5e2d8240334d9a8bb8f2",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock hits all-time high at 258.74 USD",
@@ -3251,6 +3305,30 @@
       ],
       "coverage_count": 2,
       "event_signature": "agreement exclusive genomoncology integrates jalapheno matching multiyear pathology phenotype tool under workbench"
+    },
+    {
+      "id": "9c95d8ad0bea776c555d",
+      "company": "Labcorp",
+      "title": "Labcorp raised to Buy at HSBC on M&A and diagnostics momentum",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTEVnWWx3aWVaTDJxTDA3N3FlSW5QMEZuZndMLWs0aUgxNWxVdjdiZkdFanVOWEtMWjJJNEduc0F1emt3d2FUQmpCSGh4WGlHcjFnN1pGX3JaRGJ6Z0s1UTBxU3c3YXlHdXB0QmFDd2diU0VmWFFGUlBjZG1oRHRXVXA2MWpEZVRVeUo4U2NBVW9JQlVZbVc2WFQtUU5Va3QySmUxb2E5b2trVnJ2YzZSWjFVSkY2WElEVVRVa3VyaUZMQQ?oc=5",
+      "description": "Labcorp raised to Buy at HSBC on M&A and diagnostics momentum TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-11-05T08:00:00+00:00",
+      "published_display": "05 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTEVnWWx3aWVaTDJxTDA3N3FlSW5QMEZuZndMLWs0aUgxNWxVdjdiZkdFanVOWEtMWjJJNEduc0F1emt3d2FUQmpCSGh4WGlHcjFnN1pGX3JaRGJ6Z0s1UTBxU3c3YXlHdXB0QmFDd2diU0VmWFFGUlBjZG1oRHRXVXA2MWpEZVRVeUo4U2NBVW9JQlVZbVc2WFQtUU5Va3QySmUxb2E5b2trVnJ2YzZSWjFVSkY2WElEVVRVa3VyaUZMQQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-11-05T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "buy hsbc momentum raised"
     },
     {
       "id": "4bb917d3c4095a32c5b5",
@@ -15137,324 +15215,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 app apple buy can directly health lab late starting tests users"
-    },
-    {
-      "id": "aca11e78dc910ff7be06",
-      "company": "Labcorp",
-      "title": "Labcorp Collaborates with Oregon Health & Science University on Clinical Study Evaluating MRD Testing in Muscle-Invasive Bladder Cancer",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOVJhd2d3U2V1b3k0RG1RWXloNGxqdTE3akNlbnFqREJVWk82S2VLTURwdk5IXzB3aEgyaXgtLW9oQUZGT2NyZkVmVEQwVVBJczk2U2pxV1U4ektpeUxUcmtqQkRmeTVCbFFCSkg3azNvdGhseTl0OXJ2LTYxcEUtQnp4LUY3TTJkN3ZLMkZrZC0taUZqNkwxRHBBdVBXQVhxNWNFY1M5SVhPT3ZnVnplRW5sVGNaT2hVTXN0d0V3eE9FS3Bnem5DcnVKdXRxaHAzZVlMdF9RWTVVNzJQTGhTU3RRZUsydw?oc=5",
-      "description": "Labcorp Collaborates with Oregon Health & Science University on Clinical Study Evaluating MRD Testing in Muscle-Invasive Bladder Cancer marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-09-08T22:00:00+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOVJhd2d3U2V1b3k0RG1RWXloNGxqdTE3akNlbnFqREJVWk82S2VLTURwdk5IXzB3aEgyaXgtLW9oQUZGT2NyZkVmVEQwVVBJczk2U2pxV1U4ektpeUxUcmtqQkRmeTVCbFFCSkg3azNvdGhseTl0OXJ2LTYxcEUtQnp4LUY3TTJkN3ZLMkZrZC0taUZqNkwxRHBBdVBXQVhxNWNFY1M5SVhPT3ZnVnplRW5sVGNaT2hVTXN0d0V3eE9FS3Bnem5DcnVKdXRxaHAzZVlMdF9RWTVVNzJQTGhTU3RRZUsydw?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-08T22:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "bladder cancer clinical collaborates evaluating health invasive mrd muscle oregon science study testing university"
-    },
-    {
-      "id": "800063064414154e0e65",
-      "company": "Labcorp",
-      "title": "Labcorp acquired MLM Medical Labs GmbH.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2pkUVVUaExnWU14N3hTd09wNFdjWV9YVWtKTlptcjFJYm1pUFd3V3BpTE5aemJfdjI1dnJVZlZPeE1lSUhodHFrWTlzRVkzRHNJOGJEWHFrSTctTFNTbE00cEhRcnJVLWd4QjFBOHpwd3Vxd3ItZUtIWlRQZTgxUl9MVVA0ZkdvNXNSNm1wR0lCVVVscG9kVVBvdGtuc0NGU1poeTFOM0EyQ2pBVlVkSlVB?oc=5",
-      "description": "Labcorp Holdings Inc. (NYSE: LH) acquired MLM Medical Labs GmbH. marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-09-08T17:51:49+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2pkUVVUaExnWU14N3hTd09wNFdjWV9YVWtKTlptcjFJYm1pUFd3V3BpTE5aemJfdjI1dnJVZlZPeE1lSUhodHFrWTlzRVkzRHNJOGJEWHFrSTctTFNTbE00cEhRcnJVLWd4QjFBOHpwd3Vxd3ItZUtIWlRQZTgxUl9MVVA0ZkdvNXNSNm1wR0lCVVVscG9kVVBvdGtuc0NGU1poeTFOM0EyQ2pBVlVkSlVB?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-08T17:51:49+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "acquired gmbh labs medical mlm"
-    },
-    {
-      "id": "858ed41f64214b58dda7",
-      "company": "Labcorp",
-      "title": "Labcorp acquires German specialty laboratory provider",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnpON053V2tRcWs5NnZZak9McU4tbXkwMk10djFBRkdZSlJFNzFXWHkzSHowMkVFNVZodXZoU1lrUVV0ZV9fOUxsUG9nQ3pjYTNBd2kwVmdHUFhFZXRjbEFrN3lMTUFqV1VoSHZvd1ptcGh5ZVFPS2o0ZGl6aGhyWnF2dTBxdXRzY1ZpZVM1el9aZmJlbUdQOEVSY0VwMGY3NnNLaGRoMA?oc=5",
-      "description": "Labcorp acquires German specialty laboratory provider Greensboro News and Record",
-      "source": "Greensboro News and Record",
-      "source_url": "https://greensboro.com",
-      "source_domain": "greensboro.com",
-      "published_at": "2026-09-08T17:15:00+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Greensboro News and Record",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnpON053V2tRcWs5NnZZak9McU4tbXkwMk10djFBRkdZSlJFNzFXWHkzSHowMkVFNVZodXZoU1lrUVV0ZV9fOUxsUG9nQ3pjYTNBd2kwVmdHUFhFZXRjbEFrN3lMTUFqV1VoSHZvd1ptcGh5ZVFPS2o0ZGl6aGhyWnF2dTBxdXRzY1ZpZVM1el9aZmJlbUdQOEVSY0VwMGY3NnNLaGRoMA?oc=5",
-          "domain": "greensboro.com",
-          "published_at": "2026-09-08T17:15:00+00:00"
-        },
-        {
-          "name": "Winston-Salem Journal",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc1c3ZDRrU3o2djUzV1B4QWNQdzk0STI2NzYwZHZhSDhGUHVHZlNITnFMeWdSMzgtZnpSbEtJNjB6S0QwYnRNUXNYYTIteU9BS2RfTVl2Wk54b1pNNmpUMmZ2SFZhZjdKcjl4RlREYXF4aGxXVHpYcDBWelVWaXFUZko5TEFkYmk4eXBOaTR1a1A0VkZZVmRmaGRha1NqRUp4cGxVdW1TSQ?oc=5",
-          "domain": "journalnow.com",
-          "published_at": "2026-09-08T17:15:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "acquires german provider specialty"
-    },
-    {
-      "id": "ddae27c4a8214dea68c4",
-      "company": "Labcorp",
-      "title": "Labcorp Acquires Central Lab Services Provider MLM Medical Labs",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SdUt0alRtTGZBYVA3NFFaUlhGTVcySlQ2NUd4MWtzc2VQelg4Y1gxSE9PeVZTcmhfWjV5NGpiMWZNZDg1TTJrZWEtbUlPTThnbGlRNDY0OHVzdUM2VjA5SjR5UU43dTl4VmJzSXU2dlBaT0tqa2M5N09wZ2w?oc=5",
-      "description": "Labcorp Acquires Central Lab Services Provider MLM Medical Labs genomeweb.com",
-      "source": "GenomeWeb",
-      "source_url": "https://www.genomeweb.com",
-      "source_domain": "genomeweb.com",
-      "published_at": "2026-09-08T14:23:53+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GenomeWeb",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SdUt0alRtTGZBYVA3NFFaUlhGTVcySlQ2NUd4MWtzc2VQelg4Y1gxSE9PeVZTcmhfWjV5NGpiMWZNZDg1TTJrZWEtbUlPTThnbGlRNDY0OHVzdUM2VjA5SjR5UU43dTl4VmJzSXU2dlBaT0tqa2M5N09wZ2w?oc=5",
-          "domain": "genomeweb.com",
-          "published_at": "2026-09-08T14:23:53+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "acquires central lab labs medical mlm provider services"
-    },
-    {
-      "id": "1f2f7b914163bde49e9c",
-      "company": "Labcorp",
-      "title": "Labcorp builds on acquisition spree, gaining first operations in Africa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2c3Y3dVYVdDNkY2ZmkxZ1JzVkstRUI4TzdOc1hkWEt3YV91bHhmaUZObXFQZnFCSEJhbW91bnlZX055NmlDeUZtTWFKRTdhSVFNaXdSSXBrY1h0Z1FMTXptZVhUbk4tdWVJNVVUWGpjU1hxRzh6UkJYeE1OTnlfazh3SnI3S0RWaXkyak9YcjZYQ1FLQ1RDcGZmNld3eTNZSElOQjBn?oc=5",
-      "description": "Labcorp builds on acquisition spree, gaining first operations in Africa The Business Journals",
-      "source": "The Business Journals",
-      "source_url": "https://www.bizjournals.com",
-      "source_domain": "bizjournals.com",
-      "published_at": "2026-09-08T07:00:00+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2c3Y3dVYVdDNkY2ZmkxZ1JzVkstRUI4TzdOc1hkWEt3YV91bHhmaUZObXFQZnFCSEJhbW91bnlZX055NmlDeUZtTWFKRTdhSVFNaXdSSXBrY1h0Z1FMTXptZVhUbk4tdWVJNVVUWGpjU1hxRzh6UkJYeE1OTnlfazh3SnI3S0RWaXkyak9YcjZYQ1FLQ1RDcGZmNld3eTNZSElOQjBn?oc=5",
-          "domain": "bizjournals.com",
-          "published_at": "2026-09-08T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "acquisition africa builds first gaining operations spree"
-    },
-    {
-      "id": "13f4149c2ac60a9139f1",
-      "company": "Labcorp",
-      "title": "Labcorp acquires MLM Medical Labs to expand global network",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1l6YVRsLTQxQWRfOUc1UEJFVFBSbURFeFJUQ1h0eGhjQUdKY2M0RnYtQTRlbl9HVTgtNTNablo5OVU2WE4tTVVrVUxhTmpmMjdsVUVzejI0VVBkSlBfbVZxZndrUWJGbUd0eUlSZUZ1UkxFQ25kNy04R0NnQzRBcFNMRDRpRFp0Q2FOLU9RS05wSXB1V1JtSWhlQUV3a3U3Tnp0M0xaSXYtSV90QWJNUGVsN0RmZw?oc=5",
-      "description": "Labcorp Acquires MLM Medical Labs to Expand Global Clinical Trial Laboratory Capabilities digitalhealthnews.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-09-08T07:00:00+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY1l6YVRsLTQxQWRfOUc1UEJFVFBSbURFeFJUQ1h0eGhjQUdKY2M0RnYtQTRlbl9HVTgtNTNablo5OVU2WE4tTVVrVUxhTmpmMjdsVUVzejI0VVBkSlBfbVZxZndrUWJGbUd0eUlSZUZ1UkxFQ25kNy04R0NnQzRBcFNMRDRpRFp0Q2FOLU9RS05wSXB1V1JtSWhlQUV3a3U3Tnp0M0xaSXYtSV90QWJNUGVsN0RmZw?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-09-08T07:00:00+00:00"
-        },
-        {
-          "name": "citybiz",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTdrTXRQYXlYb01QMWFMNXl5YlJFVzBkaU1UdnlndC14clBSVFZwaThiZGJqLXl1TnJmbW1tQ05hOFVvVUtsejZrTGx0SHhzaFE5aFhDY19IMWtkVzJ5b3EtT0M3WExIWFdkdjVleDd6eUFvdDYzV2tOWktZNHVoQjhZbmJMYTJWUmpKcDRKVTVSVHVCQVJkNGxYcVU1N3dkYXFxb3hfUmx0WWhYSHpWQ2pfdw?oc=5",
-          "domain": "citybiz.co",
-          "published_at": "2026-09-08T14:56:35+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMVRnMzJ3R25lenc4UzliMkxmMHNhVnhuU25lX08zMDFLLTNPR3k3Y3RlSnF6eV9aRmlWUUllSHZVclBHVElHWm04Tkd0elp5d3hCaFVkT3hKQlljU0VnQy1SQUdSVTMzbXYwNWlZcS1IdzMwUXlNb2U0TFM5TEhwaDZrS2xjSDVPMmNRWWhJNE80NU9TMnVienFzY2dCMlM0UVQ4bFkydjdWRk9VZExDSXJoZVRpREk5RlBn?oc=5",
-          "domain": "ca.investing.com",
-          "published_at": "2026-09-08T13:42:18+00:00"
-        },
-        {
-          "name": "Clinical Lab Products",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmQ1UFJ5Q2lFYWFDek93eEZiUFF1d1Ezai1kNXY4TzhycjA5MFdVNGk1YWQwb1R1NGVHMFFTRXNNbmlpc1QwaXlnUFdkYWExZm1jN1duNUt0S2Y4bjRKb2lVTE4zcDZ6R3I5bU9CTEFzSndCNzRIYXNiZV9KdTFBMGw3YV9ISjU5UXNabFh0LWpjTEtyRFdXZTBfZ2w1aUlFQWdkeDdFNmE3WGNiWEE?oc=5",
-          "domain": "clpmag.com",
-          "published_at": "2026-09-08T18:33:27+00:00"
-        },
-        {
-          "name": "Medical Device Network",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QYWhYTHRLNzNxOC1mYmlIMVhNUlFrb1MtNFhJZldWWkxMa1V0QUJmU1ZhcjhWV2hZRVdBdngtcGdSbkxmU0NNTmFNcHoyVnRFdHNFVzJCUEtVVkVaN3h4UGI0eGFDM1puaTFRa2RYdmlVdVZ2NVVmVVZCUEVnQQ?oc=5",
-          "domain": "medicaldevice-network.com",
-          "published_at": "2026-09-09T09:58:35+00:00"
-        },
-        {
-          "name": "Digital Health News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjY1blFSNk5YMTVqbnY0OG9wLTMzdjBxR1p3MkF5YWtfMnF4MjBGRmc0dkxheE5DUW1aSnhTRXdYalg5eEVVc3lyWHFQSk5PMUh6Y1dzV0JORXlMd1FGRVFzNkthTkFlVGhDZE9sQkplRjkzNi1uSE9nTThFUlE2c081eG85dUNUUklIYzRvX243dXlWQmZySFdNeE9udnF1MDhZUncwMDk2aHhudU5senhkeW1LWnZaclEteUdEX1g?oc=5",
-          "domain": "digitalhealthnews.com",
-          "published_at": "2026-09-10T09:39:00+00:00"
-        },
-        {
-          "name": "Pulse 2.0",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcjA1VzhtdV9WNEJ6VjhhRXJ0ejUxenRXcHJ0VDMyWmczdnFTQnJodzIweDBpT1oxNlpGVGdMRDcyTW1ET2l1QXViSlZ3bUdKS3paVEZrUTh0V01PZWhLeVFpOTFpa1ppRWNHZ3dtOVdELWF2aFZMWlBXLWVIVkgzR3luRDNDT0hZRllfMTVDU0gzUHdfNlQweE02RXlDbl9vN0ZqU19JRdIBrAFBVV95cUxObUxxZTFmODM5Z3BVMVZnN0lBRWgtMElCal82RFFyMjUyaVZ1S0twVlJ1RW1NZXQ4Nzg2cVkzYnVHV0N4WExRVjhYVkF4VTZ1by1WVGVHQ2hnRzdob0xnZU1zZ3NGT09YRTJMUExxZkFhSHkySWZrZVFmRjYzV2JDTUlBR0JCdHVycTNrd3BEQVY0Tzd0OVpiUEFHOElWME12YThXWDFTcUprZmVT?oc=5",
-          "domain": "pulse2.com",
-          "published_at": "2026-09-13T00:12:54+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaF9UUlgxT1JUZTVPM2l3MGlXMXMtZ1EtbXF6VUlBTE5tOGxsVW5ZaEVDYXpqSXhDWlJtVmRVRXVSWkMwN1BJNFVmR3ppYTM4NFN1QzFFRG9FOXo3cWVZM0ZKd1pZOHFiWjdHOG8xRTJTX1ZBTndDTzJybEZmOHRPazc0YzZRNTY3R2g1NWsxUHFPM1BheTQxd1ppdw?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-08T14:30:23+00:00"
-        },
-        {
-          "name": "MedTech Dive",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2lyd2FkZHJQQktXSkJsLXRQNy1MZGZWVVppZVR6MkUxc01sbDBBVklhTzhuRjZrbFJRYU1wZTRiMDdlT0xfUkE3VWtVVmZacnhMalNxTjNsLVFBNzdqMjZTMnROSVBaS0pnOUlFY1pyZE5rMF9Oa3FLREZiaUhTX29Mekg2VFVNNm5WX1VKSWR3TmNzQVpFeklB?oc=5",
-          "domain": "medtechdive.com",
-          "published_at": "2026-09-09T14:45:29+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNk8yTXNtWVQzWE40MjhjeG1VeHkydXAwZ0ticHRjM1p6WFAxUFlLRHMwOHdXQW9QVDNCbUVScFpNN0RCdm05eTFMUW01eDQ0enRqN195QkJjQmpDTVpaVVhQTW51X3NPa0lleTZWRXctUEJLa3lCbzFZQ0xWSm81SjdvbjMwc0dsZFU3eGlpdGcxTV9Rdm9iMVpn?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-09T07:00:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUs0MHBvalBab0dZWXNKbnpDUVRMV2VLY2xGZkZKWGFUSVdrRnppOUtEWjhMUEJUaTI0Y0FDR1lDM3lGVGF0bWd5ZVFnbFhsZnVZQlhzNTZJa2tJaDhHSlNjWUJQNW4wOS11YXN4OUZGd3RxcW5faTdKR3FubklIdmRXQ0VGakVVeGN4NUp5bU5kRlFUZ24tRmp3?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-08T07:00:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWdOM1M1X2FoSUdSZ2l2M3BaRjJQVHZMWS1BeTFrQVJ6dEdQN0ZrR0xJd3MtS0JDMFBIYWVabXhqYVAxQjhTOVFqbnpzMXFDYkhHZURIZjJzTnFMWk5nSEhXd2wtcWZ1SGx6ZmRWTkxzUWhJT2xWUlhhVGR1OHV2bnctM1YzUzl0WUxMRmJKeDlsX01tMGRNT0RaeEdFM00?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-08T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 12,
-      "event_signature": "acquires expand global labs medical mlm network"
-    },
-    {
-      "id": "692205b0b1bc2bc14349",
-      "company": "Labcorp",
-      "title": "Labcorp Acquires MLM Medical Labs, Expanding Global Central Laboratory and Biomarker Capabilities for Clinical Trials",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQU2V2TW9EWlJ0T05DMzJQeTZhTDBkLUlCdGp4ZHEzR0ItdjdoQ01uX3NxYVUxSk5wN2VpRFRKWnlJVVR5ZFl4UXhodk5RU3M3c04yMkY0ZGJNUm9SdTBsbkZwbGgtZmh1Yk41cTVyOTV1c0FOdGVjVDRHT01SS0NQWU5TYXQyRUtIUjViQVgzS3JWcVc2YTNwRDU1ZXk4djZxaXhzZ0MzemlQTm9FNFcybkVMSkRVckNubW96VmFTYXlYQUxXcFdOMHBRV1R4ek5JWmNqaXlsdmt6UzNINms5anF5SHg0UUVRX2ZHaXhCTmwtZUpYMTZpT1I1ZGxQajYwamc?oc=5",
-      "description": "Labcorp Acquires MLM Medical Labs, Expanding Global Central Laboratory and Biomarker Capabilities for Clinical Trials prnewswire.com",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-09-08T07:00:00+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQU2V2TW9EWlJ0T05DMzJQeTZhTDBkLUlCdGp4ZHEzR0ItdjdoQ01uX3NxYVUxSk5wN2VpRFRKWnlJVVR5ZFl4UXhodk5RU3M3c04yMkY0ZGJNUm9SdTBsbkZwbGgtZmh1Yk41cTVyOTV1c0FOdGVjVDRHT01SS0NQWU5TYXQyRUtIUjViQVgzS3JWcVc2YTNwRDU1ZXk4djZxaXhzZ0MzemlQTm9FNFcybkVMSkRVckNubW96VmFTYXlYQUxXcFdOMHBRV1R4ek5JWmNqaXlsdmt6UzNINms5anF5SHg0UUVRX2ZHaXhCTmwtZUpYMTZpT1I1ZGxQajYwamc?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-09-08T07:00:00+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaF9UUlgxT1JUZTVPM2l3MGlXMXMtZ1EtbXF6VUlBTE5tOGxsVW5ZaEVDYXpqSXhDWlJtVmRVRXVSWkMwN1BJNFVmR3ppYTM4NFN1QzFFRG9FOXo3cWVZM0ZKd1pZOHFiWjdHOG8xRTJTX1ZBTndDTzJybEZmOHRPazc0YzZRNTY3R2g1NWsxUHFPM1BheTQxd1ppdw?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-08T14:30:23+00:00"
-        },
-        {
-          "name": "Medical Buyer",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQlNZVTNfc2d0Z3pNVmlMYnVJNndRVEpIWVpoeEprUHNsYjRiU1FNekxoZGNZSEJ0T2NFeXpXZXJSdDVhZ0J5YXNUSFo2c0ROZEZZT3pQWk5IV242VDJwbFBLQkp3RWxQZWxzV3NB?oc=5",
-          "domain": "medicalbuyer.co.in",
-          "published_at": "2026-09-09T11:37:30+00:00"
-        },
-        {
-          "name": "MedTech Dive",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2lyd2FkZHJQQktXSkJsLXRQNy1MZGZWVVppZVR6MkUxc01sbDBBVklhTzhuRjZrbFJRYU1wZTRiMDdlT0xfUkE3VWtVVmZacnhMalNxTjNsLVFBNzdqMjZTMnROSVBaS0pnOUlFY1pyZE5rMF9Oa3FLREZiaUhTX29Mekg2VFVNNm5WX1VKSWR3TmNzQVpFeklB?oc=5",
-          "domain": "medtechdive.com",
-          "published_at": "2026-09-09T14:45:29+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "acquires biomarker capabilities central clinical expanding global labs medical mlm trials"
-    },
-    {
-      "id": "42a1b6c1d2fccc4744d8",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics CEO Sells 10,000 Shares for $2.4 Million",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVFCVlA0MnR6S2FGb3laNEZ2Z0VIcW1vN3hINHVuTEU3VlJJYTl4TW1hVEM5U0EwTVJ4c3ZHQ2dMRWt6dDRPVWF1THVtd0ZUYkZjSVFHWFpSZ0xVV05hV3pYYUpoWEV1VjB5OFkwSFVyQTBaU0FVRVNpbVdPbUdhVUpiZ3M4SXRUSHBrSFAzREtkOC12bFFFQVVmSm5LZ3d3LW5LdThtRVE?oc=5",
-      "description": "Quest Diagnostics CEO Sells 10,000 Shares for $2.4 Million The Motley Fool",
-      "source": "The Motley Fool",
-      "source_url": "https://www.fool.com",
-      "source_domain": "fool.com",
-      "published_at": "2026-09-08T07:00:00+00:00",
-      "published_display": "08 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVFCVlA0MnR6S2FGb3laNEZ2Z0VIcW1vN3hINHVuTEU3VlJJYTl4TW1hVEM5U0EwTVJ4c3ZHQ2dMRWt6dDRPVWF1THVtd0ZUYkZjSVFHWFpSZ0xVV05hV3pYYUpoWEV1VjB5OFkwSFVyQTBaU0FVRVNpbVdPbUdhVUpiZ3M4SXRUSHBrSFAzREtkOC12bFFFQVVmSm5LZ3d3LW5LdThtRVE?oc=5",
-          "domain": "fool.com",
-          "published_at": "2026-09-08T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "000 ceo million sells shares"
-    },
-    {
-      "id": "ebe750529cb72224cbd0",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock edges lower near 52-week highs after solid Q2 growth",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWJpbzUzOXJ5X0xrM1RTQnhhalhsVGZNX3dIRk5qNlNBSlZIdVFISUszb29wWTRTV2ZFenFkcnFsSkpqSThBdGNGb2J6RjV3a2daTUdQeUZHT0tvTjI1aVE0VDNiLWxwZU92Uld2Q2hPS3dzLWxUSWZKdE40WHkwQ0NmUUQ4eGMyVV9IWTlBay1Bb3hvMHdjQXhmQjBlQXkzVjFrSnlDdE5WOVJqY0dJVVM3THBYUG80RDVFejhPTmdoNXBGQV96cERUOFA?oc=5",
-      "description": "Quest Diagnostics stock holds near 52-week highs after strong Q2 2026 figures ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-07T13:28:32+00:00",
-      "published_display": "07 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWJpbzUzOXJ5X0xrM1RTQnhhalhsVGZNX3dIRk5qNlNBSlZIdVFISUszb29wWTRTV2ZFenFkcnFsSkpqSThBdGNGb2J6RjV3a2daTUdQeUZHT0tvTjI1aVE0VDNiLWxwZU92Uld2Q2hPS3dzLWxUSWZKdE40WHkwQ0NmUUQ4eGMyVV9IWTlBay1Bb3hvMHdjQXhmQjBlQXkzVjFrSnlDdE5WOVJqY0dJVVM3THBYUG80RDVFejhPTmdoNXBGQV96cERUOFA?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-07T13:28:32+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSU81OGl5dzNZLTVFbzNMVTVfY1o0MGVqTnl5OEVFakphbk1wWXoyMzRJLUhMLWoyT3J2b3FrU2pZMFg3aU4xX2JIY1N4LUIyeHF6M3FoQzhmdGtZYmIyRVVWUWJWVHZCbmxLeUVhSjh3di13cUh3aTJxaTJDR2MtVVg2TmN2OVoxakVFY3pRVGZLWVl1U0ZoOHBYNnpzMXdmTWpjM0YyQWYwbEFBNURrQ2xUNl9oUV9HMFRaRXZVQUdNbE5kMnJsdXp6eDI?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-08T11:34:52+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "after edges growth highs lower near solid stock week"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 90,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-04T18:17:00+05:30",
-  "next_update_display": "04 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-05T06:17:00+05:30",
+  "next_update_display": "05 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
