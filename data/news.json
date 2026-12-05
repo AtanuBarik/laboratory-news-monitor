@@ -1,11 +1,59 @@
 {
-  "generated_at": "2026-12-05T02:42:58.801739+05:30",
-  "generated_at_display": "05 Dec 2026, 2:42 AM IST",
-  "item_count": 510,
-  "raw_relevant_item_count": 700,
-  "duplicates_merged": 100,
+  "generated_at": "2026-12-05T13:59:25.513906+05:30",
+  "generated_at_display": "05 Dec 2026, 1:59 PM IST",
+  "item_count": 513,
+  "raw_relevant_item_count": 682,
+  "duplicates_merged": 86,
   "failures": [],
   "items": [
+    {
+      "id": "d294acc2462e18191abf",
+      "company": "Labcorp",
+      "title": "LabCorp Contract Votes Scheduled!",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcEM1RExWNTI1c1pINjBsSGpGaVBWaC1wOUtfUWk4cVotNXlOTzdDQld3X0NPUFBUSzFGaXBOak9uMTBqRXBDU2Y5MUtVbndwdnBzUFE1a2ZwVm9qU05PM0hrLWNnR1laUHFjTndzSGpkdUtSUW9v?oc=5",
+      "description": "LabCorp Contract Votes Scheduled! UFCW 3000",
+      "source": "UFCW 3000",
+      "source_url": "https://ufcw3000.org",
+      "source_domain": "ufcw3000.org",
+      "published_at": "2026-12-04T23:31:45+00:00",
+      "published_display": "04 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "UFCW 3000",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcEM1RExWNTI1c1pINjBsSGpGaVBWaC1wOUtfUWk4cVotNXlOTzdDQld3X0NPUFBUSzFGaXBOak9uMTBqRXBDU2Y5MUtVbndwdnBzUFE1a2ZwVm9qU05PM0hrLWNnR1laUHFjTndzSGpkdUtSUW9v?oc=5",
+          "domain": "ufcw3000.org",
+          "published_at": "2026-12-04T23:31:45+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "contract scheduled votes"
+    },
+    {
+      "id": "9846dded8d5c29fc0abf",
+      "company": "Quest Diagnostics",
+      "title": "Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYy05dXBkd2ljWXZnVlozX2d0XzN6LTltVkxBejNidi1NcUxQTlRsOFV3azAwV080aHhCTGVjQjlCUGlFcUNqVXU4cVlMbi1hcHZsRFM3em5NamtRaE5sT2Itcm9HcmQ3VkNPMUQ2aGNmNzhYWnpFRlBiWEM3blZpQnFR?oc=5",
+      "description": "Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events CryptoRank",
+      "source": "CryptoRank",
+      "source_url": "https://cryptorank.io",
+      "source_domain": "cryptorank.io",
+      "published_at": "2026-12-04T23:13:07+00:00",
+      "published_display": "04 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYy05dXBkd2ljWXZnVlozX2d0XzN6LTltVkxBejNidi1NcUxQTlRsOFV3azAwV080aHhCTGVjQjlCUGlFcUNqVXU4cVlMbi1hcHZsRFM3em5NamtRaE5sT2Itcm9HcmQ3VkNPMUQ2aGNmNzhYWnpFRlBiWEM3blZpQnFR?oc=5",
+          "domain": "cryptorank.io",
+          "published_at": "2026-12-04T23:13:07+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "events funding investors key stock team tokenized wrapped xstock"
+    },
     {
       "id": "fca906bd7fa84bc97cd5",
       "company": "Labcorp",
@@ -53,6 +101,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "n589qd pilatus"
+    },
+    {
+      "id": "f03c536b16f2c58017a3",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHp4VXVIMldZSmFUcHRMVzBOT1BOWmFKNUdEOGxoOGxWS0xvTFJiWWdhM1FIdFZkYTgzbXB3ZmFVa2ZCcTZHcGNTc0Zzc0hROWR0OS1fbE03cF9VaGVFbnVxNVNQVFZuNTlrdllJaGRKclNnbTRQZVZxSUZaUlByUFpGNVVlTEhiQ0JabGlKeTVhOHdMejF1WGpZaC16NEtOMWQtMjhUbW9vRVNZSEVGNTFkZjNUQjA?oc=5",
+      "description": "Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France Coinbase",
+      "source": "Coinbase",
+      "source_url": "https://www.coinbase.com",
+      "source_domain": "coinbase.com",
+      "published_at": "2026-12-04T03:06:26+00:00",
+      "published_display": "04 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Coinbase",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHp4VXVIMldZSmFUcHRMVzBOT1BOWmFKNUdEOGxoOGxWS0xvTFJiWWdhM1FIdFZkYTgzbXB3ZmFVa2ZCcTZHcGNTc0Zzc0hROWR0OS1fbE03cF9VaGVFbnVxNVNQVFZuNTlrdllJaGRKclNnbTRQZVZxSUZaUlByUFpGNVVlTEhiQ0JabGlKeTVhOHdMejF1WGpZaC16NEtOMWQtMjhUbW9vRVNZSEVGNTFkZjNUQjA?oc=5",
+          "domain": "coinbase.com",
+          "published_at": "2026-12-04T03:06:26+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "charts coinbase dgxx france live marketcap price xstock"
     },
     {
       "id": "3cd4f4ae2ac58be8f90f",
@@ -103,9 +175,15 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0phS0p1SmtPeGJNM3R4QXk4aW5CV2I0UnY5OWx5QlE0cHhwTHdueE11UG5UcXgzQ25DM3h2UW5LTFJIUjNOZXJnaEVienZZS3lzbFdhaTRvYm1rMHdQY3RsejlveWVBRlFvYkh1d2d6Y0QyVnA4V0Z0NXoxV3ItVk54aHVUR0pFWWo4anBkZTduV1JvdW5LSms1SEFZOHFxUGRhSWdKa01HRFdMQ2J3R2V6bWJWd1JLVl9qcHFaWC1vU09ROVdJejI0TnQ0MDVV0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5",
           "domain": "myfox8.com",
           "published_at": "2026-12-03T16:18:02+00:00"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdjJaempsWDhDd3o5Tmh0ZENvRnVaTTBlbFdpUVQ4MWdlRkpLMU8wMV9sRmhuM0lsbEl5Mi1fVlVfUG1BOVdOdkswVjAzVENrcEdOQ0ZHRUNldGVtWjFKRGxBLTgzV25xXzN6LU41Y3RKUksxT2Q4WVA5N0hVbDZGTWcxQW9tOTRM?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-03T22:34:30+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "145k allegations based disability discrimination over reaches settlement triad"
     },
     {
@@ -187,9 +265,15 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeTE1Z2NCVkg5bG5IWWJILVp6c1VKQ3E4U3FKTXJyVDN3MkZKdG1MVE9zNUJQandoWjhQLXlyc0NlbnVrQ3dIcFFtR3UtMFJOdFJldWVpUzJKNWJYVElGMGJjOEE5clhiSklxakRsZkJIV1VhM21haHFtd1VHdDdxU0ctcmRoYXhOWkFQNXJ2NTJ1V0VCV3lJOG50aHBBMkNudjlCU29iOV9hLWctV1B0dGxFTXFyc1VMZ0VGTWxhTzREcTdDOVdQVjZSNEpKZWQ1OVNCS29MMWFBMVNqMnB2Sm5GUkVTQndtdHhUcjRB?oc=5",
           "domain": "marketwatch.com",
           "published_at": "2026-12-03T22:00:00+00:00"
+        },
+        {
+          "name": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUtuVzhHU3o5QnhVWDY0bWdzMXBYT0FNYnFPeEw1My1qMkNPTE5hdk5WNm9NZHRWNTZPUDFmZWJFSng0SkRSdUl0UmNCcWZPU1hneTlyVnVydEpveE5jdGg5ZTNKNkNka2ZoRG1XOTI5QTluUTkwM1ZfMk9PWF9DS3Fzd2U0R2FMYlZkNWw3Rl9lNVY5cDR0LU9YS0lkaDRqd3RieVlKOHlsSHE0ZENQbmhuNTV6SGJWdzEwYkFUdXpmcDhVUkcyQzJvbzZKcHVVT2JUcTVB?oc=5",
+          "domain": "marketwatch.com",
+          "published_at": "2026-12-03T22:00:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "compared competitors daily despite gains stock underperforms wednesday when"
     },
     {
@@ -15217,10 +15301,10 @@
       "event_signature": "2026 app apple buy can directly health lab late starting tests users"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 83,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-05T06:17:00+05:30",
-  "next_update_display": "05 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-05T18:17:00+05:30",
+  "next_update_display": "05 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
