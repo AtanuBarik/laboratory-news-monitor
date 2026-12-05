@@ -1,11 +1,59 @@
 {
-  "generated_at": "2026-12-05T13:59:25.513906+05:30",
-  "generated_at_display": "05 Dec 2026, 1:59 PM IST",
-  "item_count": 513,
-  "raw_relevant_item_count": 682,
-  "duplicates_merged": 86,
+  "generated_at": "2026-12-06T02:26:03.922428+05:30",
+  "generated_at_display": "06 Dec 2026, 2:26 AM IST",
+  "item_count": 515,
+  "raw_relevant_item_count": 691,
+  "duplicates_merged": 92,
   "failures": [],
   "items": [
+    {
+      "id": "ad181de75497c3b2336f",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics CEO sells $2.6M in common stock",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEIxd0NFMVFqOHhYT1E4ZGZ2eWZ2UHNEbGtEbGtYWjdZU1lLcVh1NzMybUNCUEY2Sk5RcmI5ZlNBaDhJMG1PaTJYckdxNU1LMVY1NW5Ha1oxNWhZYmFWb1dSaGVpNDFfYzIwWFJmMXlpdmxyajItbkloZUVhQmFWaHZNLTByclNrNWp6LVB2Zkgzb09LYVlqTGdrQ20zcW9HNVRrTHJoZjBQbERBY0RqM0dB?oc=5",
+      "description": "Quest Diagnostics CEO sells $2.6M in common stock Investing.com",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-05T17:37:32+00:00",
+      "published_display": "05 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEIxd0NFMVFqOHhYT1E4ZGZ2eWZ2UHNEbGtEbGtYWjdZU1lLcVh1NzMybUNCUEY2Sk5RcmI5ZlNBaDhJMG1PaTJYckdxNU1LMVY1NW5Ha1oxNWhZYmFWb1dSaGVpNDFfYzIwWFJmMXlpdmxyajItbkloZUVhQmFWaHZNLTByclNrNWp6LVB2Zkgzb09LYVlqTGdrQ20zcW9HNVRrTHJoZjBQbERBY0RqM0dB?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-05T17:37:32+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ceo common sells stock"
+    },
+    {
+      "id": "e12b7d9d3998faa6586a",
+      "company": "Quest Diagnostics",
+      "title": "Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3hCMGRaTXc5TWROUE96cV9rOGk3U3ZaQTZDZnpkemZjcm1fTkd3SWtOSUZuMWRpQ2ZHMDVqM2ZiM2M0NG9wWDZtTE5GWjNzMEE5UFdEV3FrQ05VZmFzbGptZzJ0RjZjX19RZXpoLVEtU1lpNlFJX1RXcGhIYXdqWlFRMzZYQlRRVjlKb3ZXa3hfUHZPUURncnFteEIxcXpYTzRYSmFNZV9MRm0ySXdlMzZsTDdxU3FVSVlfcWxzbkdiRkRwaG00NkpuWXl2czF4ZWNfMmZlTGtTNEsweE04Vw?oc=5",
+      "description": "Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com India",
+      "source": "Investing.com India",
+      "source_url": "https://in.investing.com",
+      "source_domain": "in.investing.com",
+      "published_at": "2026-12-05T17:26:36+00:00",
+      "published_display": "05 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3hCMGRaTXc5TWROUE96cV9rOGk3U3ZaQTZDZnpkemZjcm1fTkd3SWtOSUZuMWRpQ2ZHMDVqM2ZiM2M0NG9wWDZtTE5GWjNzMEE5UFdEV3FrQ05VZmFzbGptZzJ0RjZjX19RZXpoLVEtU1lpNlFJX1RXcGhIYXdqWlFRMzZYQlRRVjlKb3ZXa3hfUHZPUURncnFteEIxcXpYTzRYSmFNZV9MRm0ySXdlMzZsTDdxU3FVSVlfcWxzbkdiRkRwaG00NkpuWXl2czF4ZWNfMmZlTGtTNEsweE04Vw?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-12-05T17:26:36+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ceo davis december director form orporated president"
+    },
     {
       "id": "d294acc2462e18191abf",
       "company": "Labcorp",
@@ -107,7 +155,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHp4VXVIMldZSmFUcHRMVzBOT1BOWmFKNUdEOGxoOGxWS0xvTFJiWWdhM1FIdFZkYTgzbXB3ZmFVa2ZCcTZHcGNTc0Zzc0hROWR0OS1fbE03cF9VaGVFbnVxNVNQVFZuNTlrdllJaGRKclNnbTRQZVZxSUZaUlByUFpGNVVlTEhiQ0JabGlKeTVhOHdMejF1WGpZaC16NEtOMWQtMjhUbW9vRVNZSEVGNTFkZjNUQjA?oc=5",
-      "description": "Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France Coinbase",
+      "description": "Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal Coinbase",
       "source": "Coinbase",
       "source_url": "https://www.coinbase.com",
       "source_domain": "coinbase.com",
@@ -121,9 +169,15 @@
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTHp4VXVIMldZSmFUcHRMVzBOT1BOWmFKNUdEOGxoOGxWS0xvTFJiWWdhM1FIdFZkYTgzbXB3ZmFVa2ZCcTZHcGNTc0Zzc0hROWR0OS1fbE03cF9VaGVFbnVxNVNQVFZuNTlrdllJaGRKclNnbTRQZVZxSUZaUlByUFpGNVVlTEhiQ0JabGlKeTVhOHdMejF1WGpZaC16NEtOMWQtMjhUbW9vRVNZSEVGNTFkZjNUQjA?oc=5",
           "domain": "coinbase.com",
           "published_at": "2026-12-04T03:06:26+00:00"
+        },
+        {
+          "name": "Coinbase",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUk9ySFhRbUwwX29SOWxwbUprYzVFd3RSWmxaVFFSd2d2b1NheEZMZDEwS2dCMnlSdjFuUXY2WURXcGRlTUlzcUZqMlFWR0ZzaEVFb1UxS3BmUm80TTBzajZHS3A5UGNFSWVJa2szUjFyaWdPU1EySVdBZFZ6VHlCcE54WDAyeXRBQzRIN2FJRHc3OVlXQTNuZGVwbXV0Wk1MRkx2V3ZfczV4a1ZUaDUzZW9mTkV2MVU?oc=5",
+          "domain": "coinbase.com",
+          "published_at": "2026-12-05T09:31:59+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "charts coinbase dgxx france live marketcap price xstock"
     },
     {
@@ -307,9 +361,15 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5",
           "domain": "nasdaq.com",
           "published_at": "2026-12-02T14:15:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelJEbUxGLTh4TjN0Yjhpazd2TnFOaEJsVGdSS0FZUVJTYmZNLXRLNlRxWlRVV0w4a2FSNUY4RTB6d3ZSRG02TF9YSUlLdmh5SDdUa0FiNXRCeFJYc3lGY2ItVDVsSGZQQnFIMHR4SnpXcndFdlNUcmJjUnlodDJTY3daWWxSNFhidmhVVm93?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-02T14:15:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "driving gains over past rise stock what year"
     },
     {
@@ -607,30 +667,6 @@
       "event_signature": "approved bring cleveland collaboration expand fda isopsa"
     },
     {
-      "id": "b83385725c2f40db3616",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics SVP sells $265,150 in common stock",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
-      "description": "Quest Diagnostics SVP sells $265,150 in common stock Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-12-01T01:53:03+00:00",
-      "published_display": "01 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-01T01:53:03+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "150 265 common sells stock svp"
-    },
-    {
       "id": "d772e0397095fe0cad07",
       "company": "Quest Diagnostics",
       "title": "Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November",
@@ -683,6 +719,42 @@
       ],
       "coverage_count": 2,
       "event_signature": "director form november orporated ring timothy"
+    },
+    {
+      "id": "228e1f93179993c1e23b",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5",
+      "description": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada",
+      "source": "Investing.com UK",
+      "source_url": "https://uk.investing.com",
+      "source_domain": "uk.investing.com",
+      "published_at": "2026-12-01T01:32:00+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-01T01:32:00+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-01T01:53:03+00:00"
+        },
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-12-01T02:11:31+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "150 265 com common investing sells stock svp"
     },
     {
       "id": "bf68299d13f127427703",
@@ -2423,7 +2495,7 @@
       "company": "Labcorp",
       "title": "Labcorp buys specialty drug testing lab company for $375M",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5",
-      "description": "Labcorp buys specialty drug testing lab company for $375M HealthExec",
+      "description": "Labcorp buys specialty drug testing lab company for $375M Health Exec",
       "source": "HealthExec",
       "source_url": "https://healthexec.com",
       "source_domain": "healthexec.com",
@@ -15301,10 +15373,10 @@
       "event_signature": "2026 app apple buy can directly health lab late starting tests users"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 84,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-05T18:17:00+05:30",
-  "next_update_display": "05 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-06T06:17:00+05:30",
+  "next_update_display": "06 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

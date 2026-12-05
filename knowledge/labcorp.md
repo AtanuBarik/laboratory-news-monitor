@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 05 Dec 2026, 1:59 PM IST
+- **Repository generated:** 06 Dec 2026, 2:26 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -60,12 +60,13 @@
 - **Company:** Labcorp
 - **Publication date:** 02 Dec 2026
 - **Category:** Clinical, R&D
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - TradingView: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXV4TjVsbFdsbHdBTHVHczRnSXlNSGxwa0ExemdzSHMxdklRSnlvbDBMUmZRNU9ETFVqTDcwR0RxUFAwNjdkZVAxdkFIdklUdjhDbFd6SmpDNXhBRFN5U0IwelNydW4yZjZEY1RwcTB0ZERJOUpnYXFlX3l4aTdSWXNId0tlclBNSzJ5ZExjSTB4NVpQYTVGZEk5d0pmbkFBTnZpanlMMkFSTjBzaHhYR29PZWxRSUxjUEVwUWx6NUg?oc=5
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVBFZ0otQVV1OVNWUTg0U2xpVmV1bE16d015b3lhZV9yTzNTUFgtTmhYdXNrbk1UZ095VmlSdkQwSTduTkU0MklieXVfal8yVkxwdlcwWTJ2dDJKNEIxWUJDbHdXVjJGejFyeDJVbGFoWU5Yby1XYnd1UVZYb3U2YXJ3WHV2dnVaOUEyaUdFOGJNbmZIYzBvaS1zOEFrNUl6ZS1kX05VTGxmZw?oc=5
   - Nasdaq: https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMijgFBVV95cUxNelJEbUxGLTh4TjN0Yjhpazd2TnFOaEJsVGdSS0FZUVJTYmZNLXRLNlRxWlRVV0w4a2FSNUY4RTB6d3ZSRG02TF9YSUlLdmh5SDdUa0FiNXRCeFJYc3lGY2ItVDVsSGZQQnFIMHR4SnpXcndFdlNUcmJjUnlodDJTY3daWWxSNFhidmhVVm93?oc=5
 
 **Feed description:** Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research
 
@@ -388,7 +389,7 @@
 - **Sources:**
   - HealthExec: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcDIwMGJWNk5KWnN6b0pCdGRmcmg2cU9nOW0xWEJSYkU3dGZoc1h5M2FZVzRHaHR1NURMWmlHVF8yb1BhMDZMbXV0eHgyMTgzQ0FhbGpsWU9SVWp3WVgwRWUzUEpBSW5Iam9tS0tHOGRzVGY4S1hhcnZKaV90TlI3MWlQZGRwR1ZrNTVsempNcjdsNm94LUtZci1sd1VmSTBVYzJCOEpKMmRQTDVQRUs2R0Q3NVgyMnhPNVgybzZOeG1ad0R1QThEQg?oc=5
 
-**Feed description:** Labcorp buys specialty drug testing lab company for $375M HealthExec
+**Feed description:** Labcorp buys specialty drug testing lab company for $375M Health Exec
 
 ## 32. Labcorp completes $375M Millennium Health takeover
 
