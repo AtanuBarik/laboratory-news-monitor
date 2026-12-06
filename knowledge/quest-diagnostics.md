@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 06 Dec 2026, 2:26 AM IST
+- **Repository generated:** 06 Dec 2026, 1:44 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -22,12 +22,13 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Investing.com India: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3hCMGRaTXc5TWROUE96cV9rOGk3U3ZaQTZDZnpkemZjcm1fTkd3SWtOSUZuMWRpQ2ZHMDVqM2ZiM2M0NG9wWDZtTE5GWjNzMEE5UFdEV3FrQ05VZmFzbGptZzJ0RjZjX19RZXpoLVEtU1lpNlFJX1RXcGhIYXdqWlFRMzZYQlRRVjlKb3ZXa3hfUHZPUURncnFteEIxcXpYTzRYSmFNZV9MRm0ySXdlMzZsTDdxU3FVSVlfcWxzbkdiRkRwaG00NkpuWXl2czF4ZWNfMmZlTGtTNEsweE04Vw?oc=5
+  - Investing.com Australia: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNanVodDF0OWp5NXVBdmtrR3hlT1E5eHYyNnN2ekhjMzVQWldybUw4VkZJZW5WeUhKMHROZlJ5X3JueUZDdmRKLTB4YktKa3duRGdqQjlhMGtmdDhLaTJHeWlUSnN0Zm5DN2JQdHA1ZlhSQnF5dzBGNTZKS3JESzIwM1ExbEVhaW05RzVvclF1Umx3OVp2ck9HZ2luZlVGUGliT1VETy1mS2gtWnlXWHdoTGdpTzFqMWlhSTRyWlZFLVFtUldTVklZOE0tRHVKMFZCX04xNFJGTjBpSzN3QmN0NQ?oc=5
 
-**Feed description:** Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com India
+**Feed description:** Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com Australia
 
 ## 3. Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events
 
@@ -148,12 +149,13 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5
+  - Yahoo! Finance Canada: https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5
 
-**Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK
+**Feed description:** Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada
 
 ## 13. Operating margin % of Quest Diagnostics – HAM:QDI
 
@@ -223,12 +225,13 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
 - **Category:** Other
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - Investing.com UK: https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5
   - Investing.com: https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5
   - Investing.com Canada: https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5
+  - Investing.com Australia: https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5
 
 **Feed description:** Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada
 

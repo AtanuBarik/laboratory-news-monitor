@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 06 Dec 2026, 2:26 AM IST
+- **Repository generated:** 06 Dec 2026, 1:44 PM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -22,12 +22,13 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Investing.com India: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ3hCMGRaTXc5TWROUE96cV9rOGk3U3ZaQTZDZnpkemZjcm1fTkd3SWtOSUZuMWRpQ2ZHMDVqM2ZiM2M0NG9wWDZtTE5GWjNzMEE5UFdEV3FrQ05VZmFzbGptZzJ0RjZjX19RZXpoLVEtU1lpNlFJX1RXcGhIYXdqWlFRMzZYQlRRVjlKb3ZXa3hfUHZPUURncnFteEIxcXpYTzRYSmFNZV9MRm0ySXdlMzZsTDdxU3FVSVlfcWxzbkdiRkRwaG00NkpuWXl2czF4ZWNfMmZlTGtTNEsweE04Vw?oc=5
+  - Investing.com Australia: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNanVodDF0OWp5NXVBdmtrR3hlT1E5eHYyNnN2ekhjMzVQWldybUw4VkZJZW5WeUhKMHROZlJ5X3JueUZDdmRKLTB4YktKa3duRGdqQjlhMGtmdDhLaTJHeWlUSnN0Zm5DN2JQdHA1ZlhSQnF5dzBGNTZKS3JESzIwM1ExbEVhaW05RzVvclF1Umx3OVp2ck9HZ2luZlVGUGliT1VETy1mS2gtWnlXWHdoTGdpTzFqMWlhSTRyWlZFLVFtUldTVklZOE0tRHVKMFZCX04xNFJGTjBpSzN3QmN0NQ?oc=5
 
-**Feed description:** Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com India
+**Feed description:** Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com Australia
 
 ## 3. LabCorp Contract Votes Scheduled!
 
@@ -107,12 +108,13 @@
 - **Company:** Labcorp
 - **Publication date:** 03 Dec 2026
 - **Category:** Other
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - FOX8 WGHP: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTUFSamJaS2NyT2JXV0l5Umw0NnFYdzAxSHBFNkJwOVhWajhNdEcwQThzVU8wV3FMcFdFUkF3UGRvVE1GR1c2MG5maENUNnE2Q2Jqa3ltaGl6OWNURUJ2b19KSVNyRlVrTkNIdEM2cjl2THd2S0NzbEpiWXJiZTcwSkhYMkQ5MHN2Q0hteDVHakdHWnJ3QllsNEpFempOVmNsMTltRlFSN3Z5dTJtOHBIVkhyaVRsa0VEZHFjYUpHV3A2WGVWdG1fZkVTTEdCQWw4WmtmU1ln0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5
   - FOX8 WGHP: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0phS0p1SmtPeGJNM3R4QXk4aW5CV2I0UnY5OWx5QlE0cHhwTHdueE11UG5UcXgzQ25DM3h2UW5LTFJIUjNOZXJnaEVienZZS3lzbFdhaTRvYm1rMHdQY3RsejlveWVBRlFvYkh1d2d6Y0QyVnA4V0Z0NXoxV3ItVk54aHVUR0pFWWo4anBkZTduV1JvdW5LSms1SEFZOHFxUGRhSWdKa01HRFdMQ2J3R2V6bWJWd1JLVl9qcHFaWC1vU09ROVdJejI0TnQ0MDVV0gHWAUFVX3lxTE1NQVJqYlpLY3JPYldXSXlSbDQ2cVh3MDFIcEU2QnA5WFZqOE10RzBBOHNVTzBXcUxwV0VSQXdQZG9UTUZHVzYwbmZoQ1Q2cTZDYmpreW1oaXo5Y1RFQnZvX0pJU3JGVWtOQ0h0QzZyOXZMd3ZLQ3NsSmJZcmJlNzBKSFgyRDkwc3ZDSG14NUdqR0dacndCWWw0SkV6ak5WY2wxOW1GUVI3dnl1Mm04cEhWSHJpVGxrRURkcWNhSkdXcDZYZVZ0bV9mRVNMR0JBbDhaa2ZTWWc?oc=5
   - Yahoo: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdjJaempsWDhDd3o5Tmh0ZENvRnVaTTBlbFdpUVQ4MWdlRkpLMU8wMV9sRmhuM0lsbEl5Mi1fVlVfUG1BOVdOdkswVjAzVENrcEdOQ0ZHRUNldGVtWjFKRGxBLTgzV25xXzN6LU41Y3RKUksxT2Q4WVA5N0hVbDZGTWcxQW9tOTRM?oc=5
+  - Yahoo: https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1FZTDBXYTE1TWtwVXBHUkNiM1dOY1J0c0xLNWxPa2NQSW1BbUZRSEhvLXNmMWFpYlBvNkg2Qm9WZkNNWDJkU1BNR3JXNTV3Ymc5Q0ZtY1dOMmNSXzlJQW1ZQ09XVzFMNDlBWFBXa1hGVTRpcDdHSVlGY2w5WTgxcHJ5TzVRWWF4dWczNlY0Yw?oc=5
 
 **Feed description:** Triad-based Labcorp reaches $145k settlement over disability discrimination allegations FOX8 WGHP
 
@@ -237,12 +239,13 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5
+  - Yahoo! Finance Canada: https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5
 
-**Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK
+**Feed description:** Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada
 
 ## 20. Labcorp to Acquire Select Mako Medical Assets in NC
 
@@ -337,12 +340,13 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
 - **Category:** Other
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - Investing.com UK: https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5
   - Investing.com: https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5
   - Investing.com Canada: https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5
+  - Investing.com Australia: https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5
 
 **Feed description:** Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada
 
