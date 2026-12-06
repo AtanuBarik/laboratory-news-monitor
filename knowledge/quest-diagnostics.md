@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 06 Dec 2026, 1:44 PM IST
+- **Repository generated:** 07 Dec 2026, 2:27 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -297,19 +297,7 @@
 
 **Feed description:** Will Quest Diagnostics (NYSE:DGX) Find Support In Its Fundamentals? Kalkine Media
 
-## 24. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 25 Nov 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXFIS0dWdFBZUEhneHQ5S2xobWk3Z1c5Wlp0R3NtN1lYR2RCSHhMTHRVT2s1S0xKcTlOSzhSb0VMNGFpM2tJWG9BOFc2Xy1LcUd6SFQ1bzRYN1paNTl4VHY0bWJRMlZCeXp4NmVPY2hPNF9fYWZQY3lfc2VtTHNMZ2tPWGRHbS1Cdm15Y1FNclI4T3VuSW9zY1doQ2xxb1U?oc=5
-
-**Feed description:** What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? Yahoo Finance
-
-## 25. N399SA - Pilatus PC-12/45 - Quest Diagnostics
+## 24. N399SA - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -323,7 +311,7 @@
 
 **Feed description:** N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
-## 26. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
+## 25. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -334,6 +322,18 @@
   - Yahoo Finance: https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFdORGwzYl95R0E0SFA3ZDRRenR0SFlwb2NHdlNjenpJSEs0RDlXRmJwRm1fWUZWcGZkcEU3RWtVV0lvRjZ6YXg1SnlFbEdnWDctUWE3X1RKaklVeW5CYmFMRTZxamJqUWYwZ3ZNSFdzMlBYbjFGWmtRMzFYdUNaMnZhZ3ZZdXVqNXc?oc=5
 
 **Feed description:** HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership Yahoo Finance
+
+## 26. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 25 Nov 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXFIS0dWdFBZUEhneHQ5S2xobWk3Z1c5Wlp0R3NtN1lYR2RCSHhMTHRVT2s1S0xKcTlOSzhSb0VMNGFpM2tJWG9BOFc2Xy1LcUd6SFQ1bzRYN1paNTl4VHY0bWJRMlZCeXp4NmVPY2hPNF9fYWZQY3lfc2VtTHNMZ2tPWGRHbS1Cdm15Y1FNclI4T3VuSW9zY1doQ2xxb1U?oc=5
+
+**Feed description:** What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? Yahoo Finance
 
 ## 27. DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case
 

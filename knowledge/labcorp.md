@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 06 Dec 2026, 1:44 PM IST
+- **Repository generated:** 07 Dec 2026, 2:27 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -101,12 +101,13 @@
 - **Company:** Labcorp
 - **Publication date:** 01 Dec 2026
 - **Category:** Organizational Updates
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Greensboro News and Record: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5
+  - www.marketscreener.com: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5
 
-**Feed description:** Labcorp targets Mako Medical assets in latest expansion deal Greensboro News and Record
+**Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
 
 ## 9. Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings
 

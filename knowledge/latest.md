@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 06 Dec 2026, 1:44 PM IST
+- **Repository generated:** 07 Dec 2026, 2:27 AM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -277,12 +277,13 @@
 - **Company:** Labcorp
 - **Publication date:** 01 Dec 2026
 - **Category:** Organizational Updates
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Greensboro News and Record: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5
+  - www.marketscreener.com: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5
 
-**Feed description:** Labcorp targets Mako Medical assets in latest expansion deal Greensboro News and Record
+**Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
 
 ## 23. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
 
@@ -496,19 +497,7 @@
 
 **Feed description:** Labcorp Holdings Insider Sold Shares Worth $1,576,151, According to a Recent SEC Filing www.marketscreener.com
 
-## 40. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 25 Nov 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXFIS0dWdFBZUEhneHQ5S2xobWk3Z1c5Wlp0R3NtN1lYR2RCSHhMTHRVT2s1S0xKcTlOSzhSb0VMNGFpM2tJWG9BOFc2Xy1LcUd6SFQ1bzRYN1paNTl4VHY0bWJRMlZCeXp4NmVPY2hPNF9fYWZQY3lfc2VtTHNMZ2tPWGRHbS1Cdm15Y1FNclI4T3VuSW9zY1doQ2xxb1U?oc=5
-
-**Feed description:** What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? Yahoo Finance
-
-## 41. N399SA - Pilatus PC-12/45 - Quest Diagnostics
+## 40. N399SA - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -522,7 +511,7 @@
 
 **Feed description:** N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
-## 42. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
+## 41. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -533,6 +522,18 @@
   - Yahoo Finance: https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFdORGwzYl95R0E0SFA3ZDRRenR0SFlwb2NHdlNjenpJSEs0RDlXRmJwRm1fWUZWcGZkcEU3RWtVV0lvRjZ6YXg1SnlFbEdnWDctUWE3X1RKaklVeW5CYmFMRTZxamJqUWYwZ3ZNSFdzMlBYbjFGWmtRMzFYdUNaMnZhZ3ZZdXVqNXc?oc=5
 
 **Feed description:** HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership Yahoo Finance
+
+## 42. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 25 Nov 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXFIS0dWdFBZUEhneHQ5S2xobWk3Z1c5Wlp0R3NtN1lYR2RCSHhMTHRVT2s1S0xKcTlOSzhSb0VMNGFpM2tJWG9BOFc2Xy1LcUd6SFQ1bzRYN1paNTl4VHY0bWJRMlZCeXp4NmVPY2hPNF9fYWZQY3lfc2VtTHNMZ2tPWGRHbS1Cdm15Y1FNclI4T3VuSW9zY1doQ2xxb1U?oc=5
+
+**Feed description:** What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? Yahoo Finance
 
 ## 43. Sonic Healthcare AGM Guidance Analysis: Pathology Volumes, Costs and Outlook
 
