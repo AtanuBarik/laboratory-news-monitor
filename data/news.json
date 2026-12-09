@@ -1,11 +1,155 @@
 {
-  "generated_at": "2026-12-09T00:36:38.525922+05:30",
-  "generated_at_display": "09 Dec 2026, 12:36 AM IST",
-  "item_count": 514,
-  "raw_relevant_item_count": 652,
-  "duplicates_merged": 67,
+  "generated_at": "2026-12-09T17:31:16.877495+05:30",
+  "generated_at_display": "09 Dec 2026, 5:31 PM IST",
+  "item_count": 505,
+  "raw_relevant_item_count": 642,
+  "duplicates_merged": 63,
   "failures": [],
   "items": [
+    {
+      "id": "f2210477faf55b7080b8",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUEyMzR1NktiMm1RU0d4YlY1R09nN0xHdjZ2ZDJiNm5qcnR1U0RhYnVsanhaVlpnLVBBX2ZpX3NIR2RJMGp2RDJFZldqSENzTUdtcGJTVGw0eHQyUlFJRlZGS1NoSmtSUjB2SFZncmc1aTZ2WHZxSTJhZERQTmZjWVo5TVdnbldab0x6UFZJWTZxRG9NWWlhd1ozem9JdWUtcThLenYyc0FVUGItS0NDQ3JjdGZyNE9mbjh0NVNfOHJvQUxJU0RmNmtvM2JIZ0Y1U0E?oc=5",
+      "description": "Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo Investing.com",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-09T10:47:11+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUEyMzR1NktiMm1RU0d4YlY1R09nN0xHdjZ2ZDJiNm5qcnR1U0RhYnVsanhaVlpnLVBBX2ZpX3NIR2RJMGp2RDJFZldqSENzTUdtcGJTVGw0eHQyUlFJRlZGS1NoSmtSUjB2SFZncmc1aTZ2WHZxSTJhZERQTmZjWVo5TVdnbldab0x6UFZJWTZxRG9NWWlhd1ozem9JdWUtcThLenYyc0FVUGItS0NDQ3JjdGZyNE9mbjh0NVNfOHJvQUxJU0RmNmtvM2JIZ0Y1U0E?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-09T10:47:11+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "275 equal fargo gets rating stock target weight wells"
+    },
+    {
+      "id": "148d1227ffabe46aa5d5",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXRtRzhQelJHQXFSa3AwUGVyejV0SUpyWFZOVXpXM3FtbVZhNGs3bmZiMFctVDV4c1V2ekVLaExSS2dsWGpaUXRscjZYeHZXY2pUQUxNWTlQTkZFVmt0cEszckhPMl9hV0tGcHZwejF2emhsYkV6UFFSaERUcHlsT3poTFNGSF8tdG9SMnRJS0g0aXVGOVI5QjdVMEQyTktIMmVJZDRaWGNscDAwSUxoM2VwZ05HM1R5bkUtRlNvLUxDTnJvWE4xRGxWbktSdjYwc01iNtIB2wFBVV95cUxQTmxrVm9tSkRFYTdIdTFqVV9PWGFCdnl2R0lOMFBQRDJ0U0c4ejUwN3BGc2Y0SnA1NUpUQkU5bFRXY1R5YW5uc0VJTWNvMndRMm5OemRsV1pvMW1VQjEwazF1RUxldHFfZk1oN2llT2pkamtGd0dxYXhrcFN3WHlxU0Zkckw0Uy11M3lZLVpGU1hNU0tPX191S3A0WHdJYXZPMzQyMzlYM3YyWjZKM2wyWnVsby1ZMUlHY3JzdUlZN0tMVTZtdmYxS3dhNzVyVHpadFZIVHJlUTRCOGs?oc=5",
+      "description": "Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch Indian Pharma Post",
+      "source": "Indian Pharma Post",
+      "source_url": "https://www.indianpharmapost.com",
+      "source_domain": "indianpharmapost.com",
+      "published_at": "2026-12-09T05:02:37+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Indian Pharma Post",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXRtRzhQelJHQXFSa3AwUGVyejV0SUpyWFZOVXpXM3FtbVZhNGs3bmZiMFctVDV4c1V2ekVLaExSS2dsWGpaUXRscjZYeHZXY2pUQUxNWTlQTkZFVmt0cEszckhPMl9hV0tGcHZwejF2emhsYkV6UFFSaERUcHlsT3poTFNGSF8tdG9SMnRJS0g0aXVGOVI5QjdVMEQyTktIMmVJZDRaWGNscDAwSUxoM2VwZ05HM1R5bkUtRlNvLUxDTnJvWE4xRGxWbktSdjYwc01iNtIB2wFBVV95cUxQTmxrVm9tSkRFYTdIdTFqVV9PWGFCdnl2R0lOMFBQRDJ0U0c4ejUwN3BGc2Y0SnA1NUpUQkU5bFRXY1R5YW5uc0VJTWNvMndRMm5OemRsV1pvMW1VQjEwazF1RUxldHFfZk1oN2llT2pkamtGd0dxYXhrcFN3WHlxU0Zkckw0Uy11M3lZLVpGU1hNU0tPX191S3A0WHdJYXZPMzQyMzlYM3YyWjZKM2wyWnVsby1ZMUlHY3JzdUlZN0tMVTZtdmYxS3dhNzVyVHpadFZIVHJlUTRCOGs?oc=5",
+          "domain": "indianpharmapost.com",
+          "published_at": "2026-12-09T05:02:37+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ahead authorized companion diagnostic fda hepatitis launch out rolls"
+    },
+    {
+      "id": "173de35cfe72bb30b1f6",
+      "company": "Quest Diagnostics",
+      "title": "Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0tUX2ZzRG5EQm9XY1pPSDRRQjdFZFBaOEs3VkFYWDNEeXJlOFZHeGthNVVOblA5RTRrOHFmVHowVVNSZHR3cnZ4QVJ6enpGTmh3c1g2U0lZVFhqSldnaWgxdW1fZmdlOVZYZG0wLXY4LTE3R3pnWDJzYkltaTJLSkpFeTFMdERCb0V5MG9iREExaEhrN0QxMg?oc=5",
+      "description": "Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros Traders Union",
+      "source": "Traders Union",
+      "source_url": "https://tradersunion.com",
+      "source_domain": "tradersunion.com",
+      "published_at": "2026-12-09T00:26:33+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0tUX2ZzRG5EQm9XY1pPSDRRQjdFZFBaOEs3VkFYWDNEeXJlOFZHeGthNVVOblA5RTRrOHFmVHowVVNSZHR3cnZ4QVJ6enpGTmh3c1g2U0lZVFhqSldnaWgxdW1fZmdlOVZYZG0wLXY4LTE3R3pnWDJzYkltaTJLSkpFeTFMdERCb0V5MG9iREExaEhrN0QxMg?oc=5",
+          "domain": "tradersunion.com",
+          "published_at": "2026-12-09T00:26:33+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "backs bros calls copart cramer dutch stock tops warns"
+    },
+    {
+      "id": "1e6cfbd28fc18a935962",
+      "company": "Sonic Healthcare",
+      "title": "Sonic Healthcare: ASX 100 Diagnostics Group Anchors Its Year on Guidance",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGZrdDc1NGZ3cGQyMHJoWDFVRDdHY01JM0xDWGhlTDREd2NPZ29kZHZGOGVLSXFRMVFFU05oNDJSMmx5dVZTUlVyZGt1djNGVVZ2NU9aRHFrNFptNU9Ua1d4aXQ0cl94RWlTbkd1MkdiNnJqQm5acHlxYmFTek9pbEVaYVJRY1dlUDU4SDRMRnE2SmNoRFMtUWJOajlwVEtlRFVTRVRaZUpSU0VhNzI4M2Fwa0ZIUnNfNV9IUjBZbXAwdw?oc=5",
+      "description": "Sonic Healthcare (ASX:SHL): ASX 100 Diagnostics Group Anchors Its Year on Guidance Kalkine Media",
+      "source": "Kalkine Media",
+      "source_url": "https://kalkinemedia.com",
+      "source_domain": "kalkinemedia.com",
+      "published_at": "2026-12-09T00:22:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGZrdDc1NGZ3cGQyMHJoWDFVRDdHY01JM0xDWGhlTDREd2NPZ29kZHZGOGVLSXFRMVFFU05oNDJSMmx5dVZTUlVyZGt1djNGVVZ2NU9aRHFrNFptNU9Ua1d4aXQ0cl94RWlTbkd1MkdiNnJqQm5acHlxYmFTek9pbEVaYVJRY1dlUDU4SDRMRnE2SmNoRFMtUWJOajlwVEtlRFVTRVRaZUpSU0VhNzI4M2Fwa0ZIUnNfNV9IUjBZbXAwdw?oc=5",
+          "domain": "kalkinemedia.com",
+          "published_at": "2026-12-09T00:22:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "100 anchors guidance year"
+    },
+    {
+      "id": "ba178825b6168a7319c0",
+      "company": "Labcorp",
+      "title": "Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUW52ZFNYamN3X041OTJYN05xSGlaaGJraEpjc0lLY1AyT2xtVFRCdFF0TkRNc2VxMHVfaGNadkxmenpHQTJfYy1oTDBsazdseW5OS2RtRU1sV0hrWlpQUHM2VWxNdU9CNG5IcGFxMGtMcmoxN3hPMXpPLWwyM3kxbGFqSGhzVGx3U2c?oc=5",
+      "description": "Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement Wisevoter",
+      "source": "Wisevoter",
+      "source_url": "https://wisevoter.com",
+      "source_domain": "wisevoter.com",
+      "published_at": "2026-12-08T22:39:00+00:00",
+      "published_display": "08 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUW52ZFNYamN3X041OTJYN05xSGlaaGJraEpjc0lLY1AyT2xtVFRCdFF0TkRNc2VxMHVfaGNadkxmenpHQTJfYy1oTDBsazdseW5OS2RtRU1sV0hrWlpQUHM2VWxNdU9CNG5IcGFxMGtMcmoxN3hPMXpPLWwyM3kxbGFqSGhzVGx3U2c?oc=5",
+          "domain": "wisevoter.com",
+          "published_at": "2026-12-08T22:39:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "100 agrees disability eeoc pay remote settlement worker"
+    },
+    {
+      "id": "3ac8481334ce5f092586",
+      "company": "Quest Diagnostics",
+      "title": "DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03WEx0cjVtRS1xVEFUcHY4bkdEbXFmTVFmWEVfNDk4cXhYVkkyMjFZeTY1UlU4dnhsYXVHU0I2aWxIRGxESXNTWg?oc=5",
+      "description": "DGX: Quest Diagnostics, Inc. Latest Stock Price, Analysis, News and Trading Ideas Stocktwits",
+      "source": "Stocktwits",
+      "source_url": "https://stocktwits.com",
+      "source_domain": "stocktwits.com",
+      "published_at": "2026-12-08T19:59:19+00:00",
+      "published_display": "08 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03WEx0cjVtRS1xVEFUcHY4bkdEbXFmTVFmWEVfNDk4cXhYVkkyMjFZeTY1UlU4dnhsYXVHU0I2aWxIRGxESXNTWg?oc=5",
+          "domain": "stocktwits.com",
+          "published_at": "2026-12-08T19:59:19+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "analysis ideas price stock trading"
+    },
     {
       "id": "da3c4baee7a77cf94655",
       "company": "Quest Diagnostics",
@@ -169,9 +313,15 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMy12N29wdmwtOXRzdWFzRFVFTGVraWNFZEFqbEd5aGZJdm1icFgtSnJkNUNlUS1iM3NRRmYyYnl1eHQ5RWtoekVsOHpWQ0F4enh4M01teDRWVEpoRXBScndqb2xCUi00VUFzWTFhODY1VFl2ZUZmVXRJaHFoY0JUMllLMUNIYzhmc3lwOWRaVmlfMDM4REt5MnZ1Rkp0M1d4U3BKd1dyWVJNUQ?oc=5",
           "domain": "ca.investing.com",
           "published_at": "2026-12-07T20:20:18+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcDF3enBnVVlQVnVNbzN1ZkdBTDF4dGhpblQwUFprRjBJM19qUlYzYklKd2lXRzQyUUJ4T2twOTluMEloWTh5T3JBYjlFQ3hoUlRjRjJ0M2M4U0pwel9YbzlnYkpINHdNalNZRjIzRWVQNUZpZHAzMVhKOWd5UW90X3JwQnBhSENtM3o4SWhXLVlrcm11ZVVuWlA4N0tXRTROQThieDZaSjlPUQ?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-07T04:55:43+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "144 com december form investing"
     },
     {
@@ -667,9 +817,15 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiMXNfbl9CMmlZQ29FUl9qRTBHWU4tNXlUa2xXdUpGVmQzbWdlUHptajhmdzNsa2doaFMtVnM1Q0cxSkFPeHhRQlYzR21sRjZRMExQR0M2VEt3Wkh2Um9lWjlFc1U?oc=5",
           "domain": "ca.finance.yahoo.com",
           "published_at": "2026-12-04T07:00:36+00:00"
+        },
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRSkd6ajNCYjZIcDg0OVFDSTgxVjRPakEyQmJfMEdDT1FEZHdyb1dHVE5rWi1uU2ZXM1FqSndtVF9VOTF0YjNJNjBYRnhzSmctTk9yM2VYMFVscjVEcTBHUHN6WU8?oc=5",
+          "domain": "uk.finance.yahoo.com",
+          "published_at": "2026-12-08T16:21:40+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "chart q1ue34 returns seasonal"
     },
     {
@@ -2629,30 +2785,6 @@
       "event_signature": "can offset pressure testing volumes wage"
     },
     {
-      "id": "5001811341a333be0472",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHBJVngwWHhhRUZlY3lJMnRlMEpJRm1LZnFQNm5LSzBkNHFiOGVuVkZ2N0VuTEtvX3FpTXdLSXZsdmNEWWFWRGVBLTI2Tkg1Y1BNQTlHeTNQVnN3amRNNWVQWTFEWktTbWd3X0pFMmdmUnQyWG1ab25Nb01MRGc3WHdyTksxNFpUdVNtTDB2bUo2MjhoUExWanV5emcybEhwNTJINVhGaFZJNzJVaHh6dVJtRklqMnNWRmI5dy11Wl90STh1cFlZVnJZWjhUejBRSjVfbi10a2RzSFJsZUMxTWl0cw?oc=5",
-      "description": "Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027 marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-11-10T22:54:11+00:00",
-      "published_display": "10 Nov 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHBJVngwWHhhRUZlY3lJMnRlMEpJRm1LZnFQNm5LSzBkNHFiOGVuVkZ2N0VuTEtvX3FpTXdLSXZsdmNEWWFWRGVBLTI2Tkg1Y1BNQTlHeTNQVnN3amRNNWVQWTFEWktTbWd3X0pFMmdmUnQyWG1ab25Nb01MRGc3WHdyTksxNFpUdVNtTDB2bUo2MjhoUExWanV5emcybEhwNTJINVhGaFZJNzJVaHh6dVJtRklqMnNWRmI5dy11Wl90STh1cFlZVnJZWjhUejBRSjVfbi10a2RzSFJsZUMxTWl0cw?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-11-10T22:54:11+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2027 dividend holders jan keeps payable quarterly record share"
-    },
-    {
       "id": "3d633495fbea88298309",
       "company": "Quest Diagnostics",
       "title": "Form SCHEDULE 13G QUEST DIAGNOSTICS Filed by: STATE STREET",
@@ -2795,6 +2927,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 investments list nov"
+    },
+    {
+      "id": "5001811341a333be0472",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHBJVngwWHhhRUZlY3lJMnRlMEpJRm1LZnFQNm5LSzBkNHFiOGVuVkZ2N0VuTEtvX3FpTXdLSXZsdmNEWWFWRGVBLTI2Tkg1Y1BNQTlHeTNQVnN3amRNNWVQWTFEWktTbWd3X0pFMmdmUnQyWG1ab25Nb01MRGc3WHdyTksxNFpUdVNtTDB2bUo2MjhoUExWanV5emcybEhwNTJINVhGaFZJNzJVaHh6dVJtRklqMnNWRmI5dy11Wl90STh1cFlZVnJZWjhUejBRSjVfbi10a2RzSFJsZUMxTWl0cw?oc=5",
+      "description": "Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027 marketscreener.com",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-11-10T08:00:00+00:00",
+      "published_display": "10 Nov 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOHBJVngwWHhhRUZlY3lJMnRlMEpJRm1LZnFQNm5LSzBkNHFiOGVuVkZ2N0VuTEtvX3FpTXdLSXZsdmNEWWFWRGVBLTI2Tkg1Y1BNQTlHeTNQVnN3amRNNWVQWTFEWktTbWd3X0pFMmdmUnQyWG1ab25Nb01MRGc3WHdyTksxNFpUdVNtTDB2bUo2MjhoUExWanV5emcybEhwNTJINVhGaFZJNzJVaHh6dVJtRklqMnNWRmI5dy11Wl90STh1cFlZVnJZWjhUejBRSjVfbi10a2RzSFJsZUMxTWl0cw?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-11-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2027 dividend holders jan keeps payable quarterly record share"
     },
     {
       "id": "37089756ddfe7878a492",
@@ -2941,9 +3097,15 @@
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdCOXZSWkdWcXpmd0owMGFaRW14a1c1Wk02STYzUGRBUE5aYk9zOURtNVR2MXNxemEwNlV2YVVOOVpOYXEzdVA5RkJWTGVKLV95eUw3RlhsNFU1RGxydzhucnNzbmVkN1pkTndRVnNZdnNHZEF6NGtTMXNOak9Oa3FZYVRnaHlXYWtlR05NYmN2RXVvX0w1UWJJTlhGazVtbmtTMW9jVkM2Y0gzUlo3SjVBTFVzckJYZ3VBRUdQaEpOTTF2M2U3UkdwdWdUb2Y4a3c?oc=5",
           "domain": "morningstar.com",
           "published_at": "2026-11-09T08:00:00+00:00"
+        },
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGpfZ2tUYnRuS0drU2xCQ1UtSzB3eDJQWjhKWFBVb2pGTzh4V0FxVHFrckNtSFFrRFMtaXRXWkV5eHQwZTdRTzlFS0RRZlNQMndwdGg3S09ucTZQd2VVeFpTS241MERONFhhcFJUY0hhU3l3OEZMWG9rVC1DanRWSkNPUW1wYkpQQzNUcFg3SUJScWZLR0hsZnR3R1JIdWhYWEIwUURTUzFMSzhjUnVmd3ZXY01HMUE4ZVNMYlRvUXZqTVJrSHlKRmV3?oc=5",
+          "domain": "streetinsider.com",
+          "published_at": "2026-11-09T17:56:36+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "9th annual conference evercore speak"
     },
     {
@@ -14969,420 +15131,12 @@
       ],
       "coverage_count": 3,
       "event_signature": "2029 bets big drive growth specialty testing through"
-    },
-    {
-      "id": "f239e96a33a1423f3cd4",
-      "company": "Sonic Healthcare",
-      "title": "ASX Short Interest Weekly (Sep 4th): CAR, Cochlear, Predictive Discovery, Sonic Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXRHN0xhcWdUZHRKdHpHMVlCVndTMUJ5MU9rR3hkZHFLaEhWLUlRY0h3NlJOZWZNWXladkY3QWNhS2JIQmFzSlRKQTN5aXdzVjRZRGFXZmFUdnlLY1VyRWVDT1JPVmQ2TGtCUjZYeDlYTVVlSmZoM09WYXpSVkROY3Z0cmhOQjByUDkwbnpiNUthUTNwakY0R3NHMW9PRHowcGNfS1pVanRxZm9MdkpQSjRyUGZXdGU2VTRjRQ?oc=5",
-      "description": "ASX Short Interest Weekly (Sep 4th): CAR, Cochlear, Predictive Discovery, Sonic Healthcare smartkarma.com",
-      "source": "Smartkarma",
-      "source_url": "https://www.smartkarma.com",
-      "source_domain": "smartkarma.com",
-      "published_at": "2026-09-10T11:04:37+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Smartkarma",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcXRHN0xhcWdUZHRKdHpHMVlCVndTMUJ5MU9rR3hkZHFLaEhWLUlRY0h3NlJOZWZNWXladkY3QWNhS2JIQmFzSlRKQTN5aXdzVjRZRGFXZmFUdnlLY1VyRWVDT1JPVmQ2TGtCUjZYeDlYTVVlSmZoM09WYXpSVkROY3Z0cmhOQjByUDkwbnpiNUthUTNwakY0R3NHMW9PRHowcGNfS1pVanRxZm9MdkpQSjRyUGZXdGU2VTRjRQ?oc=5",
-          "domain": "smartkarma.com",
-          "published_at": "2026-09-10T11:04:37+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "4th car cochlear discovery interest predictive sep short weekly"
-    },
-    {
-      "id": "291e71137568b423e82e",
-      "company": "Labcorp",
-      "title": "Labcorp Reaffirms 2026 Guidance and Unveils Long-Term Finan",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWJDbWVIalBuTFNXTlpSaUNjVnYxbEdqenNYRjdIR2V0UVExUS1DMWlsUjZQamlRYi1MTndTdm5VVGdyWXNodzRhelk5SWxYLUNnT0J6YW5sU1RKOWRNemwtRTNrcjBOa2w2WERacFpFUDl6UWNhSmR5VXZtSVNqWUJpdTZ6eHNjNG1CTXptMG5Ramk5RGRqMF9hdzBNVFctVWZ3TVFhNmltTXhMRVJWVjFfQkFzeUxBOHNVaEdjNE1fYmRoLUxlYTlXZnZHWDFLeWY2b19uZGM?oc=5",
-      "description": "Labcorp (LH) Reaffirms 2026 Guidance and Unveils Long-Term Finan gurufocus.com",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZWJDbWVIalBuTFNXTlpSaUNjVnYxbEdqenNYRjdIR2V0UVExUS1DMWlsUjZQamlRYi1MTndTdm5VVGdyWXNodzRhelk5SWxYLUNnT0J6YW5sU1RKOWRNemwtRTNrcjBOa2w2WERacFpFUDl6UWNhSmR5VXZtSVNqWUJpdTZ6eHNjNG1CTXptMG5Ramk5RGRqMF9hdzBNVFctVWZ3TVFhNmltTXhMRVJWVjFfQkFzeUxBOHNVaEdjNE1fYmRoLUxlYTlXZnZHWDFLeWY2b19uZGM?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 finan guidance long reaffirms term unveils"
-    },
-    {
-      "id": "5473b148b0e029cad6fd",
-      "company": "Labcorp",
-      "title": "Labcorp to Host Investor Day on September 10, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDJucWhHclEzZGxjNmNaRjVEZklpNS1XRm5iR2lGYUdIYlBrSG5NY3luYnRJR3VuVnpvblZiU0R6UkZxTEtBZkhIdEFUQ0hLckRSR0M5Qm5QeXo1WHRwSTkzM3pVQ2pQX0tMWVZPUjQ4cE5ENXp2cHFTam5qa1I0cTdOOFRMZHFtSTNiR3ZFRWM1VXR1UExDSmdQX2o4c2NLQVJ2LVh0emc?oc=5",
-      "description": "Labcorp to Host Investor Day on September 10, 2026 PR Newswire",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDJucWhHclEzZGxjNmNaRjVEZklpNS1XRm5iR2lGYUdIYlBrSG5NY3luYnRJR3VuVnpvblZiU0R6UkZxTEtBZkhIdEFUQ0hLckRSR0M5Qm5QeXo1WHRwSTkzM3pVQ2pQX0tMWVZPUjQ4cE5ENXp2cHFTam5qa1I0cTdOOFRMZHFtSTNiR3ZFRWM1VXR1UExDSmdQX2o4c2NLQVJ2LVh0emc?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 day host investor september"
-    },
-    {
-      "id": "2d8080bc9db565826bcb",
-      "company": "Labcorp",
-      "title": "Labcorp Falls as Investor Day Brings Long-Term Targets but No Fresh 2026 Lift",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnJmLUhkM0U0QklubmFsMkt0eWlZUFgxOVNXcUhzNy1NUHFDSHhRYmRXblM5Z2tRcmVGc1RhQldDTk1HMUxKUVBYbzZKT0ExMERWSVVjZmtiRGFyb2tqVWpuMTJCLUpMcHpDaUo0Z05UZkE4S0h1ZmNpRWhJaHZXcEZybjBUUmpNVG92VmJvSllyMnRtdlJFYWVKdmIxWXRzaWhxTkdJdGZ3ZVU0b3Mw?oc=5",
-      "description": "Labcorp Falls as Investor Day Brings Long-Term Targets but No Fresh 2026 Lift Quiver Quantitative",
-      "source": "Quiver Quantitative",
-      "source_url": "https://www.quiverquant.com",
-      "source_domain": "quiverquant.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTnJmLUhkM0U0QklubmFsMkt0eWlZUFgxOVNXcUhzNy1NUHFDSHhRYmRXblM5Z2tRcmVGc1RhQldDTk1HMUxKUVBYbzZKT0ExMERWSVVjZmtiRGFyb2tqVWpuMTJCLUpMcHpDaUo0Z05UZkE4S0h1ZmNpRWhJaHZXcEZybjBUUmpNVG92VmJvSllyMnRtdlJFYWVKdmIxWXRzaWhxTkdJdGZ3ZVU0b3Mw?oc=5",
-          "domain": "quiverquant.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 brings but day falls fresh investor lift long targets term"
-    },
-    {
-      "id": "7be5949b81a296330b0c",
-      "company": "Labcorp",
-      "title": "Labcorp Highlights Strategic Priorities Driving Durable Growth and Shareholder Value at 2026 Investor Day",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTNvaVhVamI4dVZYMmJBZ2x6YWJyVzluNTVDbG9oeVBUcE5oazlTV0MxZUdQWkRWNWgycTg1Um1ycXUybHJoVHJTWnpZZk5ySGE0SzZjT0k2aG5mZTA1andGb1Jod29iNjlDX2JxRDdsX2lmb1VabjRWcUQ5dkdkMk92YWRMdFZfOEVzeDVjQzItbXZ0ZmpNQTJ0V1dhcmtOYU9tQ1dzZGVTWDV0?oc=5",
-      "description": "Labcorp Highlights Strategic Priorities Driving Durable Growth and Shareholder Value at 2026 Investor Day finance.yahoo.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTNvaVhVamI4dVZYMmJBZ2x6YWJyVzluNTVDbG9oeVBUcE5oazlTV0MxZUdQWkRWNWgycTg1Um1ycXUybHJoVHJTWnpZZk5ySGE0SzZjT0k2aG5mZTA1andGb1Jod29iNjlDX2JxRDdsX2lmb1VabjRWcUQ5dkdkMk92YWRMdFZfOEVzeDVjQzItbXZ0ZmpNQTJ0V1dhcmtOYU9tQ1dzZGVTWDV0?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        },
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUWFFQm04Y0NDYWJrUjdkR0ZPTUFJZ09pYlhwblNBRUdWZjQzUlMwVVNyTVhMZ2lVMXFCZmdzTUpCMmJwQmhDc2xrWWFQbG1tUWh4SWg4elZqWTZZQmY2MU5ORkFjMHlubTdJV0xWVWVZUy1qNTRMTm1jdkt0dGVXV3NaUVRCSTJ4eW1wSFRjWDBnbGZ6c0xVS3hQTHhhS3VmT05iOU5DOUd3TUxyaFY3UmYyd3FWN2tfX1BlbzhJNTJ3Q2ZBNXMzWWl2SXlOeE93SFYwb19kd2FXSl85MFRpVEVNc0lsdFhDWVppd2o0RjFpQzQ?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-09-10T11:00:00+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX0hlclQ3d3huVzBsUl80b1dTZzFrc3RldTIzR3lZOGZVczkybVp3NWR5eWRlU0htS1JrMGhjLVN5ei01QnJFcTBwcFM3X1V3Wm14a0p4T2JJUFZXV1paTDF2MGFOVHNZZEZPU0NxMGZlNUs4R2Flc1JLNVBWTC1VZ2dCeDFjQVdwVGw2MjI3aXhvbHpDMVhCMFlMalJYeHJuaF9KN3J2RUVwRFdZMmczRGtaRVlGeklNTDlhaTJCV1QwNy1XLW41RFdlcTlIcTlnN0E?oc=5",
-          "domain": "theglobeandmail.com",
-          "published_at": "2026-09-11T21:26:00+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb3V4NVhKTUpsS1RKTjB2eWdMek91NERfN0JhNzFacXdUUXB5dHp2SnJpM2F6V0VDZnM2Q3VHTHEyWkVRNW5XWjFqM0stUXpVNTI3MmxvWjBPdjRaQVRaWU5jdEpjYTJxN0R1aDJJWnBhYWg2UVZ3TjB3Skw1bjRxd0pMd3VXb2FKT3RIdUhRVHVXR0p4MTkyb2E0aVhTNnljZkV6WFBzcXpjdERoNmJKOE9rbF9YZ0VkaTB0Z3NMeHpjd2RtMUFkZG53V1g2U1hJSWM5eA?oc=5",
-          "domain": "theglobeandmail.com",
-          "published_at": "2026-09-11T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "2026 day driving durable growth highlights investor priorities shareholder strategic value"
-    },
-    {
-      "id": "b73136df616a847aa222",
-      "company": "Labcorp",
-      "title": "Labcorp reaffirms 2026 guidance, sets outlook through 2029",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3g4MTBXVlpxVF9wOGY5OTFLOXI0dGRDcmYzM09maHR4QWtkaW0tMG1aVUQ1M0NDcU1RdEV2ZVRDS0FmdjZVMndvNFlsZTRhSnhBdjRVQzFxXzNDZS05YmVyQ1JCeGo3RWRnMTBkc2xOX0VVUFNGSVE4TGlnUDZETGF0azAwbHl2SkpNQkExeDJIV3ZZNjJMZXdGZEhEc08yb3U0eFVfSm55T2E0QTFhbUUxTmI?oc=5",
-      "description": "Labcorp reaffirms 2026 guidance, sets outlook through 2029 By Investing.com Investing.com South Africa",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3g4MTBXVlpxVF9wOGY5OTFLOXI0dGRDcmYzM09maHR4QWtkaW0tMG1aVUQ1M0NDcU1RdEV2ZVRDS0FmdjZVMndvNFlsZTRhSnhBdjRVQzFxXzNDZS05YmVyQ1JCeGo3RWRnMTBkc2xOX0VVUFNGSVE4TGlnUDZETGF0azAwbHl2SkpNQkExeDJIV3ZZNjJMZXdGZEhEc08yb3U0eFVfSm55T2E0QTFhbUUxTmI?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        },
-        {
-          "name": "Investing.com South Africa",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm9PSmJZTzRubzdwSGJ2U0llQy1PdDZ4OVdwQTZDZEVKWG9HWm9fNWk0aEgyRG15R2ZaM0NqRTFsUnRKWVMtVUE5Y2dkd2dESUZrcEJScEdNZ2QtVHFpLVYtR1BFcjF6RW42VmduajJwMEZ2YVhvS1V0c3lpYWJhenBVSDdySEVMOFB6cWNzb2VMLUJPREhmMno3c3plYjBkMGhLaXI1MjczV05uZ19ULTdEQXQzR1AxZFE?oc=5",
-          "domain": "za.investing.com",
-          "published_at": "2026-09-11T05:24:34+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 2029 guidance outlook reaffirms sets through"
-    },
-    {
-      "id": "091a75d3a57aec430ac8",
-      "company": "Labcorp",
-      "title": "Labcorp outlines 2026 guidance, 2026–2029 outlook with 5–8% revenue CAGR and $18.10–$18.55 adjusted EPS guidance",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQUJlUFVLM052N05mb2ZFOWJjNlRSa1BoRXd5QkU4emhvME1yd09sdlRpYU5pcVphcnhlTWRWVk8xczQ2RGgyM24wX1FMUmhUX2hwY0oySEN5eVhkWlVvMjRnZmNTTGtyTU5KWUEtanJzekg3aVkzRzNvd2p4ZEo3YjdIWmFnZ1lhM3ZzU3RpSS1DV1E1X0Y3UzZTQmpGdFBucng4NVBDdkNoVE9Qcm9aTEJuUHNFbTAtc0NWTENRb2Y1U1g3dmtOd09tS1RmWUwxMWt5aTRlWGZwVU0wQ1h3SE12TmJrWG1sWUp2UGRpb1JYMjMwMGxFWTVLZ1BWOFk?oc=5",
-      "description": "Labcorp outlines 2026 guidance, 2026–2029 outlook with 5–8% revenue CAGR and $18.10–$18.55 adjusted EPS guidance tradingview.com",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQUJlUFVLM052N05mb2ZFOWJjNlRSa1BoRXd5QkU4emhvME1yd09sdlRpYU5pcVphcnhlTWRWVk8xczQ2RGgyM24wX1FMUmhUX2hwY0oySEN5eVhkWlVvMjRnZmNTTGtyTU5KWUEtanJzekg3aVkzRzNvd2p4ZEo3YjdIWmFnZ1lhM3ZzU3RpSS1DV1E1X0Y3UzZTQmpGdFBucng4NVBDdkNoVE9Qcm9aTEJuUHNFbTAtc0NWTENRb2Y1U1g3dmtOd09tS1RmWUwxMWt5aTRlWGZwVU0wQ1h3SE12TmJrWG1sWUp2UGRpb1JYMjMwMGxFWTVLZ1BWOFk?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 2029 adjusted cagr eps guidance outlines outlook revenue"
-    },
-    {
-      "id": "35c5fbdd90c6bf3259f2",
-      "company": "Labcorp",
-      "title": "Labcorp Reiterates 2026 Outlook, Issues Long-Term Guidance",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kSmdiZGt4SWNoWTRBcDhoajJZUXNIVE00WHZKWUF1ZDdTRXNfSkQtT2NlcklLMXNnR0ZXaWg5bU9uZUxaZDlZTlJ1eUFXeVdObjF3dTdOUC1pVVhjYUhCdEJRRdIBY0FVX3lxTE1kSmdiZGt4SWNoWTRBcDhoajJZUXNIVE00WHZKWUF1ZDdTRXNfSkQtT2NlcklLMXNnR0ZXaWg5bU9uZUxaZDlZTlJ1eUFXeVdObjF3dTdOUC1pVVhjYUhCdEJRRQ?oc=5",
-      "description": "Labcorp Holdings Reiterates 2026 Outlook, Issues Long-Term Guidance marketscreener.com",
-      "source": "Bitget",
-      "source_url": "https://www.bitget.com",
-      "source_domain": "bitget.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Bitget",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kSmdiZGt4SWNoWTRBcDhoajJZUXNIVE00WHZKWUF1ZDdTRXNfSkQtT2NlcklLMXNnR0ZXaWg5bU9uZUxaZDlZTlJ1eUFXeVdObjF3dTdOUC1pVVhjYUhCdEJRRdIBY0FVX3lxTE1kSmdiZGt4SWNoWTRBcDhoajJZUXNIVE00WHZKWUF1ZDdTRXNfSkQtT2NlcklLMXNnR0ZXaWg5bU9uZUxaZDlZTlJ1eUFXeVdObjF3dTdOUC1pVVhjYUhCdEJRRQ?oc=5",
-          "domain": "bitget.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVFltYlZoVk1ucldzb0ZwWVhXX29OaWJjTDB0bmxBZDZPdEVTQU9Pa1BfQ1phcF9SQ2M4bm0xa2U1UE9KUzQ2dmQ5SnIwVVo5TTBYUnRUSGJnMEJha0tIY3RodkEwOTViUW91ZU01bENKMnR3N1BSNTUwT2w3eFo2Ml85VkJDNlhIQ2hOQ2FTbF9lTHZWeTdMVXhCMG1jZjRGSkNTd1hNRDdwUzB3R3BPb0RvR0FKRVlZZms0?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-10T11:27:05+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRjlCQzlsdUZKZk9fN0c3UU1Xc1FUUUxFcGNmaUdrdDZGV2J6RmpKNnJwdGxmaHVPRzFzOWNuSmFMZEtPcXpWWkpBUVN2TEVhdVNUWXI2NEY5N1VVS0s4NkNabXRBTVI3ak5oSld1ZGZXVW1lM1dfSXFqbkYwRGZZcTlrYTNQcms3QWNNbWdSYVlST2lIblc4WjFEOVREdFh2NTJr?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "2026 guidance issues long outlook reiterates term"
-    },
-    {
-      "id": "9dfaada34b9982592dfc",
-      "company": "Labcorp",
-      "title": "Labcorp reaffirms 2026 guidance and projects 5-8% annual revenue growth through 2029",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeGxXUU4tZEwtR0JWUXBGUlkxS2RYOTRfd3p3YlFiWTAwRlg1MDExc0k0a0dOQzU1OUxZRmUzRk83SEdFSWF4cXVyQms4R09uT1FESUNEUEE2VlV6TnJlWTN5c3hQSjV4OGtUeGxjNzdwMW9iUDZtOUJWbVVZT3ZiRWJ4RFpwZ21mYWxadVRPMjdlSFg3NEJtTlpkM0d6eG9SOXNjTDJhcXY2eFlqWEVV?oc=5",
-      "description": "Labcorp reaffirms 2026 guidance and projects 5-8% annual revenue growth through 2029 Pluang",
-      "source": "Pluang",
-      "source_url": "https://pluang.com",
-      "source_domain": "pluang.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeGxXUU4tZEwtR0JWUXBGUlkxS2RYOTRfd3p3YlFiWTAwRlg1MDExc0k0a0dOQzU1OUxZRmUzRk83SEdFSWF4cXVyQms4R09uT1FESUNEUEE2VlV6TnJlWTN5c3hQSjV4OGtUeGxjNzdwMW9iUDZtOUJWbVVZT3ZiRWJ4RFpwZ21mYWxadVRPMjdlSFg3NEJtTlpkM0d6eG9SOXNjTDJhcXY2eFlqWEVV?oc=5",
-          "domain": "pluang.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 2029 annual growth guidance projects reaffirms revenue through"
-    },
-    {
-      "id": "93fede91f20516b1aeed",
-      "company": "Labcorp",
-      "title": "Labcorp Unveils Long-Term Outlook Driven by Specialty Testing",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGNINVhSNmVrR3BFdXhxS0gxZ1dJb1lNSTU4SDRoelhETUpaRFlBS3ZZX0FwUUU1Sy1zWFlycVFhd2FFM1A1T2FvX0lrbmFQX0N5REl3OXlXT1lUMV9UWllWMnpDRVRWVDI4WE1jMEFwUkxyelVPM3JKMFVyc3NMcGRZeWtwUGJKaHhseFhteXRyM19RUDFTTmJIeC1wTmtVRlE2RFZHMGozRWVsMm9OZGRn?oc=5",
-      "description": "Labcorp Unveils Long-Term Outlook Driven by Specialty Testing Bloomberg.com",
-      "source": "Bloomberg.com",
-      "source_url": "https://www.bloomberg.com",
-      "source_domain": "bloomberg.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGNINVhSNmVrR3BFdXhxS0gxZ1dJb1lNSTU4SDRoelhETUpaRFlBS3ZZX0FwUUU1Sy1zWFlycVFhd2FFM1A1T2FvX0lrbmFQX0N5REl3OXlXT1lUMV9UWllWMnpDRVRWVDI4WE1jMEFwUkxyelVPM3JKMFVyc3NMcGRZeWtwUGJKaHhseFhteXRyM19RUDFTTmJIeC1wTmtVRlE2RFZHMGozRWVsMm9OZGRn?oc=5",
-          "domain": "bloomberg.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "driven long outlook specialty term testing unveils"
-    },
-    {
-      "id": "83834a299e8a014a587c",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock underperforms Thursday when compared to competitors",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3M0a1pfUHZLSnUxaWoyd1dRUWNjWDZTdkN6eEtjaXNZY2dodC10MFd0bzNwU3IxOWwzU3dhSWRxM3J0dWNKdmNuelkzZHFSZ1c3RHdDRVJFMDVmSkdiWEhuN3JrODlsd2ViMDFzN1ZxZzRBMzROSGplUWZVMlQ5aGF5OHpVU3ZYb2tXZWJMYVEyc3diNkZVMnNXaUhyLU1hbWx6VGlRSmRIeEh0b0xNbnFlT0FyZFplbzlUUHVvczdSSF9neXFoX0g1SDNaZGxpWm5sNTln?oc=5",
-      "description": "Quest Diagnostics Inc. stock underperforms Monday when compared to competitors despite daily gains marketwatch.com",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "source_domain": "marketwatch.com",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3M0a1pfUHZLSnUxaWoyd1dRUWNjWDZTdkN6eEtjaXNZY2dodC10MFd0bzNwU3IxOWwzU3dhSWRxM3J0dWNKdmNuelkzZHFSZ1c3RHdDRVJFMDVmSkdiWEhuN3JrODlsd2ViMDFzN1ZxZzRBMzROSGplUWZVMlQ5aGF5OHpVU3ZYb2tXZWJMYVEyc3diNkZVMnNXaUhyLU1hbWx6VGlRSmRIeEh0b0xNbnFlT0FyZFplbzlUUHVvczdSSF9neXFoX0g1SDNaZGxpWm5sNTln?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        },
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX1h2aVVCQnIwdy0za05pdVF5QWxhc2Q0bjNURm1zSFB6QUVXekFJWXYtTWp3VEdPZURqLS14Qkt2NG8yb3JXdzFlNWFsVl8zOHJYYnc5b2p3X09yQ2phdkhqMlczMEltNHpiYkdzSWFYT21rQXZwRGdQdlVReW1nMGNsSFlwaVZ2dWRtT2hYc3FMSGp3ckxuc2xSSWhvdjktN1ZfWUJEZU1wSWdPa1FPSlotQTJOUmczN2Y2YTdvRGZ4cng2XzA1NjJ5N0NtOUNjY0ZtdHFJZWZncUVPX0xhZXFxVUV4QkdyS21JeFRn?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-14T21:01:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "compared competitors stock thursday underperforms when"
-    },
-    {
-      "id": "75e736c0982bb8a5c57b",
-      "company": "Labcorp",
-      "title": "Labcorp sets 5-8% revenue CAGR through 2029, reaffirms FY26 guidance",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0dVWTRhR0JjcW1vR3hhWlBKRFpESmxWZ0xuckNkbDlMcWZKWk9lQ1JSdTcxX0ZrTTlmTVJxRDJ3RGtDZzgtRk1HbTVRam9MRVNBWkFLaVVZR0g0VW1Cb2tmSnZqbnhfdDdTc2FjMXU0Qmx1OTQzMFMxeGpzamdiVXA3QUNLMDI4TEYxSmFsX1B6VjRyMnk1d2ZyNUlIc0ZRLXRaeTU5aHhFVUdTcVFYN1ZBNkx1VlpjanhXa0MtMlE?oc=5",
-      "description": "Labcorp sets 5-8% revenue CAGR through 2029, reaffirms FY26 guidance scanx.trade",
-      "source": "scanx.trade",
-      "source_url": "https://scanx.trade",
-      "source_domain": "scanx.trade",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0dVWTRhR0JjcW1vR3hhWlBKRFpESmxWZ0xuckNkbDlMcWZKWk9lQ1JSdTcxX0ZrTTlmTVJxRDJ3RGtDZzgtRk1HbTVRam9MRVNBWkFLaVVZR0g0VW1Cb2tmSnZqbnhfdDdTc2FjMXU0Qmx1OTQzMFMxeGpzamdiVXA3QUNLMDI4TEYxSmFsX1B6VjRyMnk1d2ZyNUlIc0ZRLXRaeTU5aHhFVUdTcVFYN1ZBNkx1VlpjanhXa0MtMlE?oc=5",
-          "domain": "scanx.trade",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2029 cagr fy26 guidance reaffirms revenue sets through"
-    },
-    {
-      "id": "c77e3af309d38af984f5",
-      "company": "Labcorp",
-      "title": "Labcorp stock dips as 2026 guidance and 2029 growth outlook take center stage",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUkxIa3pBdXo1VmgwU1JrUWhkNGs5WDFZRmJwenQ1aXRLZE9lTl9ORXlTZFQ0OHR2YTJLX3RwQ191Ui1RdmxGUWhwMWtTbUZrRGtIeEFENnVpXzZKckxqY1JlNFBET2F3Mmp3eVY1ZnR4RXkzRmFUbWdpeGdJWXN5cFlHdDZEeEJhS1NDSFg5VTZLOUpoQUtDVnUwNUdKd0FLV2VHZGs0clNsYlBrM1Uxd2dweVJiWkliaXIxem9kMWNKZXliYldadkFwQm9zMlE?oc=5",
-      "description": "Labcorp stock dips as 2026 guidance and 2029 growth outlook take center stage AD HOC NEWS",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-10T07:00:00+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUkxIa3pBdXo1VmgwU1JrUWhkNGs5WDFZRmJwenQ1aXRLZE9lTl9ORXlTZFQ0OHR2YTJLX3RwQ191Ui1RdmxGUWhwMWtTbUZrRGtIeEFENnVpXzZKckxqY1JlNFBET2F3Mmp3eVY1ZnR4RXkzRmFUbWdpeGdJWXN5cFlHdDZEeEJhS1NDSFg5VTZLOUpoQUtDVnUwNUdKd0FLV2VHZGs0clNsYlBrM1Uxd2dweVJiWkliaXIxem9kMWNKZXliYldadkFwQm9zMlE?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-10T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 2029 center dips growth guidance outlook stage stock take"
-    },
-    {
-      "id": "d3b51ae4607e32db1780",
-      "company": "Mayo Clinic Laboratories",
-      "title": "Mayo Clinic Laboratories to bring testing operations to Southaven",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXE4aWNmMWNjV1hkRlVaSnJzYlVkeHdfTlhEaWtSZ1VCWTF0dUwwcVB1UzcwVjlXT29HMWJ4cnFSOXhaT09GMXF0ZFU2N3BqR3g5Yk85Z1NaVmM3SjlIYlFkTzhJVzZRa3hERnRnTkw0QjNiUXc0ejVkc0xocHV3Z2VkeU9HVzkwUmRjUlUxcnFRQ09oSF83VWxaMA?oc=5",
-      "description": "Mayo Clinic Laboratories to bring testing operations to Southaven Mississippi Development Authority",
-      "source": "Mississippi Development Authority",
-      "source_url": "https://mississippi.org",
-      "source_domain": "mississippi.org",
-      "published_at": "2026-09-10T04:22:40+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Mississippi Development Authority",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeXE4aWNmMWNjV1hkRlVaSnJzYlVkeHdfTlhEaWtSZ1VCWTF0dUwwcVB1UzcwVjlXT29HMWJ4cnFSOXhaT09GMXF0ZFU2N3BqR3g5Yk85Z1NaVmM3SjlIYlFkTzhJVzZRa3hERnRnTkw0QjNiUXc0ejVkc0xocHV3Z2VkeU9HVzkwUmRjUlUxcnFRQ09oSF83VWxaMA?oc=5",
-          "domain": "mississippi.org",
-          "published_at": "2026-09-10T04:22:40+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "bring operations southaven testing"
-    },
-    {
-      "id": "b05f60c6cc88a787eed6",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock edges lower ahead of the open after a 0.7 percent drop",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFlXdVI0d1ZCUHlPc2FwZTdTMkdYdzBvMEFJclowNEo3dk9Pb1ZaajYyZFlaOXB5cUMzdTNWTEVsczZ6Rjg2b05UX2pnMHJSSzFfSEhWOWdzcHJKVi1fRGF2ZXZkUk1UNXhMd3BkbS1iUHdtQnJ3R1JETVc4RDJDaFFqM2FKaHBpY3ZuVUxqMGhBbEVhSmUtTVVmWDE3TlFGZHJYYm5GZHdmX25QT2lBajV4TXUxRzVJOHZkTzRGQW9pUU40a0pKS3IzUGdqRWFDNWc?oc=5",
-      "description": "Quest Diagnostics stock edges lower ahead of the open after a 0.7 percent drop ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-10T01:35:16+00:00",
-      "published_display": "10 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZFlXdVI0d1ZCUHlPc2FwZTdTMkdYdzBvMEFJclowNEo3dk9Pb1ZaajYyZFlaOXB5cUMzdTNWTEVsczZ6Rjg2b05UX2pnMHJSSzFfSEhWOWdzcHJKVi1fRGF2ZXZkUk1UNXhMd3BkbS1iUHdtQnJ3R1JETVc4RDJDaFFqM2FKaHBpY3ZuVUxqMGhBbEVhSmUtTVVmWDE3TlFGZHJYYm5GZHdmX25QT2lBajV4TXUxRzVJOHZkTzRGQW9pUU40a0pKS3IzUGdqRWFDNWc?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-10T01:35:16+00:00"
-        },
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUDkzU20zbHVHRmI4UHpXcGRjZ2p3WERhWlp4RnJGcFBFaFZPSnYyS2lxdTlwdUVabklONHBzTk1GNVhOa0M1eDBIaGNjYVJXUjFYMk9wVVBNZ0t1NENTOGZVRlVMc2wzdGNHMENXMzBfa0hzb0s1bjNjTll5Q2NHWk52cDJhenRtNURkNWNaRGVocldOY2k0MzVGT21ncnl3NDk1dWxwdE5MZHROMnBPYUhMYmUtOXJiaGNPSmNJM19rNDhILS1JOFVOSQ?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-15T02:25:41+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "after ahead drop edges lower open percent stock"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 74,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-09T06:17:00+05:30",
-  "next_update_display": "09 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-09T18:17:00+05:30",
+  "next_update_display": "09 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
