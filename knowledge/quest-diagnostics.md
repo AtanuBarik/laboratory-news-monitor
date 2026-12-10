@@ -1,11 +1,60 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 10 Dec 2026, 9:12 AM IST
+- **Repository generated:** 11 Dec 2026, 5:04 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
 
-## 1. Quest Diagnostics stock expands FDA-authorized hepatitis B testing
+## 1. Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 10 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Unite.AI: https://news.google.com/rss/articles/CBMingFBVV95cUxPSDB4dy1lYzJQWXlqRE9Fc2trakhmUTc1eDcyUm5jbkhnbGduRXpOU2ViNEI4MkRnY3JNTHZQaDRFODc2ZGpZZWRFOFhxX295LXNCNFBwOTVqRmJWOGp6WDhwYjNDN1VBWWxrZU90Q3h3QVN2TFRTNGNqUEZjS0pkUnQ2NDhUVE9iTXJGTENnM3pnbjR1dzd2SEhKMHFZUQ?oc=5
+
+**Feed description:** Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT Unite.AI
+
+## 2. Quest Diagnostics links lab results to ChatGPT via OpenAI deal
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 10 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - StreetInsider: https://news.google.com/rss/articles/CBMivgFBVV95cUxNQV8xVkN4TUM3WjN6RW9Cb3g0YllzN21JcFR4WWtJay1kY0hhUExWRTNyWGJrRHZLd2xmQlJYQlFWd3BzZGk0cy0yNHJvRDNHTHI1RjRoYVJkVWNESC0zUi1UMWhZRC1PMzdGamFMNHVCZ2NGXzlqRXYwY3lHOWpIbEswVTc2UVlQU0ttTEZaYVl3a1phai1DYzdlWFRHWUc0aVVJenVSMzJEbXM5QmdPWlRadlRKbFZIQ2hCVTdn?oc=5
+
+**Feed description:** Quest Diagnostics links lab results to ChatGPT via OpenAI deal StreetInsider
+
+## 3. Quest Diagnostics Adds ChatGPT Lab Data Access and Scheduling
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 10 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - TradingView: https://news.google.com/rss/articles/CBMixgFBVV95cUxNYi1md2FEQ2Q5R3pNUmo0R254WWtvY3AySzFtNDV5bkUtaHhlSFJ1WTZjWmxFRjBSQ1diVmJxTklHUV8tdzhzRHJXTE9jWG9rd09kcDg4VWFvYkl0SXljYXF5elR1N2RYa0JPTno2dm5tOUJFbDUya3laVjB3ZmNSY1Z1SkphVUstNHNHLWJoa0JBOWsteGJtelBHXzE3alI3NFVCMW95NDNSZUFVeVZfOWdoZVBHUS1nWmRsSHUxMVphc1JncWc?oc=5
+
+**Feed description:** Quest Diagnostics (DGX) Adds ChatGPT Lab Data Access and Scheduling TradingView
+
+## 4. Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 10 Dec 2026
+- **Category:** Other
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - PR Newswire: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHVQUFc3dXZZYVpMZ3ptd0FhSkhkcGwtVXFkNm1abGlkM0tPUWRpQ0Z1WTUzWnNDQWFwbF9FM0NKb0lHLXVzWFpJckZwZzE1X2M1MjFNb1I1b0NjMnBTRTJVOEJJWmFsZnlyUG5iYWFmNG5HdVRlX0JCb01jaVpLTzZ4Ry02U1NQSGVMSFo4OHhnZFRKc2NZX3NBMlBUNGRmZXVHOUNLcmxQRHJIOFVJTUJKVmdzRHZpd2JPa2YxSmw5S0hLMThNbndCR0RSTlMybWdWbWlPWDZzQQ?oc=5
+  - TradingView: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU01tUWFVUWdDcEVCUl9QZ2U2WDd1VF9LSEtQYzlwYjlOV2tPQWhQTHNsZHBzOWtwX2hSQWF0YmlFc3Brck1WQWZXOWx5RVJTWjJDYjJZSzBBcGo5ME51Q3lBU18yTmpwWWp3U0IwSWtfVWFYNUZxQzRuaU0xdF9yTEluZWNSeTNvc2swRHBGa1VhMHlBTDE4RVJrN0FGUU5YRTMtMWtKYkY0Tm5kaUpvNlBuRjF3bGRRcGhsNE5ndnNsQ001U2pFOXNXc0lZVXRoVTkyUS1JWlBmb3ZycnJIVVByV0VOeG5TNWl4TA?oc=5
+
+**Feed description:** Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT PR Newswire
+
+## 5. Quest Diagnostics stock expands FDA-authorized hepatitis B testing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -17,19 +66,7 @@
 
 **Feed description:** Quest Diagnostics stock expands FDA-authorized hepatitis B testing ad-hoc-news.de
 
-## 2. Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 10 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Investing.com India: https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVGYxdDJjVEZYcDVUSzlHQ3R5VDMwcXlaYS1KWWIzTmwzZS1wakRUQTRIODZxVXY5SDFWZXFtR3NIcWFLM0xZdGJybnM5c3NJak1ZZ0Riek82LXR0MkY2U3RHUDdOZzM4TXBUREY4Nm8xWjNWbkRrSGEzclYtNnhiUzYxSUlldVZTaWsydjhsNy0wMjlmN3NXSDVzdXhsSTdMUTc4SHUybzdxaVNFSmI5N00weWVtWDh6ZHpuQkFodHlJQnBqRnhQbHdfQTRlS3ZTeGpHRVB4cVdfWE90aFhJR2xucmxBdlplN0E?oc=5
-
-**Feed description:** Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December Investing.com India
-
-## 3. Quest Diagnostics CEO sells $29.5M in stock under trading plan
+## 6. Quest Diagnostics CEO sells $29.5M in stock under trading plan
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -41,7 +78,20 @@
 
 **Feed description:** Quest Diagnostics CEO sells $29.5M in stock under trading plan Investing.com
 
-## 4. Quest Diagnostics executive sells $1.18M in company stock By Investing.com
+## 7. Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 10 Dec 2026
+- **Category:** Other
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Investing.com UK: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbURvZzM1eTU5VkFVMTNwVVBVSm85M0NrSE84NEM0TXFJaEVxa1ZackxLQmtrVTlwWk5WeFcxSWdFZmZCeE1Nb0VSNTdMX1BlWWt3MkFLa0tPOEI4ZnE4djdaZGlLZTc4WG9CRzdaUlhiYUdWRUFTcHlWYnloei13S3NwcFZQNjhIRUpIa19wMFROMl9IZDlHeFNKWUVCVXJ5SFdSNWVJNXdfYTgtbVNTX3FYWmdwQ1pseDJYcEhqT19uS1JhUFFyRlBqdXhaUWp3ZXNsNC1ieDhFT2EwZFg2UTFEZXJMcnhQekE?oc=5
+  - Investing.com India: https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVGYxdDJjVEZYcDVUSzlHQ3R5VDMwcXlaYS1KWWIzTmwzZS1wakRUQTRIODZxVXY5SDFWZXFtR3NIcWFLM0xZdGJybnM5c3NJak1ZZ0Riek82LXR0MkY2U3RHUDdOZzM4TXBUREY4Nm8xWjNWbkRrSGEzclYtNnhiUzYxSUlldVZTaWsydjhsNy0wMjlmN3NXSDVzdXhsSTdMUTc4SHUybzdxaVNFSmI5N00weWVtWDh6ZHpuQkFodHlJQnBqRnhQbHdfQTRlS3ZTeGpHRVB4cVdfWE90aFhJR2xucmxBdlplN0E?oc=5
+
+**Feed description:** Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December Investing.com India
+
+## 8. Quest Diagnostics executive sells $1.18M in company stock By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -53,7 +103,7 @@
 
 **Feed description:** Quest Diagnostics executive sells $1.18M in company stock By Investing.com Investing.com Canada
 
-## 5. Form 4 QUEST DIAGNOSTICS For: Dec 07 Filed by: Plewman Patrick
+## 9. Form 4 QUEST DIAGNOSTICS For: Dec 07 Filed by: Plewman Patrick
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -65,7 +115,7 @@
 
 **Feed description:** Form 4 QUEST DIAGNOSTICS INC For: Dec 07 Filed by: Plewman Patrick StreetInsider
 
-## 6. Quest Diagnostics test found tumour DNA before relapse
+## 10. Quest Diagnostics test found tumour DNA before relapse
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -77,7 +127,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine
 
-## 7. Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo
+## 11. Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -90,7 +140,7 @@
 
 **Feed description:** Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo Investing.com
 
-## 8. Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch
+## 12. Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -102,7 +152,7 @@
 
 **Feed description:** Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch Indian Pharma Post
 
-## 9. Quest Diagnostics stock price, news, quote and history
+## 13. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -115,7 +165,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada
 
-## 10. Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros
+## 14. Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -127,7 +177,7 @@
 
 **Feed description:** Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros Traders Union
 
-## 11. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
+## 15. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -139,7 +189,7 @@
 
 **Feed description:** DGX: Quest Diagnostics, Inc. Latest Stock Price, Analysis, News and Trading Ideas Stocktwits
 
-## 12. Quest Diagnostics Opens Early Access to Roche’s HBsAg Test
+## 16. Quest Diagnostics Opens Early Access to Roche’s HBsAg Test
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -151,7 +201,7 @@
 
 **Feed description:** Quest Diagnostics Opens Early Access to Roche’s HBsAg Test Securities.io
 
-## 13. Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers
+## 17. Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -163,7 +213,7 @@
 
 **Feed description:** Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers StreetInsider
 
-## 14. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
+## 18. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -176,7 +226,7 @@
 
 **Feed description:** Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B PR Newswire
 
-## 15. Quest Diagnostics & Apple Health App
+## 19. Quest Diagnostics & Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -188,19 +238,20 @@
 
 **Feed description:** Quest Diagnostics & Apple Health App Telehealth.org
 
-## 16. Quest Diagnostics stock hits all-time high at 272.42 USD By Investing.com
+## 20. Quest Diagnostics stock hits all-time high at 272.42 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
+  - Investing.com: https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjRDbXdjYmg4QlE3WEUxT1hhTFpaTXB5d1dHNE9UQlh1Tkx3eUduRlRVZmZpLUxjMXoxRmVvMFJOVmFvVWhhQmZQSHY5eFdGbGc2eWVTMFUzdTFyUHo1eUtGV2dldk04c0xGaDFiNE4tcTBDbFN3ZTBmWFVKUUlUeDhLTkxaRXZ6amVSQldzekFiS1E2VHpra194UG9hY2FqWlB3UU9GQ2VjQzNxSlFDMw?oc=5
   - Investing.com South Africa: https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEFEYWZabS02Z190WVRUMEZ3TUdFa2tBdkRvYVN2azdKdEJPZ3ozY3J0UHZSaWM3OVZVQzVITU9wcDVWdlNqRDljWktaSlFjSFAxSmh3UTR5aG1YemJUcWVrTVpMVEFtVTNXQzJIRjVSbU0tVnpqQlpmd1U0STZ2bXNUUjRfN3RkYjdKbVQwWEJTOUNfTUNsQVllS0tyd21sVlROZUlBUzN5V2FVZ0kxUzVjenZwQQ?oc=5
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 272.42 USD By Investing.com Investing.com South Africa
 
-## 17. Form 144 QUEST DIAGNOSTICS For: 6 December By Investing.com
+## 21. Form 144 QUEST DIAGNOSTICS For: 6 December By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Dec 2026
@@ -216,7 +267,7 @@
 
 **Feed description:** Form 144 QUEST DIAGNOSTICS INC For: 6 December By Investing.com Investing.com Nigeria
 
-## 18. Quest Diagnostics CEO sells $2.6M in common stock
+## 22. Quest Diagnostics CEO sells $2.6M in common stock
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Dec 2026
@@ -228,7 +279,7 @@
 
 **Feed description:** Quest Diagnostics CEO sells $2.6M in common stock Investing.com
 
-## 19. Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December
+## 23. Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Dec 2026
@@ -242,7 +293,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com Australia
 
-## 20. Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events
+## 24. Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Dec 2026
@@ -254,7 +305,7 @@
 
 **Feed description:** Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events CryptoRank
 
-## 21. N589QD - Pilatus PC-12/45 - Quest Diagnostics
+## 25. N589QD - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Dec 2026
@@ -266,7 +317,7 @@
 
 **Feed description:** N589QD - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
-## 22. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France
+## 26. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Dec 2026
@@ -279,7 +330,7 @@
 
 **Feed description:** Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal Coinbase
 
-## 23. 138 Homes could replace former Quest Diagnostics building at Madison's Giralda Farms
+## 27. 138 Homes could replace former Quest Diagnostics building at Madison's Giralda Farms
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 03 Dec 2026
@@ -291,7 +342,7 @@
 
 **Feed description:** 138 Homes could replace former Quest Diagnostics building at Madison's Giralda Farms New Jersey Hills Media Group
 
-## 24. Quest Diagnostics stock underperforms Wednesday when compared to competitors despite daily gains
+## 28. Quest Diagnostics stock underperforms Wednesday when compared to competitors despite daily gains
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
@@ -307,7 +358,7 @@
 
 **Feed description:** Quest Diagnostics Inc. stock underperforms Wednesday when compared to competitors despite daily gains MarketWatch
 
-## 25. Quest Diagnostics to Offer Cleveland Diagnostics’ IsoPSA Assay in 2026
+## 29. Quest Diagnostics to Offer Cleveland Diagnostics’ IsoPSA Assay in 2026
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
@@ -319,22 +370,23 @@
 
 **Feed description:** Quest Diagnostics to Offer Cleveland Diagnostics’ IsoPSA Assay in 2026 gadget.qoo10.co.id
 
-## 26. Quest Diagnostics (Q1UE34.SA) Seasonal returns chart
+## 30. Quest Diagnostics (Q1UE34.SA) Seasonal returns chart
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
 - **Category:** Other
-- **Coverage count:** 4
+- **Coverage count:** 5
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrNzZGdHU1OGd1ZVZGVWZ1ZzZGMkJUanpkemZzRkJMRGo3NnFGZ0xyV1JhSXdJcTg5eFR4NGFkYUVnbDVMNm4yZFdDRXp6aGFJd0ZjSlBXRDVmVWxpY1d5OWRiVFk2R19E?oc=5
   - Yahoo! Finance Canada: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNZGlRdXZkb0M5SmVBMGZka2tCS3BicXhsbjdGSzAzcGxqRHFBVDRqWFIxRTNVdVo2T1VhXzI1MFByUEFqX202a2l2SmhIZmhWdW0tTGduMmhaTjZQN1haTy1ld0g?oc=5
   - Yahoo! Finance Canada: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiMXNfbl9CMmlZQ29FUl9qRTBHWU4tNXlUa2xXdUpGVmQzbWdlUHptajhmdzNsa2doaFMtVnM1Q0cxSkFPeHhRQlYzR21sRjZRMExQR0M2VEt3Wkh2Um9lWjlFc1U?oc=5
   - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRSkd6ajNCYjZIcDg0OVFDSTgxVjRPakEyQmJfMEdDT1FEZHdyb1dHVE5rWi1uU2ZXM1FqSndtVF9VOTF0YjNJNjBYRnhzSmctTk9yM2VYMFVscjVEcTBHUHN6WU8?oc=5
+  - Yahoo Finance Australia: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zV3FpV1NTV3JtNWVDY0RQT19yRHhkWFNoT0tnSi10Ymw2X1lySmx4ZUR6OWVTUkxGbU9vaG9PaEh0Y09LTEw0WkNTUTdLSTVEb0FfQmNZQW5CR1pCQjZjUWlwR1ozZw?oc=5
 
 **Feed description:** Quest Diagnostics Inc (QDI.DU) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada
 
-## 27. Quest Diagnostics Brings FDA Approved Prostate Cancer Risk Test Nationwide
+## 31. Quest Diagnostics Brings FDA Approved Prostate Cancer Risk Test Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
@@ -346,7 +398,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Brings FDA Approved Prostate Cancer Risk Test Nationwide Yahoo Finance
 
-## 28. Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com
+## 32. Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -360,7 +412,7 @@
 
 **Feed description:** Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com Investing.com Australia
 
-## 29. Quest Diagnostics stock price, news, quote and history
+## 33. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -374,7 +426,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance Singapore
 
-## 30. Operating margin % of Quest Diagnostics – HAM:QDI
+## 34. Operating margin % of Quest Diagnostics – HAM:QDI
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -386,7 +438,7 @@
 
 **Feed description:** Operating margin % of Quest Diagnostics Incorporated – HAM:QDI TradingView
 
-## 31. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
+## 35. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -399,7 +451,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Expands Access to IsoPSA Prostate Cancer Blood Test GuruFocus
 
-## 32. Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA
+## 36. Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -412,7 +464,7 @@
 
 **Feed description:** Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA Business Wire
 
-## 33. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November
+## 37. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -424,7 +476,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November Investing.com Canada
 
-## 34. Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November
+## 38. Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -437,7 +489,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November Investing.com India
 
-## 35. Quest Diagnostics SVP sells $265,150 in common stock By Investing.com
+## 39. Quest Diagnostics SVP sells $265,150 in common stock By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -452,7 +504,7 @@
 
 **Feed description:** Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada
 
-## 36. Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained
+## 40. Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Nov 2026
@@ -464,7 +516,7 @@
 
 **Feed description:** Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained 2-Spyware
 
-## 37. Quest Diagnostics hacked: what happened, is your data exposed and what to do
+## 41. Quest Diagnostics hacked: what happened, is your data exposed and what to do
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 27 Nov 2026
@@ -476,7 +528,7 @@
 
 **Feed description:** Quest Diagnostics hacked: what happened, is your data exposed and what to do 2-Spyware
 
-## 38. Form 144 QUEST DIAGNOSTICS For: 26 November By Investing.com
+## 42. Form 144 QUEST DIAGNOSTICS For: 26 November By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Nov 2026
@@ -490,7 +542,7 @@
 
 **Feed description:** Form 144 QUEST DIAGNOSTICS INC For: 26 November By Investing.com Investing.com Nigeria
 
-## 39. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
+## 43. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Nov 2026
@@ -502,7 +554,7 @@
 
 **Feed description:** DGX: Quest Diagnostics, Inc. Latest Stock Price, Analysis, News and Trading Ideas Stocktwits
 
-## 40. Will Quest Diagnostics Find Support In Its Fundamentals?
+## 44. Will Quest Diagnostics Find Support In Its Fundamentals?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -514,7 +566,7 @@
 
 **Feed description:** Will Quest Diagnostics (NYSE:DGX) Find Support In Its Fundamentals? Kalkine Media
 
-## 41. N399SA - Pilatus PC-12/45 - Quest Diagnostics
+## 45. N399SA - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -528,7 +580,7 @@
 
 **Feed description:** N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
-## 42. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
+## 46. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -540,7 +592,7 @@
 
 **Feed description:** HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership Yahoo Finance
 
-## 43. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
+## 47. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -552,21 +604,7 @@
 
 **Feed description:** What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? Yahoo Finance
 
-## 44. DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 24 Nov 2026
-- **Category:** Other
-- **Coverage count:** 3
-- **Official source involved:** No
-- **Sources:**
-  - Newswire: https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXJmWktiYmczT2dJRHdiWlRrRjV5TVhaU2hxeXEwQy1FXzgwekxwaEpKOWNTcksxMVdNTlBSOVp3bEw2UTlPdUgwYUo0VFdBQl9IZHd0elNNLUMwUHlTVURSeEM1TzU1WGJ0ZGt6V2J2WFYzM2dGUzZVbTdvV3JvVXlnQjJoZTJ6Y0lfZWhZQWVsOVpLMlAzcGtTblpRV3FFTXc4MWR2Yw?oc=5
-  - FinancialContent: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNE9hcnhfenVsX3hndVVUNTRjTWJCMEt1YXZvTWxmNHJxbmVzS1BGNG14UHJjSUxSOHRZMWh1TDV3M3pHMVdtNkhiTDdlQWdxN045eG5OZ1lIam9GaTcycEpoMmstU1BxZVpWb1hEakFrWnJ6eFNENmg1WXRQR1JHOUNVLVB2RjlvRVMtcGw4Z2VHYkhDdGh4cUpBSGxJR0V1anM5cDVCbWVyYWZPT2x4b2tjdW1mOUprQlNYX3ljUDZGNFpEa24tY1dpQ0JNMi1SdjNOdlRrZU5weUFIMWdpa2wzdzk0Yjk3eHFMNnN6V1U?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW44RXRZeWo2dHBWdFZUU2lUNnlJbTI0TW9KSlViZml4VWtQTTJOWTQ0R2IxaDBPMWRFZzFHTHR5a2UxZ2l2MGtvRHhDWG1YLUFuU2ZjYWNfdzAwcDN5N205OExTVkVTdXV6SGkxcmlLa3ViQUpwRGh0Z2lvRTlZMTZFdlNOVVpiSDZWOXFscTB1WjJENmRoV2JR?oc=5
-
-**Feed description:** DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case FinancialContent
-
-## 45. Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics
+## 48. Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Nov 2026
@@ -579,7 +617,21 @@
 
 **Feed description:** Amazon, Quest Diagnostics, United Therapeutics and a Tech Stock: CNBC’s ‘Final Trades’ Benzinga
 
-## 46. Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com
+## 49. DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 24 Nov 2026
+- **Category:** Other
+- **Coverage count:** 3
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW44RXRZeWo2dHBWdFZUU2lUNnlJbTI0TW9KSlViZml4VWtQTTJOWTQ0R2IxaDBPMWRFZzFHTHR5a2UxZ2l2MGtvRHhDWG1YLUFuU2ZjYWNfdzAwcDN5N205OExTVkVTdXV6SGkxcmlLa3ViQUpwRGh0Z2lvRTlZMTZFdlNOVVpiSDZWOXFscTB1WjJENmRoV2JR?oc=5
+  - Newswire: https://news.google.com/rss/articles/CBMipwFBVV95cUxNaXJmWktiYmczT2dJRHdiWlRrRjV5TVhaU2hxeXEwQy1FXzgwekxwaEpKOWNTcksxMVdNTlBSOVp3bEw2UTlPdUgwYUo0VFdBQl9IZHd0elNNLUMwUHlTVURSeEM1TzU1WGJ0ZGt6V2J2WFYzM2dGUzZVbTdvV3JvVXlnQjJoZTJ6Y0lfZWhZQWVsOVpLMlAzcGtTblpRV3FFTXc4MWR2Yw?oc=5
+  - FinancialContent: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNE9hcnhfenVsX3hndVVUNTRjTWJCMEt1YXZvTWxmNHJxbmVzS1BGNG14UHJjSUxSOHRZMWh1TDV3M3pHMVdtNkhiTDdlQWdxN045eG5OZ1lIam9GaTcycEpoMmstU1BxZVpWb1hEakFrWnJ6eFNENmg1WXRQR1JHOUNVLVB2RjlvRVMtcGw4Z2VHYkhDdGh4cUpBSGxJR0V1anM5cDVCbWVyYWZPT2x4b2tjdW1mOUprQlNYX3ljUDZGNFpEa24tY1dpQ0JNMi1SdjNOdlRrZU5weUFIMWdpa2wzdzk0Yjk3eHFMNnN6V1U?oc=5
+
+**Feed description:** DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case FinancialContent
+
+## 50. Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Nov 2026
@@ -593,7 +645,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com Investing.com Australia
 
-## 47. How Is Quest Diagnostics Faring as Stocks Wobble?
+## 51. How Is Quest Diagnostics Faring as Stocks Wobble?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Nov 2026
@@ -605,7 +657,7 @@
 
 **Feed description:** How Is Quest Diagnostics (NYSE:DGX) Faring as Stocks Wobble? Kalkine Media
 
-## 48. Quest Diagnostics stock price, news, quote and history
+## 52. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Nov 2026
@@ -619,7 +671,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance Singapore
 
-## 49. Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom
+## 53. Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Nov 2026
@@ -632,7 +684,7 @@
 
 **Feed description:** Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom Yahoo Finance
 
-## 50. Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally?
+## 54. Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 20 Nov 2026
@@ -644,7 +696,7 @@
 
 **Feed description:** Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally? Yahoo Finance
 
-## 51. Quest Diagnostics Shares: Volume, Earnings and Technical Readings
+## 55. Quest Diagnostics Shares: Volume, Earnings and Technical Readings
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Nov 2026
@@ -656,7 +708,7 @@
 
 **Feed description:** Quest Diagnostics Shares: Volume, Earnings and Technical Readings Kalkine India
 
-## 52. Quest Diagnostics Share Price, Forecast & Analysis
+## 56. Quest Diagnostics Share Price, Forecast & Analysis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -668,7 +720,7 @@
 
 **Feed description:** Quest Diagnostics (NYSE:DGX) Share Price, Forecast & Analysis Stocks Down Under
 
-## 53. In Brief This Week: Quest Diagnostics, T2 Biosystems, Oncocyte, Myriad Genetics, More
+## 57. In Brief This Week: Quest Diagnostics, T2 Biosystems, Oncocyte, Myriad Genetics, More
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -680,7 +732,7 @@
 
 **Feed description:** In Brief This Week: Quest Diagnostics, T2 Biosystems, Oncocyte, Myriad Genetics, More GenomeWeb
 
-## 54. Quest Diagnostics at Jefferies global healthcare conference: growth and policy risks By Investing.com
+## 58. Quest Diagnostics at Jefferies global healthcare conference: growth and policy risks By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -692,7 +744,7 @@
 
 **Feed description:** Quest Diagnostics at Jefferies global healthcare conference: growth and policy risks By Investing.com Investing.com India
 
-## 55. Mammogen Launches Leadership Council to Unite Industry Experts and Survivors, Names Former Quest Diagnostics CMO Dr. Yuri Fesko as Founding Member
+## 59. Mammogen Launches Leadership Council to Unite Industry Experts and Survivors, Names Former Quest Diagnostics CMO Dr. Yuri Fesko as Founding Member
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -705,7 +757,7 @@
 
 **Feed description:** Mammogen Launches Leadership Council to Unite Industry Experts and Survivors, Names Former Quest Diagnostics CMO Dr. Yuri Fesko as Founding Member The Manila Times
 
-## 56. When Will Quest Diagnostics Pay Its Quarterly Dividend?
+## 60. When Will Quest Diagnostics Pay Its Quarterly Dividend?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -717,7 +769,7 @@
 
 **Feed description:** When Will Quest Diagnostics (NYSE:DGX) Pay Its Quarterly Dividend? Kalkine Media
 
-## 57. Quest Diagnostics stock underperforms Monday when compared to competitors despite daily gains
+## 61. Quest Diagnostics stock underperforms Monday when compared to competitors despite daily gains
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 16 Nov 2026
@@ -729,7 +781,7 @@
 
 **Feed description:** Quest Diagnostics Inc. stock underperforms Monday when compared to competitors despite daily gains MarketWatch
 
-## 58. New Products: Volta Labs, Quest Diagnostics, Arcedi Biotech, MRC Holland
+## 62. New Products: Volta Labs, Quest Diagnostics, Arcedi Biotech, MRC Holland
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 16 Nov 2026
@@ -741,7 +793,7 @@
 
 **Feed description:** New Products: Volta Labs, Quest Diagnostics, Arcedi Biotech, MRC Holland GenomeWeb
 
-## 59. Quest Diagnostics stock price, news, quote and history
+## 63. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 13 Nov 2026
@@ -753,7 +805,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK
 
-## 60. Quest Diagnostics Stock: Trading, Earnings and Momentum
+## 64. Quest Diagnostics Stock: Trading, Earnings and Momentum
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 13 Nov 2026
@@ -765,7 +817,7 @@
 
 **Feed description:** Quest Diagnostics Stock: Trading, Earnings and Momentum Kalkine India
 
-## 61. Quest Diagnostics stock hits all-time high at 261.58 USD
+## 65. Quest Diagnostics stock hits all-time high at 261.58 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Nov 2026
@@ -778,7 +830,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 261.58 USD By Investing.com Investing.com Canada
 
-## 62. Quest Diagnostics SVP Plewman sells $3.01 million in stock
+## 66. Quest Diagnostics SVP Plewman sells $3.01 million in stock
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Nov 2026
@@ -791,7 +843,7 @@
 
 **Feed description:** Quest Diagnostics SVP Plewman sells $3.01 million in stock By Investing.com Investing.com India
 
-## 63. Quest Diagnostics: A Quality Dividend Stock for Income Investors
+## 67. Quest Diagnostics: A Quality Dividend Stock for Income Investors
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Nov 2026
@@ -803,7 +855,7 @@
 
 **Feed description:** Quest Diagnostics (NYSE:DGX): A Quality Dividend Stock for Income Investors ChartMill
 
-## 64. Quest Diagnostics xStock: Funding, Investors, Team and Key Events
+## 68. Quest Diagnostics xStock: Funding, Investors, Team and Key Events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Nov 2026
@@ -815,7 +867,7 @@
 
 **Feed description:** Quest Diagnostics xStock: Funding, Investors, Team and Key Events CryptoRank
 
-## 65. Quest Diagnostics stock faces compliance overhang after settlement
+## 69. Quest Diagnostics stock faces compliance overhang after settlement
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Nov 2026
@@ -827,7 +879,7 @@
 
 **Feed description:** Quest Diagnostics stock faces compliance overhang after settlement ad-hoc-news.de
 
-## 66. Form SCHEDULE 13G QUEST DIAGNOSTICS Filed by: STATE STREET
+## 70. Form SCHEDULE 13G QUEST DIAGNOSTICS Filed by: STATE STREET
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -839,7 +891,7 @@
 
 **Feed description:** Form SCHEDULE 13G QUEST DIAGNOSTICS INC Filed by: STATE STREET CORP StreetInsider
 
-## 67. Quest Diagnostics Declares Quarterly Cash Dividend
+## 71. Quest Diagnostics Declares Quarterly Cash Dividend
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -855,7 +907,7 @@
 
 **Feed description:** Quest Diagnostics declares $0.86 quarterly dividend By Investing.com Investing.com Canada
 
-## 68. List of Investments by Quest Diagnostics (Nov, 2026)
+## 72. List of Investments by Quest Diagnostics (Nov, 2026)
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -867,7 +919,7 @@
 
 **Feed description:** List of Investments by Quest Diagnostics (Nov, 2026) Tracxn
 
-## 69. Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027
+## 73. Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -879,7 +931,7 @@
 
 **Feed description:** Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027 marketscreener.com
 
-## 70. Quest Diagnostics CFO to speak at Evercore Heal...
+## 74. Quest Diagnostics CFO to speak at Evercore Heal...
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -892,7 +944,7 @@
 
 **Feed description:** Quest Diagnostics CFO to speak at Evercore Heal... Pluang
 
-## 71. Quest Diagnostics CFO Sam Samad to Present at Evercore Healthcare Conference on December 1, 2026
+## 75. Quest Diagnostics CFO Sam Samad to Present at Evercore Healthcare Conference on December 1, 2026
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -904,7 +956,7 @@
 
 **Feed description:** Quest Diagnostics CFO Sam Samad to Present at Evercore Healthcare Conference on December 1, 2026 Kalkine Media
 
-## 72. Quest Diagnostics to Speak at the Jefferies Global Healthcare Conference in London
+## 76. Quest Diagnostics to Speak at the Jefferies Global Healthcare Conference in London
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -917,7 +969,7 @@
 
 **Feed description:** Quest Diagnostics to Speak at the Jefferies Global Healthcare Conference in London PR Newswire
 
-## 73. Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference
+## 77. Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -932,7 +984,7 @@
 
 **Feed description:** Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference Yahoo Finance
 
-## 74. Artificial Intelligence at Quest Diagnostics – Two Use Cases
+## 78. Artificial Intelligence at Quest Diagnostics – Two Use Cases
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -944,7 +996,7 @@
 
 **Feed description:** Artificial Intelligence at Quest Diagnostics – Two Use Cases Emerj Artificial Intelligence Research
 
-## 75. Secaucus-Based Quest Diagnostics Fined $13 Million For Alleged Kickback Violations
+## 79. Secaucus-Based Quest Diagnostics Fined $13 Million For Alleged Kickback Violations
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -956,7 +1008,7 @@
 
 **Feed description:** Secaucus-Based Quest Diagnostics Fined $13 Million For Alleged Kickback Violations Patch
 
-## 76. Stryker nominates Quest Diagnostics CEO to board
+## 80. Stryker nominates Quest Diagnostics CEO to board
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -970,7 +1022,7 @@
 
 **Feed description:** Stryker nominates Quest Diagnostics CEO to board By Investing.com Investing.com Canada
 
-## 77. Quest Diagnostics expands PFAS, heavy metals testing
+## 81. Quest Diagnostics expands PFAS, heavy metals testing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -982,7 +1034,7 @@
 
 **Feed description:** Quest Diagnostics expands PFAS, heavy metals testing NJBIZ
 
-## 78. Quest Diagnostics pays more than $13M to settle alleged kickback scheme, federal prosecutors say
+## 82. Quest Diagnostics pays more than $13M to settle alleged kickback scheme, federal prosecutors say
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -994,7 +1046,7 @@
 
 **Feed description:** Quest Diagnostics pays more than $13M to settle alleged kickback scheme, federal prosecutors say Newsday
 
-## 79. Form 144 QUEST DIAGNOSTICS For: 8 November By Investing.com
+## 83. Form 144 QUEST DIAGNOSTICS For: 8 November By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Nov 2026
@@ -1009,7 +1061,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 9 November By Investing.com Investing.com India
 
-## 80. Quest Diagnostics Quanum Breach: Check Patient Data Exposure
+## 84. Quest Diagnostics Quanum Breach: Check Patient Data Exposure
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Nov 2026
@@ -1021,7 +1073,7 @@
 
 **Feed description:** Quest Diagnostics Quanum Breach: Check Patient Data Exposure Homeland411
 
-## 81. Secaucus Lab Giant Quest Diagnostics Pays $13M Over Giants Suite Kickback Claims
+## 85. Secaucus Lab Giant Quest Diagnostics Pays $13M Over Giants Suite Kickback Claims
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -1033,7 +1085,7 @@
 
 **Feed description:** Secaucus Lab Giant Quest Diagnostics Pays $13M Over Giants Suite Kickback Claims Hoodline
 
-## 82. Quest Diagnostics pays $13 million to settle kickback claims tied to Giants events
+## 86. Quest Diagnostics pays $13 million to settle kickback claims tied to Giants events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -1048,7 +1100,7 @@
 
 **Feed description:** Quest Diagnostics Pays $13 Million to Settle Kickback Allegations Involving New York Giants Tickets SSBCrack
 
-## 83. Quest Diagnostics pays more than $13 million to settle allegations of illegal kickbacks involving Giants tickets, VIP events
+## 87. Quest Diagnostics pays more than $13 million to settle allegations of illegal kickbacks involving Giants tickets, VIP events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -1060,7 +1112,7 @@
 
 **Feed description:** Quest Diagnostics pays more than $13 million to settle allegations of illegal kickbacks involving Giants tickets, VIP events WRNJ Radio
 
-## 84. Quest Diagnostics pays $13M to settle kickback allegations involving NY Giants tickets
+## 88. Quest Diagnostics pays $13M to settle kickback allegations involving NY Giants tickets
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -1076,7 +1128,7 @@
 
 **Feed description:** Quest Diagnostics Pays $13 Million to Settle Kickback Allegations Involving New York Giants Tickets SSBCrack
 
-## 85. Quest Diagnostics, Name on Giants' Practice Complex, Settles Federal Kickback Claims for $13M
+## 89. Quest Diagnostics, Name on Giants' Practice Complex, Settles Federal Kickback Claims for $13M
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -1088,7 +1140,7 @@
 
 **Feed description:** Quest Diagnostics, Name on Giants' Practice Complex, Settles Federal Kickback Claims for $13M centraljersey.com
 
-## 86. NJ-Based Quest Diagnostics Pays $13M to Settle Allegations of Illegal Perks at Giants Games
+## 90. NJ-Based Quest Diagnostics Pays $13M to Settle Allegations of Illegal Perks at Giants Games
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -1101,7 +1153,7 @@
 
 **Feed description:** NJ-Based Quest Diagnostics Pays $13M to Settle Allegations of Illegal Perks at Giants Games RLS Media
 
-## 87. Quest Diagnostics Insider Sold Shares Worth $5,482,442, According to a Recent SEC Filing
+## 91. Quest Diagnostics Insider Sold Shares Worth $5,482,442, According to a Recent SEC Filing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1113,7 +1165,7 @@
 
 **Feed description:** Quest Diagnostics Insider Sold Shares Worth $5,482,442, According to a Recent SEC Filing www.marketscreener.com
 
-## 88. IBD Stock Of The Day Quest Diagnostics Is Bucking The Medtech Malaise
+## 92. IBD Stock Of The Day Quest Diagnostics Is Bucking The Medtech Malaise
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1125,7 +1177,7 @@
 
 **Feed description:** IBD Stock Of The Day Quest Diagnostics Is Bucking The Medtech Malaise Investor's Business Daily
 
-## 89. Quest Diagnostics in Secaucus pays $13M to settle illegal kickback allegations
+## 93. Quest Diagnostics in Secaucus pays $13M to settle illegal kickback allegations
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1138,7 +1190,7 @@
 
 **Feed description:** Quest Diagnostics in Secaucus pays $13M to settle illegal kickback allegations Hudson County View
 
-## 90. Subu Ramachandran Expands With Quest Diagnostics Stock Options Worth $6K
+## 94. Subu Ramachandran Expands With Quest Diagnostics Stock Options Worth $6K
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1150,7 +1202,7 @@
 
 **Feed description:** Subu Ramachandran Expands Holdings With Quest Diagnostics Stock Options Worth $6K Benzinga
 
-## 91. Form 4 Quest Diagnostics orporated: Catherine T. Doherty (Executive Vice President) For: 3 November By Investing.com
+## 95. Form 4 Quest Diagnostics orporated: Catherine T. Doherty (Executive Vice President) For: 3 November By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1163,7 +1215,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Catherine T. Doherty (Executive Vice President) For: 3 November By Investing.com Investing.com India
 
-## 92. Form 4 Quest Diagnostics orporated: Mark E. Delaney (SVP & Chief Commercial Officer) For: 3 November
+## 96. Form 4 Quest Diagnostics orporated: Mark E. Delaney (SVP & Chief Commercial Officer) For: 3 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1176,7 +1228,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Mark E. Delaney (SVP & Chief Commercial Officer) For: 3 November Investing.com Canada
 
-## 93. Form 4 Quest Diagnostics orporated: Subu Ramachandran (SVP, Regional Businesses) For: 3 November
+## 97. Form 4 Quest Diagnostics orporated: Subu Ramachandran (SVP, Regional Businesses) For: 3 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -1189,7 +1241,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Subu Ramachandran (SVP, Regional Businesses) For: 3 November Investing.com India
 
-## 94. Quest Diagnostics stock hits all-time high at 258.74 USD
+## 98. Quest Diagnostics stock hits all-time high at 258.74 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Nov 2026
@@ -1203,7 +1255,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 261.58 USD By Investing.com Investing.com UK
 
-## 95. Quest Diagnostics EVP Doherty sells $5.48M in shares
+## 99. Quest Diagnostics EVP Doherty sells $5.48M in shares
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Nov 2026
@@ -1216,7 +1268,7 @@
 
 **Feed description:** Quest Diagnostics EVP Doherty sells $5.48M in shares By Investing.com Investing.com India
 
-## 96. Quest Diagnostics Stock Up 3.5% but GF Value Says Over
+## 100. Quest Diagnostics Stock Up 3.5% but GF Value Says Over
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Nov 2026
@@ -1228,7 +1280,7 @@
 
 **Feed description:** Quest Diagnostics Inc (DGX) Stock Up 3.5% but GF Value Says Over GuruFocus
 
-## 97. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal
+## 101. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Nov 2026
@@ -1240,7 +1292,7 @@
 
 **Feed description:** Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal Coinbase
 
-## 98. Quest Diagnostics reports cyber breach affecting ‘certain patient records’
+## 102. Quest Diagnostics reports cyber breach affecting ‘certain patient records’
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Nov 2026
@@ -1252,7 +1304,7 @@
 
 **Feed description:** Quest Diagnostics reports cyber breach affecting ‘certain patient records’ WTNH.com
 
-## 99. Quest Diagnostics Stock Price, Chart & Analysis
+## 103. Quest Diagnostics Stock Price, Chart & Analysis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Nov 2026
@@ -1264,7 +1316,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Stock Price, Chart & Analysis www.debelegger.nl
 
-## 100. Quest Diagnostics Seasonal returns chart
+## 104. Quest Diagnostics Seasonal returns chart
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -1276,7 +1328,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) Seasonal returns chart Yahoo Finance UK
 
-## 101. Quest Diagnostics Data Breach Exposes Records in Quanum LSM Portal
+## 105. Quest Diagnostics Data Breach Exposes Records in Quanum LSM Portal
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -1288,7 +1340,7 @@
 
 **Feed description:** Quest Diagnostics Data Breach Exposes Records in Quanum LSM Portal Safestate
 
-## 102. Data Breach Hits Lab Giant Quest Diagnostics, Exposing Personal Information and Patient Records
+## 106. Data Breach Hits Lab Giant Quest Diagnostics, Exposing Personal Information and Patient Records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -1300,7 +1352,7 @@
 
 **Feed description:** Data Breach Hits Lab Giant Quest Diagnostics, Exposing Personal Information and Patient Records CPO Magazine
 
-## 103. Quest Diagnostics stock at EUR 227.05 in late October 29 quote
+## 107. Quest Diagnostics stock at EUR 227.05 in late October 29 quote
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -1312,7 +1364,7 @@
 
 **Feed description:** Quest Diagnostics stock at EUR 227.05 in late October 29 quote ad-hoc-news.de
 
-## 104. Quest Diagnostics Breach Exposes Patient Data
+## 108. Quest Diagnostics Breach Exposes Patient Data
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 29 Oct 2026
@@ -1324,7 +1376,7 @@
 
 **Feed description:** Quest Diagnostics Breach Exposes Patient Data McAfee
 
-## 105. Quest Diagnostics class action alleges data breach exposed patient medical records
+## 109. Quest Diagnostics class action alleges data breach exposed patient medical records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 29 Oct 2026
@@ -1336,7 +1388,7 @@
 
 **Feed description:** Quest Diagnostics class action alleges data breach exposed patient medical records Claim Depot
 
-## 106. Watch Out for Scams Following the Quest Diagnostics Data Breach
+## 110. Watch Out for Scams Following the Quest Diagnostics Data Breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -1348,7 +1400,7 @@
 
 **Feed description:** Watch Out for Scams Following the Quest Diagnostics Data Breach AOL.com
 
-## 107. Quest Diagnostics stock hits all-time high at 249.1 USD
+## 111. Quest Diagnostics stock hits all-time high at 249.1 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -1360,7 +1412,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 249.1 USD Investing.com
 
-## 108. Lawsuits against 2027 MA star ratings pile up | PA looks to ban AI for mental health | Quest Diagnostics hack update
+## 112. Lawsuits against 2027 MA star ratings pile up | PA looks to ban AI for mental health | Quest Diagnostics hack update
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -1372,7 +1424,7 @@
 
 **Feed description:** Lawsuits against 2027 MA star ratings pile up | PA looks to ban AI for mental health | Quest Diagnostics hack update HealthExec
 
-## 109. Quest Diagnostics faces multiple class action lawsuits over lab data breach
+## 113. Quest Diagnostics faces multiple class action lawsuits over lab data breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -1384,7 +1436,7 @@
 
 **Feed description:** Quest Diagnostics faces multiple class action lawsuits over lab data breach Top Class Actions
 
-## 110. Director Gary Pfeiffer Sells 1,203 Shares of Quest Diagnostics I
+## 114. Director Gary Pfeiffer Sells 1,203 Shares of Quest Diagnostics I
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -1399,7 +1451,7 @@
 
 **Feed description:** Quest Diagnostics director Gary Pfeiffer sells $292,329 in shares By Investing.com Investing.com Nigeria
 
-## 111. Quest Diagnostics $6M Courier Wage Settlement
+## 115. Quest Diagnostics $6M Courier Wage Settlement
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -1411,7 +1463,7 @@
 
 **Feed description:** Quest Diagnostics $6M Courier Wage Settlement openclassactions.com
 
-## 112. Quest Diagnostics stock price, news, quote and history
+## 116. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 27 Oct 2026
@@ -1423,7 +1475,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK
 
-## 113. Quest Diagnostics says patient records were accessed through its Quanum lab-ordering portal; the number of affected people and exposed data remain unknown
+## 117. Quest Diagnostics says patient records were accessed through its Quanum lab-ordering portal; the number of affected people and exposed data remain unknown
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 27 Oct 2026
@@ -1435,7 +1487,7 @@
 
 **Feed description:** Quest Diagnostics says patient records were accessed through its Quanum lab-ordering portal; the number of affected people and exposed data remain unknown Medical Daily
 
-## 114. Quest Diagnostics Confirms Cyber Breach, Patient Records May Be Exposed
+## 118. Quest Diagnostics Confirms Cyber Breach, Patient Records May Be Exposed
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 27 Oct 2026
@@ -1447,7 +1499,7 @@
 
 **Feed description:** Quest Diagnostics Confirms Cyber Breach, Patient Records May Be Exposed The 420.in
 
-## 115. Patient Records Accessed In Quest Diagnostics Data Breach, What New Yorkers Should Know
+## 119. Patient Records Accessed In Quest Diagnostics Data Breach, What New Yorkers Should Know
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Oct 2026
@@ -1459,7 +1511,7 @@
 
 **Feed description:** Patient Records Accessed In Quest Diagnostics Data Breach, What New Yorkers Should Know WIBX 950
 
-## 116. Massive Data Breach Affecting Quest Diagnostic Patient Records Nationwide
+## 120. Massive Data Breach Affecting Quest Diagnostic Patient Records Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Oct 2026
@@ -1472,7 +1524,7 @@
 
 **Feed description:** Massive Data Breach Affecting Quest Diagnostic Patient Records Nationwide CNY News
 
-## 117. Cybercriminals breach Quest Diagnostics’ lab management system, gaining access to patient records
+## 121. Cybercriminals breach Quest Diagnostics’ lab management system, gaining access to patient records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Oct 2026
@@ -1484,7 +1536,7 @@
 
 **Feed description:** Cybercriminals breach Quest Diagnostics’ lab management system, gaining access to patient records HealthExec
 
-## 118. Quest Diagnostics Upgraded After Strong Q3, While Also Announcing New Test For Alzheimer's
+## 122. Quest Diagnostics Upgraded After Strong Q3, While Also Announcing New Test For Alzheimer's
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Oct 2026
@@ -1496,7 +1548,7 @@
 
 **Feed description:** Quest Diagnostics Upgraded After Strong Q3, While Also Announcing New Test For Alzheimer's Seeking Alpha
 
-## 119. Form 144 QUEST DIAGNOSTICS For: 26 October By Investing.com
+## 123. Form 144 QUEST DIAGNOSTICS For: 26 October By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Oct 2026
@@ -1509,7 +1561,7 @@
 
 **Feed description:** Form 144 QUEST DIAGNOSTICS INC For: 26 October By Investing.com Investing.com Canada
 
-## 120. Quest Diagnostics Says Hackers Accessed Patient Records Through Its Lab-Order Platform
+## 124. Quest Diagnostics Says Hackers Accessed Patient Records Through Its Lab-Order Platform
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Oct 2026
@@ -1521,7 +1573,7 @@
 
 **Feed description:** Quest Diagnostics Says Hackers Accessed Patient Records Through Its Lab-Order Platform The SOFX Report
 
-## 121. Medical Testing Giant Quest Diagnostics Confirms Massive Security Breach Exposing Sensitive Patient Records Amid a Coordinated Global Hacking Surge
+## 125. Medical Testing Giant Quest Diagnostics Confirms Massive Security Breach Exposing Sensitive Patient Records Amid a Coordinated Global Hacking Surge
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Oct 2026
@@ -1533,7 +1585,7 @@
 
 **Feed description:** Medical Testing Giant Quest Diagnostics Confirms Massive Security Breach Exposing Sensitive Patient Records Amid a Coordinated Global Hacking Surge Istituto Impariamo
 
-## 122. Quest Diagnostics Slips to $241.89 as Shares Consolidate Below Resistance - ETF NAV Deviation
+## 126. Quest Diagnostics Slips to $241.89 as Shares Consolidate Below Resistance - ETF NAV Deviation
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Oct 2026
@@ -1545,7 +1597,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Slips to $241.89 as Shares Consolidate Below Resistance - ETF NAV Deviation https://www.dars.gov.et/
 
-## 123. Quest Diagnostics Quanum LSM Incident: System Restored, Patient Data Scope Still Under Investigation
+## 127. Quest Diagnostics Quanum LSM Incident: System Restored, Patient Data Scope Still Under Investigation
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Oct 2026
@@ -1557,7 +1609,7 @@
 
 **Feed description:** Quest Diagnostics Quanum LSM Incident: System Restored, Patient Data Scope Still Under Investigation Rescana
 
-## 124. Quest Diagnostics raises 2026 outlook after Q3 growth
+## 128. Quest Diagnostics raises 2026 outlook after Q3 growth
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1569,7 +1621,7 @@
 
 **Feed description:** Quest Diagnostics raises 2026 outlook after Q3 growth finchannel
 
-## 125. Quest Diagnostics Data Breach Lawsuit: Quanum Lab System
+## 129. Quest Diagnostics Data Breach Lawsuit: Quanum Lab System
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1582,7 +1634,7 @@
 
 **Feed description:** Quest Diagnostics data breach hits patient records in lab system Top Class Actions
 
-## 126. Quest Diagnostics Breach: Quanum LSM Hit - 5 Steps [2026]
+## 130. Quest Diagnostics Breach: Quanum LSM Hit - 5 Steps [2026]
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1594,7 +1646,7 @@
 
 **Feed description:** Quest Diagnostics Breach: Quanum LSM Hit - 5 Steps [2026] https://tech-insider.org/
 
-## 127. Quest Diagnostics Breach: What Patients Need to Know
+## 131. Quest Diagnostics Breach: What Patients Need to Know
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1606,7 +1658,7 @@
 
 **Feed description:** Quest Diagnostics Breach: What Patients Need to Know Baller Alert
 
-## 128. Quest Diagnostics Q3 2026 Revenue Rises to $3.1B, Diluted EPS Up to $2.78
+## 132. Quest Diagnostics Q3 2026 Revenue Rises to $3.1B, Diluted EPS Up to $2.78
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1618,7 +1670,7 @@
 
 **Feed description:** Quest Diagnostics Q3 2026 Revenue Rises to $3.1B, Diluted EPS Up to $2.78 Minichart
 
-## 129. Form 4 Quest Diagnostics orporated: Sam Samad (Executive Vice President & CFO) For: 21 October
+## 133. Form 4 Quest Diagnostics orporated: Sam Samad (Executive Vice President & CFO) For: 21 October
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1631,7 +1683,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Sam Samad (Executive Vice President & CFO) For: 21 October By Investing.com Investing.com India
 
-## 130. Form 4 Quest Diagnostics orporated: Robert B. Carter (Director) For: 21 October
+## 134. Form 4 Quest Diagnostics orporated: Robert B. Carter (Director) For: 21 October
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1647,7 +1699,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Robert B. Carter (Director) For: 21 October By Investing.com Investing.com South Africa
 
-## 131. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 21 October
+## 135. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 21 October
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Oct 2026
@@ -1661,7 +1713,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 21 October By Investing.com Investing.com South Africa
 
-## 132. Quest Diagnostics Director Timothy L. Main Acquires 18 Shares Through Dividend Reinvestment Plan
+## 136. Quest Diagnostics Director Timothy L. Main Acquires 18 Shares Through Dividend Reinvestment Plan
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1673,7 +1725,7 @@
 
 **Feed description:** Quest Diagnostics Director Timothy L. Main Acquires 18 Shares Through Dividend Reinvestment Plan Kalkine Media
 
-## 133. Patrick Plewman Acquires 41 Quest Diagnostics Shares via Dividend Reinvestment Plan
+## 137. Patrick Plewman Acquires 41 Quest Diagnostics Shares via Dividend Reinvestment Plan
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1685,7 +1737,7 @@
 
 **Feed description:** Patrick Plewman Acquires 41 Quest Diagnostics Shares via Dividend Reinvestment Plan Kalkine Media
 
-## 134. Form 4 QUEST DIAGNOSTICS For: Oct 21 Filed by: Plewman Patrick
+## 138. Form 4 QUEST DIAGNOSTICS For: Oct 21 Filed by: Plewman Patrick
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1698,7 +1750,7 @@
 
 **Feed description:** Form 4 QUEST DIAGNOSTICS INC For: Oct 21 Filed by: Plewman Patrick StreetInsider
 
-## 135. Quest Diagnostics pauses lab portal after breach
+## 139. Quest Diagnostics pauses lab portal after breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1710,7 +1762,7 @@
 
 **Feed description:** Quest Diagnostics pauses lab portal after breach DysruptionHub
 
-## 136. PRIVACY ALERT: AWKO Law LLP Investigates Quest Diagnostics for Data Breach of Patient Records
+## 140. PRIVACY ALERT: AWKO Law LLP Investigates Quest Diagnostics for Data Breach of Patient Records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1722,7 +1774,7 @@
 
 **Feed description:** PRIVACY ALERT: AWKO Law LLP Investigates Quest Diagnostics for Data Breach of Patient Records StreetInsider
 
-## 137. Quest Diagnostics 3Q 2026: Revenue $3.1B, Net income $312M, EPS $2.78— 10-Q Summary
+## 141. Quest Diagnostics 3Q 2026: Revenue $3.1B, Net income $312M, EPS $2.78— 10-Q Summary
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1734,7 +1786,7 @@
 
 **Feed description:** Quest Diagnostics 3Q 2026: Revenue $3.1B, Net income $312M, EPS $2.78— 10-Q Summary TradingView
 
-## 138. Hack on Quest Diagnostics used by 85m Americans exposes patient data
+## 142. Hack on Quest Diagnostics used by 85m Americans exposes patient data
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1746,7 +1798,7 @@
 
 **Feed description:** Hack on Quest Diagnostics used by 85m Americans exposes patient data Daily Mail
 
-## 139. Quest Diagnostics Reports Patient-Record Intrusion As Labs Face Scrutiny Over Data Security
+## 143. Quest Diagnostics Reports Patient-Record Intrusion As Labs Face Scrutiny Over Data Security
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1758,7 +1810,7 @@
 
 **Feed description:** Quest Diagnostics Reports Patient-Record Intrusion As Labs Face Scrutiny Over Data Security Dallas Express
 
-## 140. Quest Diagnostics warns of potential data theft after attack on lab service system
+## 144. Quest Diagnostics warns of potential data theft after attack on lab service system
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1770,7 +1822,7 @@
 
 **Feed description:** Quest Diagnostics warns of potential data theft after attack on lab service system The Record from Recorded Future News
 
-## 141. Lab testing giant Quest Diagnostics confirms patients' personal and health data was compromised during breach
+## 145. Lab testing giant Quest Diagnostics confirms patients' personal and health data was compromised during breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1782,7 +1834,7 @@
 
 **Feed description:** Lab testing giant Quest Diagnostics confirms patients' personal and health data was compromised during breach TechCrunch
 
-## 142. Quest Diagnostics hit by cyber attack
+## 146. Quest Diagnostics hit by cyber attack
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1795,7 +1847,7 @@
 
 **Feed description:** Quest Diagnostics hit by cyber attack FOX 8 News
 
-## 143. Medical lab Quest Diagnostics cyber breach may impact patient records
+## 147. Medical lab Quest Diagnostics cyber breach may impact patient records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1807,7 +1859,7 @@
 
 **Feed description:** Medical lab Quest Diagnostics cyber breach may impact patient records Houston Chronicle
 
-## 144. Quest Diagnostics Stock Price Stalls After Strong Q3 Earnings
+## 148. Quest Diagnostics Stock Price Stalls After Strong Q3 Earnings
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1819,7 +1871,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Stock Price Stalls After Strong Q3 Earnings Yahoo Finance
 
-## 145. Quest Diagnostics reports unauthorized access to lab system, says patient information may have been compromised
+## 149. Quest Diagnostics reports unauthorized access to lab system, says patient information may have been compromised
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1831,7 +1883,7 @@
 
 **Feed description:** Quest Diagnostics reports unauthorized access to lab system, says patient information may have been compromised WRNJ Radio
 
-## 146. Quest Diagnostics: Healthcare Giant Serving Half of America’s Hospitals and Doctors Has Been Hacked
+## 150. Quest Diagnostics: Healthcare Giant Serving Half of America’s Hospitals and Doctors Has Been Hacked
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1844,7 +1896,7 @@
 
 **Feed description:** Quest Diagnostics: Healthcare Giant Serving Half of America’s Hospitals and Doctors Has Been Hacked Gadget Review
 
-## 147. Quest Diagnostics discloses cyberattack on lab services system
+## 151. Quest Diagnostics discloses cyberattack on lab services system
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1857,7 +1909,7 @@
 
 **Feed description:** Quest Diagnostics, Which Serves Half Of US Hospitals, Discloses Unauthorized Access To Its Quantum Lab Services Manager System OfficeChai
 
-## 148. Deutsche Bank Adjusts Quest Diagnostics PT to $245 From $232, Maintains Hold Rating
+## 152. Deutsche Bank Adjusts Quest Diagnostics PT to $245 From $232, Maintains Hold Rating
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1869,7 +1921,7 @@
 
 **Feed description:** Deutsche Bank Adjusts Quest Diagnostics PT to $245 From $232, Maintains Hold Rating marketscreener.com
 
-## 149. Quest Diagnostics Discloses Cybersecurity Breach
+## 153. Quest Diagnostics Discloses Cybersecurity Breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1882,7 +1934,7 @@
 
 **Feed description:** Quest Diagnostics Discloses Cybersecurity Breach Medical Device and Diagnostic industry
 
-## 150. Two cyber alerts in one week: What physicians need to do about PHP2Shell and the Quest Diagnostics breach
+## 154. Two cyber alerts in one week: What physicians need to do about PHP2Shell and the Quest Diagnostics breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1894,7 +1946,7 @@
 
 **Feed description:** Two cyber alerts in one week: What physicians need to do about PHP2Shell and the Quest Diagnostics breach Medical Economics
 
-## 151. Quest Diagnostics investigating data breach involving patient records
+## 155. Quest Diagnostics investigating data breach involving patient records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1906,7 +1958,7 @@
 
 **Feed description:** Quest Diagnostics investigating data breach involving patient records Tri-State Alert
 
-## 152. Quest Diagnostics Confirms Cyberattack Exposing Patient Records in Quanum System
+## 156. Quest Diagnostics Confirms Cyberattack Exposing Patient Records in Quanum System
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1922,7 +1974,7 @@
 
 **Feed description:** Quest Diagnostics confirms cyberattack exposing sensitive patient data from its lab testing system. Pluang
 
-## 153. Patient Data Likely Accessed in Quest Diagnostics Hack
+## 157. Patient Data Likely Accessed in Quest Diagnostics Hack
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1934,7 +1986,7 @@
 
 **Feed description:** Patient Data Likely Accessed in Quest Diagnostics Hack The HIPAA Journal
 
-## 154. Cyber Breach Hits Quest Diagnostics, Patient Records May Be Affected
+## 158. Cyber Breach Hits Quest Diagnostics, Patient Records May Be Affected
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1946,7 +1998,7 @@
 
 **Feed description:** Cyber Breach Hits Quest Diagnostics, Patient Records May Be Affected Security Magazine
 
-## 155. Weekly Rundown: Quest Diagnostics reports cybersecurity breach; Novant Health launches virtual men’s health clinic
+## 159. Weekly Rundown: Quest Diagnostics reports cybersecurity breach; Novant Health launches virtual men’s health clinic
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1958,7 +2010,7 @@
 
 **Feed description:** Weekly Rundown: Quest Diagnostics reports cybersecurity breach; Novant Health launches virtual men’s health clinic Fierce Healthcare
 
-## 156. What health system leaders should know about PHP2Shell and Quest Diagnostics
+## 160. What health system leaders should know about PHP2Shell and Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1970,7 +2022,7 @@
 
 **Feed description:** What health system leaders should know about PHP2Shell and Quest Diagnostics Chief Healthcare Executive
 
-## 157. US medical testing giant Quest Diagnostics confirms cyberattack, patient data exposed
+## 161. US medical testing giant Quest Diagnostics confirms cyberattack, patient data exposed
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1982,7 +2034,7 @@
 
 **Feed description:** US medical testing giant Quest Diagnostics confirms cyberattack, patient data exposed News9live
 
-## 158. Quest Diagnostics Raises 2026 Reported EPS Forecast to $10.21-$10.31
+## 162. Quest Diagnostics Raises 2026 Reported EPS Forecast to $10.21-$10.31
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -1994,7 +2046,7 @@
 
 **Feed description:** Quest Diagnostics Raises 2026 Reported EPS Forecast to $10.21-$10.31 TOKENPOST
 
-## 159. Quest Diagnostics confirms breach of lab systems, patient data now at risk
+## 163. Quest Diagnostics confirms breach of lab systems, patient data now at risk
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -2007,7 +2059,7 @@
 
 **Feed description:** Quest Diagnostics confirms breach of lab systems, patient data now at risk Cybernews
 
-## 160. Another Healthcare Cyberattack? Quest Diagnostics Test Results System Breach Raises Patient Data Security Concerns
+## 164. Another Healthcare Cyberattack? Quest Diagnostics Test Results System Breach Raises Patient Data Security Concerns
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -2019,7 +2071,7 @@
 
 **Feed description:** Another Healthcare Cyberattack? Quest Diagnostics Test Results System Breach Raises Patient Data Security Concerns NDTV Profit
 
-## 161. Quest Diagnostics stock: Quest raises 2026 guidance. What it means for Quest Diagnostics stock
+## 165. Quest Diagnostics stock: Quest raises 2026 guidance. What it means for Quest Diagnostics stock
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -2032,7 +2084,7 @@
 
 **Feed description:** Quest Diagnostics stock: Quest raises 2026 guidance. What it means for Quest Diagnostics stock ad-hoc-news.de
 
-## 162. Quest Diagnostics Hacked - Attackers Accessed the System to Order Tests and View Results
+## 166. Quest Diagnostics Hacked - Attackers Accessed the System to Order Tests and View Results
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -2044,7 +2096,7 @@
 
 **Feed description:** Quest Diagnostics Hacked - Attackers Accessed the System to Order Tests and View Results CyberSecurityNews
 
-## 163. Major US medical lab operator, Quest Diagnostics, reports cyber breach exposed patient records
+## 167. Major US medical lab operator, Quest Diagnostics, reports cyber breach exposed patient records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Oct 2026
@@ -2056,7 +2108,7 @@
 
 **Feed description:** Major US medical lab operator, Quest Diagnostics, reports cyber breach exposed patient records | Hindustan Times Hindustan Times
 
-## 164. Quest Diagnostics Lifts 2026 Revenue and Earnings Targets After Q3 Beat
+## 168. Quest Diagnostics Lifts 2026 Revenue and Earnings Targets After Q3 Beat
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2068,7 +2120,7 @@
 
 **Feed description:** Quest Diagnostics Lifts 2026 Revenue and Earnings Targets After Q3 Beat TOKENPOST
 
-## 165. Quest Diagnostics Reports Hack on IT System Used by Clients
+## 169. Quest Diagnostics Reports Hack on IT System Used by Clients
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2080,7 +2132,7 @@
 
 **Feed description:** Quest Diagnostics Reports Hack on IT System Used by Clients BankInfoSecurity
 
-## 166. Quest Diagnostics Alerts Regulators After Hackers Breach Quanum LSM System Holding Sensitive Patient Test Results
+## 170. Quest Diagnostics Alerts Regulators After Hackers Breach Quanum LSM System Holding Sensitive Patient Test Results
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2092,7 +2144,7 @@
 
 **Feed description:** Quest Diagnostics Alerts Regulators After Hackers Breach Quanum LSM System Holding Sensitive Patient Test Results cristinaiglesias.com
 
-## 167. What Quest Diagnostics Said on Its Q3 Earnings Call
+## 171. What Quest Diagnostics Said on Its Q3 Earnings Call
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2106,7 +2158,7 @@
 
 **Feed description:** What Quest Diagnostics (DGX) Said on Its Q3 Earnings Call Yahoo Finance
 
-## 168. Quest Diagnostics Raises 2026 Outlook Amid Strong Dividend Fundamentals
+## 172. Quest Diagnostics Raises 2026 Outlook Amid Strong Dividend Fundamentals
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2118,7 +2170,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Raises 2026 Outlook Amid Strong Dividend Fundamentals GuruFocus
 
-## 169. Quest Diagnostics Posts 10% Revenue Jump in Q3 2026, Beats on EPS
+## 173. Quest Diagnostics Posts 10% Revenue Jump in Q3 2026, Beats on EPS
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2130,7 +2182,7 @@
 
 **Feed description:** Quest Diagnostics Posts 10% Revenue Jump in Q3 2026, Beats on EPS AlphaStreet
 
-## 170. Quest Diagnostics discloses breach after ‘unauthorized access’
+## 174. Quest Diagnostics discloses breach after ‘unauthorized access’
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2142,7 +2194,7 @@
 
 **Feed description:** Quest Diagnostics discloses breach after ‘unauthorized access’ TipRanks
 
-## 171. [Quest Diagnostics Q3 2026 Earnings Call] Quest Raises Guidance as Revenue Jumps 10% to $3.1B, but PAMA Cuts Loom at ~$120M for 2027
+## 175. [Quest Diagnostics Q3 2026 Earnings Call] Quest Raises Guidance as Revenue Jumps 10% to $3.1B, but PAMA Cuts Loom at ~$120M for 2027
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2154,7 +2206,7 @@
 
 **Feed description:** [Quest Diagnostics Q3 2026 Earnings Call] Quest Raises Guidance as Revenue Jumps 10% to $3.1B, but PAMA Cuts Loom at ~$120M for 2027 BigGo Finance
 
-## 172. Earnings call transcript: Quest Diagnostics tops Q3 2026 estimates, lifts outlook
+## 176. Earnings call transcript: Quest Diagnostics tops Q3 2026 estimates, lifts outlook
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2167,7 +2219,7 @@
 
 **Feed description:** Earnings call transcript: Quest Diagnostics tops Q3 2026 estimates, lifts outlook By Investing.com Investing.com South Africa
 
-## 173. Quest Diagnostics reports Q3 adjusted EPS $3.00, consensus $2.87
+## 177. Quest Diagnostics reports Q3 adjusted EPS $3.00, consensus $2.87
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2179,7 +2231,7 @@
 
 **Feed description:** Quest Diagnostics reports Q3 adjusted EPS $3.00, consensus $2.87 TipRanks
 
-## 174. Quest Diagnostics Q3 2026 slides: 10% revenue growth, raised outlook By Investing.com
+## 178. Quest Diagnostics Q3 2026 slides: 10% revenue growth, raised outlook By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2192,7 +2244,7 @@
 
 **Feed description:** Quest Diagnostics Q3 2026 slides: 10% revenue growth, raised outlook By Investing.com Investing.com Canada
 
-## 175. Quest Diagnostics Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026
+## 179. Quest Diagnostics Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2205,7 +2257,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026 marketscreener.com
 
-## 176. Quest Diagnostics Data Breach: 716 Attacks [2026]
+## 180. Quest Diagnostics Data Breach: 716 Attacks [2026]
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Oct 2026
@@ -2216,51 +2268,3 @@
   - shattered.io: https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlhJMmREOHM5VkRIalpuOFZaUURPZUZlUXAyRmpQZjliNlZKQ21FdkswUXpnUUxVY1RwYXJLd2h3ZWduWk4yOGJGUmk3M1VWeEpKdXhRbW1CV1JGU3kzNVZmUnFnUHl3dHBxYS1OWlc0SThJTGpDYTBEMjBBLWtwSjZOSmt4UQ?oc=5
 
 **Feed description:** Quest Diagnostics Data Breach: 716 Attacks [2026] shattered.io
-
-## 177. Quest Diagnostics Q3 Earnings Beat Expectations, Updates 2
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 22 Oct 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - GuruFocus: https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVhUUhrbzEtc0laZU43RFN6SkJsdkU3dmV1MnhOSllaek9wazh2cWtjSmszZ0ZDLThNaVVNcFpNemRGZnRDcDEwWDNZWE5DSzNfSWRHeE44Zjg4cE1WQ0N2VFVoS1I0SjJURkhZRndacEVRZ1NZOGJfempCWkdaYUVHdjB1RDVSM1JWMFItWW4wM1hpeWc2MjN6azFGaGRrRGh3NVRzZnpJalNYUElDNFZn?oc=5
-
-**Feed description:** Quest Diagnostics (DGX) Q3 Earnings Beat Expectations, Updates 2 GuruFocus
-
-## 178. Quest Diagnostics Reports Q3 Revenue Beat, Boosts Full-Yea
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 22 Oct 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - GuruFocus: https://news.google.com/rss/articles/CBMirAFBVV95cUxQOW5BX2NtMTAzVVF1UlJHM2R2bWw2bEhUeTEyOGNhRTNiNVdCRDhGcC1sS1p5TW52bU9OZXZwVmdxZGRNMTJVbnlWQnljMUhTYWRfY2c1azBTUnRiR3BJekFSUkcxRVM0ajJBRmJ0M2tWNzF0Qy1hd1o0U0ZVOEs1QkcwSUpzT1RaMDdGbjZ2RXdfX1dXSlBRZlR1Y09sV1ljc1BEal9hQ3dNY3hI?oc=5
-
-**Feed description:** Quest Diagnostics (DGX) Reports Q3 Revenue Beat, Boosts Full-Yea GuruFocus
-
-## 179. Quest Diagnostics Q3 2026: Volume surge powers a guidance raise
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 22 Oct 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - 24/7 Wall St.: https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVU2N3VZdGNBYWRocmlCX3hFejR4LUg0WExDMzAyUzROblE1ZFF5LWVzbldVZS1QWWRCWlJKb2JPblotbktqZ3BOSkxzM2dYY2h1b1RpRW0tVWNKbmdVZDhjU1YzckxULWlQX0hnU1kzYVJSUUlWZjhTaFpTQ1k4ZHFnSjMtYVdHRXlpclBBaHhvMVBKbWZvSw?oc=5
-
-**Feed description:** Quest Diagnostics Q3 2026: Volume surge powers a guidance raise 24/7 Wall St.
-
-## 180. Quest Diagnostics Q3 revenue rises 10%, raises ...
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 22 Oct 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Pluang: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2FaRWRNdUF3dGU5c3FOTXNmM0dtQVZDeDV3QmdhZnM0MDhDWmxNTG12aWY0cE92Vl9YVVlVRUhEdy1ZdVNGNXBTbmZQdGNnVHkxSlZVWVc3WFlDWTVIYXNRLWw3U0ZZR0ttZkQwd0FEeFRUWXg5SWgwaDJFRkl5cWN0bGMtS2FjeGJDODludElBMm8wZ0FFYzduZ0hsM29QbHZoYzFMYTNRenpHbjlDaQ?oc=5
-
-**Feed description:** Quest Diagnostics Q3 revenue rises 10%, raises ... Pluang

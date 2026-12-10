@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T10:00:50.998331+05:30",
-  "generated_at_display": "10 Dec 2026, 10:00 AM IST",
+  "generated_at": "2026-12-11T05:04:48.551812+05:30",
+  "generated_at_display": "11 Dec 2026, 5:04 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 514,
+  "remaining_unsummarized_count": 529,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,82 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "c138498ceaf573f32e30",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.",
+      "source": "StreetInsider",
+      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. StreetInsider",
+      "published_at": "2026-12-10T13:17:42+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d662b8ef048a75c1b256",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp, First Genomic Insights announce collaboration",
+      "source": "TipRanks",
+      "description": "Labcorp, First Genomic Insights announce collaboration TipRanks",
+      "published_at": "2026-12-10T13:12:43+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFF5ZXpMUUhQbUhJYVp2N1E5TUN3RG0wLVF3a01jdXFhWXJaSGU4c3dOVlBYb1FjM25IZTNkVTd1MW9Nc1MzOVNxRkViQ1Y3ZktRMU8wUXdFblJwcXE0dU43VUJVVW13SE1jOEs4eWh1TklFWkowc0ppWDdCQmJPZVpTeWF1dmpZbGE0MnpfY0Qta3QtN1JjSS1QQWNXQnpkU192a0VB?oc=5",
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNFF5ZXpMUUhQbUhJYVp2N1E5TUN3RG0wLVF3a01jdXFhWXJaSGU4c3dOVlBYb1FjM25IZTNkVTd1MW9Nc1MzOVNxRkViQ1Y3ZktRMU8wUXdFblJwcXE0dU43VUJVVW13SE1jOEs4eWh1TklFWkowc0ppWDdCQmJPZVpTeWF1dmpZbGE0MnpfY0Qta3QtN1JjSS1QQWNXQnpkU192a0VB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "1816fac4e9e4a4a44d87",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp partners with FGI on prenatal genetic screening platform",
+      "source": "StreetInsider",
+      "description": "Labcorp partners with FGI on prenatal genetic screening platform StreetInsider",
+      "published_at": "2026-12-10T13:09:42+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzhSUUpteDZ4Yk55VlVJWmJnMVVwdl9EeG42dVllXzkxRU4wVENITXdoZ2dGbGNHU256ZU8tNzVUOFhwNEhLMkFFeDY3a3pTQzZ0b241SFkyWTR5SUE2ekpwNDVSVWlTYXNKUVFGUm9IUkRZYmFxNTZkUlFKUDNGRkRadDVtR0JIVlp5ZzZPUnhRNzlFbFo3VU5yS24zSklXd05TcGhSV3VQODRnVE9yWFZBRU1IcjVHY2IwazN6WDQ?oc=5",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQzhSUUpteDZ4Yk55VlVJWmJnMVVwdl9EeG42dVllXzkxRU4wVENITXdoZ2dGbGNHU256ZU8tNzVUOFhwNEhLMkFFeDY3a3pTQzZ0b241SFkyWTR5SUE2ekpwNDVSVWlTYXNKUVFGUm9IUkRZYmFxNTZkUlFKUDNGRkRadDVtR0JIVlp5ZzZPUnhRNzlFbFo3VU5yS24zSklXd05TcGhSV3VQODRnVE9yWFZBRU1IcjVHY2IwazN6WDQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "918f1802fc587f150a2e",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT",
+      "source": "Digital Health News",
+      "description": "Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT Digital Health News",
+      "published_at": "2026-12-10T09:24:00+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpDTXo1RU9LdExkSFRZX0FSYko1S2ZWdzhOUng5S2lrZmNra3BpWk9pQmd1bVpWMDRGcHZ0dF9HWFRWLXd0RzBEYWNVaFJRUnZhUkM0T1NCaGpocjc1TWlaLWVvUVFvRVBJeW9nYU1ES0p3dFczRGpobFJjaFVRQ09CQzNNZl8wWnF4NWdJZXk2UUpCWlBGZUtwNjk5Rk05XzhIZHJxNjR5Zlg2SkxvZmlpeTU1NUtaR01SSXhR?oc=5",
+      "sources": [
+        {
+          "name": "Digital Health News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpDTXo1RU9LdExkSFRZX0FSYko1S2ZWdzhOUng5S2lrZmNra3BpWk9pQmd1bVpWMDRGcHZ0dF9HWFRWLXd0RzBEYWNVaFJRUnZhUkM0T1NCaGpocjc1TWlaLWVvUVFvRVBJeW9nYU1ES0p3dFczRGpobFJjaFVRQ09CQzNNZl8wWnF4NWdJZXk2UUpCWlBGZUtwNjk5Rk05XzhIZHJxNjR5Zlg2SkxvZmlpeTU1NUtaR01SSXhR?oc=5"
         }
       ]
     },
@@ -95,7 +171,7 @@
       "title": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA",
       "source": "Business Wire",
       "description": "Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA Business Wire",
-      "published_at": "2026-12-01T13:40:00+00:00",
+      "published_at": "2026-12-01T08:00:00+00:00",
       "published_display": "01 Dec 2026",
       "official_source": false,
       "coverage_count": 2,
@@ -539,94 +615,6 @@
         {
           "name": "Kalkine Media",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGlZX2hYQWVBRXpUTWlwX2ZmcmpkTkdCNFJwUWFiRWxaelJlc3AwX3hNdlBuSHBFSDYwRzg2c09MRW1FQTVoZ256NUtzS2NZMnpZUmxlN3QyODc5c1BrVW9Xa3pmNEl6Y2R1RmxIaFRMRVhWNzhYTWZIc0pIaEVxS080VlNxMU9ZS0c4eEVjVlVzd3ZldU9JLWpsX2QwUTFwekNldVZabEdQcjhFOEo3alU1TkxmZE1oOHJjOExXUlNmNE1ZX3R0RkF3?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c87f5a44fa33e1dbc7e4",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp: Oct 23, 2026 Labcorp Announces Definitive Agreement to Acquire Millennium Health",
-      "source": "www.marketscreener.com",
-      "description": "Labcorp : Oct 23, 2026 Labcorp Announces Definitive Agreement to Acquire Millennium Health www.marketscreener.com",
-      "published_at": "2026-10-23T12:07:09+00:00",
-      "published_display": "23 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHFfZGx3ZW90SWNtcDkwaG1BSVBsVHdhODl0U1dtdUE2WHA1WnE0My1OOTNOQXZseVU5VkNVX0c2bzY2LUQtMTlyN29VSFBYdk5kVnQyLUlrdzFscFhqTzJ1Q1k2b1JQMFhTVloyUFl1WHNEbm5qS1EwS3NTc0k5d1QxTXNKc0NRdjB5TEZwOVkwQ1dHd3BhSFE5ZExoRi1mRzJkNEYtYUJmUkdCS1VvUC0zN2xLakdjQThROTVyMzh2dEVmMWVIMF84bUowamJ4S1poMlZZSQ?oc=5",
-      "sources": [
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHFfZGx3ZW90SWNtcDkwaG1BSVBsVHdhODl0U1dtdUE2WHA1WnE0My1OOTNOQXZseVU5VkNVX0c2bzY2LUQtMTlyN29VSFBYdk5kVnQyLUlrdzFscFhqTzJ1Q1k2b1JQMFhTVloyUFl1WHNEbm5qS1EwS3NTc0k5d1QxTXNKc0NRdjB5TEZwOVkwQ1dHd3BhSFE5ZExoRi1mRzJkNEYtYUJmUkdCS1VvUC0zN2xLakdjQThROTVyMzh2dEVmMWVIMF84bUowamJ4S1poMlZZSQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "833e5b4225ef1997200a",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp Partners with FDA and Charles River to Advance Drug Abuse Assessment Methods",
-      "source": "GuruFocus",
-      "description": "Labcorp (LH) Partners with FDA and Charles River to Advance Drug Abuse Assessment Methods GuruFocus",
-      "published_at": "2026-10-22T22:38:33+00:00",
-      "published_display": "22 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVVE1MlpNdnpSbXlXaVdQZXBNeTlYRjF1QkMwOXJYQXpGQVVGaVpORFJzck5UdHJBbm1qb3ZBQjJMQlZjX0dKcFdFUHB2MWFQVEhJbHpBdkExMTd1ZllhOXE4VF8tWlZ2eDBsRDdwS3NWLWFKT01mUkRzQlNEVEVDb0VfamtaUHBLcG5KTkkzODFMNXpJekhDbnAtWmlCLTR1YkRWWDIxZldENGVKbzF0X2d4T1VxeVM2WHhZYW5DY0FnY1g1?oc=5",
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVVE1MlpNdnpSbXlXaVdQZXBNeTlYRjF1QkMwOXJYQXpGQVVGaVpORFJzck5UdHJBbm1qb3ZBQjJMQlZjX0dKcFdFUHB2MWFQVEhJbHpBdkExMTd1ZllhOXE4VF8tWlZ2eDBsRDdwS3NWLWFKT01mUkRzQlNEVEVDb0VfamtaUHBLcG5KTkkzODFMNXpJekhDbnAtWmlCLTR1YkRWWDIxZldENGVKbzF0X2d4T1VxeVM2WHhZYW5DY0FnY1g1?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f52626762775495cde83",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp, Charles River and FDA Announce Research Collaboration to Advance Preclinical Methods for Evaluating Drug Abuse Potential",
-      "source": "PR Newswire",
-      "description": "Labcorp, Charles River and FDA Announce Research Collaboration to Advance Preclinical Methods for Evaluating Drug Abuse Potential Yahoo Finance",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "official_source": false,
-      "coverage_count": 4,
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbC1KZ3ZJVjJUamJTVDRpa2l6dlFDeEh0cG9HRDhUeFFmSU9XOUdTejlVa3Uxdi1MT1RlcXVpVHlkN0hOR2Fod0tMQVp4WjBDRzNyRGFLai05bk1NUFJ6VEphX3g3SngxalhERExuTy1WZ3lmUy04YS11a0VxV3M0SHp5VFlNZ2xOeTBEYkFGMk5oOVIxc0t4RHV5VDQ3YUVLVmRUZzZ3dkpQOTNqZURhS2h1NnRFbHBWQ1NqNTVGQWY3UXFIcE5McWxpNUQwdEtySE9Yd0ZvckRCcDNTTnRUT19iRWhGTW5hWFFycG1BVXliVlQxaDFVQ1did1FueklFRkhVMTBTalRzZEF4MGd5dGp3?oc=5",
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbC1KZ3ZJVjJUamJTVDRpa2l6dlFDeEh0cG9HRDhUeFFmSU9XOUdTejlVa3Uxdi1MT1RlcXVpVHlkN0hOR2Fod0tMQVp4WjBDRzNyRGFLai05bk1NUFJ6VEphX3g3SngxalhERExuTy1WZ3lmUy04YS11a0VxV3M0SHp5VFlNZ2xOeTBEYkFGMk5oOVIxc0t4RHV5VDQ3YUVLVmRUZzZ3dkpQOTNqZURhS2h1NnRFbHBWQ1NqNTVGQWY3UXFIcE5McWxpNUQwdEtySE9Yd0ZvckRCcDNTTnRUT19iRWhGTW5hWFFycG1BVXliVlQxaDFVQ1did1FueklFRkhVMTBTalRzZEF4MGd5dGp3?oc=5"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUFyaEFnWWRRcWR2Si1aVE92UFg4QVFCN05RSzNxUkphb19SV1Vvczd0bk1sUHA3eDdkVnZEVWo1UUZ1cUJ1NlNkMHlkVGFVT3JVTlVFMWMybmRlbHNQajdDVGVxcmxxWl9TanZkN0g3YjFrSWx1ZFN3aFJXUnVQYmZzZkU4bW1UTUhJQmFOWl9mT0c2N0FiMnB5NzRGczlQYjdYa3ROanFLNklseEdGQndmTi1TWHpBZGdr?oc=5"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVVE1MlpNdnpSbXlXaVdQZXBNeTlYRjF1QkMwOXJYQXpGQVVGaVpORFJzck5UdHJBbm1qb3ZBQjJMQlZjX0dKcFdFUHB2MWFQVEhJbHpBdkExMTd1ZllhOXE4VF8tWlZ2eDBsRDdwS3NWLWFKT01mUkRzQlNEVEVDb0VfamtaUHBLcG5KTkkzODFMNXpJekhDbnAtWmlCLTR1YkRWWDIxZldENGVKbzF0X2d4T1VxeVM2WHhZYW5DY0FnY1g1?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczBCUThKWFhId1BvZWhjYm5lVUdYT0FvQmprUGtCYzBUWmFNUVdDV3JjdExUbTExaGp3Xzk4Z1VkNTk3MlpHOWx5SGlielZRSEwwdV8weFVtMS1icjJKZGQtSjZEdDZmeDZjYlhfc0xzYldLN2Z2c1hkZDBkVENmVzhmYllrNUNhYWt6VXgxbF83R0l0cFZDcWx0Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "c64e662f2d0aff88c259",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp Acquires Myriad Genetics’ Prenatal Testing Business for $210M",
-      "source": "Femtech Insider",
-      "description": "Labcorp Acquires Myriad Genetics’ Prenatal Testing Business for $210M Femtech Insider",
-      "published_at": "2026-10-21T07:00:00+00:00",
-      "published_display": "21 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0FHa3lCM3psNE1HcnIxN3JhTWtaYUVZNDR5MXU1Mmd1VTZxbjl6V0lmcWpOWGtGV01teGU3UEZVZHotdDFNcmhWT0dRUXROdWFlNzhpSVBYcWx6WFUwT0R2eE5VSU1ENzBtSkoydzJNQjJuQlNDb1NMRllTWFlFd0c5NHVEOGtzU1EzaXBvLVF1OVl4N284bUlVRQ?oc=5",
-      "sources": [
-        {
-          "name": "Femtech Insider",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0FHa3lCM3psNE1HcnIxN3JhTWtaYUVZNDR5MXU1Mmd1VTZxbjl6V0lmcWpOWGtGV01teGU3UEZVZHotdDFNcmhWT0dRUXROdWFlNzhpSVBYcWx6WFUwT0R2eE5VSU1ENzBtSkoydzJNQjJuQlNDb1NMRllTWFlFd0c5NHVEOGtzU1EzaXBvLVF1OVl4N284bUlVRQ?oc=5"
         }
       ]
     }
