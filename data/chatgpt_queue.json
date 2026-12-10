@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:03:57.845528+05:30",
-  "generated_at_display": "09 Dec 2026, 7:03 PM IST",
+  "generated_at": "2026-12-10T09:12:54.651248+05:30",
+  "generated_at_display": "10 Dec 2026, 9:12 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 505,
+  "remaining_unsummarized_count": 514,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,25 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "bfbf0d619f772b36d004",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp links lab results to ChatGPT via OpenAI collaboration",
+      "source": "StreetInsider",
+      "description": "Labcorp links lab results to ChatGPT via OpenAI collaboration StreetInsider",
+      "published_at": "2026-12-09T21:04:24+00:00",
+      "published_display": "09 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0kxb1Q3ZlVMa3p1MmgxMGVRLTl5RjFwRFJOdl9PNlhRUk5vZEVSTk1rTmlGTDZwU1RSTUplTFowSFp3bC1uYVZlRXdWYVkzZTJ6TloyZ1l3WC0xaHhZc0h1aUNzczBtMC1Eb3RiNVVscHR5ZWctMUtCaHNrY205aGdjRVNnS3pXQXFUU3VUdVNLbFZJTl9NMFRNYzhLd1RFVE82M2N6NGRaWWlGSXF5MGJXWHRqNHdaeUJYTw?oc=5",
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0kxb1Q3ZlVMa3p1MmgxMGVRLTl5RjFwRFJOdl9PNlhRUk5vZEVSTk1rTmlGTDZwU1RSTUplTFowSFp3bC1uYVZlRXdWYVkzZTJ6TloyZ1l3WC0xaHhZc0h1aUNzczBtMC1Eb3RiNVVscHR5ZWctMUtCaHNrY205aGdjRVNnS3pXQXFUU3VUdVNLbFZJTl9NMFRNYzhLd1RFVE82M2N6NGRaWWlGSXF5MGJXWHRqNHdaeUJYTw?oc=5"
         }
       ]
     },
@@ -608,25 +627,6 @@
         {
           "name": "Femtech Insider",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS0FHa3lCM3psNE1HcnIxN3JhTWtaYUVZNDR5MXU1Mmd1VTZxbjl6V0lmcWpOWGtGV01teGU3UEZVZHotdDFNcmhWT0dRUXROdWFlNzhpSVBYcWx6WFUwT0R2eE5VSU1ENzBtSkoydzJNQjJuQlNDb1NMRllTWFlFd0c5NHVEOGtzU1EzaXBvLVF1OVl4N284bUlVRQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "5fcc5a2f037d10b1924d",
-      "company": "Quest Diagnostics",
-      "category": "Partnership, M&A",
-      "title": "Quest Diagnostics collaborates with Waters on at-home cervical cancer screening: Can DGX break above $237.25?",
-      "source": "Traders Union",
-      "description": "Quest Diagnostics collaborates with Waters Corp on at-home cervical cancer screening: Can DGX break above $237.25? Traders Union",
-      "published_at": "2026-10-20T23:14:29+00:00",
-      "published_display": "20 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGkxZll6UFFKWExxX0cta3EtdnRPYjVkcGVHbkFseUZ6bEdzVXlGRElQdG9WZXRmcTh6dkVrRTgySTRGZ3JvX0dfczEyQXl3WndVbmVnWUhBN0dQOVBUZkt2d2ctMi1sSk5xV0JoNXNmTGdNY3dFZjRXMVdrN19rZFUtZDEzSk5tY3BnQm5OeHFoRVBD?oc=5",
-      "sources": [
-        {
-          "name": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGkxZll6UFFKWExxX0cta3EtdnRPYjVkcGVHbkFseUZ6bEdzVXlGRElQdG9WZXRmcTh6dkVrRTgySTRGZ3JvX0dfczEyQXl3WndVbmVnWUhBN0dQOVBUZkt2d2ctMi1sSk5xV0JoNXNmTGdNY3dFZjRXMVdrN19rZFUtZDEzSk5tY3BnQm5OeHFoRVBD?oc=5"
         }
       ]
     }
