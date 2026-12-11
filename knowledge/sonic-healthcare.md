@@ -1,7 +1,7 @@
 # Sonic Healthcare News
 
-- **Repository generated:** 11 Dec 2026, 5:04 AM IST
-- **Distinct events in this file:** 28
+- **Repository generated:** 11 Dec 2026, 9:20 PM IST
+- **Distinct events in this file:** 27
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
 
@@ -330,15 +330,3 @@
   - TradingView: https://news.google.com/rss/articles/CBMickFVX3lxTE9RMXBQOFhWa1pCZTViOGNZZWl4am5lNzR1c3RiMm9OSzlwVDV1bFFFVEM0MFh5UVJ4TllYcVRfMnZ0bGdPX3pZYVUzckl4V2dibFNmREoyb0N1bnVxZzhsTmEyc19PREdwMlBieG9sYkVqZw?oc=5
 
 **Feed description:** Sonic Healthcare Limited Revenue Breakdown – HAN:SAB TradingView
-
-## 28. Which Markets Are Lifting Sonic Healthcare Revenue?
-
-- **Company:** Sonic Healthcare
-- **Publication date:** 14 Sep 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Kalkine Media: https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXN0bGh4cjhxQ2JWakNwa3RNZVJ3UmpWSWRXUkpWOHFlVGZHSmh3RjlNZk9QRGRtb3p6SGZGbW52VERjbW9EZ2FndHVPQnhIWkVXYVk2YWc5S0dtYnk4cVFCV2lrNVpNXzNuZjY2eVJfWERaUmhkblBPZEhzWUFYdnJ4TmtubnN2b2g0MVV1UVlMdXZIMUFPZ2FERnpYS2RMcGxyNHRB?oc=5
-
-**Feed description:** Which Markets Are Lifting Sonic Healthcare (ASX:SHL) Revenue? kalkinemedia.com

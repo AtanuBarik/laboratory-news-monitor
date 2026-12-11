@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T06:05:38.779678+05:30",
-  "generated_at_display": "11 Dec 2026, 6:05 AM IST",
+  "generated_at": "2026-12-11T21:20:54.301147+05:30",
+  "generated_at_display": "11 Dec 2026, 9:20 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 529,
+  "remaining_unsummarized_count": 519,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,44 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3078978f7f571bd42bba",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT",
+      "source": "GuruFocus",
+      "description": "Quest Diagnostics (DGX) Partners With OpenAI to Link Lab Results to ChatGPT GuruFocus",
+      "published_at": "2026-12-10T23:44:23+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4682007cb645172a31a1",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT",
+      "source": "www.marketscreener.com",
+      "description": "Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT www.marketscreener.com",
+      "published_at": "2026-12-10T22:38:00+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQnl0NlBDSmhoS19ocGVuLVlPU3Q4aVdIcTBDc0NXUzJpTFFvc0Z2aXJUSExZVEw5T1UxMVJ1aU9ocHJaS3ZjMUgtYlo3SUk0Ql80R1BhYmZ2d3NTbHRoWXZsdnBlMkhoMVdQNUN6d2V2bWpseTkxMmNkazhTdGFiaWpuN3R1dmRUQXpYcW9wS0NyRlE3dXNBVjZXS2dZLVc2NGM0Y0hCTzFQc3o1Tm5JaXRVdGR0ZXFWdUdqWldINmRoaVNpa1prQWZIZUJwbTJZdG1QWnFSbXlLZkVZbk9vUWE1TUNOYXIw?oc=5",
+      "sources": [
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQnl0NlBDSmhoS19ocGVuLVlPU3Q4aVdIcTBDc0NXUzJpTFFvc0Z2aXJUSExZVEw5T1UxMVJ1aU9ocHJaS3ZjMUgtYlo3SUk0Ql80R1BhYmZ2d3NTbHRoWXZsdnBlMkhoMVdQNUN6d2V2bWpseTkxMmNkazhTdGFiaWpuN3R1dmRUQXpYcW9wS0NyRlE3dXNBVjZXS2dZLVc2NGM0Y0hCTzFQc3o1Tm5JaXRVdGR0ZXFWdUdqWldINmRoaVNpa1prQWZIZUJwbTJZdG1QWnFSbXlLZkVZbk9vUWE1TUNOYXIw?oc=5"
         }
       ]
     },
@@ -94,12 +132,16 @@
       "published_at": "2026-12-10T09:24:00+00:00",
       "published_display": "10 Dec 2026",
       "official_source": false,
-      "coverage_count": 1,
+      "coverage_count": 2,
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpDTXo1RU9LdExkSFRZX0FSYko1S2ZWdzhOUng5S2lrZmNra3BpWk9pQmd1bVpWMDRGcHZ0dF9HWFRWLXd0RzBEYWNVaFJRUnZhUkM0T1NCaGpocjc1TWlaLWVvUVFvRVBJeW9nYU1ES0p3dFczRGpobFJjaFVRQ09CQzNNZl8wWnF4NWdJZXk2UUpCWlBGZUtwNjk5Rk05XzhIZHJxNjR5Zlg2SkxvZmlpeTU1NUtaR01SSXhR?oc=5",
       "sources": [
         {
           "name": "Digital Health News",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpDTXo1RU9LdExkSFRZX0FSYko1S2ZWdzhOUng5S2lrZmNra3BpWk9pQmd1bVpWMDRGcHZ0dF9HWFRWLXd0RzBEYWNVaFJRUnZhUkM0T1NCaGpocjc1TWlaLWVvUVFvRVBJeW9nYU1ES0p3dFczRGpobFJjaFVRQ09CQzNNZl8wWnF4NWdJZXk2UUpCWlBGZUtwNjk5Rk05XzhIZHJxNjR5Zlg2SkxvZmlpeTU1NUtaR01SSXhR?oc=5"
+        },
+        {
+          "name": "MedTech Dive",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi1WeVRtVmlZTV83RVgtWVdVLVB1SnJPR1JKbk1SRlMyUWsyekNGcHVqZVMyUXhISnVhMk4xWVBWQlBQbnFkd09xdTdXWm5zR3pOQVNfXzgyMWJQZHVCS0h1ODBNcExaeEg2UENVWENaT1lKem9BZEcwckNuM3RTOFVTd2dlSG4zMGFJSWptYnBQVVNheEpTVEYyeUwzeFJVS3p6NWJyTV82bjdp?oc=5"
         }
       ]
     },
@@ -577,44 +619,6 @@
         {
           "name": "Pulse 2.0",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMExyRUNndG9hRzE2SVQxYVU0ZmI4ZGxZLUcyMTBKeVI5Mkw0N1ZVdTAtdlR5UkJPWUQwUnYybkRLQkxVSGdDWXozM2ZhcW9NREpPYVNHWDRVMV9EZk5mcHZyZ2diVFVZRjNPcGlyNExRbmI4WFo0YnpvNEE0a2RUemRualRoTEs5a3FWeExVV1lwVmJJaTVPQklLZW9VTFk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "9af4729695d2c7a5b196",
-      "company": "Quest Diagnostics",
-      "category": "Partnership, M&A",
-      "title": "Quest Diagnostics Director Timothy L. Main Acquires 18 Shares Through Dividend Reinvestment Plan",
-      "source": "Kalkine Media",
-      "description": "Quest Diagnostics Director Timothy L. Main Acquires 18 Shares Through Dividend Reinvestment Plan Kalkine Media",
-      "published_at": "2026-10-23T23:36:26+00:00",
-      "published_display": "23 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObm1QQjJJUXBySTZaS2hXQjZSajB5d2E4Tmx0SFlIaXhDdGxtdkFIUmQ2Q3BMNnprMThuM2tzR0RvZ2V5dEpXSURoSFJrdGZXU0lEaDh5SWJoZTdmVjM1eFVqVU82UWw0UWRSOU9qQ2dvOWxHdkMtNEhIOG4yUEg2bDIwRDFzZjktUFlrRjItMWR5NU51ZVpnMHdvbm5NQ1RBeGZ4NXZCOENaVlA1NFdwY3RWdUNMZXRlZnE3ZGcyLWUxZUhFak05aGFIMUQyZFZGUWVabmJpUWhQZw?oc=5",
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObm1QQjJJUXBySTZaS2hXQjZSajB5d2E4Tmx0SFlIaXhDdGxtdkFIUmQ2Q3BMNnprMThuM2tzR0RvZ2V5dEpXSURoSFJrdGZXU0lEaDh5SWJoZTdmVjM1eFVqVU82UWw0UWRSOU9qQ2dvOWxHdkMtNEhIOG4yUEg2bDIwRDFzZjktUFlrRjItMWR5NU51ZVpnMHdvbm5NQ1RBeGZ4NXZCOENaVlA1NFdwY3RWdUNMZXRlZnE3ZGcyLWUxZUhFak05aGFIMUQyZFZGUWVabmJpUWhQZw?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "a6f3e0ca5a56b03f492d",
-      "company": "Quest Diagnostics",
-      "category": "Partnership, M&A",
-      "title": "Patrick Plewman Acquires 41 Quest Diagnostics Shares via Dividend Reinvestment Plan",
-      "source": "Kalkine Media",
-      "description": "Patrick Plewman Acquires 41 Quest Diagnostics Shares via Dividend Reinvestment Plan Kalkine Media",
-      "published_at": "2026-10-23T23:36:26+00:00",
-      "published_display": "23 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGlZX2hYQWVBRXpUTWlwX2ZmcmpkTkdCNFJwUWFiRWxaelJlc3AwX3hNdlBuSHBFSDYwRzg2c09MRW1FQTVoZ256NUtzS2NZMnpZUmxlN3QyODc5c1BrVW9Xa3pmNEl6Y2R1RmxIaFRMRVhWNzhYTWZIc0pIaEVxS080VlNxMU9ZS0c4eEVjVlVzd3ZldU9JLWpsX2QwUTFwekNldVZabEdQcjhFOEo3alU1TkxmZE1oOHJjOExXUlNmNE1ZX3R0RkF3?oc=5",
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRGlZX2hYQWVBRXpUTWlwX2ZmcmpkTkdCNFJwUWFiRWxaelJlc3AwX3hNdlBuSHBFSDYwRzg2c09MRW1FQTVoZ256NUtzS2NZMnpZUmxlN3QyODc5c1BrVW9Xa3pmNEl6Y2R1RmxIaFRMRVhWNzhYTWZIc0pIaEVxS080VlNxMU9ZS0c4eEVjVlVzd3ZldU9JLWpsX2QwUTFwekNldVZabEdQcjhFOEo3alU1TkxmZE1oOHJjOExXUlNmNE1ZX3R0RkF3?oc=5"
         }
       ]
     }
