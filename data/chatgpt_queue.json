@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T22:35:26.346249+05:30",
-  "generated_at_display": "11 Dec 2026, 10:35 PM IST",
+  "generated_at": "2026-12-12T15:26:13.041373+05:30",
+  "generated_at_display": "12 Dec 2026, 3:26 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 519,
+  "remaining_unsummarized_count": 520,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,25 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "e104e7495f826be7de47",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics begins a collaboration with OpenAI as stock holds steady",
+      "source": "Traders Union",
+      "description": "Quest Diagnostics begins a collaboration with OpenAI as stock holds steady Traders Union",
+      "published_at": "2026-12-11T20:35:47+00:00",
+      "published_display": "11 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEZQbFdJUmtucHljVVhpd0NZSy0weUtwSldxcFE3a25uazdQbHZZZVl4aEJrejNiNXBNaXp5NExYTWxRb0R3cWwzQ1hJSnp6UnVDRUNCbERRc3A0R1N2NzhCSmRGSjZZQWppNlhVSjBMQkJBMm13dTl5d3VaZnlxaFZqTlZ5eWh5TzNsbmI0dl8?oc=5",
+      "sources": [
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEZQbFdJUmtucHljVVhpd0NZSy0weUtwSldxcFE3a25uazdQbHZZZVl4aEJrejNiNXBNaXp5NExYTWxRb0R3cWwzQ1hJSnp6UnVDRUNCbERRc3A0R1N2NzhCSmRGSjZZQWppNlhVSjBMQkJBMm13dTl5d3VaZnlxaFZqTlZ5eWh5TzNsbmI0dl8?oc=5"
         }
       ]
     },
@@ -66,18 +85,22 @@
       ]
     },
     {
-      "id": "c138498ceaf573f32e30",
+      "id": "042c91ccb36c40a81059",
       "company": "Labcorp",
       "category": "Partnership, M&A",
       "title": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.",
-      "source": "StreetInsider",
-      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. StreetInsider",
-      "published_at": "2026-12-10T13:17:42+00:00",
+      "source": "Yahoo Finance",
+      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance",
+      "published_at": "2026-12-10T13:15:00+00:00",
       "published_display": "10 Dec 2026",
       "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5",
+      "coverage_count": 2,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
       "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5"
+        },
         {
           "name": "StreetInsider",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5"
@@ -132,7 +155,7 @@
       "published_at": "2026-12-10T09:24:00+00:00",
       "published_display": "10 Dec 2026",
       "official_source": false,
-      "coverage_count": 2,
+      "coverage_count": 4,
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpDTXo1RU9LdExkSFRZX0FSYko1S2ZWdzhOUng5S2lrZmNra3BpWk9pQmd1bVpWMDRGcHZ0dF9HWFRWLXd0RzBEYWNVaFJRUnZhUkM0T1NCaGpocjc1TWlaLWVvUVFvRVBJeW9nYU1ES0p3dFczRGpobFJjaFVRQ09CQzNNZl8wWnF4NWdJZXk2UUpCWlBGZUtwNjk5Rk05XzhIZHJxNjR5Zlg2SkxvZmlpeTU1NUtaR01SSXhR?oc=5",
       "sources": [
         {
@@ -142,6 +165,14 @@
         {
           "name": "MedTech Dive",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi1WeVRtVmlZTV83RVgtWVdVLVB1SnJPR1JKbk1SRlMyUWsyekNGcHVqZVMyUXhISnVhMk4xWVBWQlBQbnFkd09xdTdXWm5zR3pOQVNfXzgyMWJQZHVCS0h1ODBNcExaeEg2UENVWENaT1lKem9BZEcwckNuM3RTOFVTd2dlSG4zMGFJSWptYnBQVVNheEpTVEYyeUwzeFJVS3p6NWJyTV82bjdp?oc=5"
+        },
+        {
+          "name": "Healthcare Dive",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2NwXzhQWGkzQTlYbC1RbjU3S0lqNUdNcFJJX1pNMTNmNTMzYzN5SUxzTUVlNGRGWThUcjd4d3FSS05idW8tNTE1N0xWWjRqLWVVdWx3RHgwancxdjF5YmxkVkNkWGdXRHFOMDdlR2NPLXJOZURwTklXX0NvSnNCZk02R1RIOUh5a3QycUItQ3pfM3RXSC12NW9sc21fU29Ed2VlYndFN09VZ2RMYXg0QQ?oc=5"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUWdhNDYwNC1XU1dPMERhSm41NVBBNW96cmdGN0tOXzkxSS1VeWpTbmF1cmJTNXdjVXdfdV9tX0M1bmZYYWNVaDY4Z0IzUzB5bkVRZU4zWWE0a1JvN1FGTmtvQklMWG1MYVNSZlNaYkRPUXprV3RPRFdHLXNCaEpUTTdvNl9Eb1dJRWhPV2V4T3czQQ?oc=5"
         }
       ]
     },
@@ -600,25 +631,6 @@
         {
           "name": "The Business Journals",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUZLUXpBOWRCTDZGZTY2MWtWMzNBSlBicDVyUnM3ZFlxRGFCdmIxQUN1Z2VJOThkWnNIWVJZRENibTQydVBtSE4yTVg5dGhVaDNCaXdDQTZOYWt0VHhYOGJ4RGpzenlUTVFwRE1adlR5MGc0bGl3NC1pQUV3bllOLTBmV0pfS1BBZ2hCRDdabEFFMFJDN3pGRzdkcE9JQkFIZm50NFkwUTk?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "f0241f6067828cd976a4",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp To Acquire Millennium Health To Expand Toxicology Testing Capabilities",
-      "source": "Pulse 2.0",
-      "description": "Labcorp To Acquire Millennium Health To Expand Toxicology Testing Capabilities Pulse 2.0",
-      "published_at": "2026-10-25T03:36:48+00:00",
-      "published_display": "25 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMExyRUNndG9hRzE2SVQxYVU0ZmI4ZGxZLUcyMTBKeVI5Mkw0N1ZVdTAtdlR5UkJPWUQwUnYybkRLQkxVSGdDWXozM2ZhcW9NREpPYVNHWDRVMV9EZk5mcHZyZ2diVFVZRjNPcGlyNExRbmI4WFo0YnpvNEE0a2RUemRualRoTEs5a3FWeExVV1lwVmJJaTVPQklLZW9VTFk?oc=5",
-      "sources": [
-        {
-          "name": "Pulse 2.0",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMExyRUNndG9hRzE2SVQxYVU0ZmI4ZGxZLUcyMTBKeVI5Mkw0N1ZVdTAtdlR5UkJPWUQwUnYybkRLQkxVSGdDWXozM2ZhcW9NREpPYVNHWDRVMV9EZk5mcHZyZ2diVFVZRjNPcGlyNExRbmI4WFo0YnpvNEE0a2RUemRualRoTEs5a3FWeExVV1lwVmJJaTVPQklLZW9VTFk?oc=5"
         }
       ]
     }

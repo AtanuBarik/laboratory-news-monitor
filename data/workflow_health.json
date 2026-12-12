@@ -1,16 +1,16 @@
 {
-  "last_run_at": "2026-12-11T21:20:54.601103+05:30",
-  "last_run_display": "11 Dec 2026, 9:20 PM IST",
-  "next_update_at": "2026-12-12T00:17:00+05:30",
-  "next_update_display": "12 Dec 2026, 12:17 AM IST",
+  "last_run_at": "2026-12-12T15:26:13.446674+05:30",
+  "last_run_display": "12 Dec 2026, 3:26 PM IST",
+  "next_update_at": "2026-12-12T18:17:00+05:30",
+  "next_update_display": "12 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST",
-  "news_item_count": 519,
-  "raw_relevant_item_count": 711,
-  "duplicates_merged": 111,
+  "news_item_count": 520,
+  "raw_relevant_item_count": 697,
+  "duplicates_merged": 97,
   "fetch_failures": [],
   "chatgpt_queue_count": 30,
-  "chatgpt_remaining_unsummarized": 519,
+  "chatgpt_remaining_unsummarized": 520,
   "email_status": "awaiting_chatgpt_summaries",
   "email_summary_provider": "Awaiting ChatGPT Scheduled Task",
-  "last_email_check": "11 Dec 2026, 6:05 AM IST"
+  "last_email_check": "11 Dec 2026, 10:35 PM IST"
 }
