@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 12 Dec 2026, 3:26 PM IST
+- **Repository generated:** 13 Dec 2026, 10:25 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -236,7 +236,7 @@
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
 - **Category:** Product & Services
-- **Coverage count:** 6
+- **Coverage count:** 7
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance Singapore: https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1PSWhxbG15Ynp2UmVNaDJscWR4a0VMMkMwWVMxci1EUTBMWFBzbnNBaW03WDRGc1ZBdzVJOHFfdzlGQ2FBTGt4TV92ZEVMWDE1MTQxSnNPemtNZzVYVzN4UktsS3JpeVV0ak1jUXVCelBCX01ISkowSzhfX1ZWMkYzMVF3S3Z4eThTb3JlejVIZmc4?oc=5
@@ -245,6 +245,7 @@
   - MobiHealthNews: https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThfaVJKRHBkZGtkYlB2S3R6ZldqYXdFN2FYWXVVclN3cFo0R2ktcmh0RmRlTWhCTE9hdGJ3cHRwMFl2TDhmYWx1akJXekh1ZXozRl82Z0djYjZZdFNWNjItQ2JhWnQzdk1DSHlUdThkSWg4SDF5cUtVc01aVWpmU1Zlci0tZFd4NjhFVXFZTk02UDNFQjc2Qw?oc=5
   - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHJVZERoUGtQLWJteGRHbk03QnNwNkxYUEw3eWxSWWRISFdQdlMyTmpiY0gxUy1URkNobXdSY0s1OTBPRThhLWg1cVYxVm5Jb25ZdkFuMjl0NDFWR0F6emJ5cmZPTGxJa1RsTV9NOVFHSmRxWF85eXBiVG5GQ2VWeU40T0JEOTQyd3hVcS1tWkhoTDBqMGFRZ3gwRFFmMmU0UlFzeXJuaFl5V1B3NXJZR1dJMzRkQV9JdWN6RzREVGszdFdlVmZteEZaaGpnVjB6ak1uX2ZUNzNwWWdpR3YybHMyMkt5VURCMnQyamk3NEZIYldB?oc=5
   - HLTH: https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBLcktZTXFaRjFUNm9nelJMT0l4enVIb0ZSSHh6Xy1MYXFPeURldnRfUS0yZTh6aEdwdmREcExfYUtNRnAwVFBmWVV1dHN2ZFZ5cjJDdzVDZEFfZHh4aUpzSGR4YWtQcjZZVWl3RXpaRERuMWYycVM2MHdWME1Ea0tmS0YtY3RwTUwtcU1YdkR4Mk5ZLWRIakFVbw?oc=5
+  - TradingView: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5
 
 **Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
 
@@ -348,22 +349,7 @@
 
 **Feed description:** Triad-based Labcorp reaches $145k settlement over disability discrimination allegations FOX8 WGHP
 
-## 28. Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?
-
-- **Company:** Labcorp
-- **Publication date:** 02 Dec 2026
-- **Category:** Clinical, R&D
-- **Coverage count:** 4
-- **Official source involved:** No
-- **Sources:**
-  - TradingView: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXV4TjVsbFdsbHdBTHVHczRnSXlNSGxwa0ExemdzSHMxdklRSnlvbDBMUmZRNU9ETFVqTDcwR0RxUFAwNjdkZVAxdkFIdklUdjhDbFd6SmpDNXhBRFN5U0IwelNydW4yZjZEY1RwcTB0ZERJOUpnYXFlX3l4aTdSWXNId0tlclBNSzJ5ZExjSTB4NVpQYTVGZEk5d0pmbkFBTnZpanlMMkFSTjBzaHhYR29PZWxRSUxjUEVwUWx6NUg?oc=5
-  - Zacks Investment Research: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVBFZ0otQVV1OVNWUTg0U2xpVmV1bE16d015b3lhZV9yTzNTUFgtTmhYdXNrbk1UZ095VmlSdkQwSTduTkU0MklieXVfal8yVkxwdlcwWTJ2dDJKNEIxWUJDbHdXVjJGejFyeDJVbGFoWU5Yby1XYnd1UVZYb3U2YXJ3WHV2dnVaOUEyaUdFOGJNbmZIYzBvaS1zOEFrNUl6ZS1kX05VTGxmZw?oc=5
-  - Nasdaq: https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMijgFBVV95cUxNelJEbUxGLTh4TjN0Yjhpazd2TnFOaEJsVGdSS0FZUVJTYmZNLXRLNlRxWlRVV0w4a2FSNUY4RTB6d3ZSRG02TF9YSUlLdmh5SDdUa0FiNXRCeFJYc3lGY2ItVDVsSGZQQnFIMHR4SnpXcndFdlNUcmJjUnlodDJTY3daWWxSNFhidmhVVm93?oc=5
-
-**Feed description:** Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research
-
-## 29. Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New
+## 28. Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New
 
 - **Company:** Labcorp
 - **Publication date:** 02 Dec 2026
@@ -374,6 +360,21 @@
   - openPR.com: https://news.google.com/rss/articles/CBMimwFBVV95cUxQMzVCQ3lSOG1tZUtnQ005Zlg5YUxTTnV6ZkQwZTJGTVR0a09DOG5sOXBXY3M0VnVWN1h4WXpCcGZlZ0tCajlzazBLcVpVSktFcWtiWkFXR0JIb2NTTDNhZmRBT0Z4SV9WM2dwY3c1blhqTjRPcjB2WWw5OUloenlzbEcyZkswTEt0SkxhbFlaMWEwVEEyWkRESTFwVQ?oc=5
 
 **Feed description:** Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New openPR.com
+
+## 29. Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?
+
+- **Company:** Labcorp
+- **Publication date:** 02 Dec 2026
+- **Category:** Clinical, R&D
+- **Coverage count:** 4
+- **Official source involved:** No
+- **Sources:**
+  - Nasdaq: https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5
+  - TradingView: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXV4TjVsbFdsbHdBTHVHczRnSXlNSGxwa0ExemdzSHMxdklRSnlvbDBMUmZRNU9ETFVqTDcwR0RxUFAwNjdkZVAxdkFIdklUdjhDbFd6SmpDNXhBRFN5U0IwelNydW4yZjZEY1RwcTB0ZERJOUpnYXFlX3l4aTdSWXNId0tlclBNSzJ5ZExjSTB4NVpQYTVGZEk5d0pmbkFBTnZpanlMMkFSTjBzaHhYR29PZWxRSUxjUEVwUWx6NUg?oc=5
+  - Zacks Investment Research: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVBFZ0otQVV1OVNWUTg0U2xpVmV1bE16d015b3lhZV9yTzNTUFgtTmhYdXNrbk1UZ095VmlSdkQwSTduTkU0MklieXVfal8yVkxwdlcwWTJ2dDJKNEIxWUJDbHdXVjJGejFyeDJVbGFoWU5Yby1XYnd1UVZYb3U2YXJ3WHV2dnVaOUEyaUdFOGJNbmZIYzBvaS1zOEFrNUl6ZS1kX05VTGxmZw?oc=5
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMijgFBVV95cUxNelJEbUxGLTh4TjN0Yjhpazd2TnFOaEJsVGdSS0FZUVJTYmZNLXRLNlRxWlRVV0w4a2FSNUY4RTB6d3ZSRG02TF9YSUlLdmh5SDdUa0FiNXRCeFJYc3lGY2ItVDVsSGZQQnFIMHR4SnpXcndFdlNUcmJjUnlodDJTY3daWWxSNFhidmhVVm93?oc=5
+
+**Feed description:** Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research
 
 ## 30. Labcorp to Acquire Select Mako Medical Assets in NC
 

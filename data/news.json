@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T15:26:07.474321+05:30",
-  "generated_at_display": "12 Dec 2026, 3:26 PM IST",
-  "item_count": 520,
-  "raw_relevant_item_count": 697,
-  "duplicates_merged": 97,
+  "generated_at": "2026-12-13T10:25:47.096779+05:30",
+  "generated_at_display": "13 Dec 2026, 10:25 AM IST",
+  "item_count": 518,
+  "raw_relevant_item_count": 692,
+  "duplicates_merged": 92,
   "failures": [],
   "items": [
     {
@@ -53,6 +53,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "begins collaboration holds openai steady stock"
+    },
+    {
+      "id": "4799e457edac57b603a7",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics brings lab results, appointment scheduling to ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmZnbFdpMHpPdFRhU1p6Rk9vbktGX3ZLZUVERzduOVVicXhSbXpqbXZRZlhvTVptNVkyQUxDTUtWODlUem5oTWpJOU1zUU90dW9NWkltWW5DRHdXekNmaGY3c0o1aFBDeEI5cFdMUFpILWFXZ3BMWjIyV1RqbS1RWndwc1ZITkxPcDNsUHREaVJGTGV0eFRPVFpiT3BjbFl4UEE?oc=5",
+      "description": "Quest Diagnostics brings lab results, appointment scheduling to ChatGPT RamaOnHealthcare",
+      "source": "RamaOnHealthcare",
+      "source_url": "https://ramaonhealthcare.com",
+      "source_domain": "ramaonhealthcare.com",
+      "published_at": "2026-12-11T18:09:44+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Leadership Changes",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "RamaOnHealthcare",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmZnbFdpMHpPdFRhU1p6Rk9vbktGX3ZLZUVERzduOVVicXhSbXpqbXZRZlhvTVptNVkyQUxDTUtWODlUem5oTWpJOU1zUU90dW9NWkltWW5DRHdXekNmaGY3c0o1aFBDeEI5cFdMUFpILWFXZ3BMWjIyV1RqbS1RWndwc1ZITkxPcDNsUHREaVJGTGV0eFRPVFpiT3BjbFl4UEE?oc=5",
+          "domain": "ramaonhealthcare.com",
+          "published_at": "2026-12-11T18:09:44+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "appointment brings chatgpt lab results scheduling"
     },
     {
       "id": "b748c077a6c5662e149f",
@@ -997,9 +1021,15 @@
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBLcktZTXFaRjFUNm9nelJMT0l4enVIb0ZSSHh6Xy1MYXFPeURldnRfUS0yZTh6aEdwdmREcExfYUtNRnAwVFBmWVV1dHN2ZFZ5cjJDdzVDZEFfZHh4aUpzSGR4YWtQcjZZVWl3RXpaRERuMWYycVM2MHdWME1Ea0tmS0YtY3RwTUwtcU1YdkR4Mk5ZLWRIakFVbw?oc=5",
           "domain": "hlth.com",
           "published_at": "2026-12-11T20:14:16+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-09T21:00:00+00:00"
         }
       ],
-      "coverage_count": 6,
+      "coverage_count": 7,
       "event_signature": "access chatgpt consumers help integrates lab results services testing"
     },
     {
@@ -1837,48 +1867,6 @@
       "event_signature": "compared competitors daily despite gains stock underperforms wednesday when"
     },
     {
-      "id": "ba154ab0764e779a3c9b",
-      "company": "Labcorp",
-      "title": "Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXV4TjVsbFdsbHdBTHVHczRnSXlNSGxwa0ExemdzSHMxdklRSnlvbDBMUmZRNU9ETFVqTDcwR0RxUFAwNjdkZVAxdkFIdklUdjhDbFd6SmpDNXhBRFN5U0IwelNydW4yZjZEY1RwcTB0ZERJOUpnYXFlX3l4aTdSWXNId0tlclBNSzJ5ZExjSTB4NVpQYTVGZEk5d0pmbkFBTnZpanlMMkFSTjBzaHhYR29PZWxRSUxjUEVwUWx6NUg?oc=5",
-      "description": "Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-12-02T14:15:00+00:00",
-      "published_display": "02 Dec 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXV4TjVsbFdsbHdBTHVHczRnSXlNSGxwa0ExemdzSHMxdklRSnlvbDBMUmZRNU9ETFVqTDcwR0RxUFAwNjdkZVAxdkFIdklUdjhDbFd6SmpDNXhBRFN5U0IwelNydW4yZjZEY1RwcTB0ZERJOUpnYXFlX3l4aTdSWXNId0tlclBNSzJ5ZExjSTB4NVpQYTVGZEk5d0pmbkFBTnZpanlMMkFSTjBzaHhYR29PZWxRSUxjUEVwUWx6NUg?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-02T14:15:00+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVBFZ0otQVV1OVNWUTg0U2xpVmV1bE16d015b3lhZV9yTzNTUFgtTmhYdXNrbk1UZ095VmlSdkQwSTduTkU0MklieXVfal8yVkxwdlcwWTJ2dDJKNEIxWUJDbHdXVjJGejFyeDJVbGFoWU5Yby1XYnd1UVZYb3U2YXJ3WHV2dnVaOUEyaUdFOGJNbmZIYzBvaS1zOEFrNUl6ZS1kX05VTGxmZw?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-12-02T14:31:17+00:00"
-        },
-        {
-          "name": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5",
-          "domain": "nasdaq.com",
-          "published_at": "2026-12-02T14:15:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelJEbUxGLTh4TjN0Yjhpazd2TnFOaEJsVGdSS0FZUVJTYmZNLXRLNlRxWlRVV0w4a2FSNUY4RTB6d3ZSRG02TF9YSUlLdmh5SDdUa0FiNXRCeFJYc3lGY2ItVDVsSGZQQnFIMHR4SnpXcndFdlNUcmJjUnlodDJTY3daWWxSNFhidmhVVm93?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-02T14:15:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "driving gains over past rise stock what year"
-    },
-    {
       "id": "a5be9119fde65694c2d3",
       "company": "Labcorp",
       "title": "Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New",
@@ -1973,6 +1961,48 @@
       ],
       "coverage_count": 5,
       "event_signature": "chart q1ue34 returns seasonal"
+    },
+    {
+      "id": "130a41a1f6d8e8df10f3",
+      "company": "Labcorp",
+      "title": "Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5",
+      "description": "Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "published_display": "02 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2plSWRVS1BHOVA3ajYwQjRINDZrQzZTS1pmY0JCUGFJNUR4a21JOXpxZkVfQXpOMDlfa1hpYl9CN25EaVRSR2hrcGVYRWZ5eDEzTnNEQVlIS1hUN0ZWUUFBUlA2cjhIU0xPQjBLZkt6M0ZDM08yMHNmalZsRFBHdmN0NzAtNTVLdUVLSmk0YlhYOGM?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-02T08:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXV4TjVsbFdsbHdBTHVHczRnSXlNSGxwa0ExemdzSHMxdklRSnlvbDBMUmZRNU9ETFVqTDcwR0RxUFAwNjdkZVAxdkFIdklUdjhDbFd6SmpDNXhBRFN5U0IwelNydW4yZjZEY1RwcTB0ZERJOUpnYXFlX3l4aTdSWXNId0tlclBNSzJ5ZExjSTB4NVpQYTVGZEk5d0pmbkFBTnZpanlMMkFSTjBzaHhYR29PZWxRSUxjUEVwUWx6NUg?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-02T14:15:00+00:00"
+        },
+        {
+          "name": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYVBFZ0otQVV1OVNWUTg0U2xpVmV1bE16d015b3lhZV9yTzNTUFgtTmhYdXNrbk1UZ095VmlSdkQwSTduTkU0MklieXVfal8yVkxwdlcwWTJ2dDJKNEIxWUJDbHdXVjJGejFyeDJVbGFoWU5Yby1XYnd1UVZYb3U2YXJ3WHV2dnVaOUEyaUdFOGJNbmZIYzBvaS1zOEFrNUl6ZS1kX05VTGxmZw?oc=5",
+          "domain": "zacks.com",
+          "published_at": "2026-12-02T14:31:17+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNelJEbUxGLTh4TjN0Yjhpazd2TnFOaEJsVGdSS0FZUVJTYmZNLXRLNlRxWlRVV0w4a2FSNUY4RTB6d3ZSRG02TF9YSUlLdmh5SDdUa0FiNXRCeFJYc3lGY2ItVDVsSGZQQnFIMHR4SnpXcndFdlNUcmJjUnlodDJTY3daWWxSNFhidmhVVm93?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-02T14:15:00+00:00"
+        }
+      ],
+      "coverage_count": 4,
+      "event_signature": "driving gains over past rise stock what year"
     },
     {
       "id": "8c766825093db088eb81",
@@ -15359,90 +15389,12 @@
       ],
       "coverage_count": 2,
       "event_signature": "earnings high near outlook rally stock support trades week"
-    },
-    {
-      "id": "70dfc138316151a4fa5f",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics acquires LifeLabs for $1B (closed August 2024)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWpVRk9YWTV3NVIzZzRxbmp1b0JoWi1zOGR2a2RBY1ljSUNaYnZ2eExLVjZoTTlCT3pYUVh5c0M5TEV3TXh1Q3BhRG9FZFZVVzA4Ui1wbnhlOHBJY0Q2Zy1ZQTFORGJPNUQ1czM4eXAyY01HWlBPWlVaakZxVGt3SEdjeVlheDA5ZG9mal91N0w5Zw?oc=5",
-      "description": "Quest Diagnostics acquires LifeLabs for $1B (closed August 2024) Dealroom.co",
-      "source": "Dealroom",
-      "source_url": "https://app.dealroom.co",
-      "source_domain": "app.dealroom.co",
-      "published_at": "2026-09-19T08:59:41+00:00",
-      "published_display": "19 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVWpVRk9YWTV3NVIzZzRxbmp1b0JoWi1zOGR2a2RBY1ljSUNaYnZ2eExLVjZoTTlCT3pYUVh5c0M5TEV3TXh1Q3BhRG9FZFZVVzA4Ui1wbnhlOHBJY0Q2Zy1ZQTFORGJPNUQ1czM4eXAyY01HWlBPWlVaakZxVGt3SEdjeVlheDA5ZG9mal91N0w5Zw?oc=5",
-          "domain": "app.dealroom.co",
-          "published_at": "2026-09-19T08:59:41+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2024 acquires august closed lifelabs"
-    },
-    {
-      "id": "57ded22a7b767d8330ec",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q1 2026 Earnings Call Transcript",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtY0xONVUzaVlVd3A0aU8wRjRoUVVKNldtT0ZpOGZDVDhWYmlseHBTeE9lM3pBM1pzSGxpYXU2QklPQzZ3T0lzMS1oYjVfNmxtR2I4NmxHdnRBVzFBWTFRcVAzYlByQTVIaFd3VFVKZXg?oc=5",
-      "description": "Quest Diagnostics (DGX) Q1 2026 Earnings Call Transcript fortune.com",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "source_domain": "fortune.com",
-      "published_at": "2026-09-19T05:35:39+00:00",
-      "published_display": "19 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtY0xONVUzaVlVd3A0aU8wRjRoUVVKNldtT0ZpOGZDVDhWYmlseHBTeE9lM3pBM1pzSGxpYXU2QklPQzZ3T0lzMS1oYjVfNmxtR2I4NmxHdnRBVzFBWTFRcVAzYlByQTVIaFd3VFVKZXg?oc=5",
-          "domain": "fortune.com",
-          "published_at": "2026-09-19T05:35:39+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 call earnings transcript"
-    },
-    {
-      "id": "ce7869897003b5c9f2d8",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock gains on strong second quarter figures and Medicare survey impact",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDZhcU42bGoxWHNRc3JlU09ETHJ5amRVOC1lS0JLenRZOFJjTVJCcWFjeWoyMjd1d2NiQlAwM2lQdzRzZ3VsWFJ0SGthV2hCOGxSQm1tajlydkZjNkZNYzd5Um14dlhIYk9BN0FkcVhOZkR2VFZxVG9ncFl4ZzA3VncyTFlBRVZqT2M3VDN2SFdBYWw2N0E4TU1ReHlrU3ZPUWtJenhnN3J0WjZEMFVyOFk0LUdBSDAxenVpUEtLdGxBVUtvaWFYaA?oc=5",
-      "description": "Quest Diagnostics stock gains on strong second quarter figures and Medicare survey impact ad-hoc-news.de",
-      "source": "ad-hoc-news.de",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-17T07:00:00+00:00",
-      "published_display": "17 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWDZhcU42bGoxWHNRc3JlU09ETHJ5amRVOC1lS0JLenRZOFJjTVJCcWFjeWoyMjd1d2NiQlAwM2lQdzRzZ3VsWFJ0SGthV2hCOGxSQm1tajlydkZjNkZNYzd5Um14dlhIYk9BN0FkcVhOZkR2VFZxVG9ncFl4ZzA3VncyTFlBRVZqT2M3VDN2SFdBYWw2N0E4TU1ReHlrU3ZPUWtJenhnN3J0WjZEMFVyOFk0LUdBSDAxenVpUEtLdGxBVUtvaWFYaA?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-17T07:00:00+00:00"
-        },
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMlFTVmpndmRqNFlJWVI3OHA1SUZCWXBfZjk0b1hJeXVkLWlXNFhkLWMxekVJYUd2V1VaQkJSbHZWdkQ4TEpSRUV5T3lGV1JxMjlKaXgtVkFWQzd0MkNFRlFWNUVqQk1rZlVNaEttdElZN0VxX0N5QWhTZ29hSGZCWFRTZGtiYUFKQnBheWg1WnIxRGhCckU4VXBCQXNMdjlJVVJjTGlzTGc0SFdUcFdyd2dscVV1eWlXX2VhYkhXNTFzV0xNekZKZ0psRGRaNXAybC1VczNFbWd1THVjUW14VVVCZjBPYzg?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-17T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "figures gains impact medicare quarter second stock strong survey"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 82,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-12T18:17:00+05:30",
-  "next_update_display": "12 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-13T12:17:00+05:30",
+  "next_update_display": "13 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
