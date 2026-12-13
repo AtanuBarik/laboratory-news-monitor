@@ -1,11 +1,59 @@
 {
-  "generated_at": "2026-12-13T10:25:47.096779+05:30",
-  "generated_at_display": "13 Dec 2026, 10:25 AM IST",
-  "item_count": 518,
-  "raw_relevant_item_count": 692,
-  "duplicates_merged": 92,
+  "generated_at": "2026-12-14T03:48:57.646692+05:30",
+  "generated_at_display": "14 Dec 2026, 3:48 AM IST",
+  "item_count": 520,
+  "raw_relevant_item_count": 683,
+  "duplicates_merged": 86,
   "failures": [],
   "items": [
+    {
+      "id": "f8cc24c710316d4bd239",
+      "company": "Labcorp",
+      "title": "Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPanBZczI2NUVKcjQtOEZuWU8zd3RDZjRKNWI3MjRMOEJSNVoxLVd1TGFSOTJIa1RhTUhDZWJ2LUtOeFk1a3ZNdTVKN3JnQXJHYWIxUmN2NEhHTlBHeURuNkxoaFJTXzMtcnRtNWY1ZGRubFBqVzZRa2l5S21JSV9rNE0wWUh2WlJNemc?oc=5",
+      "description": "Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT Voice of Healthcare",
+      "source": "Voice of Healthcare",
+      "source_url": "https://vohnetwork.com",
+      "source_domain": "vohnetwork.com",
+      "published_at": "2026-12-13T09:15:00+00:00",
+      "published_display": "13 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Voice of Healthcare",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPanBZczI2NUVKcjQtOEZuWU8zd3RDZjRKNWI3MjRMOEJSNVoxLVd1TGFSOTJIa1RhTUhDZWJ2LUtOeFk1a3ZNdTVKN3JnQXJHYWIxUmN2NEhHTlBHeURuNkxoaFJTXzMtcnRtNWY1ZGRubFBqVzZRa2l5S21JSV9rNE0wWUh2WlJNemc?oc=5",
+          "domain": "vohnetwork.com",
+          "published_at": "2026-12-13T09:15:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access chatgpt collaborate expand health information openai testing through"
+    },
+    {
+      "id": "7e5d96fd450efe72e511",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics (0KSX.L) Seasonal returns chart",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORlV4Q1hFZDlxZ2o1bzU2QWJXY2RqVV81b0JwR1c0bW9Ncl9YT0xkUFNJbWc3cTY5S3VCaEs2TmlrQy0tRFFMaXhpRlQ4YTIzd1Rsc2I4WlQyMXp2R1MzX21ZUFk?oc=5",
+      "description": "Quest Diagnostics Incorporated (0KSX.L) Seasonal returns chart Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "source_url": "https://uk.finance.yahoo.com",
+      "source_domain": "uk.finance.yahoo.com",
+      "published_at": "2026-12-12T22:22:33+00:00",
+      "published_display": "12 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORlV4Q1hFZDlxZ2o1bzU2QWJXY2RqVV81b0JwR1c0bW9Ncl9YT0xkUFNJbWc3cTY5S3VCaEs2TmlrQy0tRFFMaXhpRlQ4YTIzd1Rsc2I4WlQyMXp2R1MzX21ZUFk?oc=5",
+          "domain": "uk.finance.yahoo.com",
+          "published_at": "2026-12-12T22:22:33+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "0ksx chart returns seasonal"
+    },
     {
       "id": "2389001f4e394635113e",
       "company": "Labcorp",
@@ -1081,19 +1129,25 @@
       "event_signature": "before dna found relapse test tumour"
     },
     {
-      "id": "f2210477faf55b7080b8",
+      "id": "35a1930b7f6ada1edaf3",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUEyMzR1NktiMm1RU0d4YlY1R09nN0xHdjZ2ZDJiNm5qcnR1U0RhYnVsanhaVlpnLVBBX2ZpX3NIR2RJMGp2RDJFZldqSENzTUdtcGJTVGw0eHQyUlFJRlZGS1NoSmtSUjB2SFZncmc1aTZ2WHZxSTJhZERQTmZjWVo5TVdnbldab0x6UFZJWTZxRG9NWWlhd1ozem9JdWUtcThLenYyc0FVUGItS0NDQ3JjdGZyNE9mbjh0NVNfOHJvQUxJU0RmNmtvM2JIZ0Y1U0E?oc=5",
-      "description": "Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-12-09T10:47:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV3ppRHZBMjJ4c3k3dUNqbFJWLW1IWkVTcTVGcnJCS0xrbmhsQ1pBOGFHZUt2T0t3Y2dialY2NG1yUG10LTBIQ0xSNktBR3JHWGgwU0llRWZUZ1Rmdy00ekFuVy1rbFdDZy1FQUhKMFBnd1VKWVJMYmJhNGd3N2VoREpCTGlqcnpkSi1pSGRZRG9Ca3QtNTZGR2VtQWU2SXNHSVZfXzFLOVYtR1dPaVREX3RwNHFUN052ejZuRVNrSlhzMzQ5TnQ3NTV1d29fUjJQNDJJ?oc=5",
+      "description": "Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo Investing.com India",
+      "source": "Investing.com India",
+      "source_url": "https://in.investing.com",
+      "source_domain": "in.investing.com",
+      "published_at": "2026-12-09T10:06:36+00:00",
       "published_display": "09 Dec 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV3ppRHZBMjJ4c3k3dUNqbFJWLW1IWkVTcTVGcnJCS0xrbmhsQ1pBOGFHZUt2T0t3Y2dialY2NG1yUG10LTBIQ0xSNktBR3JHWGgwU0llRWZUZ1Rmdy00ekFuVy1rbFdDZy1FQUhKMFBnd1VKWVJMYmJhNGd3N2VoREpCTGlqcnpkSi1pSGRZRG9Ca3QtNTZGR2VtQWU2SXNHSVZfXzFLOVYtR1dPaVREX3RwNHFUN052ejZuRVNrSlhzMzQ5TnQ3NTV1d29fUjJQNDJJ?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-12-09T10:06:36+00:00"
+        },
         {
           "name": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMUEyMzR1NktiMm1RU0d4YlY1R09nN0xHdjZ2ZDJiNm5qcnR1U0RhYnVsanhaVlpnLVBBX2ZpX3NIR2RJMGp2RDJFZldqSENzTUdtcGJTVGw0eHQyUlFJRlZGS1NoSmtSUjB2SFZncmc1aTZ2WHZxSTJhZERQTmZjWVo5TVdnbldab0x6UFZJWTZxRG9NWWlhd1ozem9JdWUtcThLenYyc0FVUGItS0NDQ3JjdGZyNE9mbjh0NVNfOHJvQUxJU0RmNmtvM2JIZ0Y1U0E?oc=5",
@@ -1107,7 +1161,7 @@
           "published_at": "2026-12-09T17:48:33+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "275 equal fargo gets rating stock target weight wells"
     },
     {
@@ -1477,9 +1531,15 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcDF3enBnVVlQVnVNbzN1ZkdBTDF4dGhpblQwUFprRjBJM19qUlYzYklKd2lXRzQyUUJ4T2twOTluMEloWTh5T3JBYjlFQ3hoUlRjRjJ0M2M4U0pwel9YbzlnYkpINHdNalNZRjIzRWVQNUZpZHAzMVhKOWd5UW90X3JwQnBhSENtM3o4SWhXLVlrcm11ZVVuWlA4N0tXRTROQThieDZaSjlPUQ?oc=5",
           "domain": "uk.investing.com",
           "published_at": "2026-12-07T04:55:43+00:00"
+        },
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa0xDTjZPbWEwUEhfSFdxdjdPWnNmT2NOYkwyYlN2RkVWX01FOVg1NFM2Sl8tNTlIRmR2VThkRm9LeDR2bDRFNF9VTnhLc3JpelZsbmJWbG1TOXNqdW9lclc4VG9Zb3RqX1ZJdnJqMUt4Y0RtY1EwSm9JY3p0Nm9XdElnTFBCY2ZtVjl1alJ3Qjl5VmdzbjJLSG9NOVVYZWlHN0JmckFodENLRWc?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-12-13T14:24:39+00:00"
         }
       ],
-      "coverage_count": 5,
+      "coverage_count": 6,
       "event_signature": "144 com december form investing"
     },
     {
@@ -2335,9 +2395,15 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5",
           "domain": "au.investing.com",
           "published_at": "2026-12-05T17:20:51+00:00"
+        },
+        {
+          "name": "Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTERUSE5yWlhfNjZnNWFDS196YXVkQmxKaTVsN2RpYVlsOEVtMFV1UUIzR1pCblpMOUN0eHdFVzFwYUZVaHNpd19nS2hheVU0ZzN2dExFM0N3RUhrNGxnRnB4ZVQ2RDlNRElCWmx5VXhDV2pYYlFKUlNXWnlIaWw1Sk9sdnU0T18zNzU5ZFJJNDRYTGVJNzdTaHE5Vk5oZGFReTVoN2RGUXpiZHJ4?oc=5",
+          "domain": "ng.investing.com",
+          "published_at": "2026-12-05T17:20:53+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "150 265 com common investing sells stock svp"
     },
     {
@@ -15391,10 +15457,10 @@
       "event_signature": "earnings high near outlook rally stock support trades week"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 77,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-13T12:17:00+05:30",
-  "next_update_display": "13 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-14T06:17:00+05:30",
+  "next_update_display": "14 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
