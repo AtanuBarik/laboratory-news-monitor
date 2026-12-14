@@ -1,11 +1,59 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 14 Dec 2026, 3:48 AM IST
+- **Repository generated:** 14 Dec 2026, 8:25 PM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
 
-## 1. Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT
+## 1. Quest Diagnostics Expands Meningitis Testing Through Delve Bio Alliance
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 14 Dec 2026
+- **Category:** Partnership, M&A
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - GuruFocus: https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUxLcklDWnFZb2JpZTh3T1lEVXNZOXhLWkFOZV9kUk9CbldlVndqYnRlQmRjcFlnMHZ4OU5udlVpTGcxR0k3M0JSZnNjalVLMGRaenRweG9QcTdFV0ZGcDlzaTk4Ym5SdDNKU2ZzZGpEbzdNWmtuMmk0eDdGSVZuX1M1Tmo4RF9Wdl8xT0ZtOFEtbW1SVXFpcC1pU3h0cUZHQ1A3MnR4LWNGZUxNT2tjQm5UZEg?oc=5
+
+**Feed description:** Quest Diagnostics (DGX) Expands Meningitis Testing Through Delve Bio Alliance GuruFocus
+
+## 2. Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 14 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5
+
+**Feed description:** Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis Yahoo Finance
+
+## 3. Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 14 Dec 2026
+- **Category:** Partnership, M&A
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - ROI-NJ: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5
+
+**Feed description:** Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ
+
+## 4. Labcorp integrates with ChatGPT to support lab results with AI-powered analysis
+
+- **Company:** Labcorp
+- **Publication date:** 13 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - HealthExec: https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5
+
+**Feed description:** Labcorp integrates with ChatGPT to support lab results with AI-powered analysis HealthExec
+
+## 5. Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 13 Dec 2026
@@ -17,7 +65,7 @@
 
 **Feed description:** Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT Voice of Healthcare
 
-## 2. Quest Diagnostics (0KSX.L) Seasonal returns chart
+## 6. Quest Diagnostics (0KSX.L) Seasonal returns chart
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Dec 2026
@@ -29,7 +77,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (0KSX.L) Seasonal returns chart Yahoo Finance UK
 
-## 3. Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform
+## 7. Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform
 
 - **Company:** Labcorp
 - **Publication date:** 11 Dec 2026
@@ -41,7 +89,7 @@
 
 **Feed description:** Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform BigGo Finance
 
-## 4. Quest Diagnostics begins a collaboration with OpenAI as stock holds steady
+## 8. Quest Diagnostics begins a collaboration with OpenAI as stock holds steady
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -53,7 +101,7 @@
 
 **Feed description:** Quest Diagnostics begins a collaboration with OpenAI as stock holds steady Traders Union
 
-## 5. Quest Diagnostics brings lab results, appointment scheduling to ChatGPT
+## 9. Quest Diagnostics brings lab results, appointment scheduling to ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -65,7 +113,7 @@
 
 **Feed description:** Quest Diagnostics brings lab results, appointment scheduling to ChatGPT RamaOnHealthcare
 
-## 6. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
+## 10. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
 
 - **Company:** Labcorp
 - **Publication date:** 11 Dec 2026
@@ -77,7 +125,7 @@
 
 **Feed description:** How Prenatal Testing Deal At Labcorp Holdings (LH) Has Changed Its Investment Story Yahoo Finance
 
-## 7. Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027
+## 11. Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -89,7 +137,7 @@
 
 **Feed description:** Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027 TradingView
 
-## 8. Quest Diagnostics Lab Results Now Connect With ChatGPT Health
+## 12. Quest Diagnostics Lab Results Now Connect With ChatGPT Health
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -101,7 +149,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Lab Results Now Connect With ChatGPT Health GuruFocus
 
-## 9. Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling
+## 13. Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -113,7 +161,7 @@
 
 **Feed description:** Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling marketscreener.com
 
-## 10. Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT
+## 14. Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -125,7 +173,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Partners With OpenAI to Link Lab Results to ChatGPT GuruFocus
 
-## 11. Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT
+## 15. Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -137,7 +185,7 @@
 
 **Feed description:** Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT Unite.AI
 
-## 12. Quest Diagnostics links lab results to ChatGPT via OpenAI deal
+## 16. Quest Diagnostics links lab results to ChatGPT via OpenAI deal
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -149,7 +197,7 @@
 
 **Feed description:** Quest Diagnostics links lab results to ChatGPT via OpenAI deal StreetInsider
 
-## 13. Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT
+## 17. Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -161,7 +209,7 @@
 
 **Feed description:** Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT TipRanks
 
-## 14. Quest Diagnostics Adds ChatGPT Lab Data Access and Scheduling
+## 18. Quest Diagnostics Adds ChatGPT Lab Data Access and Scheduling
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -173,7 +221,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Adds ChatGPT Lab Data Access and Scheduling TradingView
 
-## 15. Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT
+## 19. Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -187,7 +235,7 @@
 
 **Feed description:** Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT www.marketscreener.com
 
-## 16. Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT
+## 20. Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -199,7 +247,7 @@
 
 **Feed description:** Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT www.marketscreener.com
 
-## 17. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
+## 21. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -211,7 +259,7 @@
 
 **Feed description:** Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research
 
-## 18. ChatGPT Health Now Reads Labcorp and Quest Lab Results
+## 22. ChatGPT Health Now Reads Labcorp and Quest Lab Results
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -223,7 +271,7 @@
 
 **Feed description:** ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech
 
-## 19. First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp
+## 23. First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -235,7 +283,7 @@
 
 **Feed description:** First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp GenomeWeb
 
-## 20. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
+## 24. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -247,7 +295,7 @@
 
 **Feed description:** Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test Clinical Lab Products
 
-## 21. Labcorp, FGI partner on next-gen prenatal genetic screening
+## 25. Labcorp, FGI partner on next-gen prenatal genetic screening
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -259,7 +307,7 @@
 
 **Feed description:** Labcorp, FGI partner on next-gen prenatal genetic screening Investing.com
 
-## 22. First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.
+## 26. First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -272,7 +320,7 @@
 
 **Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
 
-## 23. Labcorp, First Genomic Insights announce collaboration
+## 27. Labcorp, First Genomic Insights announce collaboration
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -284,7 +332,7 @@
 
 **Feed description:** Labcorp, First Genomic Insights announce collaboration TipRanks
 
-## 24. Labcorp partners with FGI on prenatal genetic screening platform
+## 28. Labcorp partners with FGI on prenatal genetic screening platform
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -296,7 +344,7 @@
 
 **Feed description:** Labcorp partners with FGI on prenatal genetic screening platform StreetInsider
 
-## 25. Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents
+## 29. Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -311,7 +359,7 @@
 
 **Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
 
-## 26. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
+## 30. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -323,7 +371,7 @@
 
 **Feed description:** Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech
 
-## 27. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
+## 31. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -338,7 +386,7 @@
 
 **Feed description:** Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT Digital Health News
 
-## 28. Quest Diagnostics Balance Sheet: Cash, Debt and Equity Explained
+## 32. Quest Diagnostics Balance Sheet: Cash, Debt and Equity Explained
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -350,7 +398,7 @@
 
 **Feed description:** Quest Diagnostics Balance Sheet: Cash, Debt and Equity Explained Kalkine India
 
-## 29. Sonic Healthcare: ASX 100 Pathology Group Tracks Its Performance Against Guidance
+## 33. Sonic Healthcare: ASX 100 Pathology Group Tracks Its Performance Against Guidance
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 10 Dec 2026
@@ -362,7 +410,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL): ASX 100 Pathology Group Tracks Its Performance Against Guidance Kalkine Media
 
-## 30. Quest Diagnostics stock expands FDA-authorized hepatitis B testing
+## 34. Quest Diagnostics stock expands FDA-authorized hepatitis B testing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -374,7 +422,7 @@
 
 **Feed description:** Quest Diagnostics stock expands FDA-authorized hepatitis B testing ad-hoc-news.de
 
-## 31. Quest Diagnostics CEO sells $29.5M in stock under trading plan
+## 35. Quest Diagnostics CEO sells $29.5M in stock under trading plan
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -386,7 +434,7 @@
 
 **Feed description:** Quest Diagnostics CEO sells $29.5M in stock under trading plan Investing.com
 
-## 32. Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December
+## 36. Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -399,7 +447,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December Investing.com India
 
-## 33. Quest Diagnostics executive sells $1.18M in company stock By Investing.com
+## 37. Quest Diagnostics executive sells $1.18M in company stock By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -411,7 +459,7 @@
 
 **Feed description:** Quest Diagnostics executive sells $1.18M in company stock By Investing.com Investing.com Canada
 
-## 34. Form 4 QUEST DIAGNOSTICS For: Dec 07 Filed by: Plewman Patrick
+## 38. Form 4 QUEST DIAGNOSTICS For: Dec 07 Filed by: Plewman Patrick
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -423,7 +471,7 @@
 
 **Feed description:** Form 4 QUEST DIAGNOSTICS INC For: Dec 07 Filed by: Plewman Patrick StreetInsider
 
-## 35. Labcorp Connects Patient Lab Results to ChatGPT
+## 39. Labcorp Connects Patient Lab Results to ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -436,7 +484,7 @@
 
 **Feed description:** AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter
 
-## 36. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
+## 40. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -448,7 +496,7 @@
 
 **Feed description:** Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT Unite.AI
 
-## 37. Labcorp integrates with ChatGPT so patients can link results and book tests
+## 41. Labcorp integrates with ChatGPT so patients can link results and book tests
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -460,7 +508,7 @@
 
 **Feed description:** Labcorp integrates with ChatGPT so patients can link results and book tests MLQ.ai
 
-## 38. Labcorp integrates lab results and testing into ChatGPT By Investing.com
+## 42. Labcorp integrates lab results and testing into ChatGPT By Investing.com
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -474,7 +522,7 @@
 
 **Feed description:** Labcorp integrates lab results and testing into ChatGPT By Investing.com Investing.com Canada
 
-## 39. Labcorp links lab results to ChatGPT via OpenAI collaboration
+## 43. Labcorp links lab results to ChatGPT via OpenAI collaboration
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -486,7 +534,7 @@
 
 **Feed description:** Labcorp links lab results to ChatGPT via OpenAI collaboration StreetInsider
 
-## 40. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
+## 44. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -504,7 +552,7 @@
 
 **Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
 
-## 41. Labcorp Adds Lab Results and Testing Access Through ChatGPT
+## 45. Labcorp Adds Lab Results and Testing Access Through ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -516,7 +564,7 @@
 
 **Feed description:** Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView
 
-## 42. Quest Diagnostics test found tumour DNA before relapse
+## 46. Quest Diagnostics test found tumour DNA before relapse
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -528,7 +576,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine
 
-## 43. Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo
+## 47. Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -542,7 +590,7 @@
 
 **Feed description:** Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo Investing.com India
 
-## 44. Quest Diagnostics stock price, news, quote and history
+## 48. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -555,7 +603,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada
 
-## 45. Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros
+## 49. Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -567,7 +615,7 @@
 
 **Feed description:** Copart tops Cramer's latest stock calls as he backs Quest Diagnostics and warns on Dutch Bros Traders Union
 
-## 46. Sonic Healthcare: ASX 100 Diagnostics Group Anchors Its Year on Guidance
+## 50. Sonic Healthcare: ASX 100 Diagnostics Group Anchors Its Year on Guidance
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 09 Dec 2026
@@ -579,7 +627,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL): ASX 100 Diagnostics Group Anchors Its Year on Guidance Kalkine Media
 
-## 47. Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement
+## 51. Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement
 
 - **Company:** Labcorp
 - **Publication date:** 08 Dec 2026
@@ -591,7 +639,7 @@
 
 **Feed description:** Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement Wisevoter
 
-## 48. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
+## 52. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -603,7 +651,7 @@
 
 **Feed description:** DGX: Quest Diagnostics, Inc. Latest Stock Price, Analysis, News and Trading Ideas Stocktwits
 
-## 49. Quest Diagnostics Opens Early Access to Roche’s HBsAg Test
+## 53. Quest Diagnostics Opens Early Access to Roche’s HBsAg Test
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -615,7 +663,7 @@
 
 **Feed description:** Quest Diagnostics Opens Early Access to Roche’s HBsAg Test Securities.io
 
-## 50. Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers
+## 54. Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -627,7 +675,7 @@
 
 **Feed description:** Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers StreetInsider
 
-## 51. Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch
+## 55. Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -640,7 +688,7 @@
 
 **Feed description:** Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch Indian Pharma Post
 
-## 52. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
+## 56. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -654,7 +702,7 @@
 
 **Feed description:** Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance
 
-## 53. Quest Diagnostics & Apple Health App
+## 57. Quest Diagnostics & Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -666,7 +714,7 @@
 
 **Feed description:** Quest Diagnostics & Apple Health App Telehealth.org
 
-## 54. Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt
+## 58. Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt
 
 - **Company:** Labcorp
 - **Publication date:** 07 Dec 2026
@@ -678,7 +726,7 @@
 
 **Feed description:** Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt Platform Times
 
-## 55. Quest Diagnostics stock hits all-time high at 272.42 USD
+## 59. Quest Diagnostics stock hits all-time high at 272.42 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Dec 2026
@@ -692,7 +740,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 272.42 USD By Investing.com Investing.com South Africa
 
-## 56. Form 144 QUEST DIAGNOSTICS For: 6 December By Investing.com
+## 60. Form 144 QUEST DIAGNOSTICS For: 6 December By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Dec 2026
@@ -709,7 +757,7 @@
 
 **Feed description:** Form 144 QUEST DIAGNOSTICS INC For: 6 December By Investing.com Investing.com Nigeria
 
-## 57. Quest Diagnostics CEO sells $2.6M in common stock
+## 61. Quest Diagnostics CEO sells $2.6M in common stock
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Dec 2026
@@ -722,7 +770,7 @@
 
 **Feed description:** Quest Diagnostics executive sells $1.18M in company stock Investing.com
 
-## 58. Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December
+## 62. Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Dec 2026
@@ -736,7 +784,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December Investing.com Australia
 
-## 59. LabCorp Contract Votes Scheduled!
+## 63. LabCorp Contract Votes Scheduled!
 
 - **Company:** Labcorp
 - **Publication date:** 04 Dec 2026
@@ -748,7 +796,7 @@
 
 **Feed description:** LabCorp Contract Votes Scheduled! UFCW 3000
 
-## 60. Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events
+## 64. Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Dec 2026
@@ -760,7 +808,7 @@
 
 **Feed description:** Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events CryptoRank
 
-## 61. Labcorp COO Meltzer acquired 440 shares
+## 65. Labcorp COO Meltzer acquired 440 shares
 
 - **Company:** Labcorp
 - **Publication date:** 04 Dec 2026
@@ -772,7 +820,7 @@
 
 **Feed description:** Labcorp Holdings (LH) COO Meltzer acquired 440 shares Quantisnow
 
-## 62. N589QD - Pilatus PC-12/45 - Quest Diagnostics
+## 66. N589QD - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Dec 2026
@@ -784,7 +832,7 @@
 
 **Feed description:** N589QD - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
-## 63. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France
+## 67. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase France
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Dec 2026
@@ -797,7 +845,7 @@
 
 **Feed description:** Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal Coinbase
 
-## 64. Labcorp Stock Forecast & Price Prediction 2026–2030
+## 68. Labcorp Stock Forecast & Price Prediction 2026–2030
 
 - **Company:** Labcorp
 - **Publication date:** 03 Dec 2026
@@ -810,7 +858,7 @@
 
 **Feed description:** Labcorp Holdings (LH) Stock Forecast & Price Prediction 2026–2030 CoinCodex
 
-## 65. Form 4 Labcorp: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 December
+## 69. Form 4 Labcorp: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 December
 
 - **Company:** Labcorp
 - **Publication date:** 03 Dec 2026
@@ -822,7 +870,7 @@
 
 **Feed description:** Form 4 Labcorp Holdings Inc: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 December Investing.com Canada
 
-## 66. Triad-based Labcorp reaches $145k settlement over disability discrimination allegations
+## 70. Triad-based Labcorp reaches $145k settlement over disability discrimination allegations
 
 - **Company:** Labcorp
 - **Publication date:** 03 Dec 2026
@@ -837,7 +885,7 @@
 
 **Feed description:** Triad-based Labcorp reaches $145k settlement over disability discrimination allegations FOX8 WGHP
 
-## 67. Sonic Healthcare: Why Are Margins and the LADR Integration in Focus at the ASX 100 Pathology Group?
+## 71. Sonic Healthcare: Why Are Margins and the LADR Integration in Focus at the ASX 100 Pathology Group?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 03 Dec 2026
@@ -849,7 +897,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL): Why Are Margins and the LADR Integration in Focus at the ASX 100 Pathology Group? Kalkine Media
 
-## 68. 138 Homes could replace former Quest Diagnostics building at Madison's Giralda Farms
+## 72. 138 Homes could replace former Quest Diagnostics building at Madison's Giralda Farms
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 03 Dec 2026
@@ -861,7 +909,7 @@
 
 **Feed description:** 138 Homes could replace former Quest Diagnostics building at Madison's Giralda Farms New Jersey Hills Media Group
 
-## 69. Quest Diagnostics stock underperforms Wednesday when compared to competitors despite daily gains
+## 73. Quest Diagnostics stock underperforms Wednesday when compared to competitors despite daily gains
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
@@ -877,7 +925,7 @@
 
 **Feed description:** Quest Diagnostics Inc. stock underperforms Wednesday when compared to competitors despite daily gains MarketWatch
 
-## 70. Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New
+## 74. Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New
 
 - **Company:** Labcorp
 - **Publication date:** 02 Dec 2026
@@ -889,7 +937,7 @@
 
 **Feed description:** Cell Free DNA (cfDNA) Testing Market: Labcorp Introduces a New openPR.com
 
-## 71. Quest Diagnostics to Offer Cleveland Diagnostics’ IsoPSA Assay in 2026
+## 75. Quest Diagnostics to Offer Cleveland Diagnostics’ IsoPSA Assay in 2026
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
@@ -901,7 +949,7 @@
 
 **Feed description:** Quest Diagnostics to Offer Cleveland Diagnostics’ IsoPSA Assay in 2026 gadget.qoo10.co.id
 
-## 72. Quest Diagnostics (Q1UE34.SA) Seasonal returns chart
+## 76. Quest Diagnostics (Q1UE34.SA) Seasonal returns chart
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Dec 2026
@@ -917,7 +965,7 @@
 
 **Feed description:** Quest Diagnostics Inc (QDI.DU) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada
 
-## 73. Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?
+## 77. Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise?
 
 - **Company:** Labcorp
 - **Publication date:** 02 Dec 2026
@@ -932,7 +980,7 @@
 
 **Feed description:** Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research
 
-## 74. Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com
+## 78. Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -946,7 +994,7 @@
 
 **Feed description:** Quest Diagnostics at Evercore ISI HealthCONx: growth meets policy risk By Investing.com Investing.com Australia
 
-## 75. Quest Diagnostics stock price, news, quote and history
+## 79. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -960,7 +1008,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance Singapore
 
-## 76. Labcorp to Acquire Select Mako Medical Assets in NC
+## 80. Labcorp to Acquire Select Mako Medical Assets in NC
 
 - **Company:** Labcorp
 - **Publication date:** 01 Dec 2026
@@ -973,7 +1021,7 @@
 
 **Feed description:** Labcorp to acquire select assets of MAKO Medical Medical Buyer
 
-## 77. Operating margin % of Quest Diagnostics – HAM:QDI
+## 81. Operating margin % of Quest Diagnostics – HAM:QDI
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -985,7 +1033,7 @@
 
 **Feed description:** Operating margin % of Quest Diagnostics Incorporated – HAM:QDI TradingView
 
-## 78. Labcorp targets Mako Medical assets in latest expansion deal
+## 82. Labcorp targets Mako Medical assets in latest expansion deal
 
 - **Company:** Labcorp
 - **Publication date:** 01 Dec 2026
@@ -998,7 +1046,7 @@
 
 **Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
 
-## 79. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
+## 83. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1011,7 +1059,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Expands Access to IsoPSA Prostate Cancer Blood Test GuruFocus
 
-## 80. Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA
+## 84. Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1024,7 +1072,7 @@
 
 **Feed description:** Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA Business Wire
 
-## 81. Quest Diagnostics Brings FDA Approved Prostate Cancer Risk Test Nationwide
+## 85. Quest Diagnostics Brings FDA Approved Prostate Cancer Risk Test Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1036,7 +1084,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Brings FDA Approved Prostate Cancer Risk Test Nationwide Yahoo Finance
 
-## 82. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November
+## 86. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1048,7 +1096,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November Investing.com Canada
 
-## 83. Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November
+## 87. Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1061,23 +1109,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Timothy M. Ring (Director) For: 27 November Investing.com India
 
-## 84. Quest Diagnostics SVP sells $265,150 in common stock By Investing.com
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 01 Dec 2026
-- **Category:** Other
-- **Coverage count:** 5
-- **Official source involved:** No
-- **Sources:**
-  - Investing.com UK: https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5
-  - Investing.com: https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5
-  - Investing.com Canada: https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5
-  - Investing.com Australia: https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5
-  - Investing.com Nigeria: https://news.google.com/rss/articles/CBMirAFBVV95cUxQTERUSE5yWlhfNjZnNWFDS196YXVkQmxKaTVsN2RpYVlsOEVtMFV1UUIzR1pCblpMOUN0eHdFVzFwYUZVaHNpd19nS2hheVU0ZzN2dExFM0N3RUhrNGxnRnB4ZVQ2RDlNRElCWmx5VXhDV2pYYlFKUlNXWnlIaWw1Sk9sdnU0T18zNzU5ZFJJNDRYTGVJNzdTaHE5Vk5oZGFReTVoN2RGUXpiZHJ4?oc=5
-
-**Feed description:** Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada
-
-## 85. Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings
+## 88. Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings
 
 - **Company:** Labcorp
 - **Publication date:** 30 Nov 2026
@@ -1089,7 +1121,7 @@
 
 **Feed description:** Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings Fierce Biotech
 
-## 86. Labcorp Acquiring Select Assets of Clinical Lab Mako Medical
+## 89. Labcorp Acquiring Select Assets of Clinical Lab Mako Medical
 
 - **Company:** Labcorp
 - **Publication date:** 30 Nov 2026
@@ -1101,7 +1133,23 @@
 
 **Feed description:** Labcorp Acquiring Select Assets of Clinical Lab Mako Medical GenomeWeb
 
-## 87. Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month
+## 90. Quest Diagnostics SVP sells $265,150 in common stock By Investing.com
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 30 Nov 2026
+- **Category:** Other
+- **Coverage count:** 5
+- **Official source involved:** No
+- **Sources:**
+  - Investing.com Canada: https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5
+  - Investing.com UK: https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5
+  - Investing.com: https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5
+  - Investing.com Australia: https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5
+  - Investing.com Nigeria: https://news.google.com/rss/articles/CBMirAFBVV95cUxQTERUSE5yWlhfNjZnNWFDS196YXVkQmxKaTVsN2RpYVlsOEVtMFV1UUIzR1pCblpMOUN0eHdFVzFwYUZVaHNpd19nS2hheVU0ZzN2dExFM0N3RUhrNGxnRnB4ZVQ2RDlNRElCWmx5VXhDV2pYYlFKUlNXWnlIaWw1Sk9sdnU0T18zNzU5ZFJJNDRYTGVJNzdTaHE5Vk5oZGFReTVoN2RGUXpiZHJ4?oc=5
+
+**Feed description:** Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada
+
+## 91. Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 29 Nov 2026
@@ -1113,7 +1161,7 @@
 
 **Feed description:** Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month JournalArta
 
-## 88. Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained
+## 92. Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Nov 2026
@@ -1125,7 +1173,7 @@
 
 **Feed description:** Quest Diagnostics Hacked: 2019 and 2026 Breaches Explained 2-Spyware
 
-## 89. Quest Diagnostics hacked: what happened, is your data exposed and what to do
+## 93. Quest Diagnostics hacked: what happened, is your data exposed and what to do
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 27 Nov 2026
@@ -1137,7 +1185,7 @@
 
 **Feed description:** Quest Diagnostics hacked: what happened, is your data exposed and what to do 2-Spyware
 
-## 90. INOVIQ (ASX:IIQ): How Could the Sonic Healthcare USA Deal Advance Its Ovarian Cancer Test?
+## 94. INOVIQ (ASX:IIQ): How Could the Sonic Healthcare USA Deal Advance Its Ovarian Cancer Test?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 27 Nov 2026
@@ -1149,7 +1197,7 @@
 
 **Feed description:** INOVIQ (ASX:IIQ): How Could the Sonic Healthcare USA Deal Advance Its Ovarian Cancer Test? Kalkine Media
 
-## 91. Why Is Labcorp Up 0.2% Since Last Earnings Report?
+## 95. Why Is Labcorp Up 0.2% Since Last Earnings Report?
 
 - **Company:** Labcorp
 - **Publication date:** 27 Nov 2026
@@ -1162,7 +1210,7 @@
 
 **Feed description:** Why Is Labcorp (LH) Up 0.2% Since Last Earnings Report? Yahoo Finance
 
-## 92. Form 144 QUEST DIAGNOSTICS For: 26 November By Investing.com
+## 96. Form 144 QUEST DIAGNOSTICS For: 26 November By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Nov 2026
@@ -1176,7 +1224,7 @@
 
 **Feed description:** Form 144 QUEST DIAGNOSTICS INC For: 26 November By Investing.com Investing.com Nigeria
 
-## 93. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
+## 97. DGX: Quest Diagnostics, Latest Stock Price, Analysis, News and Trading Ideas
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 26 Nov 2026
@@ -1188,7 +1236,7 @@
 
 **Feed description:** DGX: Quest Diagnostics, Inc. Latest Stock Price, Analysis, News and Trading Ideas Stocktwits
 
-## 94. Labcorp Draws Heavy Volume as Third Quarter Results, Higher 2026 Guidance and Medicare Fee Schedule Remarks Emerge
+## 98. Labcorp Draws Heavy Volume as Third Quarter Results, Higher 2026 Guidance and Medicare Fee Schedule Remarks Emerge
 
 - **Company:** Labcorp
 - **Publication date:** 25 Nov 2026
@@ -1200,7 +1248,7 @@
 
 **Feed description:** Labcorp (NYSE:LH) Draws Heavy Volume as Third Quarter Results, Higher 2026 Guidance and Medicare Fee Schedule Remarks Emerge kalkine.ca
 
-## 95. Will Quest Diagnostics Find Support In Its Fundamentals?
+## 99. Will Quest Diagnostics Find Support In Its Fundamentals?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -1212,7 +1260,7 @@
 
 **Feed description:** Will Quest Diagnostics (NYSE:DGX) Find Support In Its Fundamentals? Kalkine Media
 
-## 96. Labcorp Insider Sold Shares Worth $1,576,151, According to a Recent SEC Filing
+## 100. Labcorp Insider Sold Shares Worth $1,576,151, According to a Recent SEC Filing
 
 - **Company:** Labcorp
 - **Publication date:** 25 Nov 2026
@@ -1224,7 +1272,7 @@
 
 **Feed description:** Labcorp Holdings Insider Sold Shares Worth $1,576,151, According to a Recent SEC Filing www.marketscreener.com
 
-## 97. N399SA - Pilatus PC-12/45 - Quest Diagnostics
+## 101. N399SA - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -1238,7 +1286,7 @@
 
 **Feed description:** N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
-## 98. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
+## 102. HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -1250,7 +1298,7 @@
 
 **Feed description:** HLTH 2026: Quest Diagnostics' Patrick Plewman Breaks Down Whoop Partnership Yahoo Finance
 
-## 99. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
+## 103. What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 25 Nov 2026
@@ -1262,7 +1310,7 @@
 
 **Feed description:** What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? Yahoo Finance
 
-## 100. Sonic Healthcare AGM Guidance Analysis: Pathology Volumes, Costs and Outlook
+## 104. Sonic Healthcare AGM Guidance Analysis: Pathology Volumes, Costs and Outlook
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 25 Nov 2026
@@ -1274,7 +1322,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL) AGM Guidance Analysis: Pathology Volumes, Costs and Outlook Kalkine Media
 
-## 101. Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics
+## 105. Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Nov 2026
@@ -1287,7 +1335,7 @@
 
 **Feed description:** Amazon, Quest Diagnostics, United Therapeutics and a Tech Stock: CNBC’s ‘Final Trades’ Benzinga
 
-## 102. DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case
+## 106. DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 24 Nov 2026
@@ -1301,7 +1349,7 @@
 
 **Feed description:** DJO Whistleblower Law Group Helps Score a $13 Million Touchdown in Quest Diagnostics Kickback Case FinancialContent
 
-## 103. OTraces Taps Labcorp for Biomarker Testing in Florida Prostate Cancer Trial
+## 107. OTraces Taps Labcorp for Biomarker Testing in Florida Prostate Cancer Trial
 
 - **Company:** Labcorp
 - **Publication date:** 24 Nov 2026
@@ -1313,7 +1361,7 @@
 
 **Feed description:** OTraces Taps Labcorp for Biomarker Testing in Florida Prostate Cancer Trial Clinical Lab Products
 
-## 104. Adam Schechter Plans Sale of 6,810 Labcorp Shares
+## 108. Adam Schechter Plans Sale of 6,810 Labcorp Shares
 
 - **Company:** Labcorp
 - **Publication date:** 23 Nov 2026
@@ -1325,7 +1373,7 @@
 
 **Feed description:** Adam Schechter Plans Sale of 6,810 Labcorp Shares kalkine.com
 
-## 105. How Is Quest Diagnostics Faring as Stocks Wobble?
+## 109. How Is Quest Diagnostics Faring as Stocks Wobble?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Nov 2026
@@ -1337,7 +1385,7 @@
 
 **Feed description:** How Is Quest Diagnostics (NYSE:DGX) Faring as Stocks Wobble? Kalkine Media
 
-## 106. Quest Diagnostics stock hits all-time high at 263.26 USD
+## 110. Quest Diagnostics stock hits all-time high at 263.26 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Nov 2026
@@ -1351,7 +1399,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 263.26 USD By Investing.com Investing.com Australia
 
-## 107. Sonic Healthcare's Fiscal 2027 EBITDA Guidance in Line With Estimate, Jefferies Says
+## 111. Sonic Healthcare's Fiscal 2027 EBITDA Guidance in Line With Estimate, Jefferies Says
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 23 Nov 2026
@@ -1363,7 +1411,7 @@
 
 **Feed description:** Sonic Healthcare's Fiscal 2027 EBITDA Guidance in Line With Estimate, Jefferies Says www.marketscreener.com
 
-## 108. Quest Diagnostics stock price, news, quote and history
+## 112. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Nov 2026
@@ -1377,7 +1425,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance Singapore
 
-## 109. Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom
+## 113. Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Nov 2026
@@ -1390,7 +1438,7 @@
 
 **Feed description:** Quest Diagnostics Sees Hospital Deal Growth as 2027 Medicare Cuts Loom Yahoo Finance
 
-## 110. Labcorp reaches $2.3M multistate settlement over 2019 data breach
+## 114. Labcorp reaches $2.3M multistate settlement over 2019 data breach
 
 - **Company:** Labcorp
 - **Publication date:** 21 Nov 2026
@@ -1402,7 +1450,7 @@
 
 **Feed description:** Labcorp reaches $2.3M multistate settlement over 2019 data breach CoastTV
 
-## 111. Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally?
+## 115. Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 20 Nov 2026
@@ -1414,7 +1462,7 @@
 
 **Feed description:** Quest Diagnostics Stock Gains 49.3% YTD: What's Behind the Rally? Yahoo Finance
 
-## 112. Sonic Healthcare's Reassuring Revenue Growth
+## 116. Sonic Healthcare's Reassuring Revenue Growth
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 19 Nov 2026
@@ -1426,7 +1474,7 @@
 
 **Feed description:** Sonic Healthcare's Reassuring Revenue Growth Morningstar
 
-## 113. Sonic Healthcare Secures Unanimous Approval on All 10 Resolutions at 2026 AGM
+## 117. Sonic Healthcare Secures Unanimous Approval on All 10 Resolutions at 2026 AGM
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 19 Nov 2026
@@ -1438,7 +1486,7 @@
 
 **Feed description:** Sonic Healthcare Secures Unanimous Approval on All 10 Resolutions at 2026 AGM Kalkine Media
 
-## 114. Quest Diagnostics Shares: Volume, Earnings and Technical Readings
+## 118. Quest Diagnostics Shares: Volume, Earnings and Technical Readings
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Nov 2026
@@ -1450,7 +1498,7 @@
 
 **Feed description:** Quest Diagnostics Shares: Volume, Earnings and Technical Readings Kalkine India
 
-## 115. Labcorp Expands Brazil Clinical Trials Via Grupo Fleury Deal
+## 119. Labcorp Expands Brazil Clinical Trials Via Grupo Fleury Deal
 
 - **Company:** Labcorp
 - **Publication date:** 18 Nov 2026
@@ -1462,7 +1510,7 @@
 
 **Feed description:** Labcorp Expands Brazil Clinical Trials Via Grupo Fleury Deal ABC Money
 
-## 116. Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest
+## 120. Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest
 
 - **Company:** Labcorp
 - **Publication date:** 18 Nov 2026
@@ -1474,7 +1522,7 @@
 
 **Feed description:** Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest TradingView
 
-## 117. Sonic Healthcare Says FY27 EBITDA Guidance Reaffirmed
+## 121. Sonic Healthcare Says FY27 EBITDA Guidance Reaffirmed
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 18 Nov 2026
@@ -1487,7 +1535,7 @@
 
 **Feed description:** Sonic Healthcare Limited (ASX: SHL) — FY26 Earnings Growth Sustained with FY27 EBITDA Guidance Reaffirmed After Four Months of Trading Kalkine
 
-## 118. OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study
+## 122. OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study
 
 - **Company:** Labcorp
 - **Publication date:** 18 Nov 2026
@@ -1501,7 +1549,7 @@
 
 **Feed description:** OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study GlobeNewswire
 
-## 119. Labcorp and Grupo Fleury Collaborate to Boost Clinical Trial Operations in Brazil
+## 123. Labcorp and Grupo Fleury Collaborate to Boost Clinical Trial Operations in Brazil
 
 - **Company:** Labcorp
 - **Publication date:** 17 Nov 2026
@@ -1513,7 +1561,7 @@
 
 **Feed description:** Labcorp and Grupo Fleury Collaborate to Boost Clinical Trial Operations in Brazil Kalkine Media
 
-## 120. Labcorp Expands Clinical Trial Operations In Brazil With Dedicated Kit Assembly And Future Laboratory Operations
+## 124. Labcorp Expands Clinical Trial Operations In Brazil With Dedicated Kit Assembly And Future Laboratory Operations
 
 - **Company:** Labcorp
 - **Publication date:** 17 Nov 2026
@@ -1525,7 +1573,7 @@
 
 **Feed description:** Labcorp Expands Clinical Trial Operations In Brazil With Dedicated Kit Assembly And Future Laboratory Operations www.marketscreener.com
 
-## 121. Quest Diagnostics Share Price, Forecast & Analysis
+## 125. Quest Diagnostics Share Price, Forecast & Analysis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -1537,7 +1585,7 @@
 
 **Feed description:** Quest Diagnostics (NYSE:DGX) Share Price, Forecast & Analysis Stocks Down Under
 
-## 122. In Brief This Week: Quest Diagnostics, T2 Biosystems, Oncocyte, Myriad Genetics, More
+## 126. In Brief This Week: Quest Diagnostics, T2 Biosystems, Oncocyte, Myriad Genetics, More
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -1549,7 +1597,7 @@
 
 **Feed description:** In Brief This Week: Quest Diagnostics, T2 Biosystems, Oncocyte, Myriad Genetics, More GenomeWeb
 
-## 123. Quest Diagnostics at Jefferies global healthcare conference: growth and policy risks By Investing.com
+## 127. Quest Diagnostics at Jefferies global healthcare conference: growth and policy risks By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -1561,7 +1609,7 @@
 
 **Feed description:** Quest Diagnostics at Jefferies global healthcare conference: growth and policy risks By Investing.com Investing.com India
 
-## 124. Mammogen Launches Leadership Council to Unite Industry Experts and Survivors, Names Former Quest Diagnostics CMO Dr. Yuri Fesko as Founding Member
+## 128. Mammogen Launches Leadership Council to Unite Industry Experts and Survivors, Names Former Quest Diagnostics CMO Dr. Yuri Fesko as Founding Member
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -1574,7 +1622,7 @@
 
 **Feed description:** Mammogen Launches Leadership Council to Unite Industry Experts and Survivors, Names Former Quest Diagnostics CMO Dr. Yuri Fesko as Founding Member The Manila Times
 
-## 125. Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury
+## 129. Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury
 
 - **Company:** Labcorp
 - **Publication date:** 17 Nov 2026
@@ -1590,7 +1638,7 @@
 
 **Feed description:** Labcorp to Expand Clinical Trial Operations in Brazil with Dedicated Kit Assembly and Future Laboratory Operations through Collaboration with Grupo Fleury PR Newswire
 
-## 126. When Will Quest Diagnostics Pay Its Quarterly Dividend?
+## 130. When Will Quest Diagnostics Pay Its Quarterly Dividend?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 17 Nov 2026
@@ -1602,7 +1650,7 @@
 
 **Feed description:** When Will Quest Diagnostics (NYSE:DGX) Pay Its Quarterly Dividend? Kalkine Media
 
-## 127. Vaginitis Test Startup Nanopath Lands Labcorp In $25 Million Series B
+## 131. Vaginitis Test Startup Nanopath Lands Labcorp In $25 Million Series B
 
 - **Company:** Labcorp
 - **Publication date:** 16 Nov 2026
@@ -1614,7 +1662,7 @@
 
 **Feed description:** Vaginitis Test Startup Nanopath Lands Labcorp In $25 Million Series B Forbes
 
-## 128. Quest Diagnostics stock underperforms Monday when compared to competitors despite daily gains
+## 132. Quest Diagnostics stock underperforms Monday when compared to competitors despite daily gains
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 16 Nov 2026
@@ -1626,7 +1674,7 @@
 
 **Feed description:** Quest Diagnostics Inc. stock underperforms Monday when compared to competitors despite daily gains MarketWatch
 
-## 129. New Products: Volta Labs, Quest Diagnostics, Arcedi Biotech, MRC Holland
+## 133. New Products: Volta Labs, Quest Diagnostics, Arcedi Biotech, MRC Holland
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 16 Nov 2026
@@ -1638,7 +1686,7 @@
 
 **Feed description:** New Products: Volta Labs, Quest Diagnostics, Arcedi Biotech, MRC Holland GenomeWeb
 
-## 130. Labcorp buys toxicology specialist Millennium Health to deepen drug-testing reach
+## 134. Labcorp buys toxicology specialist Millennium Health to deepen drug-testing reach
 
 - **Company:** Labcorp
 - **Publication date:** 15 Nov 2026
@@ -1650,7 +1698,7 @@
 
 **Feed description:** Labcorp buys toxicology specialist Millennium Health to deepen drug-testing reach Dealroom
 
-## 131. Labcorp Earnings Call Signals Growth Despite PAMA Risks
+## 135. Labcorp Earnings Call Signals Growth Despite PAMA Risks
 
 - **Company:** Labcorp
 - **Publication date:** 15 Nov 2026
@@ -1662,7 +1710,7 @@
 
 **Feed description:** Labcorp Earnings Call Signals Growth Despite PAMA Risks TipRanks
 
-## 132. Quest Diagnostics stock price, news, quote and history
+## 136. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 13 Nov 2026
@@ -1674,7 +1722,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK
 
-## 133. Quest Diagnostics Stock: Trading, Earnings and Momentum
+## 137. Quest Diagnostics Stock: Trading, Earnings and Momentum
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 13 Nov 2026
@@ -1686,7 +1734,7 @@
 
 **Feed description:** Quest Diagnostics Stock: Trading, Earnings and Momentum Kalkine India
 
-## 134. Labcorp’s Lab Growth Surges as $125 Million Reimbursement Risk Looms
+## 138. Labcorp’s Lab Growth Surges as $125 Million Reimbursement Risk Looms
 
 - **Company:** Labcorp
 - **Publication date:** 13 Nov 2026
@@ -1700,7 +1748,7 @@
 
 **Feed description:** Labcorp’s Lab Growth Surges as $125 Million Reimbursement Risk Looms Yahoo Finance
 
-## 135. Labcorp Raises Guidance as Revenue Hits $3.8 Billion
+## 139. Labcorp Raises Guidance as Revenue Hits $3.8 Billion
 
 - **Company:** Labcorp
 - **Publication date:** 13 Nov 2026
@@ -1712,7 +1760,7 @@
 
 **Feed description:** Labcorp Raises Guidance as Revenue Hits $3.8 Billion Wisevoter
 
-## 136. Sonic Healthcare Base Testing Battles Wage and Funding Pressure
+## 140. Sonic Healthcare Base Testing Battles Wage and Funding Pressure
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 13 Nov 2026
@@ -1724,7 +1772,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL) Base Testing Battles Wage and Funding Pressure Kalkine Media
 
-## 137. What Do Fee Changes and Overseas Restructuring Mean for Sonic Healthcare?
+## 141. What Do Fee Changes and Overseas Restructuring Mean for Sonic Healthcare?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 12 Nov 2026
@@ -1736,7 +1784,7 @@
 
 **Feed description:** What Do Fee Changes and Overseas Restructuring Mean for Sonic Healthcare (ASX:SHL)? Kalkine Media
 
-## 138. Quest Diagnostics stock hits all-time high at 261.58 USD
+## 142. Quest Diagnostics stock hits all-time high at 261.58 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Nov 2026
@@ -1749,7 +1797,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 261.58 USD By Investing.com Investing.com Canada
 
-## 139. Labcorp Insider Sale: EVP, President of Labcorp Diagnostics
+## 143. Labcorp Insider Sale: EVP, President of Labcorp Diagnostics
 
 - **Company:** Labcorp
 - **Publication date:** 12 Nov 2026
@@ -1761,7 +1809,7 @@
 
 **Feed description:** Labcorp (LH) Insider Sale: EVP, President of Labcorp Diagnostics GuruFocus
 
-## 140. Quest Diagnostics SVP Plewman sells $3.01 million in stock
+## 144. Quest Diagnostics SVP Plewman sells $3.01 million in stock
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Nov 2026
@@ -1774,7 +1822,7 @@
 
 **Feed description:** Quest Diagnostics SVP Plewman sells $3.01 million in stock By Investing.com Investing.com India
 
-## 141. Quest Diagnostics: A Quality Dividend Stock for Income Investors
+## 145. Quest Diagnostics: A Quality Dividend Stock for Income Investors
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Nov 2026
@@ -1786,7 +1834,7 @@
 
 **Feed description:** Quest Diagnostics (NYSE:DGX): A Quality Dividend Stock for Income Investors ChartMill
 
-## 142. Quest Diagnostics xStock: Funding, Investors, Team and Key Events
+## 146. Quest Diagnostics xStock: Funding, Investors, Team and Key Events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Nov 2026
@@ -1798,7 +1846,7 @@
 
 **Feed description:** Quest Diagnostics xStock: Funding, Investors, Team and Key Events CryptoRank
 
-## 143. Blank Rome Advises MH Parent, in its Sale of Millennium Health, to Labcorp
+## 147. Blank Rome Advises MH Parent, in its Sale of Millennium Health, to Labcorp
 
 - **Company:** Labcorp
 - **Publication date:** 11 Nov 2026
@@ -1810,7 +1858,7 @@
 
 **Feed description:** Blank Rome Advises MH Parent, LLC in its Sale of Millennium Health, LLC to Labcorp Blank Rome LLP
 
-## 144. Quest Diagnostics stock faces compliance overhang after settlement
+## 148. Quest Diagnostics stock faces compliance overhang after settlement
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Nov 2026
@@ -1822,7 +1870,7 @@
 
 **Feed description:** Quest Diagnostics stock faces compliance overhang after settlement ad-hoc-news.de
 
-## 145. Sonic Healthcare: Can Testing Volumes Offset Wage Pressure?
+## 149. Sonic Healthcare: Can Testing Volumes Offset Wage Pressure?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 11 Nov 2026
@@ -1835,7 +1883,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL): Can Testing Volumes Offset Wage Pressure? Kalkine Media
 
-## 146. Form SCHEDULE 13G QUEST DIAGNOSTICS Filed by: STATE STREET
+## 150. Form SCHEDULE 13G QUEST DIAGNOSTICS Filed by: STATE STREET
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -1847,7 +1895,7 @@
 
 **Feed description:** Form SCHEDULE 13G QUEST DIAGNOSTICS INC Filed by: STATE STREET CORP StreetInsider
 
-## 147. Quest Diagnostics Declares Quarterly Cash Dividend
+## 151. Quest Diagnostics Declares Quarterly Cash Dividend
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -1863,7 +1911,7 @@
 
 **Feed description:** Quest Diagnostics declares $0.86 quarterly dividend By Investing.com Investing.com Canada
 
-## 148. Labcorp acquires Millennium Health for $375M
+## 152. Labcorp acquires Millennium Health for $375M
 
 - **Company:** Labcorp
 - **Publication date:** 10 Nov 2026
@@ -1875,7 +1923,7 @@
 
 **Feed description:** Labcorp acquires Millennium Health for $375M Becker's Hospital Review
 
-## 149. Labcorp buys specialty drug testing lab company for $375M
+## 153. Labcorp buys specialty drug testing lab company for $375M
 
 - **Company:** Labcorp
 - **Publication date:** 10 Nov 2026
@@ -1887,7 +1935,7 @@
 
 **Feed description:** Labcorp buys specialty drug testing lab company for $375M Health Exec
 
-## 150. List of Investments by Quest Diagnostics (Nov, 2026)
+## 154. List of Investments by Quest Diagnostics (Nov, 2026)
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -1899,7 +1947,7 @@
 
 **Feed description:** List of Investments by Quest Diagnostics (Nov, 2026) Tracxn
 
-## 151. Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027
+## 155. Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Nov 2026
@@ -1911,7 +1959,7 @@
 
 **Feed description:** Quest Diagnostics Keeps Quarterly Dividend at $0.86 a Share, Payable Jan. 27, 2027 to Holders of Record Jan. 12, 2027 marketscreener.com
 
-## 152. Quest Diagnostics CFO to speak at Evercore Heal...
+## 156. Quest Diagnostics CFO to speak at Evercore Heal...
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -1924,7 +1972,7 @@
 
 **Feed description:** Quest Diagnostics CFO to speak at Evercore Heal... Pluang
 
-## 153. Quest Diagnostics CFO Sam Samad to Present at Evercore Healthcare Conference on December 1, 2026
+## 157. Quest Diagnostics CFO Sam Samad to Present at Evercore Healthcare Conference on December 1, 2026
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -1936,7 +1984,7 @@
 
 **Feed description:** Quest Diagnostics CFO Sam Samad to Present at Evercore Healthcare Conference on December 1, 2026 Kalkine Media
 
-## 154. Quest Diagnostics to Speak at the Jefferies Global Healthcare Conference in London
+## 158. Quest Diagnostics to Speak at the Jefferies Global Healthcare Conference in London
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -1949,7 +1997,7 @@
 
 **Feed description:** Quest Diagnostics to Speak at the Jefferies Global Healthcare Conference in London PR Newswire
 
-## 155. Labcorp completes $375M Millennium Health takeover
+## 159. Labcorp completes $375M Millennium Health takeover
 
 - **Company:** Labcorp
 - **Publication date:** 09 Nov 2026
@@ -1962,7 +2010,7 @@
 
 **Feed description:** Labcorp completes $375M Millennium Health takeover Yahoo Finance
 
-## 156. Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference
+## 160. Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -1977,7 +2025,7 @@
 
 **Feed description:** Quest Diagnostics to Speak at the 9th Annual Evercore Healthcare Conference Yahoo Finance
 
-## 157. Artificial Intelligence at Quest Diagnostics – Two Use Cases
+## 161. Artificial Intelligence at Quest Diagnostics – Two Use Cases
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -1989,7 +2037,7 @@
 
 **Feed description:** Artificial Intelligence at Quest Diagnostics – Two Use Cases Emerj Artificial Intelligence Research
 
-## 158. Secaucus-Based Quest Diagnostics Fined $13 Million For Alleged Kickback Violations
+## 162. Secaucus-Based Quest Diagnostics Fined $13 Million For Alleged Kickback Violations
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -2001,7 +2049,7 @@
 
 **Feed description:** Secaucus-Based Quest Diagnostics Fined $13 Million For Alleged Kickback Violations Patch
 
-## 159. Stryker nominates Quest Diagnostics CEO to board
+## 163. Stryker nominates Quest Diagnostics CEO to board
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -2015,7 +2063,7 @@
 
 **Feed description:** Stryker nominates Quest Diagnostics CEO to board By Investing.com Investing.com Canada
 
-## 160. Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach
+## 164. Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach
 
 - **Company:** Labcorp
 - **Publication date:** 09 Nov 2026
@@ -2028,7 +2076,7 @@
 
 **Feed description:** Labcorp Reaches $2.3M Settlement With 44 Attorneys General Over Debt Collector Data Breach Legal 500
 
-## 161. Quest Diagnostics expands PFAS, heavy metals testing
+## 165. Quest Diagnostics expands PFAS, heavy metals testing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -2040,7 +2088,7 @@
 
 **Feed description:** Quest Diagnostics expands PFAS, heavy metals testing NJBIZ
 
-## 162. Quest Diagnostics pays more than $13M to settle alleged kickback scheme, federal prosecutors say
+## 166. Quest Diagnostics pays more than $13M to settle alleged kickback scheme, federal prosecutors say
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Nov 2026
@@ -2052,7 +2100,7 @@
 
 **Feed description:** Quest Diagnostics pays more than $13M to settle alleged kickback scheme, federal prosecutors say Newsday
 
-## 163. Form 144 QUEST DIAGNOSTICS For: 8 November By Investing.com
+## 167. Form 144 QUEST DIAGNOSTICS For: 8 November By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Nov 2026
@@ -2067,7 +2115,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 9 November By Investing.com Investing.com India
 
-## 164. Quest Diagnostics Quanum Breach: Check Patient Data Exposure
+## 168. Quest Diagnostics Quanum Breach: Check Patient Data Exposure
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Nov 2026
@@ -2079,7 +2127,7 @@
 
 **Feed description:** Quest Diagnostics Quanum Breach: Check Patient Data Exposure Homeland411
 
-## 165. Regulatory Hurdles Put Myriad Genetics’ $210 Million Prenatal Health Sale to LabCorp at Risk
+## 169. Regulatory Hurdles Put Myriad Genetics’ $210 Million Prenatal Health Sale to LabCorp at Risk
 
 - **Company:** Labcorp
 - **Publication date:** 08 Nov 2026
@@ -2091,7 +2139,7 @@
 
 **Feed description:** Regulatory Hurdles Put Myriad Genetics’ $210 Million Prenatal Health Sale to LabCorp at Risk TipRanks
 
-## 166. Secaucus Lab Giant Quest Diagnostics Pays $13M Over Giants Suite Kickback Claims
+## 170. Secaucus Lab Giant Quest Diagnostics Pays $13M Over Giants Suite Kickback Claims
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -2103,7 +2151,7 @@
 
 **Feed description:** Secaucus Lab Giant Quest Diagnostics Pays $13M Over Giants Suite Kickback Claims Hoodline
 
-## 167. Quest Diagnostics pays $13 million to settle kickback claims tied to Giants events
+## 171. Quest Diagnostics pays $13 million to settle kickback claims tied to Giants events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -2118,7 +2166,7 @@
 
 **Feed description:** Quest Diagnostics Pays $13 Million to Settle Kickback Allegations Involving New York Giants Tickets SSBCrack
 
-## 168. Quest Diagnostics pays more than $13 million to settle allegations of illegal kickbacks involving Giants tickets, VIP events
+## 172. Quest Diagnostics pays more than $13 million to settle allegations of illegal kickbacks involving Giants tickets, VIP events
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -2130,7 +2178,7 @@
 
 **Feed description:** Quest Diagnostics pays more than $13 million to settle allegations of illegal kickbacks involving Giants tickets, VIP events WRNJ Radio
 
-## 169. Quest Diagnostics pays $13M to settle kickback allegations involving NY Giants tickets
+## 173. Quest Diagnostics pays $13M to settle kickback allegations involving NY Giants tickets
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -2146,7 +2194,7 @@
 
 **Feed description:** Quest Diagnostics Pays $13 Million to Settle Kickback Allegations Involving New York Giants Tickets SSBCrack
 
-## 170. Quest Diagnostics, Name on Giants' Practice Complex, Settles Federal Kickback Claims for $13M
+## 174. Quest Diagnostics, Name on Giants' Practice Complex, Settles Federal Kickback Claims for $13M
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -2158,7 +2206,7 @@
 
 **Feed description:** Quest Diagnostics, Name on Giants' Practice Complex, Settles Federal Kickback Claims for $13M centraljersey.com
 
-## 171. NJ-Based Quest Diagnostics Pays $13M to Settle Allegations of Illegal Perks at Giants Games
+## 175. NJ-Based Quest Diagnostics Pays $13M to Settle Allegations of Illegal Perks at Giants Games
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 07 Nov 2026
@@ -2171,7 +2219,7 @@
 
 **Feed description:** NJ-Based Quest Diagnostics Pays $13M to Settle Allegations of Illegal Perks at Giants Games RLS Media
 
-## 172. Quest Diagnostics Insider Sold Shares Worth $5,482,442, According to a Recent SEC Filing
+## 176. Quest Diagnostics Insider Sold Shares Worth $5,482,442, According to a Recent SEC Filing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2183,7 +2231,7 @@
 
 **Feed description:** Quest Diagnostics Insider Sold Shares Worth $5,482,442, According to a Recent SEC Filing www.marketscreener.com
 
-## 173. Sonic Healthcare Share Price, Forecast & Analysis
+## 177. Sonic Healthcare Share Price, Forecast & Analysis
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 06 Nov 2026
@@ -2195,7 +2243,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL) Share Price, Forecast & Analysis Stocks Down Under
 
-## 174. IBD Stock Of The Day Quest Diagnostics Is Bucking The Medtech Malaise
+## 178. IBD Stock Of The Day Quest Diagnostics Is Bucking The Medtech Malaise
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2207,7 +2255,7 @@
 
 **Feed description:** IBD Stock Of The Day Quest Diagnostics Is Bucking The Medtech Malaise Investor's Business Daily
 
-## 175. Quest Diagnostics in Secaucus pays $13M to settle illegal kickback allegations
+## 179. Quest Diagnostics in Secaucus pays $13M to settle illegal kickback allegations
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2220,7 +2268,7 @@
 
 **Feed description:** Quest Diagnostics in Secaucus pays $13M to settle illegal kickback allegations Hudson County View
 
-## 176. Subu Ramachandran Expands With Quest Diagnostics Stock Options Worth $6K
+## 180. Subu Ramachandran Expands With Quest Diagnostics Stock Options Worth $6K
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2232,7 +2280,7 @@
 
 **Feed description:** Subu Ramachandran Expands Holdings With Quest Diagnostics Stock Options Worth $6K Benzinga
 
-## 177. Labcorp Completes Millennium Health Acquisition to Expand Toxicology Testing
+## 181. Labcorp Completes Millennium Health Acquisition to Expand Toxicology Testing
 
 - **Company:** Labcorp
 - **Publication date:** 06 Nov 2026
@@ -2244,7 +2292,7 @@
 
 **Feed description:** Labcorp Completes Millennium Health Acquisition to Expand Toxicology Testing Clinical Lab Products
 
-## 178. Form 4 Quest Diagnostics orporated: Catherine T. Doherty (Executive Vice President) For: 3 November By Investing.com
+## 182. Form 4 Quest Diagnostics orporated: Catherine T. Doherty (Executive Vice President) For: 3 November By Investing.com
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2257,7 +2305,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Catherine T. Doherty (Executive Vice President) For: 3 November By Investing.com Investing.com India
 
-## 179. Form 4 Quest Diagnostics orporated: Mark E. Delaney (SVP & Chief Commercial Officer) For: 3 November
+## 183. Form 4 Quest Diagnostics orporated: Mark E. Delaney (SVP & Chief Commercial Officer) For: 3 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2270,7 +2318,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Mark E. Delaney (SVP & Chief Commercial Officer) For: 3 November Investing.com Canada
 
-## 180. Form 4 Quest Diagnostics orporated: Subu Ramachandran (SVP, Regional Businesses) For: 3 November
+## 184. Form 4 Quest Diagnostics orporated: Subu Ramachandran (SVP, Regional Businesses) For: 3 November
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 06 Nov 2026
@@ -2283,7 +2331,7 @@
 
 **Feed description:** Form 4 Quest Diagnostics orporated: Subu Ramachandran (SVP, Regional Businesses) For: 3 November Investing.com India
 
-## 181. Quest Diagnostics stock hits all-time high at 258.74 USD
+## 185. Quest Diagnostics stock hits all-time high at 258.74 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Nov 2026
@@ -2297,7 +2345,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 261.58 USD By Investing.com Investing.com UK
 
-## 182. Quest Diagnostics EVP Doherty sells $5.48M in shares
+## 186. Quest Diagnostics EVP Doherty sells $5.48M in shares
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 05 Nov 2026
@@ -2310,7 +2358,7 @@
 
 **Feed description:** Quest Diagnostics EVP Doherty sells $5.48M in shares By Investing.com Investing.com India
 
-## 183. GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement
+## 187. GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement
 
 - **Company:** ARUP Laboratories
 - **Publication date:** 05 Nov 2026
@@ -2323,7 +2371,7 @@
 
 **Feed description:** GenomOncology Integrates ARUP Laboratories’ Jalapheno Phenotype-Matching Tool Into GO Pathology Workbench Under Multiyear Exclusive Agreement The Manila Times
 
-## 184. Labcorp raised to Buy at HSBC on M&A and diagnostics momentum
+## 188. Labcorp raised to Buy at HSBC on M&A and diagnostics momentum
 
 - **Company:** Labcorp
 - **Publication date:** 05 Nov 2026
@@ -2335,7 +2383,7 @@
 
 **Feed description:** Labcorp raised to Buy at HSBC on M&A and diagnostics momentum TradingView
 
-## 185. Pathology Pressure: Can ASX 50's Sonic Healthcare Lift Margins?
+## 189. Pathology Pressure: Can ASX 50's Sonic Healthcare Lift Margins?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 05 Nov 2026
@@ -2347,7 +2395,7 @@
 
 **Feed description:** Pathology Pressure: Can ASX 50's Sonic Healthcare (ASX:SHL) Lift Margins? Kalkine Media
 
-## 186. Labcorp Latest Stock News & Headlines - Yahoo Finance
+## 190. Labcorp Latest Stock News & Headlines - Yahoo Finance
 
 - **Company:** Labcorp
 - **Publication date:** 05 Nov 2026
@@ -2359,7 +2407,7 @@
 
 **Feed description:** Labcorp Holdings Inc. (LH) Latest Stock News & Headlines - Yahoo Finance Yahoo! Finance Canada
 
-## 187. OPKO Health (OPK) (Q3 2026) Earnings Call Highlights: Revenue Climbs 16% as LabCorp Deal ...
+## 191. OPKO Health (OPK) (Q3 2026) Earnings Call Highlights: Revenue Climbs 16% as LabCorp Deal ...
 
 - **Company:** Labcorp
 - **Publication date:** 05 Nov 2026
@@ -2371,7 +2419,7 @@
 
 **Feed description:** OPKO Health Inc (OPK) (Q3 2026) Earnings Call Highlights: Revenue Climbs 16% as LabCorp Deal ... Yahoo Finance
 
-## 188. Labcorp: Nov 04, 2026 Labcorp Completes Acquisition of Millennium Health
+## 192. Labcorp: Nov 04, 2026 Labcorp Completes Acquisition of Millennium Health
 
 - **Company:** Labcorp
 - **Publication date:** 04 Nov 2026
@@ -2383,7 +2431,7 @@
 
 **Feed description:** Labcorp : Nov 04, 2026 Labcorp Completes Acquisition of Millennium Health www.marketscreener.com
 
-## 189. Quest Diagnostics Stock Up 3.5% but GF Value Says Over
+## 193. Quest Diagnostics Stock Up 3.5% but GF Value Says Over
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Nov 2026
@@ -2395,7 +2443,7 @@
 
 **Feed description:** Quest Diagnostics Inc (DGX) Stock Up 3.5% but GF Value Says Over GuruFocus
 
-## 190. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal
+## 194. Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 04 Nov 2026
@@ -2407,7 +2455,7 @@
 
 **Feed description:** Quest Diagnostics xStock Price, DGXX Price, Live Charts, and Marketcap - Coinbase Portugal Coinbase
 
-## 191. Labcorp CTO Oyegunwa acquired 370 shares
+## 195. Labcorp CTO Oyegunwa acquired 370 shares
 
 - **Company:** Labcorp
 - **Publication date:** 03 Nov 2026
@@ -2419,7 +2467,7 @@
 
 **Feed description:** Labcorp Holdings (LH) CTO Oyegunwa acquired 370 shares Quantisnow
 
-## 192. Form 4 Labcorp: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 November
+## 196. Form 4 Labcorp: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 November
 
 - **Company:** Labcorp
 - **Publication date:** 03 Nov 2026
@@ -2438,7 +2486,7 @@
 
 **Feed description:** Form 4 Labcorp Holdings Inc: Bryan T. Vaughn (EVP and President, Diagnostics) For: 1 November By Investing.com Investing.com India
 
-## 193. Labcorp executive Vaughn acquired 500 shares
+## 197. Labcorp executive Vaughn acquired 500 shares
 
 - **Company:** Labcorp
 - **Publication date:** 03 Nov 2026
@@ -2450,7 +2498,7 @@
 
 **Feed description:** Labcorp Holdings (LH) executive Vaughn acquired 500 shares Quantisnow
 
-## 194. Quest Diagnostics reports cyber breach affecting ‘certain patient records’
+## 198. Quest Diagnostics reports cyber breach affecting ‘certain patient records’
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Nov 2026
@@ -2462,7 +2510,7 @@
 
 **Feed description:** Quest Diagnostics reports cyber breach affecting ‘certain patient records’ WTNH.com
 
-## 195. Quest Diagnostics Stock Price, Chart & Analysis
+## 199. Quest Diagnostics Stock Price, Chart & Analysis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 02 Nov 2026
@@ -2474,7 +2522,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Stock Price, Chart & Analysis www.debelegger.nl
 
-## 196. Labcorp’s Q3 earnings call: our top 5 analyst questions
+## 200. Labcorp’s Q3 earnings call: our top 5 analyst questions
 
 - **Company:** Labcorp
 - **Publication date:** 02 Nov 2026
@@ -2486,7 +2534,7 @@
 
 **Feed description:** Labcorp’s Q3 earnings call: our top 5 analyst questions Yahoo Finance
 
-## 197. Sonic Healthcare: Can Testing Volumes Beat Cost Pressures?
+## 201. Sonic Healthcare: Can Testing Volumes Beat Cost Pressures?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 02 Nov 2026
@@ -2498,7 +2546,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL): Can Testing Volumes Beat Cost Pressures? Kalkine Media
 
-## 198. INOVIQ Signs Agreement with Sonic Healthcare to Advance EXO-OC Ovarian Cancer Detection Test
+## 202. INOVIQ Signs Agreement with Sonic Healthcare to Advance EXO-OC Ovarian Cancer Detection Test
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 02 Nov 2026
@@ -2510,7 +2558,7 @@
 
 **Feed description:** INOVIQ Signs Agreement with Sonic Healthcare to Advance EXO-OC Ovarian Cancer Detection Test Small Caps
 
-## 199. INOVIQ signs validation deal with Sonic Healthcare USA
+## 203. INOVIQ signs validation deal with Sonic Healthcare USA
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 02 Nov 2026
@@ -2522,7 +2570,7 @@
 
 **Feed description:** INOVIQ signs validation deal with Sonic Healthcare USA grafa.com
 
-## 200. Can Sonic Healthcare’s Validation Deal Unlock a US Launch for INOVIQ (ASX:IIQ)?
+## 204. Can Sonic Healthcare’s Validation Deal Unlock a US Launch for INOVIQ (ASX:IIQ)?
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 01 Nov 2026
@@ -2534,7 +2582,7 @@
 
 **Feed description:** Can Sonic Healthcare’s Validation Deal Unlock a US Launch for INOVIQ (ASX:IIQ)? Kalkine Media
 
-## 201. INOVIQ (ASX:IIQ) Sonic Healthcare Deal Opens the Door to a US Ovarian Cancer Launch
+## 205. INOVIQ (ASX:IIQ) Sonic Healthcare Deal Opens the Door to a US Ovarian Cancer Launch
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 01 Nov 2026
@@ -2546,7 +2594,7 @@
 
 **Feed description:** INOVIQ (ASX:IIQ) Sonic Healthcare Deal Opens the Door to a US Ovarian Cancer Launch Stocks Down Under
 
-## 202. INOVIQ Partners Sonic Healthcare USA to Validate Ovarian Cancer Test
+## 206. INOVIQ Partners Sonic Healthcare USA to Validate Ovarian Cancer Test
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 01 Nov 2026
@@ -2558,7 +2606,7 @@
 
 **Feed description:** INOVIQ Partners Sonic Healthcare USA to Validate Ovarian Cancer Test TipRanks
 
-## 203. Labcorp Nail Fungus Culture: Results and Review - View O01Y63Jvn
+## 207. Labcorp Nail Fungus Culture: Results and Review - View O01Y63Jvn
 
 - **Company:** Labcorp
 - **Publication date:** 31 Oct 2026
@@ -2570,7 +2618,7 @@
 
 **Feed description:** Labcorp Nail Fungus Culture: Results and Review - View O01Y63Jvn Comité Asesor de Vacunas de la AEP
 
-## 204. Labcorp Reports Q3 2026 Revenue Growth to $3.81 Billion
+## 208. Labcorp Reports Q3 2026 Revenue Growth to $3.81 Billion
 
 - **Company:** Labcorp
 - **Publication date:** 30 Oct 2026
@@ -2582,7 +2630,7 @@
 
 **Feed description:** Labcorp Holdings Reports Q3 2026 Revenue Growth to $3.81 Billion Kalkine Media
 
-## 205. Quest Diagnostics Seasonal returns chart
+## 209. Quest Diagnostics Seasonal returns chart
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -2594,7 +2642,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) Seasonal returns chart Yahoo Finance UK
 
-## 206. Waters and Labcorp to Expand Access to Cervical Cancer Screening with the Most Comprehensive FDA-Approved HPV Testing Option Beginning in Late 2026
+## 210. Waters and Labcorp to Expand Access to Cervical Cancer Screening with the Most Comprehensive FDA-Approved HPV Testing Option Beginning in Late 2026
 
 - **Company:** Labcorp
 - **Publication date:** 30 Oct 2026
@@ -2606,7 +2654,7 @@
 
 **Feed description:** Waters and Labcorp to Expand Access to Cervical Cancer Screening with the Most Comprehensive FDA-Approved HPV Testing Option Beginning in Late 2026 BioBuzz
 
-## 207. Labcorp, Quest urge RESULTS Act passage as lab payment cuts loom
+## 211. Labcorp, Quest urge RESULTS Act passage as lab payment cuts loom
 
 - **Company:** Labcorp
 - **Publication date:** 30 Oct 2026
@@ -2618,7 +2666,7 @@
 
 **Feed description:** Labcorp, Quest urge RESULTS Act passage as lab payment cuts loom MedTech Dive
 
-## 208. Quest Diagnostics Data Breach Exposes Records in Quanum LSM Portal
+## 212. Quest Diagnostics Data Breach Exposes Records in Quanum LSM Portal
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -2630,7 +2678,7 @@
 
 **Feed description:** Quest Diagnostics Data Breach Exposes Records in Quanum LSM Portal Safestate
 
-## 209. Data Breach Hits Lab Giant Quest Diagnostics, Exposing Personal Information and Patient Records
+## 213. Data Breach Hits Lab Giant Quest Diagnostics, Exposing Personal Information and Patient Records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -2642,7 +2690,7 @@
 
 **Feed description:** Data Breach Hits Lab Giant Quest Diagnostics, Exposing Personal Information and Patient Records CPO Magazine
 
-## 210. Johns Hopkins Sues Labcorp Over Patented Prenatal Gene Tests
+## 214. Johns Hopkins Sues Labcorp Over Patented Prenatal Gene Tests
 
 - **Company:** Labcorp
 - **Publication date:** 30 Oct 2026
@@ -2654,7 +2702,7 @@
 
 **Feed description:** Johns Hopkins Sues Labcorp Over Patented Prenatal Gene Tests Bloomberg Law News
 
-## 211. Quest Diagnostics stock at EUR 227.05 in late October 29 quote
+## 215. Quest Diagnostics stock at EUR 227.05 in late October 29 quote
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 30 Oct 2026
@@ -2666,7 +2714,7 @@
 
 **Feed description:** Quest Diagnostics stock at EUR 227.05 in late October 29 quote ad-hoc-news.de
 
-## 212. Quest Diagnostics Breach Exposes Patient Data
+## 216. Quest Diagnostics Breach Exposes Patient Data
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 29 Oct 2026
@@ -2678,7 +2726,7 @@
 
 **Feed description:** Quest Diagnostics Breach Exposes Patient Data McAfee
 
-## 213. Labcorp Q3 deep dive: specialty testing and acquisitions drive growth amid reimbursement uncertainty
+## 217. Labcorp Q3 deep dive: specialty testing and acquisitions drive growth amid reimbursement uncertainty
 
 - **Company:** Labcorp
 - **Publication date:** 29 Oct 2026
@@ -2691,7 +2739,7 @@
 
 **Feed description:** LH Q3 deep dive: specialty testing and acquisitions drive growth amid reimbursement uncertainty TradingView
 
-## 214. Labcorp Expands HPV Testing While Teaming With Regulators On Drug Safety
+## 218. Labcorp Expands HPV Testing While Teaming With Regulators On Drug Safety
 
 - **Company:** Labcorp
 - **Publication date:** 29 Oct 2026
@@ -2703,7 +2751,7 @@
 
 **Feed description:** Labcorp Holdings (LH) Expands HPV Testing While Teaming With Regulators On Drug Safety Yahoo Finance
 
-## 215. Labcorp Stock Shrugs Off Q3 Earnings As PAMA Risk Looms
+## 219. Labcorp Stock Shrugs Off Q3 Earnings As PAMA Risk Looms
 
 - **Company:** Labcorp
 - **Publication date:** 29 Oct 2026
@@ -2715,7 +2763,7 @@
 
 **Feed description:** Labcorp (LH) Stock Shrugs Off Q3 Earnings As PAMA Risk Looms Yahoo Finance
 
-## 216. LabCorp LabCorp Is Stonewalling Us Join a Contract Action Team Meeting!
+## 220. LabCorp LabCorp Is Stonewalling Us Join a Contract Action Team Meeting!
 
 - **Company:** Labcorp
 - **Publication date:** 29 Oct 2026
@@ -2727,7 +2775,7 @@
 
 **Feed description:** LabCorp LabCorp Is Stonewalling Us Join a Contract Action Team Meeting! UFCW 3000
 
-## 217. Quest Diagnostics class action alleges data breach exposed patient medical records
+## 221. Quest Diagnostics class action alleges data breach exposed patient medical records
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 29 Oct 2026
@@ -2739,7 +2787,7 @@
 
 **Feed description:** Quest Diagnostics class action alleges data breach exposed patient medical records Claim Depot
 
-## 218. Labcorp 2026 Q3 - Results - Earnings Call Presentation 2026-10-29
+## 222. Labcorp 2026 Q3 - Results - Earnings Call Presentation 2026-10-29
 
 - **Company:** Labcorp
 - **Publication date:** 29 Oct 2026
@@ -2751,7 +2799,7 @@
 
 **Feed description:** Labcorp Holdings Inc. 2026 Q3 - Results - Earnings Call Presentation (NYSE:LH) 2026-10-29 Seeking Alpha
 
-## 219. Teleconferência de Resultados do 3º Trimestre de 2026 da Labcorp: Guidance Elevado com Expansão das Margens
+## 223. Teleconferência de Resultados do 3º Trimestre de 2026 da Labcorp: Guidance Elevado com Expansão das Margens
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2763,7 +2811,7 @@
 
 **Feed description:** Teleconferência de Resultados do 3º Trimestre de 2026 da Labcorp (LH): Guidance Elevado com Expansão das Margens TradingKey
 
-## 220. Watch Out for Scams Following the Quest Diagnostics Data Breach
+## 224. Watch Out for Scams Following the Quest Diagnostics Data Breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -2775,7 +2823,7 @@
 
 **Feed description:** Watch Out for Scams Following the Quest Diagnostics Data Breach AOL.com
 
-## 221. Labcorp stock rallies as upward price move follows strong quarterly results and acquisition spree
+## 225. Labcorp stock rallies as upward price move follows strong quarterly results and acquisition spree
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2787,7 +2835,7 @@
 
 **Feed description:** Labcorp stock rallies as upward price move follows strong quarterly results and acquisition spree Traders Union
 
-## 222. Labcorp Targets Margin Growth, Absorbs Policy Headwinds
+## 226. Labcorp Targets Margin Growth, Absorbs Policy Headwinds
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2800,7 +2848,7 @@
 
 **Feed description:** Labcorp Targets Margin Growth, Absorbs Policy Headwinds TradingView
 
-## 223. What's behind Labcorp's latest stock surge?
+## 227. What's behind Labcorp's latest stock surge?
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2812,7 +2860,7 @@
 
 **Feed description:** What's behind Labcorp's latest stock surge? Traders Union
 
-## 224. Labcorp Q3 2026 slides: margins expand for sixth straight quarter By Investing.com
+## 228. Labcorp Q3 2026 slides: margins expand for sixth straight quarter By Investing.com
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2825,7 +2873,7 @@
 
 **Feed description:** Labcorp Q3 2026 slides: margins expand for sixth straight quarter By Investing.com Investing.com Canada
 
-## 225. Quest Diagnostics stock hits all-time high at 249.1 USD
+## 229. Quest Diagnostics stock hits all-time high at 249.1 USD
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -2837,7 +2885,7 @@
 
 **Feed description:** Quest Diagnostics stock hits all-time high at 249.1 USD Investing.com
 
-## 226. Labcorp: Q3 2026 Earnings Call Prepared Remarks (83c9f0a1 e699 4cea bbe8 1cf03f17acd6)
+## 230. Labcorp: Q3 2026 Earnings Call Prepared Remarks (83c9f0a1 e699 4cea bbe8 1cf03f17acd6)
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2849,7 +2897,7 @@
 
 **Feed description:** Labcorp : Q3 2026 Earnings Call Prepared Remarks (83c9f0a1 e699 4cea bbe8 1cf03f17acd6) www.marketscreener.com
 
-## 227. Labcorp reports results for the quarter ended September 30 - Earnings Summary
+## 231. Labcorp reports results for the quarter ended September 30 - Earnings Summary
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2861,7 +2909,7 @@
 
 **Feed description:** Labcorp Holdings Inc. reports results for the quarter ended September 30 - Earnings Summary TradingView
 
-## 228. Labcorp R (N6B.MU) Q3 FY2026 earnings call transcript
+## 232. Labcorp R (N6B.MU) Q3 FY2026 earnings call transcript
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2876,7 +2924,7 @@
 
 **Feed description:** Earnings call transcript: Labcorp beats Q3 2026 estimates and raises outlook Investing.com Canada
 
-## 229. Lawsuits against 2027 MA star ratings pile up | PA looks to ban AI for mental health | Quest Diagnostics hack update
+## 233. Lawsuits against 2027 MA star ratings pile up | PA looks to ban AI for mental health | Quest Diagnostics hack update
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 28 Oct 2026
@@ -2888,7 +2936,7 @@
 
 **Feed description:** Lawsuits against 2027 MA star ratings pile up | PA looks to ban AI for mental health | Quest Diagnostics hack update HealthExec
 
-## 230. Labcorp Reports Strong Q3 Results, Revises Full-Year Outloo
+## 234. Labcorp Reports Strong Q3 Results, Revises Full-Year Outloo
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2900,7 +2948,7 @@
 
 **Feed description:** Labcorp (LH) Reports Strong Q3 Results, Revises Full-Year Outloo GuruFocus
 
-## 231. Labcorp Q3 2026 Earnings: EPS at $3.22, Revenue Hits $3.81 Billion, Beats Estimates
+## 235. Labcorp Q3 2026 Earnings: EPS at $3.22, Revenue Hits $3.81 Billion, Beats Estimates
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2912,7 +2960,7 @@
 
 **Feed description:** Labcorp Holdings Inc Q3 2026 Earnings: EPS at $3.22, Revenue Hits $3.81 Billion, Beats Estimates GuruFocus
 
-## 232. Labcorp Expects 2026 Revenue Range $14.78B - $14.89B, vs. FactSet Est of $14.75B
+## 236. Labcorp Expects 2026 Revenue Range $14.78B - $14.89B, vs. FactSet Est of $14.75B
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2924,7 +2972,7 @@
 
 **Feed description:** (LH) Labcorp Expects 2026 Revenue Range $14.78B - $14.89B, vs. FactSet Est of $14.75B www.marketscreener.com
 
-## 233. Earnings Flash Labcorp Reports Q3 Revenue $3.81B, vs. FactSet Est of $3.76B
+## 237. Earnings Flash Labcorp Reports Q3 Revenue $3.81B, vs. FactSet Est of $3.76B
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2936,7 +2984,7 @@
 
 **Feed description:** Earnings Flash (LH) Labcorp Holdings Inc. Reports Q3 Revenue $3.81B, vs. FactSet Est of $3.76B marketscreener.com
 
-## 234. Earnings Flash Labcorp Posts Q3 Adjusted EPS $4.78 per Share, vs. FactSet Est of $4.64
+## 238. Earnings Flash Labcorp Posts Q3 Adjusted EPS $4.78 per Share, vs. FactSet Est of $4.64
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2948,7 +2996,7 @@
 
 **Feed description:** Earnings Flash (LH) Labcorp Holdings Inc. Posts Q3 Adjusted EPS $4.78 per Share, vs. FactSet Est of $4.64 marketscreener.com
 
-## 235. Labcorp Q3 Adjusted Earnings, Revenue Rise; 2026 Guidance Raised
+## 239. Labcorp Q3 Adjusted Earnings, Revenue Rise; 2026 Guidance Raised
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2961,7 +3009,7 @@
 
 **Feed description:** Labcorp Q3 Adjusted Earnings, Revenue Rise; 2026 Guidance Raised www.marketscreener.com
 
-## 236. Labcorp raises 2026 earnings outlook as quarterly revenue reaches US$3.81B
+## 240. Labcorp raises 2026 earnings outlook as quarterly revenue reaches US$3.81B
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2973,7 +3021,7 @@
 
 **Feed description:** Labcorp raises 2026 earnings outlook as quarterly revenue reaches US$3.81B Mugglehead Investment Magazine
 
-## 237. Labcorp Q3 Revenue Rises 6.9%; Adjusted EPS Climbs 14.5% and Guidance Increases
+## 241. Labcorp Q3 Revenue Rises 6.9%; Adjusted EPS Climbs 14.5% and Guidance Increases
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -2986,7 +3034,7 @@
 
 **Feed description:** Labcorp Q3 Revenue Rises 6.9%; Adjusted EPS Climbs 14.5% and Guidance Increases TradingView
 
-## 238. Labcorp earnings beat by $0.13, revenue topped estimates
+## 242. Labcorp earnings beat by $0.13, revenue topped estimates
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3001,7 +3049,7 @@
 
 **Feed description:** Labcorp Holdings earnings beat by $0.13, revenue topped estimates Investing.com South Africa
 
-## 239. Labcorp Q3 Revenue Rises 6.9% to $3.81 Billion
+## 243. Labcorp Q3 Revenue Rises 6.9% to $3.81 Billion
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3014,7 +3062,7 @@
 
 **Feed description:** Labcorp Q3 2026 Revenue Rises to $3.81 Billion, Diluted EPS $3.22 Minichart
 
-## 240. Labcorp Tops Q3 EPS by 13c
+## 244. Labcorp Tops Q3 EPS by 13c
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3026,7 +3074,7 @@
 
 **Feed description:** Labcorp (LH) Tops Q3 EPS by 13c StreetInsider
 
-## 241. Labcorp Posts Q3 Growth, Raises 2026 Guidance
+## 245. Labcorp Posts Q3 Growth, Raises 2026 Guidance
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3038,7 +3086,7 @@
 
 **Feed description:** Labcorp Holdings Inc. (LH) Posts Q3 Growth, Raises 2026 Guidance TradingView
 
-## 242. Labcorp (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and Raised ...
+## 246. Labcorp (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and Raised ...
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3052,7 +3100,7 @@
 
 **Feed description:** Labcorp Holdings Inc (LH) (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and Raised ... Yahoo Finance
 
-## 243. Labcorp Q3 Earnings and Revenues Surpass Estimates
+## 247. Labcorp Q3 Earnings and Revenues Surpass Estimates
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3064,7 +3112,7 @@
 
 **Feed description:** Labcorp Holdings (LH) Q3 Earnings and Revenues Surpass Estimates Yahoo Finance
 
-## 244. Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance
+## 248. Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3081,7 +3129,7 @@
 
 **Feed description:** Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance Yahoo Finance
 
-## 245. Compared to Estimates, Labcorp Q3 Earnings: A Look at Key Metrics
+## 249. Compared to Estimates, Labcorp Q3 Earnings: A Look at Key Metrics
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3093,7 +3141,7 @@
 
 **Feed description:** Compared to Estimates, Labcorp (LH) Q3 Earnings: A Look at Key Metrics Yahoo Finance
 
-## 246. Labcorp: Q3 Earnings Snapshot
+## 250. Labcorp: Q3 Earnings Snapshot
 
 - **Company:** Labcorp
 - **Publication date:** 28 Oct 2026
@@ -3106,64 +3154,3 @@
   - KVUE: https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXFfb0hkZVJ2RXEzdG4yeTYzRzByQkl4NS1MU1hMVGJ4bDZQbU1Yem9IQUlSejFlSWdRSGF1YVBtck51ZnNtMHdjdnAtQ2FoQXNjUHk4Mzc4ZDYxUTkzYktYenRQb3VrUFBYS2JMdWIwelU0QndwbE5Rd3MxeXRHb3k5M3U4R3dLTzBZMURHYjB3cTdhbVdiMWZNcUp5N0NUbzRFb19Bb2dxTWF3aFFNRElnUG5xM2JWSVpidG5Fb0Vwa29S?oc=5
 
 **Feed description:** Labcorp: Q3 Earnings Snapshot Yahoo Finance
-
-## 247. Labcorp’s Q3 2026 sales beat estimates
-
-- **Company:** Labcorp
-- **Publication date:** 28 Oct 2026
-- **Category:** Financials
-- **Coverage count:** 4
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMijAFBVV95cUxNa1EyS3V6dS1JTC1mVlVHSUlRRWc0elJkczBVV2gyaWFlLXhCTzZQTm5BRTFsN0ZEYWpqV3N2YmljQmtnd29BUVVJU0x3bG1NMXh3emZVZEh2b3ExLXZDaEU1b2lDZVRNb2lRQ2RCSEtKZ2w4N2tDUmpnOFJqQkpXbE5RTTY2Tnd2LUctWQ?oc=5
-  - FinancialContent: https://news.google.com/rss/articles/CBMiugFBVV95cUxNMElYNk16T0YyV0drQjVoYXJ1TldZSUdIR1dKWFVHeXFWb2VGc05hU2R4MnE2c01WODA4TTRTamI5MTVkaVFjaWhiTVdob0I2WDRnVlZ5MjFodmJ4RThkNllKZzdLcXQ0QVdDTS1rVERGVUl1UzdqQklZdWZHaWJwUFNhd0VNcUtmNm5HNW5aZC02aHJ2dE9tTmhLMGI1SUlrTEZCZk9qRTRGYVVvWXp3SjJtZVdXeFVBaXc?oc=5
-  - TradingView: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUTd5STFOazNRVjBBQUNLZDB3OXgtYUpISnJEVjhma3E3eUdvUm1aRUdpZXZ5TWtDREkyZnFPXzloWDNmandUakJ2Y2pUMVpwV1pFWDRCdl9iM1Z6YThXX29kYXgzVTNuWjdiMVFBVFZSOFRVM2lWV0xQemI3VEFTUVk1MmlibVRadTNyay1SUTA0bV9hQTVlel9kLVFYSC1ONXFRWV9EemVPM28?oc=5
-  - StockStory: https://news.google.com/rss/articles/CBMioAFBVV95cUxQRVVHNjAxTk1mb2JPMHpTQ2hOa2hCT3l2Ti1zQ2hJOEhzYm9jNE1kUC1pQndKaHpEZi1RNmJXb28zakdiWVZzVHhYeEo5Z21CcDNoTWVKTU84eHpEWERIY3NWYmY2MFRfcGtKeEpjX1paSllwby1GSU1ud1hUUkZRTHRiVTN0WTNocmFQcFBuTllTN3dLb0pXX2FLME1iamRf?oc=5
-
-**Feed description:** Labcorp’s (NYSE:LH) Q3 2026 sales beat estimates FinancialContent
-
-## 248. Labcorp Q3 2026 Earnings Call Summary
-
-- **Company:** Labcorp
-- **Publication date:** 28 Oct 2026
-- **Category:** Financials
-- **Coverage count:** 8
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2NSTVhxRGxGTHFGVkhjY0NfclhvRWpGcGFuS1pBM09EN0szcWhpT0J1UzFadGI5ekltNk1YRmFyV0hSRm1CcXRlSzJMUGNIcGd1X01US1NINzNzNG1xbzlvTUFick4zaUdTU2tCVEV6OTdON0taMGVid1RGU2sydDNpTWtNcFBlU0pvUUJxT1FGLWs?oc=5
-  - TradingView: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekpOZ2lId2VSTkppaExibFVNbUNlc04xY3NKczhhSTZHQU1yTmMwTnp6VTlpZnhwZ2JOdnQ1dkdrT2tGOWRQMW0zX0VSLUhxTEJpUU1rTEtFeHNWUEFLNTI2b3VWQzRJd2U5YURHMWl5Zm5xT09JWUF2anRCcEdickRUSjdUUmxGNWNBTzlMX1JEcWplQmhZMlZuM3ZwMXJyakxrd2NyYTJ4Zw?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFBsbHVvUFR3VS0xRm45aEl1WHVtV1BJclY3VGJlRkprREFseFJUUmFST3B5ZTBVaC1KeFY2bE84X1JBNlBRX2JDbWVEZDROa3M0R1FvMXYzbnE4SGJoaDVtbUdxN3dBOVg0eHNaaVVIb2pPQ3hpSHJJeURkbmFPTnB4eWlKVHBPWkdTVEZYeXJIUGprcTZZNkNTQU0?oc=5
-  - MarketBeat: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWJmYWVKTUFtbXFUOU40UkFNTlJpMXJGRjNjeTdLakhkc3FJWE9qRmhLX2hvUEJOczhWWDlnbDlaandrMk42VFoteDJ5djd3MGk2VEg4YjRKZUdZUEpFVVlLQjFab0hoQzFLYXFvSl91alMwZm4yVWo1YkxuUXR1QWI2LVozMWZidlN4Snd0dVp3WF9JSXJPUFhZdkdKcVZGRG1QZTdQSW1FVmVTNGVySXFaVldka3lPTWliV3ZoZ1BuU1owMGlWZTRvajc1ODhrTUtpRldzVkN4NG1l?oc=5
-  - The Globe and Mail: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTl4ZzlTUmdxdGh4R0lyNEliYmhWUG5qT0VIT0FlVjExLUhJS3l5c05tcklUX0pTQXVOSlZ0Q2JkbnlfZzZwSmRtbEFySTVrUlhMb01YcE9SUy1na1dmR0NDdk5KT1BXSFR1OTBrcHJ5V0JHOHBhcU1LekF5UGxsZ05vRUtHUGFoeHZOZlJLb1lSS1RvUTNJYWZiOG9VbUEyZ0tjamVjdDNNenplb3p5YkVoU1pnNkpVS2FueGlzU3lnSkxIMzU2eQ?oc=5
-  - MarketBeat: https://news.google.com/rss/articles/CBMiogFBVV95cUxPdW9nRk9Rd2t6V3QySGJxdzhnUE5wdzdXVDFLTHBmOXJNanQ5M3N0aU5BT1ZMbndrS2oxMnB6UDFsQ3ZObFRGUEQ4RFY2Qlp4bTU3YjVOTzdPWHh5REY5SXV1bHpGLVdsa2RLRlNjRHVGcmpFcWg4WlNNUUFYbW5GRFZnRUpnN2s3WnZKQVYzYnMybTNONkhUWE5rMGFsVnUtRFE?oc=5
-  - Fortune: https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWnZMZVhibGZXOFYxZ2xlYi1OSTRpOFRsaHB6R002eXUtRmJuWVFTRkZJTnZlVjRFdTVacVZpdnVEYlVibTRrZ0UxUmlENlZLc2lCbjNZUG5LWlJhSVhLcElucks3VXNqUC1MMmZlRnJkcV9neXhfc2RYZ3k?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2tUa202Vzg3Q3BnQ2JUUVpZRmpCQ0hJWHBNRkNSYXBYS3lucE5JTl9ubGlfQVI1SnZTeTRoTGUxUVlQQUxUSzRVUWNsbnV2UDFFWmtZMU1qTVBWcWxscHNjUWtZWmlkV2lSY3JEMTdBODIxQUVhTEt1QmhHTEVuTTUyLWdjLW8?oc=5
-
-**Feed description:** Labcorp Holdings Inc. (LH) Q3 FY2026 earnings call transcript Yahoo Finance
-
-## 249. Quest Diagnostics faces multiple class action lawsuits over lab data breach
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 28 Oct 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Top Class Actions: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOVN0TGJ5ZENZWXhwTXRyUHlCVmc4ZEo2UTAzUlQzWXZoaUZLQkJsRXprX0VBMTdDTWRIclpWdVRCaHhlRlhZb3QtaGlxaExYUm5nWF9QdmlDdklKS0Jma3RuQUlreVFYLThCcm56a3dBOHNHeVhLcDNFajFvSWN6QmRsOGM0MWNLdEZkQ0lLbF9UclJ5bVRNb3BhVm9qdWxWVWppZkhXbUJycXVLcW9zT2E4a0RJSURUY1hLc2xhMDV4OWstRDhtRElJUU9TR1RFc013?oc=5
-
-**Feed description:** Quest Diagnostics faces multiple class action lawsuits over lab data breach Top Class Actions
-
-## 250. Director Gary Pfeiffer Sells 1,203 Shares of Quest Diagnostics I
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 28 Oct 2026
-- **Category:** Other
-- **Coverage count:** 4
-- **Official source involved:** No
-- **Sources:**
-  - GuruFocus: https://news.google.com/rss/articles/CBMirAFBVV95cUxOdTQzZHppUXNxNktmWG4xMDJmNG85eE5sNFBGZ2YyMnNRd1M2M0pQZjZwd3UyRDhkNE1vdk5RZlhhamhPaFZab1BpZ09QSW03ZE1yd3FiM0RKS18xcFY0QWtzNFdscUxSWE1LVTFKQVk1di1jYmRjSTVTN1F3SVVleUM5YTlKcFUwUk1rUHM4T2FGYzdEUnNiQU12c2JFSFM1VnIxcWdWVUlYUms5?oc=5
-  - Investing.com UK: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLUZONFNzaEUxbDNIdEtRN0xPTUtSbHljZHJMRUtjd0RHLVQ1VGRNV3Rxdnl4Y0xBOUdwYUhBWHlCZ2dfcEZleS01R1d2SmRFY3ZTa3QxQXJ2cUU5MER4TFZYMzVZTWlHenJNdTd0a3V0MXdBUlhvaUYyNFVkTjd4MWhGU0U0bnBrX000Wk1fZzJvYXpLSXFHSi1uSWl3Rkp2Um1TZjVJekxFaWRWaWM2a29WRnFFbGRPV3ROcHVueGxoZw?oc=5
-  - Investing.com: https://news.google.com/rss/articles/CBMixwFBVV95cUxNMHZ5RWJ2YmMwaUwya2JIdWZPM0RYQnVoeG9BZG9TWWZ6YVB1TjlQLXpIVmJ3Sm5QM1FaeHVvN0JqeDFsRU9TdnhzM1JOTTV3UzNTV3lmWk4td1p2d09ONG4zNzJDRnpCTjc2UGJoQlh2U1psYzFBblBVeklJMUpvNGhKQlE3SXJ3WHRqaTJRZ25MczJZOUF1dncxMUFzT3lvekFDeWRBTnd2SGlXNUNTV05QdjM2Q09iXzlRcnJVcXdWLWkwS3d3?oc=5
-  - Investing.com Nigeria: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnp3aVZtUE0zVFhiclg1UE5fbXF4c3llQl84cllWYVU3Q1IyUTZCZjF0TS00Rmp2MmFwM2tCZEM5QjBiSzdqc1lZeGI0RmVVRFZNcDB4bm5Va3duTHhfYmJDQUFqTDhuTUE0QTVDWGJWVThub3JueE1ONVpjcV9GU0l3cDY5azBhMFFLczl1UHdzbnNuVFlOZUFDVG9MZWx1ZVM4Z3RlQ0JFakptd3A0S1dvb0laWTF0azZNV0tualU3QQ?oc=5
-
-**Feed description:** Quest Diagnostics director Gary Pfeiffer sells $292,329 in shares By Investing.com Investing.com Nigeria

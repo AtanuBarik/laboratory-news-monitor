@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T04:34:32.510799+05:30",
-  "generated_at_display": "14 Dec 2026, 4:34 AM IST",
+  "generated_at": "2026-12-14T20:25:59.039060+05:30",
+  "generated_at_display": "14 Dec 2026, 8:25 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 520,
+  "remaining_unsummarized_count": 523,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,44 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "754301e8b20fe54a1e2d",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics Expands Meningitis Testing Through Delve Bio Alliance",
+      "source": "GuruFocus",
+      "description": "Quest Diagnostics (DGX) Expands Meningitis Testing Through Delve Bio Alliance GuruFocus",
+      "published_at": "2026-12-14T14:20:11+00:00",
+      "published_display": "14 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUxLcklDWnFZb2JpZTh3T1lEVXNZOXhLWkFOZV9kUk9CbldlVndqYnRlQmRjcFlnMHZ4OU5udlVpTGcxR0k3M0JSZnNjalVLMGRaenRweG9QcTdFV0ZGcDlzaTk4Ym5SdDNKU2ZzZGpEbzdNWmtuMmk0eDdGSVZuX1M1Tmo4RF9Wdl8xT0ZtOFEtbW1SVXFpcC1pU3h0cUZHQ1A3MnR4LWNGZUxNT2tjQm5UZEg?oc=5",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUxLcklDWnFZb2JpZTh3T1lEVXNZOXhLWkFOZV9kUk9CbldlVndqYnRlQmRjcFlnMHZ4OU5udlVpTGcxR0k3M0JSZnNjalVLMGRaenRweG9QcTdFV0ZGcDlzaTk4Ym5SdDNKU2ZzZGpEbzdNWmtuMmk0eDdGSVZuX1M1Tmo4RF9Wdl8xT0ZtOFEtbW1SVXFpcC1pU3h0cUZHQ1A3MnR4LWNGZUxNT2tjQm5UZEg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "78479acaa317a805489e",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling",
+      "source": "ROI-NJ",
+      "description": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ",
+      "published_at": "2026-12-14T10:52:48+00:00",
+      "published_display": "14 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
+      "sources": [
+        {
+          "name": "ROI-NJ",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5"
         }
       ]
     },
@@ -589,48 +627,6 @@
         {
           "name": "Winston-Salem Journal",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnJSSl9OUDByaUNCMVZEQ1p6YWV0dmNmclk1R24za056MlUtc1JxNTVzR2dTUTZXcnR1Z1hkU2pQSlBVT2NFbmlwc3Q2SUVfZjZyS3piemZjamp5Q0VHaHg2eGRNQUZHZi1OMnU5WGZ1V08xUnJENURCN09OUW51THJ5T1RvRExiOUhDU3ZTWXZiUEVmallj?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "75b2c7e2b775695d2b62",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp to spend $932 million on lab assets, acquire Millennium Health",
-      "source": "Winston-Salem Journal",
-      "description": "Labcorp to spend $932 million on lab assets, acquire Millennium Health Greensboro News and Record",
-      "published_at": "2026-10-26T15:30:00+00:00",
-      "published_display": "26 Oct 2026",
-      "official_source": false,
-      "coverage_count": 2,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHFFR1NvR0M3b2JPQ29uSXZLLXprQkZPakQ3TjZkYkRMNm9IZ0NScmktb2FySWVzdWNEMVFvUWNVaUxaSlp2bm8tY2RPam9HM3llWW5oYXlYcFI2X2hfSjBtUEctbGMwUV9heGlodDZPWXdSRUJXdVQ2MHVSUEhlY09xcHA1RGNiQ2dhVUdhdlZtNWVsRWln?oc=5",
-      "sources": [
-        {
-          "name": "Winston-Salem Journal",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHFFR1NvR0M3b2JPQ29uSXZLLXprQkZPakQ3TjZkYkRMNm9IZ0NScmktb2FySWVzdWNEMVFvUWNVaUxaSlp2bm8tY2RPam9HM3llWW5oYXlYcFI2X2hfSjBtUEctbGMwUV9heGlodDZPWXdSRUJXdVQ2MHVSUEhlY09xcHA1RGNiQ2dhVUdhdlZtNWVsRWln?oc=5"
-        },
-        {
-          "name": "Greensboro News and Record",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdkJaOHFVZWR0a2dXV21QY2VBRVVLRXV1UlVTM0RoZXduN0RiMEU4YTlJT01nblplQnpLc0tpdDlld0JjZm55NzNHLXkyQjluQjRGSlNLaDVPemxSSVJwYWNPekg3ZXZZb211Q2ZWQlRxV0lVU0VnckJuOVBPN0FEanFyN3BKS0xaMWdZQVJsX3BFNDhWc0tr?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "2fc8705ea04f95c54c95",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp adds San Diego toxicology lab in sixth acquisition this year",
-      "source": "The Business Journals",
-      "description": "Labcorp adds San Diego toxicology lab in seventh acquisition this year The Business Journals",
-      "published_at": "2026-10-26T07:00:00+00:00",
-      "published_display": "26 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUZLUXpBOWRCTDZGZTY2MWtWMzNBSlBicDVyUnM3ZFlxRGFCdmIxQUN1Z2VJOThkWnNIWVJZRENibTQydVBtSE4yTVg5dGhVaDNCaXdDQTZOYWt0VHhYOGJ4RGpzenlUTVFwRE1adlR5MGc0bGl3NC1pQUV3bllOLTBmV0pfS1BBZ2hCRDdabEFFMFJDN3pGRzdkcE9JQkFIZm50NFkwUTk?oc=5",
-      "sources": [
-        {
-          "name": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeUZLUXpBOWRCTDZGZTY2MWtWMzNBSlBicDVyUnM3ZFlxRGFCdmIxQUN1Z2VJOThkWnNIWVJZRENibTQydVBtSE4yTVg5dGhVaDNCaXdDQTZOYWt0VHhYOGJ4RGpzenlUTVFwRE1adlR5MGc0bGl3NC1pQUV3bllOLTBmV0pfS1BBZ2hCRDdabEFFMFJDN3pGRzdkcE9JQkFIZm50NFkwUTk?oc=5"
         }
       ]
     }

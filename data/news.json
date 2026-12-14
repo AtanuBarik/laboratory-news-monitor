@@ -1,11 +1,107 @@
 {
-  "generated_at": "2026-12-14T03:48:57.646692+05:30",
-  "generated_at_display": "14 Dec 2026, 3:48 AM IST",
-  "item_count": 520,
-  "raw_relevant_item_count": 683,
-  "duplicates_merged": 86,
+  "generated_at": "2026-12-14T20:25:54.419120+05:30",
+  "generated_at_display": "14 Dec 2026, 8:25 PM IST",
+  "item_count": 523,
+  "raw_relevant_item_count": 689,
+  "duplicates_merged": 89,
   "failures": [],
   "items": [
+    {
+      "id": "754301e8b20fe54a1e2d",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Expands Meningitis Testing Through Delve Bio Alliance",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUxLcklDWnFZb2JpZTh3T1lEVXNZOXhLWkFOZV9kUk9CbldlVndqYnRlQmRjcFlnMHZ4OU5udlVpTGcxR0k3M0JSZnNjalVLMGRaenRweG9QcTdFV0ZGcDlzaTk4Ym5SdDNKU2ZzZGpEbzdNWmtuMmk0eDdGSVZuX1M1Tmo4RF9Wdl8xT0ZtOFEtbW1SVXFpcC1pU3h0cUZHQ1A3MnR4LWNGZUxNT2tjQm5UZEg?oc=5",
+      "description": "Quest Diagnostics (DGX) Expands Meningitis Testing Through Delve Bio Alliance GuruFocus",
+      "source": "GuruFocus",
+      "source_url": "https://www.gurufocus.com",
+      "source_domain": "gurufocus.com",
+      "published_at": "2026-12-14T14:20:11+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUxLcklDWnFZb2JpZTh3T1lEVXNZOXhLWkFOZV9kUk9CbldlVndqYnRlQmRjcFlnMHZ4OU5udlVpTGcxR0k3M0JSZnNjalVLMGRaenRweG9QcTdFV0ZGcDlzaTk4Ym5SdDNKU2ZzZGpEbzdNWmtuMmk0eDdGSVZuX1M1Tmo4RF9Wdl8xT0ZtOFEtbW1SVXFpcC1pU3h0cUZHQ1A3MnR4LWNGZUxNT2tjQm5UZEg?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-12-14T14:20:11+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "alliance bio delve expands meningitis testing through"
+    },
+    {
+      "id": "989b7d3db5946cd7bae1",
+      "company": "Quest Diagnostics",
+      "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
+      "description": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-12-14T13:05:00+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-14T13:05:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
+    },
+    {
+      "id": "78479acaa317a805489e",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
+      "description": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ",
+      "source": "ROI-NJ",
+      "source_url": "https://www.roi-nj.com",
+      "source_domain": "roi-nj.com",
+      "published_at": "2026-12-14T10:52:48+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "ROI-NJ",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
+          "domain": "roi-nj.com",
+          "published_at": "2026-12-14T10:52:48+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access chatgpt expand lab partners patient results scheduling"
+    },
+    {
+      "id": "54c988f38d809f66462c",
+      "company": "Labcorp",
+      "title": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
+      "description": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis HealthExec",
+      "source": "HealthExec",
+      "source_url": "https://healthexec.com",
+      "source_domain": "healthexec.com",
+      "published_at": "2026-12-13T17:26:02+00:00",
+      "published_display": "13 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "HealthExec",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
+          "domain": "healthexec.com",
+          "published_at": "2026-12-13T17:26:02+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "analysis chatgpt integrates lab powered results support"
+    },
     {
       "id": "f8cc24c710316d4bd239",
       "company": "Labcorp",
@@ -2359,54 +2455,6 @@
       "event_signature": "director form november orporated ring timothy"
     },
     {
-      "id": "228e1f93179993c1e23b",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5",
-      "description": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada",
-      "source": "Investing.com UK",
-      "source_url": "https://uk.investing.com",
-      "source_domain": "uk.investing.com",
-      "published_at": "2026-12-01T01:32:00+00:00",
-      "published_display": "01 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5",
-          "domain": "uk.investing.com",
-          "published_at": "2026-12-01T01:32:00+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-01T01:53:03+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5",
-          "domain": "ca.investing.com",
-          "published_at": "2026-12-01T02:11:31+00:00"
-        },
-        {
-          "name": "Investing.com Australia",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5",
-          "domain": "au.investing.com",
-          "published_at": "2026-12-05T17:20:51+00:00"
-        },
-        {
-          "name": "Investing.com Nigeria",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTERUSE5yWlhfNjZnNWFDS196YXVkQmxKaTVsN2RpYVlsOEVtMFV1UUIzR1pCblpMOUN0eHdFVzFwYUZVaHNpd19nS2hheVU0ZzN2dExFM0N3RUhrNGxnRnB4ZVQ2RDlNRElCWmx5VXhDV2pYYlFKUlNXWnlIaWw1Sk9sdnU0T18zNzU5ZFJJNDRYTGVJNzdTaHE5Vk5oZGFReTVoN2RGUXpiZHJ4?oc=5",
-          "domain": "ng.investing.com",
-          "published_at": "2026-12-05T17:20:53+00:00"
-        }
-      ],
-      "coverage_count": 5,
-      "event_signature": "150 265 com common investing sells stock svp"
-    },
-    {
       "id": "bf68299d13f127427703",
       "company": "Labcorp",
       "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
@@ -2453,6 +2501,54 @@
       ],
       "coverage_count": 1,
       "event_signature": "acquiring assets clinical lab mako medical select"
+    },
+    {
+      "id": "0eed01ad1297ade4735f",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5",
+      "description": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com Investing.com Canada",
+      "source": "Investing.com Canada",
+      "source_url": "https://ca.investing.com",
+      "source_domain": "ca.investing.com",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_display": "30 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOXNGNUROMm5adldtOU9BTk12am1obXdYVDhhTXc2ZVFKc0xWMFVtcWxMcVdjNzUzeHFIeVJraTlRbzUzTEJfZzMyeFFnZzl5U2ZBNUxZZnJncUs5cjRWWHRycWRzaVctU1FQRm9HV2FqejlReVF1UjJaWDJzNlhWdlE5ZlZNRFdOUFpUZ2JQZWFBZ2pqNC1xRHZLb2FEbnNZRElJZjZldV9hNnZmV2t6Vg?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-11-30T08:00:00+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTBmdjIwSHdHaHF1MDY2Vm5YeV9nWDJsUk15TmpUMGVGc2ZncUpHbXM5Qnl0UmtjRzFfMnFnTVlYOGJBeGw0em1zaUxUTjVyRGZiemx3VWxTMmZGMV9PeFZQYnNXOUxKQ2dxMlVCSlF4VXFnWGZrWk5ranVCTzdDRDFtdVVFTExqVnJ4VTQ1M1p2QWttenZ6V25JT2VWMXV3dFFKR1pPdVRoQ3lyODFBbw?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-01T01:32:00+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkF3c3Q5YkJpOElqcl9TQ0lFTTJPWThlM0JXVkhSVUhBaDdxTnhHNVltbmJRYUhRTkRfN1hvOG1kY19NTU5lQ2FEN2RsSV9OUnJRdEtSVldSWXFnZzQ3dXphU2x6NXo3MjU3OWxnZFZIOVg4LUxUT2NWNHFLN0szYVNaaEdHeV8zOGR3Sk9ubnVIYUlVWWZSNnlHWDZ5cnY4a2FtLVB2MFExQTl0QWVZQmMteG5OQQ?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-01T01:53:03+00:00"
+        },
+        {
+          "name": "Investing.com Australia",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPand3ZkJDUkVwLTJQZWxoVVk0amgtZmtYSDNSMm1ZOE9fYkVyYnJta0p5SVNxUGQ0QkFOZVk4Sk53UkxMdnd1RmxONk0zZkx6UWJsa29NVExFbWl6Y3pFRk1jaDEwcElwZUdYS210Ny1NZ2txN2VlenUzY2VjOUt0dUY4TlpTam15djZ4cFAyV0Zwa1M2ZXVCbE50eG04QUhRUlE2RmhfM1ltTFVN?oc=5",
+          "domain": "au.investing.com",
+          "published_at": "2026-12-05T17:20:51+00:00"
+        },
+        {
+          "name": "Investing.com Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTERUSE5yWlhfNjZnNWFDS196YXVkQmxKaTVsN2RpYVlsOEVtMFV1UUIzR1pCblpMOUN0eHdFVzFwYUZVaHNpd19nS2hheVU0ZzN2dExFM0N3RUhrNGxnRnB4ZVQ2RDlNRElCWmx5VXhDV2pYYlFKUlNXWnlIaWw1Sk9sdnU0T18zNzU5ZFJJNDRYTGVJNzdTaHE5Vk5oZGFReTVoN2RGUXpiZHJ4?oc=5",
+          "domain": "ng.investing.com",
+          "published_at": "2026-12-05T17:20:53+00:00"
+        }
+      ],
+      "coverage_count": 5,
+      "event_signature": "150 265 com common investing sells stock svp"
     },
     {
       "id": "65f901ff40bdf68a73d4",
@@ -15425,42 +15521,12 @@
       ],
       "coverage_count": 4,
       "event_signature": "2026 after growth highs near recent revenue stock trades"
-    },
-    {
-      "id": "2a3bed422bbba8d6a84e",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock trades near 52-week high as earnings and outlook support rally",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUZ4V3hPd0UxUUFZWDRBd1hmTnRnQ2NULU81ZktrWnBZQW51dmJ0c0paYmNOQ0loeFBjMzVGc0hKdUdHcktnRVRGcFNaNzJCRzdROFZjdWo4SGxhWGFWT2FYUzhEbERnRHdXd1NXeFZycGJBZ1NRYWwzWGROSWRodEZGSnJYWXNqeGRUalRPZzdDcWplSUxkNlBKNGhJTi1ZQjJUaGp5eXotRzN1WEJUUzhjc3N1dlp0NGdPcERKWmZ3Vl9oU2lNQUZBLVpjMXZK?oc=5",
-      "description": "Quest Diagnostics stock trades near 52-week high as earnings and outlook support rally ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-19T18:28:58+00:00",
-      "published_display": "19 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcUZ4V3hPd0UxUUFZWDRBd1hmTnRnQ2NULU81ZktrWnBZQW51dmJ0c0paYmNOQ0loeFBjMzVGc0hKdUdHcktnRVRGcFNaNzJCRzdROFZjdWo4SGxhWGFWT2FYUzhEbERnRHdXd1NXeFZycGJBZ1NRYWwzWGROSWRodEZGSnJYWXNqeGRUalRPZzdDcWplSUxkNlBKNGhJTi1ZQjJUaGp5eXotRzN1WEJUUzhjc3N1dlp0NGdPcERKWmZ3Vl9oU2lNQUZBLVpjMXZK?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-19T18:28:58+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQWE2S3VjdFAyRjVUOXpuQ2Jicks4aWQxRGxyLTI3bXJBNHE1SVFMc0txVzFiZEhQQ1ZpZVdka3hjVHA4RG9CWFNENlpIR3ZBSGpONWlQZzdWb2w4djhVejBwTFo4NmdHVVVpb2cxdlQ4enJGWl9oQkxsWVBLVVNESVpJRFBtcTVKNU9aSkx3d1dSY3RWUVhzaXE4N0tlZExNc2QzeWpJbG0zNmRoeGl5Uml4YTRFbDZWdlFPNXVELTE0TGpkQnhSRWdORG1HQQ?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-20T14:58:56+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "earnings high near outlook rally stock support trades week"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 77,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-14T06:17:00+05:30",
-  "next_update_display": "14 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-15T00:17:00+05:30",
+  "next_update_display": "15 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }
