@@ -1,6 +1,6 @@
 # Sonic Healthcare News
 
-- **Repository generated:** 14 Dec 2026, 8:25 PM IST
+- **Repository generated:** 15 Dec 2026, 7:56 PM IST
 - **Distinct events in this file:** 27
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -41,7 +41,7 @@
 
 **Feed description:** Sonic Healthcare (ASX:SHL): Why Are Margins and the LADR Integration in Focus at the ASX 100 Pathology Group? Kalkine Media
 
-## 4. Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month
+## 4. Sonic Healthcare Share Price: A$21.56, Little Changed Nov 27
 
 - **Company:** Sonic Healthcare
 - **Publication date:** 29 Nov 2026

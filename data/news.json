@@ -1,11 +1,161 @@
 {
-  "generated_at": "2026-12-14T20:25:54.419120+05:30",
-  "generated_at_display": "14 Dec 2026, 8:25 PM IST",
-  "item_count": 523,
-  "raw_relevant_item_count": 689,
-  "duplicates_merged": 89,
+  "generated_at": "2026-12-15T19:56:55.491068+05:30",
+  "generated_at_display": "15 Dec 2026, 7:56 PM IST",
+  "item_count": 496,
+  "raw_relevant_item_count": 700,
+  "duplicates_merged": 100,
   "failures": [],
   "items": [
+    {
+      "id": "3aebcbf7708040c31acb",
+      "company": "Quest Diagnostics",
+      "title": "Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5",
+      "description": "Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide Securities.io",
+      "source": "Securities.io",
+      "source_url": "https://www.securities.io",
+      "source_domain": "securities.io",
+      "published_at": "2026-12-15T14:16:01+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5",
+          "domain": "securities.io",
+          "published_at": "2026-12-15T14:16:01+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "119 adds apple health lab nationwide testing"
+    },
+    {
+      "id": "a72b1f0ccf2db8a97c95",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTZzVzZSWFFFeHhfdTVZaHEwbjU0dVRBNERnd2xTSFk3TUZIb2paZ3NveVhoejFVZkhYT3FfT19JY2Mwa1Nrc1g4NW9QRkFiU2tjb3l2WjZnSjIyRlBBcUZjb0daQ2dGbURvUWpjb09yeDJySVZZZDVtUDkzYk55ajdfRkdudWlXeHpMeEdlamg1LU9LV0dOdXlEQ1puc3NiSWdMVUdCRldvVVdST1VCdGtkNlhqaUw2dEYycm1VaGJSeTBheFE?oc=5",
+      "description": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide PR Newswire",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com",
+      "source_domain": "prnewswire.com",
+      "published_at": "2026-12-15T13:52:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTZzVzZSWFFFeHhfdTVZaHEwbjU0dVRBNERnd2xTSFk3TUZIb2paZ3NveVhoejFVZkhYT3FfT19JY2Mwa1Nrc1g4NW9QRkFiU2tjb3l2WjZnSjIyRlBBcUZjb0daQ2dGbURvUWpjb09yeDJySVZZZDVtUDkzYk55ajdfRkdudWlXeHpMeEdlamg1LU9LV0dOdXlEQ1puc3NiSWdMVUdCRldvVVdST1VCdGtkNlhqaUw2dEYycm1VaGJSeTBheFE?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-15T13:52:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "app apple available health labs nationwide now"
+    },
+    {
+      "id": "767cdee9f82d79721517",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics to Offer Delve Bio’s Metagenomic Test for Meningitis and Encephalitis",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmtmU1FnczdRNkhoM0JvLXVJbGJiUGZZYk9KOGNZVFMxUFhvdWJhVWhYZkVVS2ZTWmFlbUtlOGtxejQ1WG1hNmR0RVo2c0dwUG9mSlBVT3ItZjZITkJCM241RWNiSDctc096OFpHeDIwWGtnMVBpTUcwRkZwVWhUSjgtT3NTRFlsYkhmdnVuNTBUUFFjejc5TTFLX25tVzllcVFYS3F1T3dreXVtU2JkWXp5WQ?oc=5",
+      "description": "Quest Diagnostics to Offer Delve Bio’s Metagenomic Test for Meningitis and Encephalitis Clinical Lab Products",
+      "source": "Clinical Lab Products",
+      "source_url": "https://clpmag.com",
+      "source_domain": "clpmag.com",
+      "published_at": "2026-12-14T17:16:42+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Clinical Lab Products",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmtmU1FnczdRNkhoM0JvLXVJbGJiUGZZYk9KOGNZVFMxUFhvdWJhVWhYZkVVS2ZTWmFlbUtlOGtxejQ1WG1hNmR0RVo2c0dwUG9mSlBVT3ItZjZITkJCM241RWNiSDctc096OFpHeDIwWGtnMVBpTUcwRkZwVWhUSjgtT3NTRFlsYkhmdnVuNTBUUFFjejc5TTFLX25tVzllcVFYS3F1T3dreXVtU2JkWXp5WQ?oc=5",
+          "domain": "clpmag.com",
+          "published_at": "2026-12-14T17:16:42+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "bio delve encephalitis meningitis metagenomic offer test"
+    },
+    {
+      "id": "7b15f0ad5b82d90ad667",
+      "company": "Quest Diagnostics",
+      "title": "Delve Bio, Announces Strategic Collaboration With Quest Diagnostics To Expand Access To Delve Detect Metagenomic Next-Generation Sequencing Testing Platform",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWFxYmcwLUR6WDZ5bGZGaENadF9SRG1LdFNiX3pnNlRSaFpfNFlNblI5aGNRaFJGa1lyYl80eE9GLVJLdEJFRFN1ajhTaXJVdWFmbXlBMHdKaVRSRlpwNHY1S3c4OVZfbURJbWRvZ25GcWRIM0JleEVOQU1CZDBJUzRNNXhsRUhNSVpTdVRFWjc3SC0tbkt1T3pmZXN6S3JZNnpLSHJnZUNhb1hPaGY2VzIxLWtjUWlBSEJfMEVQelFzWDFSZGxkRXg4cE1haGZ1RFNGdmxqX0p2bFdmZzJCT1ZaUmE4Zw?oc=5",
+      "description": "Delve Bio, Inc. Announces Strategic Collaboration With Quest Diagnostics To Expand Access To Delve Detect Metagenomic Next-Generation Sequencing Testing Platform marketscreener.com",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-12-14T15:50:28+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWFxYmcwLUR6WDZ5bGZGaENadF9SRG1LdFNiX3pnNlRSaFpfNFlNblI5aGNRaFJGa1lyYl80eE9GLVJLdEJFRFN1ajhTaXJVdWFmbXlBMHdKaVRSRlpwNHY1S3c4OVZfbURJbWRvZ25GcWRIM0JleEVOQU1CZDBJUzRNNXhsRUhNSVpTdVRFWjc3SC0tbkt1T3pmZXN6S3JZNnpLSHJnZUNhb1hPaGY2VzIxLWtjUWlBSEJfMEVQelFzWDFSZGxkRXg4cE1haGZ1RFNGdmxqX0p2bFdmZzJCT1ZaUmE4Zw?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-14T15:50:28+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access bio collaboration delve detect expand generation metagenomic next platform sequencing strategic testing"
+    },
+    {
+      "id": "d9508cba1a1c419e09f7",
+      "company": "Labcorp",
+      "title": "Acclinate Announces Collaboration with Labcorp to Support Patient Recruitment for Cardiometabolic Clinical Trials",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM2lqNVNJOW5DRkhsUUp1cFc2dnB2bjdUcDlFQm5pRkpXLUkxNm1ZdHBQMktpaGRRUTBBZWhDLWVUSFRxVlJYZ1NTVUV6OTV0X0FGTHRzbWlxVFphY19VOUtEeXl4dXVlVEpkSWpYWjB6d0FLQ0JnUFBoRVd5WmxPMEhXR0FMU01tRk1sMzlWbnduR1JLYTlwYzVFa2tPZW1vUEJwMmMtYmRQcFVwckwtdjV2TTdiYzZLTGh4Zm5nYTRpMTNLTjhuQlpXYWVSUkZfZ3dpN3pEVm1BWVdUUlI1azF5N0VtOElwRkR4enNzc3ZjVlBqa1p0cUFJSzBFZw?oc=5",
+      "description": "Acclinate Announces Collaboration with Labcorp to Support Patient Recruitment for Cardiometabolic Clinical Trials | Newswise Newswise",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com",
+      "source_domain": "prnewswire.com",
+      "published_at": "2026-12-14T15:21:00+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM2lqNVNJOW5DRkhsUUp1cFc2dnB2bjdUcDlFQm5pRkpXLUkxNm1ZdHBQMktpaGRRUTBBZWhDLWVUSFRxVlJYZ1NTVUV6OTV0X0FGTHRzbWlxVFphY19VOUtEeXl4dXVlVEpkSWpYWjB6d0FLQ0JnUFBoRVd5WmxPMEhXR0FMU01tRk1sMzlWbnduR1JLYTlwYzVFa2tPZW1vUEJwMmMtYmRQcFVwckwtdjV2TTdiYzZLTGh4Zm5nYTRpMTNLTjhuQlpXYWVSUkZfZ3dpN3pEVm1BWVdUUlI1azF5N0VtOElwRkR4enNzc3ZjVlBqa1p0cUFJSzBFZw?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-14T15:21:00+00:00"
+        },
+        {
+          "name": "Newswise",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWkN4cW0tQ2UtZEUzQzE0ZGpoTEdoVV9kRjlFVkdLdjQtd0x6LWtIbmVZRUo2OHZIeHZPd1BXS2doVE9JblJfM1NUdFA0OE1laVp2VjBPY0wzeGNjZF9vc3pMc0pXcjVpYTlRVVRpSG5VUjM4ZEhqRFhCWHF0dHJPSTZGeXBSd1dhVElKbW5rbDE0NEVRYk1Pajg4WVdfR0hFVEp6Y21MRk5OVkNHZTBQbHdfdjRyMnBIdURoOWFmdTU3S0stLVQ3XzdackR2LWJqNjRXeU4xVnp6WEtSRmd3N1JvUUtTTk5wOXdGZTVwcE04djNsb01Mdkln0gH6AUFVX3lxTE5aQ3hxbS1DZS1kRTNDMTRkamhMR2hVX2RGOUVWR0t2NC13THota0huZVlFSjY4dkh4dk93UFdLZ2hUT0luUl8zU1R0UDQ4TWVpWnZWME9jTDN4Y2NkX29zekxzSldyNWlhOVFVVGlIblVSMzhkSGpEWEJYcXR0ck9JNkZ5cFJ3V2FUSUptbmtsMTQ0RVFiTU9qODhZV19HSEVUSnpjbUxGTk5WQ0dlMFBsd192NHIycEh1RGg5YWZ1NTdLSy0tVDdfN1pyRHYtYmo2NFd5TjFWenpYS1JGZ3c3Um9RS1NOTnA5d0ZlNXBwTTh2M2xvTUx2SWc?oc=5",
+          "domain": "newswise.com",
+          "published_at": "2026-12-14T15:35:00+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "acclinate cardiometabolic clinical collaboration patient recruitment support trials"
+    },
+    {
+      "id": "3ff3473d0fce278521d2",
+      "company": "Quest Diagnostics",
+      "title": "Delve Bio, Quest Diagnostics Partner to Expand Access to Metagenomic Infectious Disease Testing",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVdYZVNoWEZ3T1JhQWkxa0doQW4wZm1vU2tBeE5XbV9vbk03SDF6MXFkM1IzUkNwb1RvZXF2WjZOYTQwaDR5ejh5a2djZHhRUEV4TGxUSjQ5WGFSY25YRUZkVDBQbjJUU0tsZ1o0UlBDazVTZ0N4X2pXaWJpb09Sb0pIeVd2UGJET2o2cVJzRQ?oc=5",
+      "description": "Delve Bio, Quest Diagnostics Partner to Expand Access to Metagenomic Infectious Disease Testing GenomeWeb",
+      "source": "GenomeWeb",
+      "source_url": "https://www.genomeweb.com",
+      "source_domain": "genomeweb.com",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVdYZVNoWEZ3T1JhQWkxa0doQW4wZm1vU2tBeE5XbV9vbk03SDF6MXFkM1IzUkNwb1RvZXF2WjZOYTQwaDR5ejh5a2djZHhRUEV4TGxUSjQ5WGFSY25YRUZkVDBQbjJUU0tsZ1o0UlBDazVTZ0N4X2pXaWJpb09Sb0pIeVd2UGJET2o2cVJzRQ?oc=5",
+          "domain": "genomeweb.com",
+          "published_at": "2026-12-14T15:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access bio delve disease expand infectious metagenomic partner testing"
+    },
     {
       "id": "754301e8b20fe54a1e2d",
       "company": "Quest Diagnostics",
@@ -31,6 +181,30 @@
       "event_signature": "alliance bio delve expands meningitis testing through"
     },
     {
+      "id": "4a70ec6d8a4375197716",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Collaborates With Delve Bio Further Access to Delve Detect Testing Platform",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWTNlUEprN2V0MEhfdDlYY1dLR3d3d1FaMEMzQkdYYkMxajM1WjhDUUFhVVliZkE1OFFpVW14cE04MXhYWVZid0dDdlpINXc3dDhOc0FtSmFlUnJWMnhTclBLMUhCQUNuNF9YdTMzQ2k5UlEzclpMS2pVWjNEQW9GMHpPRmRlN0dTb3hIWHNhY19sVG5BUE9MeUlITVFxQVdTS1luUWdEU18yZWd3UHNxbEZ4Zm5RMm5xSzJxbnZla0pQc1diOFF1bWxRUDB2WTFjNTFuYWlQbWRoWGRzWmJV?oc=5",
+      "description": "Quest Diagnostics Collaborates With Delve Bio Further Access to Delve Detect Testing Platform marketscreener.com",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-12-14T13:51:17+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWTNlUEprN2V0MEhfdDlYY1dLR3d3d1FaMEMzQkdYYkMxajM1WjhDUUFhVVliZkE1OFFpVW14cE04MXhYWVZid0dDdlpINXc3dDhOc0FtSmFlUnJWMnhTclBLMUhCQUNuNF9YdTMzQ2k5UlEzclpMS2pVWjNEQW9GMHpPRmRlN0dTb3hIWHNhY19sVG5BUE9MeUlITVFxQVdTS1luUWdEU18yZWd3UHNxbEZ4Zm5RMm5xSzJxbnZla0pQc1diOFF1bWxRUDB2WTFjNTFuYWlQbWRoWGRzWmJV?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-14T13:51:17+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access bio collaborates delve detect further platform testing"
+    },
+    {
       "id": "989b7d3db5946cd7bae1",
       "company": "Quest Diagnostics",
       "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
@@ -53,6 +227,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
+    },
+    {
+      "id": "63439eebd8fe1273c8d0",
+      "company": "Labcorp",
+      "title": "Weekly Recap: Labcorp plans prenatal testing approach and teams with OpenAI on ChatGPT Health",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbTdzOGVRRmRZaUlkUm5nU1Z4UGFYQ2FmRWNSbVBxeTFBV3M2X1pPRld1NXZ6MjdpbW1CcWtKR1lqVnVkb1VGS3VsZjI2NmJvcHJBc1BIVXBsX3Q0X1J1ODBQV01lX1Q5VWp3SlBMWDBObWs1Z0tDaTBfbXRKcUpaczRUVUduZ056WkdOSGVUR0ZpcHdTb3FtTTFLVWk1dENXZHNXUHJzUXNvMjdydEVzQzdwa0d1RG5zZ2VISXZTSW52QU9MVHowTFh6UTVDY2UyNm9CdjVIWFJFYUpZZzJCbERUNWZLLWE3MEE?oc=5",
+      "description": "Weekly Recap: Labcorp plans prenatal testing approach and teams with OpenAI on ChatGPT Health TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbTdzOGVRRmRZaUlkUm5nU1Z4UGFYQ2FmRWNSbVBxeTFBV3M2X1pPRld1NXZ6MjdpbW1CcWtKR1lqVnVkb1VGS3VsZjI2NmJvcHJBc1BIVXBsX3Q0X1J1ODBQV01lX1Q5VWp3SlBMWDBObWs1Z0tDaTBfbXRKcUpaczRUVUduZ056WkdOSGVUR0ZpcHdTb3FtTTFLVWk1dENXZHNXUHJzUXNvMjdydEVzQzdwa0d1RG5zZ2VISXZTSW52QU9MVHowTFh6UTVDY2UyNm9CdjVIWFJFYUpZZzJCbERUNWZLLWE3MEE?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-14T11:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "approach chatgpt health openai plans prenatal recap teams testing weekly"
     },
     {
       "id": "78479acaa317a805489e",
@@ -1171,9 +1369,15 @@
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5",
           "domain": "tradingview.com",
           "published_at": "2026-12-09T21:00:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkZSTlZQUUl4UVhseEgxcDlYRWJWVDVFM3hyUEFBZjZyY1MwMk9BdThobGd6Q3JkaFdRekpLWWlxZl8waEhqQnE2QWJTNzJUbzEzQ2JpMmZ4MTJVZEpSR1hVWDFmWkVQVjZvZC1YU1EzNkNEM19wbjB4N0RoYlVVNzVJRW5kSnlQaGtmcjAtUHU1empJX2E3WmhxWnlPbkg5NU1GekU0WFNtV3c4N0I4cDBpNFQyTjl1Q1ZMMFE4WGpkbmRRSHVrZGdGYnpJZ0pYUlFCY2c4cWlFLW5JeVFRSXlOaFlRVnlJYXVTdg?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-09T21:15:00+00:00"
         }
       ],
-      "coverage_count": 7,
+      "coverage_count": 8,
       "event_signature": "access chatgpt consumers help integrates lab results services testing"
     },
     {
@@ -1223,6 +1427,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "before dna found relapse test tumour"
+    },
+    {
+      "id": "5f4aa47d743bb72d4345",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics reports results from its ctDNA liquid biopsy test study",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ2NxU3JLczJzYS1kRHhMRmphNFVFWFpfR0szZ0lqcThVSERua3ExaktHeV9TQ1l6M0lZNk9CQlI0Ql9uRlB6Y1VCeF9oT0FzYWpRY3VObElGS3laYThacFZ0dXQ4LVJRUjB2UXl2NEc4eW9ielFUVXNnT0l4RGI3MUxXNVY0U3R4WjBDZ2ktQ2NhaDRnbU15UnoxSl9oTG1xQVc2TjF6RnBRZnJSV3lIQ1NMdDRiUTBvWHAxYWVITzM?oc=5",
+      "description": "Quest Diagnostics reports results from its ctDNA liquid biopsy test study TipRanks",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "source_domain": "tipranks.com",
+      "published_at": "2026-12-09T14:00:18+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ2NxU3JLczJzYS1kRHhMRmphNFVFWFpfR0szZ0lqcThVSERua3ExaktHeV9TQ1l6M0lZNk9CQlI0Ql9uRlB6Y1VCeF9oT0FzYWpRY3VObElGS3laYThacFZ0dXQ4LVJRUjB2UXl2NEc4eW9ielFUVXNnT0l4RGI3MUxXNVY0U3R4WjBDZ2ktQ2NhaDRnbU15UnoxSl9oTG1xQVc2TjF6RnBRZnJSV3lIQ1NMdDRiUTBvWHAxYWVITzM?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-09T14:00:18+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "biopsy ctdna liquid results study test"
     },
     {
       "id": "35a1930b7f6ada1edaf3",
@@ -2233,36 +2461,6 @@
       "event_signature": "history price quote stock"
     },
     {
-      "id": "7494af9c8c3e33c05b79",
-      "company": "Labcorp",
-      "title": "Labcorp to Acquire Select Mako Medical Assets in NC",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
-      "description": "Labcorp to acquire select assets of MAKO Medical Medical Buyer",
-      "source": "Hoodline",
-      "source_url": "https://hoodline.com",
-      "source_domain": "hoodline.com",
-      "published_at": "2026-12-01T20:28:07+00:00",
-      "published_display": "01 Dec 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
-          "domain": "hoodline.com",
-          "published_at": "2026-12-01T20:28:07+00:00"
-        },
-        {
-          "name": "Medical Buyer",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpwX1MtQzV5Tm81QW9Mc1k3VzZNZnpsSk9hT1B3ejFrdU1LQzRnSzcxZExheEJJeXI1SFZReGc3UDhoaTZJVTRhZHMwUEtMTktHVjVaMkZHdVdaWngzVHNCTXFkMk9ZQVUwUjFUUGF4SjE5ZVJDN0R1SVV2MG1nb0dR?oc=5",
-          "domain": "medicalbuyer.co.in",
-          "published_at": "2026-12-02T12:28:47+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "acquire assets mako medical select"
-    },
-    {
       "id": "dc170fffadee5f7dc72b",
       "company": "Quest Diagnostics",
       "title": "Operating margin % of Quest Diagnostics – HAM:QDI",
@@ -2401,6 +2599,36 @@
       "event_signature": "approved brings cancer fda nationwide prostate risk test"
     },
     {
+      "id": "7494af9c8c3e33c05b79",
+      "company": "Labcorp",
+      "title": "Labcorp to Acquire Select Mako Medical Assets in NC",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
+      "description": "Labcorp to acquire select assets of MAKO Medical Medical Buyer",
+      "source": "Hoodline",
+      "source_url": "https://hoodline.com",
+      "source_domain": "hoodline.com",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
+          "domain": "hoodline.com",
+          "published_at": "2026-12-01T08:00:00+00:00"
+        },
+        {
+          "name": "Medical Buyer",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpwX1MtQzV5Tm81QW9Mc1k3VzZNZnpsSk9hT1B3ejFrdU1LQzRnSzcxZExheEJJeXI1SFZReGc3UDhoaTZJVTRhZHMwUEtMTktHVjVaMkZHdVdaWngzVHNCTXFkMk9ZQVUwUjFUUGF4SjE5ZVJDN0R1SVV2MG1nb0dR?oc=5",
+          "domain": "medicalbuyer.co.in",
+          "published_at": "2026-12-02T12:28:47+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "acquire assets mako medical select"
+    },
+    {
       "id": "d772e0397095fe0cad07",
       "company": "Quest Diagnostics",
       "title": "Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November",
@@ -2453,30 +2681,6 @@
       ],
       "coverage_count": 2,
       "event_signature": "director form november orporated ring timothy"
-    },
-    {
-      "id": "bf68299d13f127427703",
-      "company": "Labcorp",
-      "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
-      "description": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings Fierce Biotech",
-      "source": "Fierce Biotech",
-      "source_url": "https://www.fiercebiotech.com",
-      "source_domain": "fiercebiotech.com",
-      "published_at": "2026-11-30T20:46:22+00:00",
-      "published_display": "30 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Fierce Biotech",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
-          "domain": "fiercebiotech.com",
-          "published_at": "2026-11-30T20:46:22+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "assets boost diagnostic lab mako medical offerings select snaps"
     },
     {
       "id": "fe28f527d0c0c05ea2b8",
@@ -2551,15 +2755,39 @@
       "event_signature": "150 265 com common investing sells stock svp"
     },
     {
+      "id": "bf68299d13f127427703",
+      "company": "Labcorp",
+      "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
+      "description": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings Fierce Biotech",
+      "source": "Fierce Biotech",
+      "source_url": "https://www.fiercebiotech.com",
+      "source_domain": "fiercebiotech.com",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_display": "30 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5",
+          "domain": "fiercebiotech.com",
+          "published_at": "2026-11-30T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "assets boost diagnostic lab mako medical offerings select snaps"
+    },
+    {
       "id": "65f901ff40bdf68a73d4",
       "company": "Sonic Healthcare",
-      "title": "Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month",
+      "title": "Sonic Healthcare Share Price: A$21.56, Little Changed Nov 27",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWlWTnpLVzJYcEFNd2xIRU16SklKamktVTVXNDJ0M1hXb1IwOS0xS3UwcDM4WndiS0doRlYtck10dHVhSXltalpzeGJMdFpTRkZBd0FRLTd1NTg3TUlrUnZSaUthNUxhdjhtM285bXRKYzJqdE94ZmV3ZWZFUEpPU00tVnBhZU1QUzdDcGdqbmthRkFaMXJoOWxqbEUxTXdtbzVCellqYXVaalUxQmwwSG94eFdCTHR6Qnc?oc=5",
       "description": "Sonic Healthcare Share Price Latest: Little Changed on Friday, Up 10.1% in a Month JournalArta",
       "source": "JournalArta",
       "source_url": "https://journalarta.com",
       "source_domain": "journalarta.com",
-      "published_at": "2026-11-29T18:50:22+00:00",
+      "published_at": "2026-11-29T08:00:00+00:00",
       "published_display": "29 Nov 2026",
       "category": "Other",
       "official_source": false,
@@ -2568,11 +2796,11 @@
           "name": "JournalArta",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWlWTnpLVzJYcEFNd2xIRU16SklKamktVTVXNDJ0M1hXb1IwOS0xS3UwcDM4WndiS0doRlYtck10dHVhSXltalpzeGJMdFpTRkZBd0FRLTd1NTg3TUlrUnZSaUthNUxhdjhtM285bXRKYzJqdE94ZmV3ZWZFUEpPU00tVnBhZU1QUzdDcGdqbmthRkFaMXJoOWxqbEUxTXdtbzVCellqYXVaalUxQmwwSG94eFdCTHR6Qnc?oc=5",
           "domain": "journalarta.com",
-          "published_at": "2026-11-29T18:50:22+00:00"
+          "published_at": "2026-11-29T08:00:00+00:00"
         }
       ],
       "coverage_count": 1,
-      "event_signature": "changed friday little month price share"
+      "event_signature": "changed little nov price share"
     },
     {
       "id": "d1f106bc8edb1ea90370",
@@ -7831,30 +8059,6 @@
       "event_signature": "acquire capabilities expand health millennium testing toxicology"
     },
     {
-      "id": "cf7c772767d7ae4683a7",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics raises 2026 outlook after Q3 growth",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdE5NbFBHaVVZWkJEQTA0cVhIbTFQdV83TFIzUi1nbEkxWHdKWXhwVHE4UmkzeTFuYmdrMzJtdmNKOUFsQ21xMlRvQ3JQbXBrNTYtVllPWl9pQ0hQY05BMlZhR292d056NVk1dTRHTEtuZ0N1MDV3TC12anF2RmNyN2d3cHlNSlR4QUJhdW1NTDdLV1VCTlpuUG82QXpCNTdoYkFxSnlNeHB4UWNNeHZiOWxvQ1NHMlN4OG03YzNPclNmazYtUXpLMjZXWQ?oc=5",
-      "description": "Quest Diagnostics raises 2026 outlook after Q3 growth finchannel",
-      "source": "finchannel",
-      "source_url": "https://finchannel.com",
-      "source_domain": "finchannel.com",
-      "published_at": "2026-10-24T04:44:57+00:00",
-      "published_display": "24 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "finchannel",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdE5NbFBHaVVZWkJEQTA0cVhIbTFQdV83TFIzUi1nbEkxWHdKWXhwVHE4UmkzeTFuYmdrMzJtdmNKOUFsQ21xMlRvQ3JQbXBrNTYtVllPWl9pQ0hQY05BMlZhR292d056NVk1dTRHTEtuZ0N1MDV3TC12anF2RmNyN2d3cHlNSlR4QUJhdW1NTDdLV1VCTlpuUG82QXpCNTdoYkFxSnlNeHB4UWNNeHZiOWxvQ1NHMlN4OG03YzNPclNmazYtUXpLMjZXWQ?oc=5",
-          "domain": "finchannel.com",
-          "published_at": "2026-10-24T04:44:57+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 after growth outlook raises"
-    },
-    {
       "id": "e1632412e2c432805781",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Data Breach Lawsuit: Quanum Lab System",
@@ -7931,30 +8135,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "breach know need patients what"
-    },
-    {
-      "id": "6064c601a8f5c5d02dde",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 2026 Revenue Rises to $3.1B, Diluted EPS Up to $2.78",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUGFEX3JqR1Atc1cxeU5qcnlPdkhBbnk3azNaNUM5YVJmWHJmUllsQlFNb3llYjZBUFZsTnh4aG1jX3JZZ3lITUNuTW9nZ0hwRmxlZnBnLWdEcWxEYnBUN2FKUFhxRnVlUjhndmxFX2MzSmthZGc3OFRwVGJ0WDdfc1VYb3o0S1VuRGZvN01RTlVOdnpWdWhxVlZHb3VyT1hCWHhmbExWNjd4blBTb0xSbQ?oc=5",
-      "description": "Quest Diagnostics Q3 2026 Revenue Rises to $3.1B, Diluted EPS Up to $2.78 Minichart",
-      "source": "Minichart",
-      "source_url": "https://www.minichart.com.sg",
-      "source_domain": "minichart.com.sg",
-      "published_at": "2026-10-24T02:35:00+00:00",
-      "published_display": "24 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUGFEX3JqR1Atc1cxeU5qcnlPdkhBbnk3azNaNUM5YVJmWHJmUllsQlFNb3llYjZBUFZsTnh4aG1jX3JZZ3lITUNuTW9nZ0hwRmxlZnBnLWdEcWxEYnBUN2FKUFhxRnVlUjhndmxFX2MzSmthZGc3OFRwVGJ0WDdfc1VYb3o0S1VuRGZvN01RTlVOdnpWdWhxVlZHb3VyT1hCWHhmbExWNjd4blBTb0xSbQ?oc=5",
-          "domain": "minichart.com.sg",
-          "published_at": "2026-10-24T02:35:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 diluted eps revenue rises"
     },
     {
       "id": "dbc9eb95fffd6aa6786e",
@@ -8587,30 +8767,6 @@
       "event_signature": "breach cyber impact lab may medical patient records"
     },
     {
-      "id": "4c4671b5ae11bcc6bf67",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Stock Price Stalls After Strong Q3 Earnings",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTllyNDFPbjlmekk4QS1FdFNObl9jeFdtUTJxYTh1T2dJLXplQ2FzV3B0T2xXdUFuSkNnSmRkMUdidGJiUVY0dXByVXJyVU5XZExyMnhNMnJFU1E0c25rUE9POWxXcXNXMUJjZ1hQOXhkbHZ6bTF4aEZtbUJUdC13ajZqQVd5bU1Gdm5YcUV6c21vYmo0a1lCS0lKYWM4QVk?oc=5",
-      "description": "Quest Diagnostics (DGX) Stock Price Stalls After Strong Q3 Earnings Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-23T07:00:00+00:00",
-      "published_display": "23 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTllyNDFPbjlmekk4QS1FdFNObl9jeFdtUTJxYTh1T2dJLXplQ2FzV3B0T2xXdUFuSkNnSmRkMUdidGJiUVY0dXByVXJyVU5XZExyMnhNMnJFU1E0c25rUE9POWxXcXNXMUJjZ1hQOXhkbHZ6bTF4aEZtbUJUdC13ajZqQVd5bU1Gdm5YcUV6c21vYmo0a1lCS0lKYWM4QVk?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-23T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "after earnings price stalls stock strong"
-    },
-    {
       "id": "2bde5a49664236e87617",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics reports unauthorized access to lab system, says patient information may have been compromised",
@@ -9145,30 +9301,6 @@
       "event_signature": "abuse advance assessment charles drug fda methods partners river"
     },
     {
-      "id": "3b888081ef7c6fd5c3be",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Lifts 2026 Revenue and Earnings Targets After Q3 Beat",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNFlRV0REXzRucHdpTjVOMndpeVN3MXpRRmZjY2pYeEVtbkN6MHg0X1Ita2hlY21lY0RPWmpIdE1CSjVDUTFPd3phWDAxMnF5am1MdGVfTEE?oc=5",
-      "description": "Quest Diagnostics Lifts 2026 Revenue and Earnings Targets After Q3 Beat TOKENPOST",
-      "source": "TOKENPOST",
-      "source_url": "https://www.tokenpost.com",
-      "source_domain": "tokenpost.com",
-      "published_at": "2026-10-22T21:42:26+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TOKENPOST",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNFlRV0REXzRucHdpTjVOMndpeVN3MXpRRmZjY2pYeEVtbkN6MHg0X1Ita2hlY21lY0RPWmpIdE1CSjVDUTFPd3phWDAxMnF5am1MdGVfTEE?oc=5",
-          "domain": "tokenpost.com",
-          "published_at": "2026-10-22T21:42:26+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 after beat earnings lifts revenue targets"
-    },
-    {
       "id": "d1ab546e84e4b3a2327e",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Reports Hack on IT System Used by Clients",
@@ -9217,42 +9349,6 @@
       "event_signature": "after alerts breach hackers holding lsm patient quanum regulators results sensitive system test"
     },
     {
-      "id": "23b0661555bb99ccdcec",
-      "company": "Quest Diagnostics",
-      "title": "What Quest Diagnostics Said on Its Q3 Earnings Call",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUQyNXJhU19uaXBzakRhNWpSNDNmWWtKenMxU2lCZGVXVXpxb3QtM29GdHJZYXJGVVItYlJnWkNyWDd6R0Y4VXFLQkdjWm5Jb21JUHdJU2xKanhHa3hldU8yS0RBTE9mdlRxbFE0ajlKUHZfcmFYdW5SUXJEWWdCbDR6XzJWX3A2RU44S3B2TnNfSXFC?oc=5",
-      "description": "What Quest Diagnostics (DGX) Said on Its Q3 Earnings Call Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-22T18:04:40+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUQyNXJhU19uaXBzakRhNWpSNDNmWWtKenMxU2lCZGVXVXpxb3QtM29GdHJZYXJGVVItYlJnWkNyWDd6R0Y4VXFLQkdjWm5Jb21JUHdJU2xKanhHa3hldU8yS0RBTE9mdlRxbFE0ajlKUHZfcmFYdW5SUXJEWWdCbDR6XzJWX3A2RU44S3B2TnNfSXFC?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-22T18:04:40+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzhiMFFCWTdLTnZVbVdMWDFzdXFpZ0J5LWc2aDVINl9GSlhweFRfdjJiaWJWT0NKS3dBWHZYU2NXVUFMSXUwVW9QVG8zbERBTnVsU0RPLTFKY3J6M012UVgwblA1dHpDXzhfalFocXFRQ21DVHI0SnBaSHNwMFJFR3pDSXlBZVJYRUFDMVdDdkk2eVRlNGN2VUwxSUNlR0I5M2E3OEJ0ODYzc3FETHkzYkI3bDdGRDA?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-22T18:04:40+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3Z0b3lsMlp0OExJOUVuVjVIRVZzTGdreXJJNUFGcEcyVHcydXNFVExST0E0dUxtME9Yd2VZbjZtdWg2VGpqbWNKQkUyTzVzZnNHbUZldXAtT2huYUVILUtBbTBrOGFlUVRheHBYQjBrdDZVN082U3FRT0NqcjE0N2RnTDZKMGJRLTN3ZGp5WWE3SDhjbF90NmlaeGlORnVUS085b1FXQjY1Rks1NW81NFo4djNZUQ?oc=5",
-          "domain": "fr.tradingview.com",
-          "published_at": "2026-10-22T18:04:40+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "call earnings said what"
-    },
-    {
       "id": "83379e0916146b89e40f",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Raises 2026 Outlook Amid Strong Dividend Fundamentals",
@@ -9275,30 +9371,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 amid dividend fundamentals outlook raises strong"
-    },
-    {
-      "id": "f5e60ce875cfc36e8deb",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Posts 10% Revenue Jump in Q3 2026, Beats on EPS",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeThnZHNDMFRNUmlQSXpoWUR5eERDT2xodUk0ckhyV1htVlVKT2JTRnpDS2JocmNETWNsN0hVUVlINFhnUk9QbjBqVjdtZmNzZ3N4dnJGN2RlVnZqWnZuNm10dGdLejhCU1dGYmxZYmpRb3NyYXBrcVNRZkFsNm5jRFNmWThWWXlLNk80aUV6a1VLT3FoVVdSWdIBngFBVV95cUxPMWwwQkd1QUJXeG5reFZ5OG9OdHZ0cjJPY09KUzFrVUFXdVR3QTlPYV9uYjRUMmQweTN5cEswZXFBQjBPT2xKOEROdEhoVzl1MG5aa3lIWVZ2MzNnUWJDcmE3SXYxLTQ3bVRfNkMxWEdUTWtteFVDdDA1blM3U1hLdkF1MUU4dW4zRnJhVlNnM01MdUk0V1Nic2k1eFE3QQ?oc=5",
-      "description": "Quest Diagnostics Posts 10% Revenue Jump in Q3 2026, Beats on EPS AlphaStreet",
-      "source": "AlphaStreet",
-      "source_url": "https://news.alphastreet.com",
-      "source_domain": "news.alphastreet.com",
-      "published_at": "2026-10-22T16:38:59+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AlphaStreet",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeThnZHNDMFRNUmlQSXpoWUR5eERDT2xodUk0ckhyV1htVlVKT2JTRnpDS2JocmNETWNsN0hVUVlINFhnUk9QbjBqVjdtZmNzZ3N4dnJGN2RlVnZqWnZuNm10dGdLejhCU1dGYmxZYmpRb3NyYXBrcVNRZkFsNm5jRFNmWThWWXlLNk80aUV6a1VLT3FoVVdSWdIBngFBVV95cUxPMWwwQkd1QUJXeG5reFZ5OG9OdHZ0cjJPY09KUzFrVUFXdVR3QTlPYV9uYjRUMmQweTN5cEswZXFBQjBPT2xKOEROdEhoVzl1MG5aa3lIWVZ2MzNnUWJDcmE3SXYxLTQ3bVRfNkMxWEdUTWtteFVDdDA1blM3U1hLdkF1MUU4dW4zRnJhVlNnM01MdUk0V1Nic2k1eFE3QQ?oc=5",
-          "domain": "news.alphastreet.com",
-          "published_at": "2026-10-22T16:38:59+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 beats eps jump posts revenue"
     },
     {
       "id": "b62d7a0c2e5e6a772faa",
@@ -9325,144 +9397,6 @@
       "event_signature": "access after breach discloses unauthorized"
     },
     {
-      "id": "6d08d3783d32314deaea",
-      "company": "Quest Diagnostics",
-      "title": "[Quest Diagnostics Q3 2026 Earnings Call] Quest Raises Guidance as Revenue Jumps 10% to $3.1B, but PAMA Cuts Loom at ~$120M for 2027",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka3RoT252cUdQOU1JdXdiYVpTNjNTem9OMnoyMVVwbHdYMFR6TEFSd2cxSldDUTZLMExlZzBrSmpJMUgzOUtSQjViY0NOQzRLbFRCblFOTGR6dk1F?oc=5",
-      "description": "[Quest Diagnostics Q3 2026 Earnings Call] Quest Raises Guidance as Revenue Jumps 10% to $3.1B, but PAMA Cuts Loom at ~$120M for 2027 BigGo Finance",
-      "source": "BigGo Finance",
-      "source_url": "https://finance.biggo.com",
-      "source_domain": "finance.biggo.com",
-      "published_at": "2026-10-22T14:54:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka3RoT252cUdQOU1JdXdiYVpTNjNTem9OMnoyMVVwbHdYMFR6TEFSd2cxSldDUTZLMExlZzBrSmpJMUgzOUtSQjViY0NOQzRLbFRCblFOTGR6dk1F?oc=5",
-          "domain": "finance.biggo.com",
-          "published_at": "2026-10-22T14:54:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "120m 2026 2027 but call cuts earnings guidance jumps loom pama raises revenue"
-    },
-    {
-      "id": "bf9354b19646be49adeb",
-      "company": "Quest Diagnostics",
-      "title": "Earnings call transcript: Quest Diagnostics tops Q3 2026 estimates, lifts outlook",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcGY0RE5NTHZmMVFzQmxaeTNFT3Z4ajZkZkJPRHVHWU55cUVaQnJSYlNMeXRWTEtiTElJNXJXVjV3MWEtMjhzcTZMNlRqNzlXZ2ZmSDBlbDVxZUFYbUM0RFlIcDNaUDlHMjR4Q3R5d0VCdXdsblROMVI2cHdCR19fVGxZcy03enJzbUpIY2QyRUsxc1k4b1ZlOGdveENIUEpMY0wxSmJEOXlRQ0FFZTFXYmFDZ1FSeVZCZnpXUHdpX0JSb1MxUzZHUGV4ZUdSdWMx?oc=5",
-      "description": "Earnings call transcript: Quest Diagnostics tops Q3 2026 estimates, lifts outlook By Investing.com Investing.com South Africa",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-10-22T14:09:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcGY0RE5NTHZmMVFzQmxaeTNFT3Z4ajZkZkJPRHVHWU55cUVaQnJSYlNMeXRWTEtiTElJNXJXVjV3MWEtMjhzcTZMNlRqNzlXZ2ZmSDBlbDVxZUFYbUM0RFlIcDNaUDlHMjR4Q3R5d0VCdXdsblROMVI2cHdCR19fVGxZcy03enJzbUpIY2QyRUsxc1k4b1ZlOGdveENIUEpMY0wxSmJEOXlRQ0FFZTFXYmFDZ1FSeVZCZnpXUHdpX0JSb1MxUzZHUGV4ZUdSdWMx?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-10-22T14:09:00+00:00"
-        },
-        {
-          "name": "Investing.com South Africa",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT1U3QWNCbWxkdE1zUlFoZnBlUFVSYjRiT1BIeEVGVWNheVVZTzFZVVBYMFhydjBObFIxV041M3F2VHJXNjBDbV91dWJ6SGQ4cmNfN2dGZHBSRkYwa2E2ZXZOTUtWWGs5cENKMkhETVBGR3NFVlRRNVNoYlUtNjhmaEFWWExBaXdoaDJOQmdaRGpoWnptcS12Y1JPV2RfZEtCdkNRQkl4RXJ1V09Fcm9sd2d4Z1hNS0pDbTVEN0dQZ08ycVczdnFiR0pBeUVGbUlqYlE4dzZIRQ?oc=5",
-          "domain": "za.investing.com",
-          "published_at": "2026-10-22T15:05:19+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 call earnings estimates lifts outlook tops transcript"
-    },
-    {
-      "id": "4533321b8acb0dfcd6f4",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics reports Q3 adjusted EPS $3.00, consensus $2.87",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMldHQWQ2d1lkVDVoWFg5SXgwc0lpS0Qxd2piZmliM0JhYmVad1lVNHFRZmtzTWZRdmNhazZEc2oxLTg3NEw1b1Q3cTVaSTBTMW9aSmp1X0c1STQ5RUwxa2VZUWlSaTFodEFHZVlib21yU3BLMWVMVllqd1RvYUIySXByWXVUYkY1Ty1nQ3ItX0N4a2N0Tm14NVVqb1FWYm56cDdnTlJiWkF6YWNCd1plLQ?oc=5",
-      "description": "Quest Diagnostics reports Q3 adjusted EPS $3.00, consensus $2.87 TipRanks",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "source_domain": "tipranks.com",
-      "published_at": "2026-10-22T13:54:35+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMldHQWQ2d1lkVDVoWFg5SXgwc0lpS0Qxd2piZmliM0JhYmVad1lVNHFRZmtzTWZRdmNhazZEc2oxLTg3NEw1b1Q3cTVaSTBTMW9aSmp1X0c1STQ5RUwxa2VZUWlSaTFodEFHZVlib21yU3BLMWVMVllqd1RvYUIySXByWXVUYkY1Ty1nQ3ItX0N4a2N0Tm14NVVqb1FWYm56cDdnTlJiWkF6YWNCd1plLQ?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-10-22T13:54:35+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "adjusted consensus eps"
-    },
-    {
-      "id": "a55a2c7863dd7b8aeb77",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 2026 slides: 10% revenue growth, raised outlook By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1VNelZ6Vlo3TVV4SUR1NENGbnY2bXdKQVg0TWdNU1lFU0J5cHpMdkRwR1pNd092LTduNGROQUowNVh0bG1pQmgyTkN6bXk5S0luMkpiajNhRXRQSkItT3VFN0RNMXgwWGVJM3ZmQU5iaTBvb2hZcTVxLXFFaG02Ty1fWTU4STZ1em1aV3RtRVFhczVzd2t2MWFOQVFlXzk0YWdYVFNfdHJmUzNBN21hYkh6MXhibnR4Q2RoOHNKYzRMQkJo?oc=5",
-      "description": "Quest Diagnostics Q3 2026 slides: 10% revenue growth, raised outlook By Investing.com Investing.com Canada",
-      "source": "Investing.com UK",
-      "source_url": "https://uk.investing.com",
-      "source_domain": "uk.investing.com",
-      "published_at": "2026-10-22T13:50:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1VNelZ6Vlo3TVV4SUR1NENGbnY2bXdKQVg0TWdNU1lFU0J5cHpMdkRwR1pNd092LTduNGROQUowNVh0bG1pQmgyTkN6bXk5S0luMkpiajNhRXRQSkItT3VFN0RNMXgwWGVJM3ZmQU5iaTBvb2hZcTVxLXFFaG02Ty1fWTU4STZ1em1aV3RtRVFhczVzd2t2MWFOQVFlXzk0YWdYVFNfdHJmUzNBN21hYkh6MXhibnR4Q2RoOHNKYzRMQkJo?oc=5",
-          "domain": "uk.investing.com",
-          "published_at": "2026-10-22T13:50:00+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUNXVVZfc3J1cVZGUUVubFFPN3YtTTBOUHNJa0xYVUtRRkMwQnJ4NmtQZVp0dzQ1S09NZl91WTNSNEE0Rnl5SzNvUE83VXZ5X0dlbHpQMmlQenBGMS14Q0syQklONkVKcXFmYUtlZ1FzdnFsQU4xeGVsUms3S3gwajh3WEdmNUdENlNZZFE3NV9hZFluVWc5MDVOS2lYTUpHcFBhNUFVWXdSU0M3TGprRThUaWl2NjNCQnF3VTRIdHY5NjFx?oc=5",
-          "domain": "ca.investing.com",
-          "published_at": "2026-10-22T14:03:45+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 com growth investing outlook raised revenue slides"
-    },
-    {
-      "id": "0c21b935a5261ed90b3c",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcThmdWR2cjZKeFlxaVNDQ3lLNHVwR3VIaFI3dHVoX1RteXFRVm95VGdsRVFIa0YzWlUtU2RFQklSNE1Xa0dhZ3ZpTE9JaVZxQ3V0MnRjbXVBeHFBZkFBQ2lCRE9USElqTUhYeHg3TGFyeGZweTlZeEhrTXdmUTYyX3BVREtyVW1xR2hMaVlkb1B3bWVhbkw4ZkNtQnZHVTVVb3Q2VjhDaFZ5c1dZTEk5dXFhT2JqZkVrUDZiWFhoVDVGRUlhM0VBaW13X1Iyb0p3Z3hUVDFzbTlHX3I5OWdfOUl0RjZvdm8?oc=5",
-      "description": "Quest Diagnostics Incorporated Reports Earnings Results for the Third Quarter and Nine Months Ended September 30, 2026 marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-10-22T13:08:53+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcThmdWR2cjZKeFlxaVNDQ3lLNHVwR3VIaFI3dHVoX1RteXFRVm95VGdsRVFIa0YzWlUtU2RFQklSNE1Xa0dhZ3ZpTE9JaVZxQ3V0MnRjbXVBeHFBZkFBQ2lCRE9USElqTUhYeHg3TGFyeGZweTlZeEhrTXdmUTYyX3BVREtyVW1xR2hMaVlkb1B3bWVhbkw4ZkNtQnZHVTVVb3Q2VjhDaFZ5c1dZTEk5dXFhT2JqZkVrUDZiWFhoVDVGRUlhM0VBaW13X1Iyb0p3Z3hUVDFzbTlHX3I5OWdfOUl0RjZvdm8?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-22T13:08:53+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1lXNEtZd3pvS08tZkQzb0FTN0VRS0xORTVYaG9FeGpUeXllbHB2eHBNS0xlTi1jbmhBTTNuNnNCSHQ2NFZuOUg4VlhodVFtYlZUSk9MeWUyWWc5LTBGUzNybzAxVTNaYVcyeEVuX2FzWHlscFNOdUt2bTl1MDlpLUtFamZYSGxzN2lyTkpiN1lPdllub1hLX3FYMjNGUk1TYjlKNWp4R0szRGNlQTFoemhqSVVhMDdGQWEtaklOSk9KVmNCemRSN1hybGVqUUFnbGkyYXlZZ1BTcHNkLWtBV0U1b21Qa0xjd1o3b2pUZTY?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-22T13:31:56+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 earnings ended months nine quarter results september third"
-    },
-    {
       "id": "d095842c7ad063260cea",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Data Breach: 716 Attacks [2026]",
@@ -9485,162 +9419,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 716 attacks breach data"
-    },
-    {
-      "id": "db33aa4527dbdf0d2008",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 Earnings Beat Expectations, Updates 2",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVhUUhrbzEtc0laZU43RFN6SkJsdkU3dmV1MnhOSllaek9wazh2cWtjSmszZ0ZDLThNaVVNcFpNemRGZnRDcDEwWDNZWE5DSzNfSWRHeE44Zjg4cE1WQ0N2VFVoS1I0SjJURkhZRndacEVRZ1NZOGJfempCWkdaYUVHdjB1RDVSM1JWMFItWW4wM1hpeWc2MjN6azFGaGRrRGh3NVRzZnpJalNYUElDNFZn?oc=5",
-      "description": "Quest Diagnostics (DGX) Q3 Earnings Beat Expectations, Updates 2 GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-22T12:06:44+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVhUUhrbzEtc0laZU43RFN6SkJsdkU3dmV1MnhOSllaek9wazh2cWtjSmszZ0ZDLThNaVVNcFpNemRGZnRDcDEwWDNZWE5DSzNfSWRHeE44Zjg4cE1WQ0N2VFVoS1I0SjJURkhZRndacEVRZ1NZOGJfempCWkdaYUVHdjB1RDVSM1JWMFItWW4wM1hpeWc2MjN6azFGaGRrRGh3NVRzZnpJalNYUElDNFZn?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-22T12:06:44+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "beat earnings expectations updates"
-    },
-    {
-      "id": "bb8c8e61fa14b1a888a4",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Reports Q3 Revenue Beat, Boosts Full-Yea",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOW5BX2NtMTAzVVF1UlJHM2R2bWw2bEhUeTEyOGNhRTNiNVdCRDhGcC1sS1p5TW52bU9OZXZwVmdxZGRNMTJVbnlWQnljMUhTYWRfY2c1azBTUnRiR3BJekFSUkcxRVM0ajJBRmJ0M2tWNzF0Qy1hd1o0U0ZVOEs1QkcwSUpzT1RaMDdGbjZ2RXdfX1dXSlBRZlR1Y09sV1ljc1BEal9hQ3dNY3hI?oc=5",
-      "description": "Quest Diagnostics (DGX) Reports Q3 Revenue Beat, Boosts Full-Yea GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-22T11:46:47+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOW5BX2NtMTAzVVF1UlJHM2R2bWw2bEhUeTEyOGNhRTNiNVdCRDhGcC1sS1p5TW52bU9OZXZwVmdxZGRNMTJVbnlWQnljMUhTYWRfY2c1azBTUnRiR3BJekFSUkcxRVM0ajJBRmJ0M2tWNzF0Qy1hd1o0U0ZVOEs1QkcwSUpzT1RaMDdGbjZ2RXdfX1dXSlBRZlR1Y09sV1ljc1BEal9hQ3dNY3hI?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-22T11:46:47+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "beat boosts full revenue yea"
-    },
-    {
-      "id": "8f3b12fd05ea3deff67e",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 2026: Volume surge powers a guidance raise",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVU2N3VZdGNBYWRocmlCX3hFejR4LUg0WExDMzAyUzROblE1ZFF5LWVzbldVZS1QWWRCWlJKb2JPblotbktqZ3BOSkxzM2dYY2h1b1RpRW0tVWNKbmdVZDhjU1YzckxULWlQX0hnU1kzYVJSUUlWZjhTaFpTQ1k4ZHFnSjMtYVdHRXlpclBBaHhvMVBKbWZvSw?oc=5",
-      "description": "Quest Diagnostics Q3 2026: Volume surge powers a guidance raise 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "source_domain": "247wallst.com",
-      "published_at": "2026-10-22T11:26:15+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVU2N3VZdGNBYWRocmlCX3hFejR4LUg0WExDMzAyUzROblE1ZFF5LWVzbldVZS1QWWRCWlJKb2JPblotbktqZ3BOSkxzM2dYY2h1b1RpRW0tVWNKbmdVZDhjU1YzckxULWlQX0hnU1kzYVJSUUlWZjhTaFpTQ1k4ZHFnSjMtYVdHRXlpclBBaHhvMVBKbWZvSw?oc=5",
-          "domain": "247wallst.com",
-          "published_at": "2026-10-22T11:26:15+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 guidance powers raise surge volume"
-    },
-    {
-      "id": "7bf4a619deead795fba1",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 revenue rises 10%, raises ...",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2FaRWRNdUF3dGU5c3FOTXNmM0dtQVZDeDV3QmdhZnM0MDhDWmxNTG12aWY0cE92Vl9YVVlVRUhEdy1ZdVNGNXBTbmZQdGNnVHkxSlZVWVc3WFlDWTVIYXNRLWw3U0ZZR0ttZkQwd0FEeFRUWXg5SWgwaDJFRkl5cWN0bGMtS2FjeGJDODludElBMm8wZ0FFYzduZ0hsM29QbHZoYzFMYTNRenpHbjlDaQ?oc=5",
-      "description": "Quest Diagnostics Q3 revenue rises 10%, raises ... Pluang",
-      "source": "Pluang",
-      "source_url": "https://pluang.com",
-      "source_domain": "pluang.com",
-      "published_at": "2026-10-22T11:10:33+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2FaRWRNdUF3dGU5c3FOTXNmM0dtQVZDeDV3QmdhZnM0MDhDWmxNTG12aWY0cE92Vl9YVVlVRUhEdy1ZdVNGNXBTbmZQdGNnVHkxSlZVWVc3WFlDWTVIYXNRLWw3U0ZZR0ttZkQwd0FEeFRUWXg5SWgwaDJFRkl5cWN0bGMtS2FjeGJDODludElBMm8wZ0FFYzduZ0hsM29QbHZoYzFMYTNRenpHbjlDaQ?oc=5",
-          "domain": "pluang.com",
-          "published_at": "2026-10-22T11:10:33+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "raises revenue rises"
-    },
-    {
-      "id": "8daf137aebe513c863f4",
-      "company": "Quest Diagnostics",
-      "title": "QUEST DIAGNOSTICS ($DGX) Releases Q3 2026 Earnings",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUtjcWdWX0hLMmQ0UTRPUEpoa1YyVkoza0s2T1gxc1BZYi1oOUZZLUU3cEM3X1pFV1hONXNXMEx2aWVhcHBBN3BWdWVWRksxand1TUoxUTRuNXhXM2F4TVJHV0VoRW5BOUJJbGR6U29qRGkzYjk3NTFhY2VVc2pEU0d2WFJ4RmpCdzNNdDQ1SFpVVzQ?oc=5",
-      "description": "QUEST DIAGNOSTICS ($DGX) Releases Q3 2026 Earnings Quiver Quantitative",
-      "source": "Quiver Quantitative",
-      "source_url": "https://www.quiverquant.com",
-      "source_domain": "quiverquant.com",
-      "published_at": "2026-10-22T11:10:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUtjcWdWX0hLMmQ0UTRPUEpoa1YyVkoza0s2T1gxc1BZYi1oOUZZLUU3cEM3X1pFV1hONXNXMEx2aWVhcHBBN3BWdWVWRksxand1TUoxUTRuNXhXM2F4TVJHV0VoRW5BOUJJbGR6U29qRGkzYjk3NTFhY2VVc2pEU0d2WFJ4RmpCdzNNdDQ1SFpVVzQ?oc=5",
-          "domain": "quiverquant.com",
-          "published_at": "2026-10-22T11:10:00+00:00"
-        },
-        {
-          "name": "AlphaStreet",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTWxad180Rlc4RnJQaXZFYVMwdllfZ3ZLdTJlenZDUEQ2YWZBUDNybW1ISElRRXk4M0JvWnFFUzNFaUEwNTNib1hpZFgzYXFSdDZFcmJUU3B5ZlZtLXhjbXFZSUhEUVh3N0UwLWsxXzZCeXZhNjJhUEUzRlpiV082cVRodFI4RjVzQmfSAYoBQVVfeXFMTU1sWndfNEZXOEZyUGl2RWFTMHZZX2d2S3UyZXp2Q1BENmFmQVAzcm1tSEhJUUV5ODNCb1pxRVMzRWlBMDUzYm9YaWRYM2FxUnQ2RXJiVFNweWZWbS14Y21xWUlIRFFYdzdFMC1rMV82Qnl2YTYyYVBFM0ZaYldPNnFUaHRSOEY1c0Jn?oc=5",
-          "domain": "news.alphastreet.com",
-          "published_at": "2026-10-22T12:15:47+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 earnings releases"
-    },
-    {
-      "id": "dfe7a1c881ca34d4e92d",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 Adjusted Earnings, Revenue Rise; Raises 2026 Guidance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlhQdTJNcDNPNlRXcWt0S2dLR0tUc1NSdTNhTy1EaGdSYUJtYjJ5QVV3Nkw5dU52ak02eWxxc0JZcmNUOXpzUk5HdVNrTmJ3cEF0RVJPVXRoR25NcjdhZGdpczJhYmhIck05cUJSODRmZXJJaWxMOF9aWmtYOEFXWjA3eFJmc0RaUmFOMXJuM0EyVWl0QkxkSHhFMXUzSWRL?oc=5",
-      "description": "Quest Diagnostics Q3 Adjusted Earnings, Revenue Rise; Raises 2026 Guidance www.marketscreener.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-22T11:09:51+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlhQdTJNcDNPNlRXcWt0S2dLR0tUc1NSdTNhTy1EaGdSYUJtYjJ5QVV3Nkw5dU52ak02eWxxc0JZcmNUOXpzUk5HdVNrTmJ3cEF0RVJPVXRoR25NcjdhZGdpczJhYmhIck05cUJSODRmZXJJaWxMOF9aWmtYOEFXWjA3eFJmc0RaUmFOMXJuM0EyVWl0QkxkSHhFMXUzSWRL?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-22T11:09:51+00:00"
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkNwbkpaaU9pOGg5RktkWW1xNjh4ZTFrdnJmUDFpcU1EdGlmOVUwMUttcXU3dmxYWDl2NEhoVTFoQkkyTjlnZzhicTBtbGs0RUg5MXJKSlM3dXVrZEtnRTVpX3ViSGVxNDdYbjZEeGw5enQ1dDVrQnFmTEpCTGdoMldnakRuVldPWWtSNWhrdWtrWjNTYkRWMXRscEVKZUc4bjZvcDRZVEFVWURkOFZHYWNmZ01EZXh5ejlCTm4xQnBIREE?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-22T11:15:28+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 adjusted earnings guidance raises revenue rise"
     },
     {
       "id": "0ad588d64ce498d320ce",
@@ -9691,90 +9469,6 @@
       "event_signature": "02b 07b 11b 2026 est expects factset range revenue"
     },
     {
-      "id": "a7353801516950b50e08",
-      "company": "Quest Diagnostics",
-      "title": "Earnings Flash Quest Diagnostics Posts Q3 Adjusted EPS $3.00 per Share, vs. FactSet Est of $2.87",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVd2ZVBJRmFscVhraXk0UTlEQXN0SUdzeEg0SXhLSWg2REZYaDNGTktzc2tLcU5JYjlYUWVQNFhGZ1FHejlxQi11cDA3QmFtUkhzeGdQZTNmV2FoV3Rrb2cyb1lteFNzOU9VV1YwR2VtSWpmbXB2bkRrWUx6NEl3SlRZbUMwMFFZVWNwS1BMRDYzWUgwTWdYczRqRW1EcExmX0d3U3BaRElPYnNTa3p1SHU2eFdRbVQxNldJbk5yUFI2djYzUVZFbnlKWWpzY05uZVlTS2MxVWxsZUtPUm5zWHhn?oc=5",
-      "description": "Earnings Flash (DGX) Quest Diagnostics Incorporated Posts Q3 Adjusted EPS $3.00 per Share, vs. FactSet Est of $2.87 marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-10-22T10:57:55+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVd2ZVBJRmFscVhraXk0UTlEQXN0SUdzeEg0SXhLSWg2REZYaDNGTktzc2tLcU5JYjlYUWVQNFhGZ1FHejlxQi11cDA3QmFtUkhzeGdQZTNmV2FoV3Rrb2cyb1lteFNzOU9VV1YwR2VtSWpmbXB2bkRrWUx6NEl3SlRZbUMwMFFZVWNwS1BMRDYzWUgwTWdYczRqRW1EcExmX0d3U3BaRElPYnNTa3p1SHU2eFdRbVQxNldJbk5yUFI2djYzUVZFbnlKWWpzY05uZVlTS2MxVWxsZUtPUm5zWHhn?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-22T10:57:55+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "adjusted earnings eps est factset flash per posts share"
-    },
-    {
-      "id": "c88714aaa19fbf0eaf06",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics: Q3 Earnings Snapshot",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMjBzVFlUTVEweVhPWEJQekZLXzJjeVhSVUgxbE1ST2xkRUloSy1jaDQwU05yc1NaQlIwOFpfa29ST2xRMXRkaUlyejR0aDBZSDIwVkJ2MnpZVHBSUE9zSWVZa1FPOVhLTTFEbEMzUmZvUFVVODBubWVHNGhiVGdBUlNpM3RuN0U0SmNUQ3owSzNHcXBuOG8tUHRvSUJRM3NGdm1TZklmTENKUHRUZXJqNDdtRHI5enhXbkRUNXlNV3VDUFpTcXNfMzhES1pGVXRlN2c?oc=5",
-      "description": "Quest Diagnostics: Q3 Earnings Snapshot Yahoo Finance",
-      "source": "KTVB",
-      "source_url": "https://www.ktvb.com",
-      "source_domain": "ktvb.com",
-      "published_at": "2026-10-22T10:57:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "KTVB",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMjBzVFlUTVEweVhPWEJQekZLXzJjeVhSVUgxbE1ST2xkRUloSy1jaDQwU05yc1NaQlIwOFpfa29ST2xRMXRkaUlyejR0aDBZSDIwVkJ2MnpZVHBSUE9zSWVZa1FPOVhLTTFEbEMzUmZvUFVVODBubWVHNGhiVGdBUlNpM3RuN0U0SmNUQ3owSzNHcXBuOG8tUHRvSUJRM3NGdm1TZklmTENKUHRUZXJqNDdtRHI5enhXbkRUNXlNV3VDUFpTcXNfMzhES1pGVXRlN2c?oc=5",
-          "domain": "ktvb.com",
-          "published_at": "2026-10-22T10:57:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTm9JSHgyZVlIYnV2V25uczNZRnd2b2V0cVFfdVk1QkVDd25FUTVMWFl1RGczb1N6Y1NrdUswQ3JKcWxDTy1EYnZoN3dwSWJ0X1NCRXVKdlo3Mm1kUEkwOVR1OHpWZmhqN3pxRTBCUjBYVkJhMUZxSWJXV0JORjhqTGhPd1JmZU95cFNkU3ppVTdxZExxRkx6bGdNYXpaNWtfUXRsekFB?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-22T10:57:17+00:00"
-        },
-        {
-          "name": "WUSA9",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd1ZmcUhJX1B3OG1SeUdBTW1EZ1ZPd3prbl8yaVBvN0pOSER4eDhlekNrVTFnQ3JsQmRVWW5jaldNOG9TNGxwNkEwWUFuMlgwT2hGSFR6NU1JRFZyX2loX2w5SVMxZ2JYcEV5ZUtpbUdlT3dIbU1uMVlGa3dSVnNnRGM1SG1VU2dBVk1uVFFHZVFQWmt0WTR0ckVBQjV1YTU1MFNkZ0VNY1NkeUFOMlQ1VGdPQk1aaFp2WWxuamNTUjQzRWwtRmh5R1hmNEhjSmdJTkZr?oc=5",
-          "domain": "wusa9.com",
-          "published_at": "2026-10-22T10:57:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "earnings snapshot"
-    },
-    {
-      "id": "7267e08be39fd583f8fe",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 revenue beats; raises 2026 revenue forecast",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeE0xMGx6MHFJUXF6RDFfTml1dExnM0NieFBkVE5FX0xEeTI2Yl81Q1dTWW8xOEp6VmJKb1BJQ3FZWkRGVDZybEtPTFJOZlhkWGpNTlhITUE1N3pxNk5YUU9OU1lQS1J4Z1E3VHljT1dRb1BveWpia2ljeEFuZ0ExWWQ4NWpPWm12OTNuN2NTY2dhd1pwVGpITm5SRDFjemxsbXduYVk3SFcxOWdjbElCcnVIWmFOVmF3ZUpGUlR5RzZDRDl0VjhSTEs5cUloUQ?oc=5",
-      "description": "Quest Diagnostics Q3 revenue beats; raises 2026 revenue forecast TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-10-22T10:55:18+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeE0xMGx6MHFJUXF6RDFfTml1dExnM0NieFBkVE5FX0xEeTI2Yl81Q1dTWW8xOEp6VmJKb1BJQ3FZWkRGVDZybEtPTFJOZlhkWGpNTlhITUE1N3pxNk5YUU9OU1lQS1J4Z1E3VHljT1dRb1BveWpia2ljeEFuZ0ExWWQ4NWpPWm12OTNuN2NTY2dhd1pwVGpITm5SRDFjemxsbXduYVk3SFcxOWdjbElCcnVIWmFOVmF3ZUpGUlR5RzZDRDl0VjhSTEs5cUloUQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-22T10:55:18+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 beats forecast raises revenue"
-    },
-    {
       "id": "4ec587249bf6d1a31e26",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics earnings beat by $0.13, revenue topped estimates",
@@ -9821,54 +9515,6 @@
       ],
       "coverage_count": 5,
       "event_signature": "beat earnings estimates revenue topped"
-    },
-    {
-      "id": "9aec124932717745c549",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 2026 Earnings: Volume Growth Drives 10% Revenue Gain",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwS21LdFpJdUY0eF9RQkt5QW1tQVY2YXhPY0lvNlQwVEc3Wm0wWG95VWtWelhBbTRFZWhJeU4xSUtId3l5WEJWdUEzSUpmbHRpWENMQXVLb3lPVDU3SHRZTFhkMlZhVGdtVG50UU1B?oc=5",
-      "description": "Quest Diagnostics Q3 2026 Earnings: Volume Growth Drives 10% Revenue Gain TradingKey",
-      "source": "TradingKey",
-      "source_url": "https://www.tradingkey.com",
-      "source_domain": "tradingkey.com",
-      "published_at": "2026-10-22T10:52:22+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwS21LdFpJdUY0eF9RQkt5QW1tQVY2YXhPY0lvNlQwVEc3Wm0wWG95VWtWelhBbTRFZWhJeU4xSUtId3l5WEJWdUEzSUpmbHRpWENMQXVLb3lPVDU3SHRZTFhkMlZhVGdtVG50UU1B?oc=5",
-          "domain": "tradingkey.com",
-          "published_at": "2026-10-22T10:52:22+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 drives earnings gain growth revenue volume"
-    },
-    {
-      "id": "a6823e3c72fdedcd95b3",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Tops Q3 EPS by 13c; raises guidance",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWNKb1B1LV9qbmZlaTlELXpva05ZODJMSW82TlR4R04zZmk4R3YyMVVGZ0JDZU5ZRUJTbTJaZjRydUpZVEExS2pVQjZkM3JoUnFISTdlM1J2QW11ekppeE85YW03ZmlzRTBDZEx6ZzE2T0RBTjJISXg0c1ZPRGJYQlk5cWVGVWRWNzJIYUVWWE5GT0g1T2ROeHAzU01rMlBHVllKUU9LR2VEMUJYRjFQa1dpcU9COWExOFE?oc=5",
-      "description": "Quest Diagnostics (DGX) Tops Q3 EPS by 13c; raises guidance StreetInsider",
-      "source": "StreetInsider",
-      "source_url": "https://www.streetinsider.com",
-      "source_domain": "streetinsider.com",
-      "published_at": "2026-10-22T10:50:14+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWNKb1B1LV9qbmZlaTlELXpva05ZODJMSW82TlR4R04zZmk4R3YyMVVGZ0JDZU5ZRUJTbTJaZjRydUpZVEExS2pVQjZkM3JoUnFISTdlM1J2QW11ekppeE85YW03ZmlzRTBDZEx6ZzE2T0RBTjJISXg0c1ZPRGJYQlk5cWVGVWRWNzJIYUVWWE5GT0g1T2ROeHAzU01rMlBHVllKUU9LR2VEMUJYRjFQa1dpcU9COWExOFE?oc=5",
-          "domain": "streetinsider.com",
-          "published_at": "2026-10-22T10:50:14+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "13c eps guidance raises tops"
     },
     {
       "id": "b58151609ed820328c96",
@@ -10243,36 +9889,6 @@
       "event_signature": "210m buy health myriad prenatal testing unit"
     },
     {
-      "id": "c63c494a0236575b9e7d",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics (Q3 2026) Earnings Call Highlights: Double-Digit Revenue Growth, ...",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUC11SFAtLVFKU1hWMXJ2QXU4Nm1zSWdPcUc1akF1TU1BbkxCZU5pd2hULTVkem4zcF9rZWpvNVpOTmdWVVpBb2tmcDYzUVhyRVhoSWYwVkl4ZjM1WFh3Ymx6ODl0R1VCQk5lM2ZERjNJYWtKb2dwQVgyVXY2ZV9Xclg5cEM0aDg1azEtTGdDM05TM3M?oc=5",
-      "description": "Quest Diagnostics Inc (DGX) (Q3 2026) Earnings Call Highlights: Double-Digit Revenue Growth, ... By GuruFocus Investing.com Canada",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUC11SFAtLVFKU1hWMXJ2QXU4Nm1zSWdPcUc1akF1TU1BbkxCZU5pd2hULTVkem4zcF9rZWpvNVpOTmdWVVpBb2tmcDYzUVhyRVhoSWYwVkl4ZjM1WFh3Ymx6ODl0R1VCQk5lM2ZERjNJYWtKb2dwQVgyVXY2ZV9Xclg5cEM0aDg1azEtTGdDM05TM3M?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNm9mN2Ftd0xobGx0cjl1YU1qal9COFZSd1lOT2NWRlFKN1F4OFQ5NXFOTW91U09yWjdCOERhUUZqeVRSUmx2QVBKUzE4X1lOWms2ZTR1eHJqR1luZjA4dlhaYzRoSUtTdXdPMy1PWU5MWWx5cE44aHFxRVJVUkpIV29ScmppY1RDTHRsQkZVR0FHSzRRTXZhZ1ZXMDIxYnB6eFg3SV9QZDZSQWdRa0l0RGYtdkpVUHNqYWpwbzVEb1ZPNS1iN2xjdW94ald1VnktZFp3?oc=5",
-          "domain": "ca.investing.com",
-          "published_at": "2026-10-22T23:22:35+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 call digit double earnings growth highlights revenue"
-    },
-    {
       "id": "a547d30582e674cc50f1",
       "company": "Quest Diagnostics",
       "title": "If you used Quest Diagnostics, your data may have been compromised: Here’s what happened",
@@ -10585,78 +10201,6 @@
       "event_signature": "investors key long takeaways term"
     },
     {
-      "id": "22c8ce2c947b8c30926b",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Q3 2026 Earnings Call Summary",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1d5T3pjbi12cWF3OHEtVWF3Qy1oelEyNnJHV2dMcnBWNjRNdmpCMndlWWViTmpDWkV6LTN6UzFoeWZvalN1ck40QzQ4ekczcG5tUHNUdHZDMlFJcWlVT1paZnJ1Y0t3YWw0cDEwb1JTbndjVXpZY0hiZUpTYmFVV3pOVERfc1kyRzVUV3lqQjltZkkzcUtEQ2pKMGFWRGgt?oc=5",
-      "description": "Quest Diagnostics Incorporated (DGX) Q3 FY2026 earnings call transcript Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1d5T3pjbi12cWF3OHEtVWF3Qy1oelEyNnJHV2dMcnBWNjRNdmpCMndlWWViTmpDWkV6LTN6UzFoeWZvalN1ck40QzQ4ekczcG5tUHNUdHZDMlFJcWlVT1paZnJ1Y0t3YWw0cDEwb1JTbndjVXpZY0hiZUpTYmFVV3pOVERfc1kyRzVUV3lqQjltZkkzcUtEQ2pKMGFWRGgt?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2t4WVBvRWJQMkwwQzlSUWh0cWRJdzhYS2FiUnNSb1hjQmdBYUF5Mm40c0NYdW00RlgyeVRwRTRUdTVxanpKS1liX0tfdnJsNUVDa01rMlRjRmJMS3VyWlFSbVJFNU53U0JZQ3FqYTU4R2FuYU1rM0VQdlNHbmwxazhQQmsxbW9zV1E?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-22T12:30:00+00:00"
-        },
-        {
-          "name": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3E2a2d3NHVWa1lqSVhYMUZkSFFNMU1oNzFSeGhpZHJXQjRhYzNsX0U3cmtnb2pxTTEzZ0pKX1hOakg4RmwtMnlEbThVVXhhQXdGR2taOEZ3U2Y2Y0stWlRvRVBqclJYSlRKSEhxT2g0TGVYR3M0bVVaanV2Q3FMNnBiT2RaR2xSNk0xLUFvaHloVnhOWVJlLVFVYw?oc=5",
-          "domain": "benzinga.com",
-          "published_at": "2026-10-22T13:39:40+00:00"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUE0wZkw1VWVHeVpEWUxvUDVvN1l4U0ZZUF90dkNrMTBFR0xacHdzeHhFUjdwTjJSbzVxc0FmSXZiaFZCM0p5QzRfU1ZQaDVNb0JmZVJrS1JpTFBHcFVmUzFvaTh3ZDRxNmJUbmxrcEdublM4SF90UkZETGxvaXFlZkVQZTBGdkN2VnR5SlFYWnZRdFlPMzJWM1FjSEVWZW9yaVVsTm9vZzhDRnVMMFpBckNCazJOUEJKVTVjSUtsN3otLUZDNlZVRDhoZUtuRTlxaGFBLTlYWktZa1hoMFFLc3lWdU1QM2N6bjFGRVZxNlMwRkRBM0ZIUHF6RlA?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-22T20:31:16+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNamQweG1ISUFqa3piSjljY2lvRXpxREgwSk1FbjZORHg5OUdPbVhWeGVFWUhCZ3VLN1ZHX2RYWEFjeUxjOV9QN05NX2tUOUtRcjBscTZlN2N1aldZM3lhV2tRYTFNMTVrbTR4VVRVZDNRV0padTVhSW5fZE91WHVBc19GaHFlV0hiV1F5SEQtb2tQQnRqczV6SE5DNnJ1Yl9YX09PbnYzZXdTd1hpTGtVVHppMzJYXzQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 5,
-      "event_signature": "2026 call earnings summary"
-    },
-    {
-      "id": "7bea16f053e3e8005045",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics 2026 Q3 - Results - Earnings Call Presentation 2026-10-22",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbF9NOGVfQk5fY19HVXpkcFVMVTV1NkxpcF9CTjRhT0NtT19jczB2Y2RXZGVlQmZuSkt2V1F0S1BkZzFXT2hhVzVxRzF4dDJvZE03UWp4ZE9fSFp6dk91QldSM0hyNXdOTkRMZXVLd2tqSGlrbW45dVdQUFFwNHB6dFg3eE1HM1JTNzhrRGY5TVNWenZIX2xnamNnSjY0cndIUGFfZWtpZ0UxSTJJUVVjRzU5WlU?oc=5",
-      "description": "Quest Diagnostics Incorporated 2026 Q3 - Results - Earnings Call Presentation (NYSE:DGX) 2026-10-22 Seeking Alpha",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "source_domain": "seekingalpha.com",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbF9NOGVfQk5fY19HVXpkcFVMVTV1NkxpcF9CTjRhT0NtT19jczB2Y2RXZGVlQmZuSkt2V1F0S1BkZzFXT2hhVzVxRzF4dDJvZE03UWp4ZE9fSFp6dk91QldSM0hyNXdOTkRMZXVLd2tqSGlrbW45dVdQUFFwNHB6dFg3eE1HM1JTNzhrRGY5TVNWenZIX2xnamNnSjY0cndIUGFfZWtpZ0UxSTJJUVVjRzU5WlU?oc=5",
-          "domain": "seekingalpha.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 call earnings presentation results"
-    },
-    {
       "id": "48a51ca86b89cce8c37b",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Breach: 11.9M Patients Exposed [2026]",
@@ -10679,48 +10223,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 breach exposed patients"
-    },
-    {
-      "id": "dac234cd872d938a1d22",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics boosts 2026 revenue, EPS guidance",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbk5QeWhjem44T1hYQ1RTWWdtWGk0YmJYdGJRQnlqSWZlbllWOXlVRktWODJNNU9UanpuZE5Obko2aXVJN1d5ZGxTSWtnQVZYWXd1dGlfNFRldElwenVHTk84R3k4Sl9pYnZWb3FZZkI2N0tEQXVjcDBFWG9scGQwaWJtSjlsOGozVTZPV25BM1Z4ajItZHlCa01EZUgtbWJ6ZmNaX1JnRWM3YS0weEI0b3EyRQ?oc=5",
-      "description": "Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026 Morningstar",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbk5QeWhjem44T1hYQ1RTWWdtWGk0YmJYdGJRQnlqSWZlbllWOXlVRktWODJNNU9UanpuZE5Obko2aXVJN1d5ZGxTSWtnQVZYWXd1dGlfNFRldElwenVHTk84R3k4Sl9pYnZWb3FZZkI2N0tEQXVjcDBFWG9scGQwaWJtSjlsOGozVTZPV25BM1Z4ajItZHlCa01EZUgtbWJ6ZmNaX1JnRWM3YS0weEI0b3EyRQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        },
-        {
-          "name": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOU1pHVnVuaF9lN2VuWlVNQXBQemFINzlHa0U2c2tYTXM2QTRFakJXV1hTamNsclNGV211YUoxV3kzTUpvN21lZmctN0pMbmk4V2VxUDVzZU54SVI2WURoV1F4Rnp4OFNLSUlZTDU2QUFoZHJlZlQ3T2diTUVUZm53ZW5SNHNReVE4OU1PQ084SW1PQXJMVVJoc3JzRXhqZFNpc1pYdTRkM3V5WGV6eEdXcmZOVFlKdGp3dTFncENGVENsd1JXUEFvVHZ4dUNnZ1lJaGRkZG56ZjM4cUUzLTB6RGMybkRUdnAtYTNIMnVjN25YNWRrMjhuZzBQREJNdnNzVXFUaQ?oc=5",
-          "domain": "morningstar.com",
-          "published_at": "2026-10-22T10:46:00+00:00"
-        },
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcERGa3ZWRGtVUnJwdmdtNElaaHk5VHdZSVFySTdQRzRBZ19RbHpPa2I2bmo2MWpSQXdzZlhVRzZGLTl4QjZhaWtuVzVwOFZ2TnhaaGdHTEY5V2FZMEg2dDUzUzhubjdTUFZpQjZGT3Z0Zkw1WXdlR0c5UExGU1UtQURXNUN0WXM4d1F0OTJJQjRQb2FPNG82bkJzOUZjWjRMVUl4YXB3MVVNMjJFQ25UY0luRkhRUUVsa2NpQ21iUnpRTk01SmIxOW5BRjNPVFViTjRfdlNOM1dMb0FqNVhZSWI1MjUtUGVQUWZtZ0FaNklodGJBTWNDazJ5OUlTZw?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-10-22T10:46:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUlkNHI4QzRYSWVZaDB1dXNjeGNXc2pFRFN6amI1VGxFZFhYSnlnaDdHdTF3Um9hemxZWnBqUjdiNldoSzUxeUtqaWdLQUc2d3FVbTg4Mjd3Q2xjMnFrZVM4Ym0yazhpQ3hLMnFiM2xRWTlHUXI0bnhERFdQcEI5aWVSeDRJNnpvQ2dXTFVrWUYxRDVBQThULXNXWmJicGE3T0lnY2RvU2kwX0QwZHoyRThTTlA4UlAzdkNuRg?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-22T10:53:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "2026 boosts eps guidance revenue"
     },
     {
       "id": "9b8645be38301e88e94b",
@@ -10853,54 +10355,6 @@
       ],
       "coverage_count": 4,
       "event_signature": "abuse advance announce charles collaboration drug evaluating fda methods potential preclinical research river"
-    },
-    {
-      "id": "e037c28940dc79ec6d26",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Faces Cybersecurity Incident Amid Strong Q3 Results",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOE5sbDZTamFxanFBYlB0NmkybG45Tnd0ZUVaYl9WVUpXYUphM2dBX0N0eElqVmFZTlgyN25NQTZkZm95Nk8yN05RUkthbXJfMUVWal9Zd3BsemJGc2pxQ3VQUUhJaW1ZMFVHV2ZRVFBZcHhCTFpYT2t6RWFXYi04Z0Z0X045b1ZYekFfU1p6dnI2ck5QQlJGSm1CeURBSHdtdUxVSVI1QXhaUHRrbFVRdnpB?oc=5",
-      "description": "Quest Diagnostics (DGX) Faces Cybersecurity Incident Amid Strong Q3 Results GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOE5sbDZTamFxanFBYlB0NmkybG45Tnd0ZUVaYl9WVUpXYUphM2dBX0N0eElqVmFZTlgyN25NQTZkZm95Nk8yN05RUkthbXJfMUVWal9Zd3BsemJGc2pxQ3VQUUhJaW1ZMFVHV2ZRVFBZcHhCTFpYT2t6RWFXYi04Z0Z0X045b1ZYekFfU1p6dnI2ck5QQlJGSm1CeURBSHdtdUxVSVI1QXhaUHRrbFVRdnpB?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "amid cybersecurity faces incident results strong"
-    },
-    {
-      "id": "d54dfd6b643f77e8499b",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Reports Strong Q3 Revenue Growth and Rai",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVB2M1BRWndHLXQxUEg3bGduN0R4OExQdld0b0x6WTlsZm1GOHU4WFlwZkl1QWlqUVROVExTUm45UjRHYW5PeWYwelNlUElPUVh2dnJrdmlxeTA4d1RLLVhZSzlaNGFHWlpFNlhjUkg1MVhDXy1kQ1JieDZpcW1hOHRCT3c0ZWhSU3NEWll3LWVYazV1NkRzbEJqRE1ydzM1bGRHRFNETVVpT3NYdG1HWlFLT0ZQYkpyTTRob21zdw?oc=5",
-      "description": "Quest Diagnostics (DGX) Reports Strong Q3 Revenue Growth and Rai GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-22T07:00:00+00:00",
-      "published_display": "22 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVB2M1BRWndHLXQxUEg3bGduN0R4OExQdld0b0x6WTlsZm1GOHU4WFlwZkl1QWlqUVROVExTUm45UjRHYW5PeWYwelNlUElPUVh2dnJrdmlxeTA4d1RLLVhZSzlaNGFHWlpFNlhjUkg1MVhDXy1kQ1JieDZpcW1hOHRCT3c0ZWhSU3NEWll3LWVYazV1NkRzbEJqRE1ydzM1bGRHRFNETVVpT3NYdG1HWlFLT0ZQYkpyTTRob21zdw?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "growth rai revenue strong"
     },
     {
       "id": "e27021cea6e4f79ec8df",
@@ -12301,48 +11755,6 @@
       "event_signature": "230 ahead cap edges holding lower mid momentum range resistance"
     },
     {
-      "id": "bcb6c6d277ea111e38e6",
-      "company": "Quest Diagnostics",
-      "title": "Here's How Quest Diagnostics Is Placed Ahead of Q3 Earnings",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHV1ZllLWktOVVpSY1pqN2lDYVV4MFZ3QmNfa01JT3ZnLXJRbXE2blpuWHJxY09JQzlEMl9YNEpwQmZtSWo1YUc3T2lCZ2VsbTZOWE1NbmVZSkxfeFU0SkhQOVVIQ2lxSldERUJTX2pMSTZ1N1RCNVNiUmtOZ1N5UTFDdElVQkhGSFhBaGluUE43b2NrbVFHVVdwcUttUQ?oc=5",
-      "description": "Here's How Quest Diagnostics Is Placed Ahead of Q3 Earnings Zacks Investment Research",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "published_display": "14 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHV1ZllLWktOVVpSY1pqN2lDYVV4MFZ3QmNfa01JT3ZnLXJRbXE2blpuWHJxY09JQzlEMl9YNEpwQmZtSWo1YUc3T2lCZ2VsbTZOWE1NbmVZSkxfeFU0SkhQOVVIQ2lxSldERUJTX2pMSTZ1N1RCNVNiUmtOZ1N5UTFDdElVQkhGSFhBaGluUE43b2NrbVFHVVdwcUttUQ?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-14T07:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3FTbGNaaFlmVkdJNEgtQzl4dWZ0TzB2cDd3Q2hrZzRwbnVnTV9va05pMk1ucXFCSnA5U0RKSVk5aVVfbEJ6Uk0wcTBxQmppREpHZ1FaZHZCX3BMRnpzdjl1b2R4X1kwaFVuNHdRNERDdU1sM0w3N3ZOSW02YTZyVWJqcURTSkNvUHhvQ3JBMUNaNGZKSnB2T3ZQNVdXTlBDd2dYVDhianViZDFKLVpRTF9wRC1fQQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-14T12:12:00+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDlaaG1FTlVFeUdGYzlKVGFDdS1qUXZiMmJ1ZUpmbzlvWHVzWkEzU19maFl5aUQ0VE9qeWhmNmVhM05hMHV1QkI3SWtHS1BCa3RjTlpXYVNweWlyandUelY1UnR1by00UGd4b1BVOHdzVWh0bzl6eWhnOFNVYTZCUnVQdHN5YkpRVF9ZcS10NFFzQXBSMjB4RFExWnNodmVY?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-10-14T12:18:53+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVURqM1A2dzZ4VXQ4ZFZ6Smx4aWZvMFhoRzVvVVFnUUtTWUlOcHNfMEVYZXlXeWNiRjhKdDU2SG10N0NVZTY2SlBmRG8yX1ZyVEgtcEhFTEd5NmRLOU92TVlfYnBzbzlkZDNQYTVIMzY0M29VaEVGV3JIcl9ERG1CblpWY2s3RTlGRjhhNW1ZaHQ5Zm5VR3hkeVNBUkQ3QmVFRjdQRGZsbl9CQkppNXgzWkNGUlo?oc=5",
-          "domain": "es.tradingview.com",
-          "published_at": "2026-10-14T12:12:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "ahead earnings here how placed"
-    },
-    {
       "id": "4bf47647a6c3ca19604e",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Edges Lower to $230.46, Holding Mid-Range Ahead of Resistance - Stop Loss Guidance",
@@ -12395,6 +11807,318 @@
       ],
       "coverage_count": 2,
       "event_signature": "asia expand genomic invests pathology regional testing"
+    },
+    {
+      "id": "bcb6c6d277ea111e38e6",
+      "company": "Quest Diagnostics",
+      "title": "Here's How Quest Diagnostics Is Placed Ahead of Q3 Earnings",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHV1ZllLWktOVVpSY1pqN2lDYVV4MFZ3QmNfa01JT3ZnLXJRbXE2blpuWHJxY09JQzlEMl9YNEpwQmZtSWo1YUc3T2lCZ2VsbTZOWE1NbmVZSkxfeFU0SkhQOVVIQ2lxSldERUJTX2pMSTZ1N1RCNVNiUmtOZ1N5UTFDdElVQkhGSFhBaGluUE43b2NrbVFHVVdwcUttUQ?oc=5",
+      "description": "[Quest Diagnostics Q3 2026 Earnings Call] Quest Raises Guidance as Revenue Jumps 10% to $3.1B, but PAMA Cuts Loom at ~$120M for 2027 BigGo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-10-14T07:00:00+00:00",
+      "published_display": "14 Oct 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHV1ZllLWktOVVpSY1pqN2lDYVV4MFZ3QmNfa01JT3ZnLXJRbXE2blpuWHJxY09JQzlEMl9YNEpwQmZtSWo1YUc3T2lCZ2VsbTZOWE1NbmVZSkxfeFU0SkhQOVVIQ2lxSldERUJTX2pMSTZ1N1RCNVNiUmtOZ1N5UTFDdElVQkhGSFhBaGluUE43b2NrbVFHVVdwcUttUQ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-14T07:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3FTbGNaaFlmVkdJNEgtQzl4dWZ0TzB2cDd3Q2hrZzRwbnVnTV9va05pMk1ucXFCSnA5U0RKSVk5aVVfbEJ6Uk0wcTBxQmppREpHZ1FaZHZCX3BMRnpzdjl1b2R4X1kwaFVuNHdRNERDdU1sM0w3N3ZOSW02YTZyVWJqcURTSkNvUHhvQ3JBMUNaNGZKSnB2T3ZQNVdXTlBDd2dYVDhianViZDFKLVpRTF9wRC1fQQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-14T12:12:00+00:00"
+        },
+        {
+          "name": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDlaaG1FTlVFeUdGYzlKVGFDdS1qUXZiMmJ1ZUpmbzlvWHVzWkEzU19maFl5aUQ0VE9qeWhmNmVhM05hMHV1QkI3SWtHS1BCa3RjTlpXYVNweWlyandUelY1UnR1by00UGd4b1BVOHdzVWh0bzl6eWhnOFNVYTZCUnVQdHN5YkpRVF9ZcS10NFFzQXBSMjB4RFExWnNodmVY?oc=5",
+          "domain": "zacks.com",
+          "published_at": "2026-10-14T12:18:53+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVURqM1A2dzZ4VXQ4ZFZ6Smx4aWZvMFhoRzVvVVFnUUtTWUlOcHNfMEVYZXlXeWNiRjhKdDU2SG10N0NVZTY2SlBmRG8yX1ZyVEgtcEhFTEd5NmRLOU92TVlfYnBzbzlkZDNQYTVIMzY0M29VaEVGV3JIcl9ERG1CblpWY2s3RTlGRjhhNW1ZaHQ5Zm5VR3hkeVNBUkQ3QmVFRjdQRGZsbl9CQkppNXgzWkNGUlo?oc=5",
+          "domain": "es.tradingview.com",
+          "published_at": "2026-10-14T12:12:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUC11SFAtLVFKU1hWMXJ2QXU4Nm1zSWdPcUc1akF1TU1BbkxCZU5pd2hULTVkem4zcF9rZWpvNVpOTmdWVVpBb2tmcDYzUVhyRVhoSWYwVkl4ZjM1WFh3Ymx6ODl0R1VCQk5lM2ZERjNJYWtKb2dwQVgyVXY2ZV9Xclg5cEM0aDg1azEtTGdDM05TM3M?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNm9mN2Ftd0xobGx0cjl1YU1qal9COFZSd1lOT2NWRlFKN1F4OFQ5NXFOTW91U09yWjdCOERhUUZqeVRSUmx2QVBKUzE4X1lOWms2ZTR1eHJqR1luZjA4dlhaYzRoSUtTdXdPMy1PWU5MWWx5cE44aHFxRVJVUkpIV29ScmppY1RDTHRsQkZVR0FHSzRRTXZhZ1ZXMDIxYnB6eFg3SV9QZDZSQWdRa0l0RGYtdkpVUHNqYWpwbzVEb1ZPNS1iN2xjdW94ald1VnktZFp3?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-10-22T23:22:35+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1d5T3pjbi12cWF3OHEtVWF3Qy1oelEyNnJHV2dMcnBWNjRNdmpCMndlWWViTmpDWkV6LTN6UzFoeWZvalN1ck40QzQ4ekczcG5tUHNUdHZDMlFJcWlVT1paZnJ1Y0t3YWw0cDEwb1JTbndjVXpZY0hiZUpTYmFVV3pOVERfc1kyRzVUV3lqQjltZkkzcUtEQ2pKMGFWRGgt?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2t4WVBvRWJQMkwwQzlSUWh0cWRJdzhYS2FiUnNSb1hjQmdBYUF5Mm40c0NYdW00RlgyeVRwRTRUdTVxanpKS1liX0tfdnJsNUVDa01rMlRjRmJMS3VyWlFSbVJFNU53U0JZQ3FqYTU4R2FuYU1rM0VQdlNHbmwxazhQQmsxbW9zV1E?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-22T12:30:00+00:00"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3E2a2d3NHVWa1lqSVhYMUZkSFFNMU1oNzFSeGhpZHJXQjRhYzNsX0U3cmtnb2pxTTEzZ0pKX1hOakg4RmwtMnlEbThVVXhhQXdGR2taOEZ3U2Y2Y0stWlRvRVBqclJYSlRKSEhxT2g0TGVYR3M0bVVaanV2Q3FMNnBiT2RaR2xSNk0xLUFvaHloVnhOWVJlLVFVYw?oc=5",
+          "domain": "benzinga.com",
+          "published_at": "2026-10-22T13:39:40+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUE0wZkw1VWVHeVpEWUxvUDVvN1l4U0ZZUF90dkNrMTBFR0xacHdzeHhFUjdwTjJSbzVxc0FmSXZiaFZCM0p5QzRfU1ZQaDVNb0JmZVJrS1JpTFBHcFVmUzFvaTh3ZDRxNmJUbmxrcEdublM4SF90UkZETGxvaXFlZkVQZTBGdkN2VnR5SlFYWnZRdFlPMzJWM1FjSEVWZW9yaVVsTm9vZzhDRnVMMFpBckNCazJOUEJKVTVjSUtsN3otLUZDNlZVRDhoZUtuRTlxaGFBLTlYWktZa1hoMFFLc3lWdU1QM2N6bjFGRVZxNlMwRkRBM0ZIUHF6RlA?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-22T20:31:16+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNamQweG1ISUFqa3piSjljY2lvRXpxREgwSk1FbjZORHg5OUdPbVhWeGVFWUhCZ3VLN1ZHX2RYWEFjeUxjOV9QN05NX2tUOUtRcjBscTZlN2N1aldZM3lhV2tRYTFNMTVrbTR4VVRVZDNRV0padTVhSW5fZE91WHVBc19GaHFlV0hiV1F5SEQtb2tQQnRqczV6SE5DNnJ1Yl9YX09PbnYzZXdTd1hpTGtVVHppMzJYXzQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbF9NOGVfQk5fY19HVXpkcFVMVTV1NkxpcF9CTjRhT0NtT19jczB2Y2RXZGVlQmZuSkt2V1F0S1BkZzFXT2hhVzVxRzF4dDJvZE03UWp4ZE9fSFp6dk91QldSM0hyNXdOTkRMZXVLd2tqSGlrbW45dVdQUFFwNHB6dFg3eE1HM1JTNzhrRGY5TVNWenZIX2xnamNnSjY0cndIUGFfZWtpZ0UxSTJJUVVjRzU5WlU?oc=5",
+          "domain": "seekingalpha.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbk5QeWhjem44T1hYQ1RTWWdtWGk0YmJYdGJRQnlqSWZlbllWOXlVRktWODJNNU9UanpuZE5Obko2aXVJN1d5ZGxTSWtnQVZYWXd1dGlfNFRldElwenVHTk84R3k4Sl9pYnZWb3FZZkI2N0tEQXVjcDBFWG9scGQwaWJtSjlsOGozVTZPV25BM1Z4ajItZHlCa01EZUgtbWJ6ZmNaX1JnRWM3YS0weEI0b3EyRQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOU1pHVnVuaF9lN2VuWlVNQXBQemFINzlHa0U2c2tYTXM2QTRFakJXV1hTamNsclNGV211YUoxV3kzTUpvN21lZmctN0pMbmk4V2VxUDVzZU54SVI2WURoV1F4Rnp4OFNLSUlZTDU2QUFoZHJlZlQ3T2diTUVUZm53ZW5SNHNReVE4OU1PQ084SW1PQXJMVVJoc3JzRXhqZFNpc1pYdTRkM3V5WGV6eEdXcmZOVFlKdGp3dTFncENGVENsd1JXUEFvVHZ4dUNnZ1lJaGRkZG56ZjM4cUUzLTB6RGMybkRUdnAtYTNIMnVjN25YNWRrMjhuZzBQREJNdnNzVXFUaQ?oc=5",
+          "domain": "morningstar.com",
+          "published_at": "2026-10-22T10:46:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcERGa3ZWRGtVUnJwdmdtNElaaHk5VHdZSVFySTdQRzRBZ19RbHpPa2I2bmo2MWpSQXdzZlhVRzZGLTl4QjZhaWtuVzVwOFZ2TnhaaGdHTEY5V2FZMEg2dDUzUzhubjdTUFZpQjZGT3Z0Zkw1WXdlR0c5UExGU1UtQURXNUN0WXM4d1F0OTJJQjRQb2FPNG82bkJzOUZjWjRMVUl4YXB3MVVNMjJFQ25UY0luRkhRUUVsa2NpQ21iUnpRTk01SmIxOW5BRjNPVFViTjRfdlNOM1dMb0FqNVhZSWI1MjUtUGVQUWZtZ0FaNklodGJBTWNDazJ5OUlTZw?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-10-22T10:46:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUlkNHI4QzRYSWVZaDB1dXNjeGNXc2pFRFN6amI1VGxFZFhYSnlnaDdHdTF3Um9hemxZWnBqUjdiNldoSzUxeUtqaWdLQUc2d3FVbTg4Mjd3Q2xjMnFrZVM4Ym0yazhpQ3hLMnFiM2xRWTlHUXI0bnhERFdQcEI5aWVSeDRJNnpvQ2dXTFVrWUYxRDVBQThULXNXWmJicGE3T0lnY2RvU2kwX0QwZHoyRThTTlA4UlAzdkNuRg?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-22T10:53:00+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOE5sbDZTamFxanFBYlB0NmkybG45Tnd0ZUVaYl9WVUpXYUphM2dBX0N0eElqVmFZTlgyN25NQTZkZm95Nk8yN05RUkthbXJfMUVWal9Zd3BsemJGc2pxQ3VQUUhJaW1ZMFVHV2ZRVFBZcHhCTFpYT2t6RWFXYi04Z0Z0X045b1ZYekFfU1p6dnI2ck5QQlJGSm1CeURBSHdtdUxVSVI1QXhaUHRrbFVRdnpB?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVB2M1BRWndHLXQxUEg3bGduN0R4OExQdld0b0x6WTlsZm1GOHU4WFlwZkl1QWlqUVROVExTUm45UjRHYW5PeWYwelNlUElPUVh2dnJrdmlxeTA4d1RLLVhZSzlaNGFHWlpFNlhjUkg1MVhDXy1kQ1JieDZpcW1hOHRCT3c0ZWhSU3NEWll3LWVYazV1NkRzbEJqRE1ydzM1bGRHRFNETVVpT3NYdG1HWlFLT0ZQYkpyTTRob21zdw?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-22T07:00:00+00:00"
+        },
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZWNKb1B1LV9qbmZlaTlELXpva05ZODJMSW82TlR4R04zZmk4R3YyMVVGZ0JDZU5ZRUJTbTJaZjRydUpZVEExS2pVQjZkM3JoUnFISTdlM1J2QW11ekppeE85YW03ZmlzRTBDZEx6ZzE2T0RBTjJISXg0c1ZPRGJYQlk5cWVGVWRWNzJIYUVWWE5GT0g1T2ROeHAzU01rMlBHVllKUU9LR2VEMUJYRjFQa1dpcU9COWExOFE?oc=5",
+          "domain": "streetinsider.com",
+          "published_at": "2026-10-22T10:50:14+00:00"
+        },
+        {
+          "name": "TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwS21LdFpJdUY0eF9RQkt5QW1tQVY2YXhPY0lvNlQwVEc3Wm0wWG95VWtWelhBbTRFZWhJeU4xSUtId3l5WEJWdUEzSUpmbHRpWENMQXVLb3lPVDU3SHRZTFhkMlZhVGdtVG50UU1B?oc=5",
+          "domain": "tradingkey.com",
+          "published_at": "2026-10-22T10:52:22+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeE0xMGx6MHFJUXF6RDFfTml1dExnM0NieFBkVE5FX0xEeTI2Yl81Q1dTWW8xOEp6VmJKb1BJQ3FZWkRGVDZybEtPTFJOZlhkWGpNTlhITUE1N3pxNk5YUU9OU1lQS1J4Z1E3VHljT1dRb1BveWpia2ljeEFuZ0ExWWQ4NWpPWm12OTNuN2NTY2dhd1pwVGpITm5SRDFjemxsbXduYVk3SFcxOWdjbElCcnVIWmFOVmF3ZUpGUlR5RzZDRDl0VjhSTEs5cUloUQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-22T10:55:18+00:00"
+        },
+        {
+          "name": "KTVB",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMjBzVFlUTVEweVhPWEJQekZLXzJjeVhSVUgxbE1ST2xkRUloSy1jaDQwU05yc1NaQlIwOFpfa29ST2xRMXRkaUlyejR0aDBZSDIwVkJ2MnpZVHBSUE9zSWVZa1FPOVhLTTFEbEMzUmZvUFVVODBubWVHNGhiVGdBUlNpM3RuN0U0SmNUQ3owSzNHcXBuOG8tUHRvSUJRM3NGdm1TZklmTENKUHRUZXJqNDdtRHI5enhXbkRUNXlNV3VDUFpTcXNfMzhES1pGVXRlN2c?oc=5",
+          "domain": "ktvb.com",
+          "published_at": "2026-10-22T10:57:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTm9JSHgyZVlIYnV2V25uczNZRnd2b2V0cVFfdVk1QkVDd25FUTVMWFl1RGczb1N6Y1NrdUswQ3JKcWxDTy1EYnZoN3dwSWJ0X1NCRXVKdlo3Mm1kUEkwOVR1OHpWZmhqN3pxRTBCUjBYVkJhMUZxSWJXV0JORjhqTGhPd1JmZU95cFNkU3ppVTdxZExxRkx6bGdNYXpaNWtfUXRsekFB?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-22T10:57:17+00:00"
+        },
+        {
+          "name": "WUSA9",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOd1ZmcUhJX1B3OG1SeUdBTW1EZ1ZPd3prbl8yaVBvN0pOSER4eDhlekNrVTFnQ3JsQmRVWW5jaldNOG9TNGxwNkEwWUFuMlgwT2hGSFR6NU1JRFZyX2loX2w5SVMxZ2JYcEV5ZUtpbUdlT3dIbU1uMVlGa3dSVnNnRGM1SG1VU2dBVk1uVFFHZVFQWmt0WTR0ckVBQjV1YTU1MFNkZ0VNY1NkeUFOMlQ1VGdPQk1aaFp2WWxuamNTUjQzRWwtRmh5R1hmNEhjSmdJTkZr?oc=5",
+          "domain": "wusa9.com",
+          "published_at": "2026-10-22T10:57:00+00:00"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaVd2ZVBJRmFscVhraXk0UTlEQXN0SUdzeEg0SXhLSWg2REZYaDNGTktzc2tLcU5JYjlYUWVQNFhGZ1FHejlxQi11cDA3QmFtUkhzeGdQZTNmV2FoV3Rrb2cyb1lteFNzOU9VV1YwR2VtSWpmbXB2bkRrWUx6NEl3SlRZbUMwMFFZVWNwS1BMRDYzWUgwTWdYczRqRW1EcExmX0d3U3BaRElPYnNTa3p1SHU2eFdRbVQxNldJbk5yUFI2djYzUVZFbnlKWWpzY05uZVlTS2MxVWxsZUtPUm5zWHhn?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-22T10:57:55+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlhQdTJNcDNPNlRXcWt0S2dLR0tUc1NSdTNhTy1EaGdSYUJtYjJ5QVV3Nkw5dU52ak02eWxxc0JZcmNUOXpzUk5HdVNrTmJ3cEF0RVJPVXRoR25NcjdhZGdpczJhYmhIck05cUJSODRmZXJJaWxMOF9aWmtYOEFXWjA3eFJmc0RaUmFOMXJuM0EyVWl0QkxkSHhFMXUzSWRL?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-22T11:09:51+00:00"
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkNwbkpaaU9pOGg5RktkWW1xNjh4ZTFrdnJmUDFpcU1EdGlmOVUwMUttcXU3dmxYWDl2NEhoVTFoQkkyTjlnZzhicTBtbGs0RUg5MXJKSlM3dXVrZEtnRTVpX3ViSGVxNDdYbjZEeGw5enQ1dDVrQnFmTEpCTGdoMldnakRuVldPWWtSNWhrdWtrWjNTYkRWMXRscEVKZUc4bjZvcDRZVEFVWURkOFZHYWNmZ01EZXh5ejlCTm4xQnBIREE?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-22T11:15:28+00:00"
+        },
+        {
+          "name": "Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUtjcWdWX0hLMmQ0UTRPUEpoa1YyVkoza0s2T1gxc1BZYi1oOUZZLUU3cEM3X1pFV1hONXNXMEx2aWVhcHBBN3BWdWVWRksxand1TUoxUTRuNXhXM2F4TVJHV0VoRW5BOUJJbGR6U29qRGkzYjk3NTFhY2VVc2pEU0d2WFJ4RmpCdzNNdDQ1SFpVVzQ?oc=5",
+          "domain": "quiverquant.com",
+          "published_at": "2026-10-22T11:10:00+00:00"
+        },
+        {
+          "name": "AlphaStreet",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTWxad180Rlc4RnJQaXZFYVMwdllfZ3ZLdTJlenZDUEQ2YWZBUDNybW1ISElRRXk4M0JvWnFFUzNFaUEwNTNib1hpZFgzYXFSdDZFcmJUU3B5ZlZtLXhjbXFZSUhEUVh3N0UwLWsxXzZCeXZhNjJhUEUzRlpiV082cVRodFI4RjVzQmfSAYoBQVVfeXFMTU1sWndfNEZXOEZyUGl2RWFTMHZZX2d2S3UyZXp2Q1BENmFmQVAzcm1tSEhJUUV5ODNCb1pxRVMzRWlBMDUzYm9YaWRYM2FxUnQ2RXJiVFNweWZWbS14Y21xWUlIRFFYdzdFMC1rMV82Qnl2YTYyYVBFM0ZaYldPNnFUaHRSOEY1c0Jn?oc=5",
+          "domain": "news.alphastreet.com",
+          "published_at": "2026-10-22T12:15:47+00:00"
+        },
+        {
+          "name": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2FaRWRNdUF3dGU5c3FOTXNmM0dtQVZDeDV3QmdhZnM0MDhDWmxNTG12aWY0cE92Vl9YVVlVRUhEdy1ZdVNGNXBTbmZQdGNnVHkxSlZVWVc3WFlDWTVIYXNRLWw3U0ZZR0ttZkQwd0FEeFRUWXg5SWgwaDJFRkl5cWN0bGMtS2FjeGJDODludElBMm8wZ0FFYzduZ0hsM29QbHZoYzFMYTNRenpHbjlDaQ?oc=5",
+          "domain": "pluang.com",
+          "published_at": "2026-10-22T11:10:33+00:00"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLVU2N3VZdGNBYWRocmlCX3hFejR4LUg0WExDMzAyUzROblE1ZFF5LWVzbldVZS1QWWRCWlJKb2JPblotbktqZ3BOSkxzM2dYY2h1b1RpRW0tVWNKbmdVZDhjU1YzckxULWlQX0hnU1kzYVJSUUlWZjhTaFpTQ1k4ZHFnSjMtYVdHRXlpclBBaHhvMVBKbWZvSw?oc=5",
+          "domain": "247wallst.com",
+          "published_at": "2026-10-22T11:26:15+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOW5BX2NtMTAzVVF1UlJHM2R2bWw2bEhUeTEyOGNhRTNiNVdCRDhGcC1sS1p5TW52bU9OZXZwVmdxZGRNMTJVbnlWQnljMUhTYWRfY2c1azBTUnRiR3BJekFSUkcxRVM0ajJBRmJ0M2tWNzF0Qy1hd1o0U0ZVOEs1QkcwSUpzT1RaMDdGbjZ2RXdfX1dXSlBRZlR1Y09sV1ljc1BEal9hQ3dNY3hI?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-22T11:46:47+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONlVhUUhrbzEtc0laZU43RFN6SkJsdkU3dmV1MnhOSllaek9wazh2cWtjSmszZ0ZDLThNaVVNcFpNemRGZnRDcDEwWDNZWE5DSzNfSWRHeE44Zjg4cE1WQ0N2VFVoS1I0SjJURkhZRndacEVRZ1NZOGJfempCWkdaYUVHdjB1RDVSM1JWMFItWW4wM1hpeWc2MjN6azFGaGRrRGh3NVRzZnpJalNYUElDNFZn?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-22T12:06:44+00:00"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcThmdWR2cjZKeFlxaVNDQ3lLNHVwR3VIaFI3dHVoX1RteXFRVm95VGdsRVFIa0YzWlUtU2RFQklSNE1Xa0dhZ3ZpTE9JaVZxQ3V0MnRjbXVBeHFBZkFBQ2lCRE9USElqTUhYeHg3TGFyeGZweTlZeEhrTXdmUTYyX3BVREtyVW1xR2hMaVlkb1B3bWVhbkw4ZkNtQnZHVTVVb3Q2VjhDaFZ5c1dZTEk5dXFhT2JqZkVrUDZiWFhoVDVGRUlhM0VBaW13X1Iyb0p3Z3hUVDFzbTlHX3I5OWdfOUl0RjZvdm8?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-22T13:08:53+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1lXNEtZd3pvS08tZkQzb0FTN0VRS0xORTVYaG9FeGpUeXllbHB2eHBNS0xlTi1jbmhBTTNuNnNCSHQ2NFZuOUg4VlhodVFtYlZUSk9MeWUyWWc5LTBGUzNybzAxVTNaYVcyeEVuX2FzWHlscFNOdUt2bTl1MDlpLUtFamZYSGxzN2lyTkpiN1lPdllub1hLX3FYMjNGUk1TYjlKNWp4R0szRGNlQTFoemhqSVVhMDdGQWEtaklOSk9KVmNCemRSN1hybGVqUUFnbGkyYXlZZ1BTcHNkLWtBV0U1b21Qa0xjd1o3b2pUZTY?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-22T13:31:56+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1VNelZ6Vlo3TVV4SUR1NENGbnY2bXdKQVg0TWdNU1lFU0J5cHpMdkRwR1pNd092LTduNGROQUowNVh0bG1pQmgyTkN6bXk5S0luMkpiajNhRXRQSkItT3VFN0RNMXgwWGVJM3ZmQU5iaTBvb2hZcTVxLXFFaG02Ty1fWTU4STZ1em1aV3RtRVFhczVzd2t2MWFOQVFlXzk0YWdYVFNfdHJmUzNBN21hYkh6MXhibnR4Q2RoOHNKYzRMQkJo?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-10-22T13:50:00+00:00"
+        },
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUNXVVZfc3J1cVZGUUVubFFPN3YtTTBOUHNJa0xYVUtRRkMwQnJ4NmtQZVp0dzQ1S09NZl91WTNSNEE0Rnl5SzNvUE83VXZ5X0dlbHpQMmlQenBGMS14Q0syQklONkVKcXFmYUtlZ1FzdnFsQU4xeGVsUms3S3gwajh3WEdmNUdENlNZZFE3NV9hZFluVWc5MDVOS2lYTUpHcFBhNUFVWXdSU0M3TGprRThUaWl2NjNCQnF3VTRIdHY5NjFx?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-10-22T14:03:45+00:00"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMldHQWQ2d1lkVDVoWFg5SXgwc0lpS0Qxd2piZmliM0JhYmVad1lVNHFRZmtzTWZRdmNhazZEc2oxLTg3NEw1b1Q3cTVaSTBTMW9aSmp1X0c1STQ5RUwxa2VZUWlSaTFodEFHZVlib21yU3BLMWVMVllqd1RvYUIySXByWXVUYkY1Ty1nQ3ItX0N4a2N0Tm14NVVqb1FWYm56cDdnTlJiWkF6YWNCd1plLQ?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-10-22T13:54:35+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcGY0RE5NTHZmMVFzQmxaeTNFT3Z4ajZkZkJPRHVHWU55cUVaQnJSYlNMeXRWTEtiTElJNXJXVjV3MWEtMjhzcTZMNlRqNzlXZ2ZmSDBlbDVxZUFYbUM0RFlIcDNaUDlHMjR4Q3R5d0VCdXdsblROMVI2cHdCR19fVGxZcy03enJzbUpIY2QyRUsxc1k4b1ZlOGdveENIUEpMY0wxSmJEOXlRQ0FFZTFXYmFDZ1FSeVZCZnpXUHdpX0JSb1MxUzZHUGV4ZUdSdWMx?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-10-22T14:09:00+00:00"
+        },
+        {
+          "name": "Investing.com South Africa",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT1U3QWNCbWxkdE1zUlFoZnBlUFVSYjRiT1BIeEVGVWNheVVZTzFZVVBYMFhydjBObFIxV041M3F2VHJXNjBDbV91dWJ6SGQ4cmNfN2dGZHBSRkYwa2E2ZXZOTUtWWGs5cENKMkhETVBGR3NFVlRRNVNoYlUtNjhmaEFWWExBaXdoaDJOQmdaRGpoWnptcS12Y1JPV2RfZEtCdkNRQkl4RXJ1V09Fcm9sd2d4Z1hNS0pDbTVEN0dQZ08ycVczdnFiR0pBeUVGbUlqYlE4dzZIRQ?oc=5",
+          "domain": "za.investing.com",
+          "published_at": "2026-10-22T15:05:19+00:00"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ka3RoT252cUdQOU1JdXdiYVpTNjNTem9OMnoyMVVwbHdYMFR6TEFSd2cxSldDUTZLMExlZzBrSmpJMUgzOUtSQjViY0NOQzRLbFRCblFOTGR6dk1F?oc=5",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-10-22T14:54:00+00:00"
+        },
+        {
+          "name": "AlphaStreet",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeThnZHNDMFRNUmlQSXpoWUR5eERDT2xodUk0ckhyV1htVlVKT2JTRnpDS2JocmNETWNsN0hVUVlINFhnUk9QbjBqVjdtZmNzZ3N4dnJGN2RlVnZqWnZuNm10dGdLejhCU1dGYmxZYmpRb3NyYXBrcVNRZkFsNm5jRFNmWThWWXlLNk80aUV6a1VLT3FoVVdSWdIBngFBVV95cUxPMWwwQkd1QUJXeG5reFZ5OG9OdHZ0cjJPY09KUzFrVUFXdVR3QTlPYV9uYjRUMmQweTN5cEswZXFBQjBPT2xKOEROdEhoVzl1MG5aa3lIWVZ2MzNnUWJDcmE3SXYxLTQ3bVRfNkMxWEdUTWtteFVDdDA1blM3U1hLdkF1MUU4dW4zRnJhVlNnM01MdUk0V1Nic2k1eFE3QQ?oc=5",
+          "domain": "news.alphastreet.com",
+          "published_at": "2026-10-22T16:38:59+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUQyNXJhU19uaXBzakRhNWpSNDNmWWtKenMxU2lCZGVXVXpxb3QtM29GdHJZYXJGVVItYlJnWkNyWDd6R0Y4VXFLQkdjWm5Jb21JUHdJU2xKanhHa3hldU8yS0RBTE9mdlRxbFE0ajlKUHZfcmFYdW5SUXJEWWdCbDR6XzJWX3A2RU44S3B2TnNfSXFC?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-22T18:04:40+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzhiMFFCWTdLTnZVbVdMWDFzdXFpZ0J5LWc2aDVINl9GSlhweFRfdjJiaWJWT0NKS3dBWHZYU2NXVUFMSXUwVW9QVG8zbERBTnVsU0RPLTFKY3J6M012UVgwblA1dHpDXzhfalFocXFRQ21DVHI0SnBaSHNwMFJFR3pDSXlBZVJYRUFDMVdDdkk2eVRlNGN2VUwxSUNlR0I5M2E3OEJ0ODYzc3FETHkzYkI3bDdGRDA?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-22T18:04:40+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3Z0b3lsMlp0OExJOUVuVjVIRVZzTGdreXJJNUFGcEcyVHcydXNFVExST0E0dUxtME9Yd2VZbjZtdWg2VGpqbWNKQkUyTzVzZnNHbUZldXAtT2huYUVILUtBbTBrOGFlUVRheHBYQjBrdDZVN082U3FRT0NqcjE0N2RnTDZKMGJRLTN3ZGp5WWE3SDhjbF90NmlaeGlORnVUS085b1FXQjY1Rks1NW81NFo4djNZUQ?oc=5",
+          "domain": "fr.tradingview.com",
+          "published_at": "2026-10-22T18:04:40+00:00"
+        },
+        {
+          "name": "TOKENPOST",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wNFlRV0REXzRucHdpTjVOMndpeVN3MXpRRmZjY2pYeEVtbkN6MHg0X1Ita2hlY21lY0RPWmpIdE1CSjVDUTFPd3phWDAxMnF5am1MdGVfTEE?oc=5",
+          "domain": "tokenpost.com",
+          "published_at": "2026-10-22T21:42:26+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTllyNDFPbjlmekk4QS1FdFNObl9jeFdtUTJxYTh1T2dJLXplQ2FzV3B0T2xXdUFuSkNnSmRkMUdidGJiUVY0dXByVXJyVU5XZExyMnhNMnJFU1E0c25rUE9POWxXcXNXMUJjZ1hQOXhkbHZ6bTF4aEZtbUJUdC13ajZqQVd5bU1Gdm5YcUV6c21vYmo0a1lCS0lKYWM4QVk?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-23T07:00:00+00:00"
+        },
+        {
+          "name": "Minichart",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUGFEX3JqR1Atc1cxeU5qcnlPdkhBbnk3azNaNUM5YVJmWHJmUllsQlFNb3llYjZBUFZsTnh4aG1jX3JZZ3lITUNuTW9nZ0hwRmxlZnBnLWdEcWxEYnBUN2FKUFhxRnVlUjhndmxFX2MzSmthZGc3OFRwVGJ0WDdfc1VYb3o0S1VuRGZvN01RTlVOdnpWdWhxVlZHb3VyT1hCWHhmbExWNjd4blBTb0xSbQ?oc=5",
+          "domain": "minichart.com.sg",
+          "published_at": "2026-10-24T02:35:00+00:00"
+        },
+        {
+          "name": "finchannel",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdE5NbFBHaVVZWkJEQTA0cVhIbTFQdV83TFIzUi1nbEkxWHdKWXhwVHE4UmkzeTFuYmdrMzJtdmNKOUFsQ21xMlRvQ3JQbXBrNTYtVllPWl9pQ0hQY05BMlZhR292d056NVk1dTRHTEtuZ0N1MDV3TC12anF2RmNyN2d3cHlNSlR4QUJhdW1NTDdLV1VCTlpuUG82QXpCNTdoYkFxSnlNeHB4UWNNeHZiOWxvQ1NHMlN4OG03YzNPclNmazYtUXpLMjZXWQ?oc=5",
+          "domain": "finchannel.com",
+          "published_at": "2026-10-24T04:44:57+00:00"
+        }
+      ],
+      "coverage_count": 49,
+      "event_signature": "ahead earnings here how placed"
     },
     {
       "id": "3537ca9b6ef4ef30456b",
@@ -15233,300 +14957,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
-    },
-    {
-      "id": "e91c042434a636de7902",
-      "company": "Quest Diagnostics",
-      "title": "Apple, Quest Diagnostics partner on in-app lab orders",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3lYdGp0RUp4VXE0TFpfSmYwcmVNSDVrbTR3Z1hqdkdSVnBKbnFwU2lTNDNGQUlCZ3NNUFNxcjFmM25TdklWeWU1QWdpcm9fRFJkTERkeV92ZHZpZ0UzVlRhb1IwY0xPaVByaFBGQjdXS3FlM0VoS2JQVENVa0prNGRkaS1kMWpscElvYWtaWEk2SlIyUEtz?oc=5",
-      "description": "Apple, Quest Diagnostics partner on in-app lab orders healthcare-brew.com",
-      "source": "Healthcare Brew",
-      "source_url": "https://www.healthcare-brew.com",
-      "source_domain": "healthcare-brew.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Healthcare Brew",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3lYdGp0RUp4VXE0TFpfSmYwcmVNSDVrbTR3Z1hqdkdSVnBKbnFwU2lTNDNGQUlCZ3NNUFNxcjFmM25TdklWeWU1QWdpcm9fRFJkTERkeV92ZHZpZ0UzVlRhb1IwY0xPaVByaFBGQjdXS3FlM0VoS2JQVENVa0prNGRkaS1kMWpscElvYWtaWEk2SlIyUEtz?oc=5",
-          "domain": "healthcare-brew.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "app apple lab orders partner"
-    },
-    {
-      "id": "7b39da611e35474f17ea",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics to Release Third Quarter Financial Results on October 22, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbko1aXNyRjZjbEJIT3NUQ04xU0JRbkYycGxqUGtRWkN5Ym10LXRTS05VM2NodHdYbkxtdWM3bE9iMTg3bXB5SU9oZFZ5Qk9nMUUzazZ4eFhsZ0xCUXpITW1hUXd3eEgzR1VqSk8zSG14QU5KTWIwQTFhOEZuYnc5R3JaQmpCUkp2SmJTY1JBNVVGNW14ZkJrYy1ndTBzYjBiUFE?oc=5",
-      "description": "Quest Diagnostics to Release Third Quarter Financial Results on October 22, 2026 smithmountaineagle.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbko1aXNyRjZjbEJIT3NUQ04xU0JRbkYycGxqUGtRWkN5Ym10LXRTS05VM2NodHdYbkxtdWM3bE9iMTg3bXB5SU9oZFZ5Qk9nMUUzazZ4eFhsZ0xCUXpITW1hUXd3eEgzR1VqSk8zSG14QU5KTWIwQTFhOEZuYnc5R3JaQmpCUkp2SmJTY1JBNVVGNW14ZkJrYy1ndTBzYjBiUFE?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVDRFMnBCOG9iMkxmMHQ2QTRuVjdCSTVmb3dhRklLOGVjMlJxUzlHcUZjeFBTWFNaVWdEU1lvc01lbkptTWtxZ0JIdnhvWUh0YUR2QV8wUE5GRTExVDBkOGhLUWF1LUpNRVdjamdLM1VsdUZmT2ZWMThvVG9HeDhNQ3ljcTlLU2ZSYXZsdEYxdEFyendKLU8zWXlsZENYRmRjVFA5cGo0OWV2dEkzX0lDbzd3UEl2clRfZWVESjhQdm1HMGdOSDR4cFM5UGxuRG9ocVNCaU52RQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        },
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlVCcmd3Y0E4T0JVNnJYMVo0RzFGMGZMc2Qwc3F0SVBGYjdqYkNxV2Fac2tsMUZiRVZZdmxLV0o4ejRiZnpwLWdFdlVodllzTjkybFVwQjgtXy1rVG9ORHd3UTRFdE5RVnl1S055dnk1NXJGeFd4dVY5TDlGWGJzODY1cnVzcXBETWRDaktGQ2ltWEk?oc=5",
-          "domain": "pluang.com",
-          "published_at": "2026-09-22T21:01:34+00:00"
-        },
-        {
-          "name": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEMtNTlUSWkySDhmVnRrejdiUGxISmg5QnQzTzFHUVlza1FFR2dVSm1jYW5FTUFabTY2WUFJaW5lbUlXNTZtZlpiYXRoeVBpaEp1NldIVXk2Nks3QXU1Q01DZnJ4TFQwX3dsdHg1WVlGNU43Y24zMUZiMEhvaGNKTTNjejlUY1VqdzdHeGhWYlhqMktiYWVfbTNfeklUZWVYcDhDaGF2X004VXpoUVJmcV85dFMyTnk3US12cDNQbTZxTmZZQzJTUUpVcWRsMmhqdFpBZGdSRQ?oc=5",
-          "domain": "morningstar.com",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        },
-        {
-          "name": "News-Herald.net",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNb3M3UElYWlRMd2Jla0ZleHpHMnFza05SbXVRT0FqaWIwQXZIcWtubm9wZkt4dzJLUWRvVkgtNTBmUGFDaEJLSFktNVdGNjV1WDJ4bzZUOWp5aC1nYkU3NTRiRDJuUDdiclF4NTNFZlU4TTlUQzE1eW1GYWZ1RUlCQWZYcUttZkZFbXBaNkdUajd3OTBVSXpnMF9Vbjh0Qzk3T2FlREVGNHdaOW93cFhydzFUb0NoZnV6Ni1EVlZYeWI1V0NHQnNaVnRrM0FvZVRRY0RRYUFTWjJZVFQ1eHVTVjA5andGQU0zTHZxS0hIVW92VnQ0TVh2NmJBUm93V3FNQVBLTktXTXBsdnNWZUJNTnB1bmtublE?oc=5",
-          "domain": "news-herald.net",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        },
-        {
-          "name": "Burlington Times-News",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSlBGY3ZxN3RnUjdTb3VTNlZKVFFRLU5SR0NpaldOUGVzVTBfa1hYQUQ3NlhLeThGNjBDN2pTUl82VlRYV19zYXpobHdlU0sxUXllSXR0NlVhMEtHeG1pOTBlYlVwVTRFSVJsdmp1c0RJNGhqSGNwcFRhbjdHcWpzSGJnaGhWM01Iam9DbFE5Njk4MDRwSzNUcTBVUS1hY2l3SVNHVmNzekg2b2NZSFV6ckhvaGRtaTZBUUUyX3hpVVlmNGctdGRCY0FhdFV5eW5YdWlqY3NRVFpHNUtoUE9xcU82Z1NCVzVJSTNwRXVBcnI2UksyZDRFTEFoTnZsNVdDMmZPVUtLam1GQ2J2NFdPTVoycF9sNlg3?oc=5",
-          "domain": "thetimesnews.com",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        },
-        {
-          "name": "Smith Mountain Eagle",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWTMyUlJuWW1MNUlZTUQtWjVBWDMxUExuU3g0NzBwY1V6ekxSeno4RzR6Y0VsdVNROEFPMUFqRE40eE9WSWJXYU5LYlF4ME8tT0VZQjJka293bjBzRU5QVmVlZDdWeDV5c3ZzVWhvX2dBYVNJc1NINWJLb2xZWGtkWDVaRjNIejNmTGVDcDNmZnNpaS1CX1NsUlBvNWJMaHVXWlNjc2RRR0tvWjRVSHRIQTYxeEc3RVJyQXdDa241R3NsaG1LRFB1R3lsT2hwSDVaMlZfcERwTVRDQ1d4NE81N0NVZUZNTG5jVWJXWW5VeF9XcndGQUxMSGlodVdYN0JzWVRTRF9IUzhCcm05RjRsNW1fWldrekluTlFxVktERHU?oc=5",
-          "domain": "smithmountaineagle.com",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        },
-        {
-          "name": "Kinston.com",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVGJldTZLSFZXcERLZmUxSzZ3T1M3VWsyYWczdHo1aUk1ejR3dm1uZ2hMWGhSYk4xM2IxRWxMdTFxTnZEUHdzSGpqcUp5WFFiMUQ2d19XemhsWVNLQVFvS1pXVmFmYTBuMEFld3pWOXVNTmFud0MzY2JEYXpmOVZ1WElBMF9Dc1BuV0JxMGkyS0Z1dGhhQ3pGcE83Ylg4Z3hDaE9ITFhUSFMxN2hGUVJHVndDeDZERE5XQlVKdGh4LXBUbmdqZTVTQjJXUkFJcUJSWVh0SHpTSHBPYV9xcmJ2SDRJQTNNZXAyTElZejhFTi1QREMyQkI4R0FwLVVMWEZWX2d5MjVqSDlLQmM4MHhsdmVR?oc=5",
-          "domain": "kinston.com",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        },
-        {
-          "name": "Block Island Times",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQUWtfYklhTVZXR0lUbDVCVzc4Qm5CUjQxUkdSWmpPMTNVTlZadTFJWkcxemc1M2xHNjRPdVlCOFdocnZscWR4TXoyaWRpS3RxbjNLUEJkZWZXaWdVRWxGdE1nQXVfcEJnZXNJMnBjOEhBV2FxQWZ6OHg3OWJ5NGNxdWx6eVJnWEVWRkI2bjloR091UFVRQlBUWXQ0VXpEeDlYandTM21neHJvX2FHREJTNFh0YTVZNDgyVHFkY1pvT2toaTVHaFkyaDY4R2JHUHYwX2E0UExfWUNCcHdNVHN3Zm00RHl1ZFpfTHZwTXcwS3QzTmhKYTBHWXBrYkRvSW0zelRpQ2ZsWmRyay1lbkRsNHlSZUQ1a0hOc2FxenVB?oc=5",
-          "domain": "blockislandtimes.com",
-          "published_at": "2026-09-22T20:28:00+00:00"
-        }
-      ],
-      "coverage_count": 9,
-      "event_signature": "2026 financial october quarter release results third"
-    },
-    {
-      "id": "05ffa09dec7462d86bed",
-      "company": "Quest Diagnostics",
-      "title": "Nearly 1 in 3 Patients with Suspected Lyme Disease are Co-Positive for Other Tick-Borne Pathogens, Finds Study by Quest Diagnostics",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMUtBQXktYUV4ME1VbkFIajVlNWpSUFNLQlp5RHpiWnR4eC0xd29ITUxza1lUMlUydVdpUzNiaXB4NUFqTlNGMmF4cnJ3TEFWTHlfZy1MSTFCWGhGSWMxYkdBTFpNZFVVLUd3dnF1amJTejFVS2F1SGp0NEl4Tlg1amZDN0hfY09fTXRLYnE4Q0JTTTNOSHRrNjJMRjlWeTJVa3FrUVZJQ1ZMcjRWZzd4am91X015V21VQVMzUUdaOTJlREJORFRkQlROMlc2UmlrV0ZkNmxCc3NFdnVncVpqMkM3LW9nb0RyblpNTTNfSU9rWThDN2xkZUdXcDZGYkZuMEloUUIyQlVrVnJWM1kycVBJYVQ?oc=5",
-      "description": "Nearly 1 in 3 Patients with Suspected Lyme Disease are Co-Positive for Other Tick-Borne Pathogens, Finds Study by Quest Diagnostics prnewswire.com",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-09-21T07:00:00+00:00",
-      "published_display": "21 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMUtBQXktYUV4ME1VbkFIajVlNWpSUFNLQlp5RHpiWnR4eC0xd29ITUxza1lUMlUydVdpUzNiaXB4NUFqTlNGMmF4cnJ3TEFWTHlfZy1MSTFCWGhGSWMxYkdBTFpNZFVVLUd3dnF1amJTejFVS2F1SGp0NEl4Tlg1amZDN0hfY09fTXRLYnE4Q0JTTTNOSHRrNjJMRjlWeTJVa3FrUVZJQ1ZMcjRWZzd4am91X015V21VQVMzUUdaOTJlREJORFRkQlROMlc2UmlrV0ZkNmxCc3NFdnVncVpqMkM3LW9nb0RyblpNTTNfSU9rWThDN2xkZUdXcDZGYkZuMEloUUIyQlVrVnJWM1kycVBJYVQ?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-09-21T07:00:00+00:00"
-        },
-        {
-          "name": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNbi1xbXVQNllnaEZJTTRkdWNOeXZvYU1aR29Ua1E0Zjg4X1FKM09reHAzek5zek9ocm9Fc1RzS3RQSFVIV3FtRE9Fc1hfbDViRFNfWUVybmxET2NicGNUb0RIT09sMEd5V2M5SXhncnFzNno0VDBwYW8tNTcwV0dHVkxUMURpa1Q4YjUxajllYUQ3VFIwNVpQa1pjaUxsZ0VSWGxfendsUDFKdFhlRXhyaXVrRW90MjlVYzRfelNNNV9FX1lacWZzZjFmQWlTUzJBQVMxTXN5RUtJQVJhaW5Ydl9fNjFDbEJpVmZoZUdLV0lxcDFvMk5GSlR2LU04eTZCYzJDT1BjUl82S1BrZVgtZXFCeC1IOUxoN1BF?oc=5",
-          "domain": "morningstar.com",
-          "published_at": "2026-09-21T12:03:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "are borne disease finds lyme nearly other pathogens patients positive study suspected tick"
-    },
-    {
-      "id": "5ce025e75dac0ab4f0ef",
-      "company": "Labcorp",
-      "title": "Labcorp, Quest fall as CMS cuts 2027 rates for laboratory services (LH:NYSE)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONG9rOHh5RUwzTm84NEZneHowLTlUeWdPV0Rocld4TGw1S3JXUEN1VEJkZDdQSG40R2lXd1NsTGF4U3Qycy1aOV9ZQVdSQ1g4SjhQLWZIQlZwUVdpV0pVeFpMQmZkdjdHMjI2S0s4Q25OT19MSl9XY3hRZGNVZkdmbUFEUDk1OHJfYUg4SkFBeHY1anZDbEZjVFdIelY?oc=5",
-      "description": "Labcorp, Quest fall as CMS cuts 2027 rates for laboratory services (LH:NYSE) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "source_domain": "seekingalpha.com",
-      "published_at": "2026-09-21T07:00:00+00:00",
-      "published_display": "21 Sep 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONG9rOHh5RUwzTm84NEZneHowLTlUeWdPV0Rocld4TGw1S3JXUEN1VEJkZDdQSG40R2lXd1NsTGF4U3Qycy1aOV9ZQVdSQ1g4SjhQLWZIQlZwUVdpV0pVeFpMQmZkdjdHMjI2S0s4Q25OT19MSl9XY3hRZGNVZkdmbUFEUDk1OHJfYUg4SkFBeHY1anZDbEZjVFdIelY?oc=5",
-          "domain": "seekingalpha.com",
-          "published_at": "2026-09-21T07:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUdPY1BqcUZha2RhX3N1QU9ZLXVpOVJJMnVteHJZZ3hVdWdYYVdWcURWX19OOENYQ3FpdWRidVJZcHJYbXNiR0gxcWdOWFkwWmpqY0FCMWNMcTZmZXlJNWlqc3R6UkdlaUV4b3AxeEF4QjE2Y1EwZEhfTVBud1I2Yi1OWldveUtUNGR6dUdsWF9scGtLUVBJN1Bac0lieGZtOU40M0REMTJJbkdzQ0Vnd3hTUXVhWllyQ1BsY2g5TnJNOEtXeXJZ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-21T21:13:01+00:00"
-        },
-        {
-          "name": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV0NtNzRyMFk5cDZ0XzFHcUllQWdSQ0RpcHB6dGVwdVAzemIxZXpGOGNhY3dsTTJ3aVNsblFQdnFRY2R3ZGt6WnprRjZCTVNoLXRKcm9MaWFWWVZXZTRrTW1HbzVPZEItRkpvT3d3Y08tQVpKZ2kwcFhXOGdZT1BpTnZWMGR5YzRIMlhXSkNoeTdyU3lBLW9zeEZsZnJoeUNsWEF1UnhJOTVmcDAtM3Q1S2VWZmVoM0ZmUm5NYVktS0JZZzg?oc=5",
-          "domain": "seekingalpha.com",
-          "published_at": "2026-09-21T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "2027 cms cuts fall rates services"
-    },
-    {
-      "id": "10e080cf33d21403ba00",
-      "company": "Quest Diagnostics",
-      "title": "Why Quest Diagnostics Is Dropping Despite Target Hike",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ExdFJVdGx6b2MySGN4dmM0U2ZvTlc5eTcxY1AzRzFUeHViMm0yS0NFWEFqclE2OEZNLWdraUhkZjZXUExSUGtXMUlGU05fR2FPTFNVQkdBcDdPZEdwU214QmRvVU14TkxZbHRkWEhDV1RPa0xLQlNoSDZtU1Rwbm5rQ0IzUFo4Ynp5LXp5bnhoSUdWVnYw?oc=5",
-      "description": "Why Quest Diagnostics Is Dropping Despite Target Hike TipRanks",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "source_domain": "tipranks.com",
-      "published_at": "2026-09-21T07:00:00+00:00",
-      "published_display": "21 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ0ExdFJVdGx6b2MySGN4dmM0U2ZvTlc5eTcxY1AzRzFUeHViMm0yS0NFWEFqclE2OEZNLWdraUhkZjZXUExSUGtXMUlGU05fR2FPTFNVQkdBcDdPZEdwU214QmRvVU14TkxZbHRkWEhDV1RPa0xLQlNoSDZtU1Rwbm5rQ0IzUFo4Ynp5LXp5bnhoSUdWVnYw?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-09-21T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "despite dropping hike target why"
-    },
-    {
-      "id": "201c0a1bcc2bdc6c3aaa",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Sees Growth Outpace Targets as Consumer Testing Surges",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGRQWGdzbU92VzA1eHVJcU9qQmJFSzFBbnpKUWhNSkR1M3NMTVpEbDV0OVpEVjlJdS03bGtCRzV0di05d1d4eENWdGhudlZmSVhYNUxlQlZHbGNWMWJ3NzVfaWdId1VVbnZZV1FmcEVxWVNtYktOV0NydF9EM3pQOFVWbWRCOUgyRDh0eS1seUJHUU8ydkY1N2U4RWNwV1E?oc=5",
-      "description": "Quest Diagnostics Sees Growth Outpace Targets as Consumer Testing Surges es.tradingview.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-21T07:00:00+00:00",
-      "published_display": "21 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdGRQWGdzbU92VzA1eHVJcU9qQmJFSzFBbnpKUWhNSkR1M3NMTVpEbDV0OVpEVjlJdS03bGtCRzV0di05d1d4eENWdGhudlZmSVhYNUxlQlZHbGNWMWJ3NzVfaWdId1VVbnZZV1FmcEVxWVNtYktOV0NydF9EM3pQOFVWbWRCOUgyRDh0eS1seUJHUU8ydkY1N2U4RWNwV1E?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-21T07:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHpfaThnNEIyOTZXRjZJdWFnbWRLQTYyamZVcFhWYnlOZVBqU1RsS1hialY4WWk2YWdoV3h4eHFHRU00bTdRN3E0OGxYSk1RVE1nVVNLMlpqQlRlMTZwSi1TYjBDRzMyMk1pLUtCSm9BcFBUVm9kZWp2S3lKOUJ3Mm96dDF3S3U1U3FHX1hYQmVnSFVRT2pidkZGTWFxUFkwUklmUGx6NHFNMVFEMlhEY0h2clBzbU0wYUdPemdQbTNiWk5Celp3ajFCZkdzdw?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-21T14:02:10+00:00"
-        },
-        {
-          "name": "es.tradingview.com",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUHVGelBBOEtvTXNYNUZfRmpITWRoVGZOUGE1ZE1kSEZKblhrMmJGNkFUZkZzNE9lajJlNVpvLVpCZlJ0VXRpTC1DSXJaQWt4VkM0dS05VUpjRzJxTTJtV252ZVZiR1FTTVZBX3RVcGxkOVR2OGtKOEZqRW05SEtQcEZ4MUpoRENnUXlsaU8wRktjMTZEY24zdElRQlJKV01lajloR1Nib1pOaGxPeVRFQlc5ZlpGb3l5czRsZ1lDakRlcnpPMHoydnBkVmc?oc=5",
-          "domain": "es.tradingview.com",
-          "published_at": "2026-09-21T14:02:10+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "consumer growth outpace sees surges targets testing"
-    },
-    {
-      "id": "a13e8a38a49c4a2753b8",
-      "company": "Quest Diagnostics",
-      "title": "Car crashes into Quest Diagnostics in Lincoln shoppping plaza",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSjg0bXRXb1IwaDZtX0tPelVtMWplMW1uT1c4M1VWVi1mM2pTWFpJUW1EelFYWU9zd0JERkVyU3kxWGw5QVNyMUNkNVpvbHluVFVySjFtVDUwMHlYS0lhZlMwUmVnaV9kR0k5RGxfenVoNkVsWmRrY3Jxb2t0ekFEUFcyUUREdnVuRVdyUVhJSWluV0UyVkxwR091NVpKbHJKNTVPWExUSXM?oc=5",
-      "description": "Car crashes into Quest Diagnostics in Lincoln shoppping plaza Gold Mountain California News Media",
-      "source": "Gold Mountain California News Media",
-      "source_url": "https://goldmountaincanews.com",
-      "source_domain": "goldmountaincanews.com",
-      "published_at": "2026-09-21T07:00:00+00:00",
-      "published_display": "21 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Gold Mountain California News Media",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSjg0bXRXb1IwaDZtX0tPelVtMWplMW1uT1c4M1VWVi1mM2pTWFpJUW1EelFYWU9zd0JERkVyU3kxWGw5QVNyMUNkNVpvbHluVFVySjFtVDUwMHlYS0lhZlMwUmVnaV9kR0k5RGxfenVoNkVsWmRrY3Jxb2t0ekFEUFcyUUREdnVuRVdyUVhJSWluV0UyVkxwR091NVpKbHJKNTVPWExUSXM?oc=5",
-          "domain": "goldmountaincanews.com",
-          "published_at": "2026-09-21T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "car crashes lincoln plaza shoppping"
-    },
-    {
-      "id": "66d804a767d11a73390c",
-      "company": "Labcorp",
-      "title": "Labcorp stock trades near recent highs after revenue growth and Q1 2026 update",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazBIV0VCVjRLOTZmU01ibnk5ZUN5R0loY016Y3J2eVkxaGhFekpVV1N1dkotbVNOa3A0MkZmN3FJQldseF9mU2loNXpORHYyRzVhcG5ub3cyMTB6XzIweEdld3g5Skc3RXN1eDhHZXotblowLTZoQjNHeXk3aFZWRktUVjFNVUs0aDBTSFlNTEFydWNYQXdzemgyVVd1QkYwUGdjbXlULVdEb0tXSFNfZDVFSERrOVc5V2VVYUxKS3hzRU5VWExLNVNEVTVNT3c?oc=5",
-      "description": "Labcorp stock trades near recent highs after revenue growth and Q1 2026 update ad-hoc-news.de",
-      "source": "ad-hoc-news.de",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-20T07:00:00+00:00",
-      "published_display": "20 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPazBIV0VCVjRLOTZmU01ibnk5ZUN5R0loY016Y3J2eVkxaGhFekpVV1N1dkotbVNOa3A0MkZmN3FJQldseF9mU2loNXpORHYyRzVhcG5ub3cyMTB6XzIweEdld3g5Skc3RXN1eDhHZXotblowLTZoQjNHeXk3aFZWRktUVjFNVUs0aDBTSFlNTEFydWNYQXdzemgyVVd1QkYwUGdjbXlULVdEb0tXSFNfZDVFSERrOVc5V2VVYUxKS3hzRU5VWExLNVNEVTVNT3c?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-20T07:00:00+00:00"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWnZMZVhibGZXOFYxZ2xlYi1OSTRpOFRsaHB6R002eXUtRmJuWVFTRkZJTnZlVjRFdTVacVZpdnVEYlVibTRrZ0UxUmlENlZLc2lCbjNZUG5LWlJhSVhLcElucks3VXNqUC1MMmZlRnJkcV9neXhfc2RYZ3k?oc=5",
-          "domain": "fortune.com",
-          "published_at": "2026-09-23T23:18:05+00:00"
-        },
-        {
-          "name": "finance.yahoo.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOTdKTU8yY21LbDJ5ZjBaOHk4WHJkdEhQX012MTF0dzJRMF91dlg4bFlhZGN6MGQydmNQOFFJaElteDQ5a3hPcEQwazhnWnd2dmxBOWJkbXFQSm5RYXBpckhaa1hrV0RNQWpXeWNFYjJSTFZzaThwTXFRMkFfQVdTM0RvV3lCWVFUY1ZaTExZQU43dw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-25T21:20:05+00:00"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uZWJBcmIzaFdwRHpLSGg2RHowdl8wejNSMXRHT00yaUV0WERnQ2NxZ3N5TkRDZUQ0ZnZiZ3R0XzNTbTEyVVpyVld3RlotbHg2V2t5WWVYZVlwVVJBY0tvUU9uWUpkQlFGZkQzeF93bWI5T0hTeXMxOVFLRVA?oc=5",
-          "domain": "fortune.com",
-          "published_at": "2026-09-26T08:30:44+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "2026 after growth highs near recent revenue stock trades"
     }
   ],
-  "low_value_items_removed": 0,
-  "post_prune_financial_duplicates_merged": 0,
+  "low_value_items_removed": 76,
+  "post_prune_financial_duplicates_merged": 28,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-15T00:17:00+05:30",
-  "next_update_display": "15 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-16T00:17:00+05:30",
+  "next_update_display": "16 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }

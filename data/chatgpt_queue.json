@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T21:48:29.910477+05:30",
-  "generated_at_display": "14 Dec 2026, 9:48 PM IST",
+  "generated_at": "2026-12-15T19:57:00.088289+05:30",
+  "generated_at_display": "15 Dec 2026, 7:57 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 523,
+  "remaining_unsummarized_count": 496,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -28,6 +28,48 @@
       ]
     },
     {
+      "id": "7b15f0ad5b82d90ad667",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Delve Bio, Announces Strategic Collaboration With Quest Diagnostics To Expand Access To Delve Detect Metagenomic Next-Generation Sequencing Testing Platform",
+      "source": "marketscreener.com",
+      "description": "Delve Bio, Inc. Announces Strategic Collaboration With Quest Diagnostics To Expand Access To Delve Detect Metagenomic Next-Generation Sequencing Testing Platform marketscreener.com",
+      "published_at": "2026-12-14T15:50:28+00:00",
+      "published_display": "14 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWFxYmcwLUR6WDZ5bGZGaENadF9SRG1LdFNiX3pnNlRSaFpfNFlNblI5aGNRaFJGa1lyYl80eE9GLVJLdEJFRFN1ajhTaXJVdWFmbXlBMHdKaVRSRlpwNHY1S3c4OVZfbURJbWRvZ25GcWRIM0JleEVOQU1CZDBJUzRNNXhsRUhNSVpTdVRFWjc3SC0tbkt1T3pmZXN6S3JZNnpLSHJnZUNhb1hPaGY2VzIxLWtjUWlBSEJfMEVQelFzWDFSZGxkRXg4cE1haGZ1RFNGdmxqX0p2bFdmZzJCT1ZaUmE4Zw?oc=5",
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNWFxYmcwLUR6WDZ5bGZGaENadF9SRG1LdFNiX3pnNlRSaFpfNFlNblI5aGNRaFJGa1lyYl80eE9GLVJLdEJFRFN1ajhTaXJVdWFmbXlBMHdKaVRSRlpwNHY1S3c4OVZfbURJbWRvZ25GcWRIM0JleEVOQU1CZDBJUzRNNXhsRUhNSVpTdVRFWjc3SC0tbkt1T3pmZXN6S3JZNnpLSHJnZUNhb1hPaGY2VzIxLWtjUWlBSEJfMEVQelFzWDFSZGxkRXg4cE1haGZ1RFNGdmxqX0p2bFdmZzJCT1ZaUmE4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "d9508cba1a1c419e09f7",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Acclinate Announces Collaboration with Labcorp to Support Patient Recruitment for Cardiometabolic Clinical Trials",
+      "source": "PR Newswire",
+      "description": "Acclinate Announces Collaboration with Labcorp to Support Patient Recruitment for Cardiometabolic Clinical Trials | Newswise Newswise",
+      "published_at": "2026-12-14T15:21:00+00:00",
+      "published_display": "14 Dec 2026",
+      "official_source": false,
+      "coverage_count": 2,
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM2lqNVNJOW5DRkhsUUp1cFc2dnB2bjdUcDlFQm5pRkpXLUkxNm1ZdHBQMktpaGRRUTBBZWhDLWVUSFRxVlJYZ1NTVUV6OTV0X0FGTHRzbWlxVFphY19VOUtEeXl4dXVlVEpkSWpYWjB6d0FLQ0JnUFBoRVd5WmxPMEhXR0FMU01tRk1sMzlWbnduR1JLYTlwYzVFa2tPZW1vUEJwMmMtYmRQcFVwckwtdjV2TTdiYzZLTGh4Zm5nYTRpMTNLTjhuQlpXYWVSUkZfZ3dpN3pEVm1BWVdUUlI1azF5N0VtOElwRkR4enNzc3ZjVlBqa1p0cUFJSzBFZw?oc=5",
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM2lqNVNJOW5DRkhsUUp1cFc2dnB2bjdUcDlFQm5pRkpXLUkxNm1ZdHBQMktpaGRRUTBBZWhDLWVUSFRxVlJYZ1NTVUV6OTV0X0FGTHRzbWlxVFphY19VOUtEeXl4dXVlVEpkSWpYWjB6d0FLQ0JnUFBoRVd5WmxPMEhXR0FMU01tRk1sMzlWbnduR1JLYTlwYzVFa2tPZW1vUEJwMmMtYmRQcFVwckwtdjV2TTdiYzZLTGh4Zm5nYTRpMTNLTjhuQlpXYWVSUkZfZ3dpN3pEVm1BWVdUUlI1azF5N0VtOElwRkR4enNzc3ZjVlBqa1p0cUFJSzBFZw?oc=5"
+        },
+        {
+          "name": "Newswise",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWkN4cW0tQ2UtZEUzQzE0ZGpoTEdoVV9kRjlFVkdLdjQtd0x6LWtIbmVZRUo2OHZIeHZPd1BXS2doVE9JblJfM1NUdFA0OE1laVp2VjBPY0wzeGNjZF9vc3pMc0pXcjVpYTlRVVRpSG5VUjM4ZEhqRFhCWHF0dHJPSTZGeXBSd1dhVElKbW5rbDE0NEVRYk1Pajg4WVdfR0hFVEp6Y21MRk5OVkNHZTBQbHdfdjRyMnBIdURoOWFmdTU3S0stLVQ3XzdackR2LWJqNjRXeU4xVnp6WEtSRmd3N1JvUUtTTk5wOXdGZTVwcE04djNsb01Mdkln0gH6AUFVX3lxTE5aQ3hxbS1DZS1kRTNDMTRkamhMR2hVX2RGOUVWR0t2NC13THota0huZVlFSjY4dkh4dk93UFdLZ2hUT0luUl8zU1R0UDQ4TWVpWnZWME9jTDN4Y2NkX29zekxzSldyNWlhOVFVVGlIblVSMzhkSGpEWEJYcXR0ck9JNkZ5cFJ3V2FUSUptbmtsMTQ0RVFiTU9qODhZV19HSEVUSnpjbUxGTk5WQ0dlMFBsd192NHIycEh1RGg5YWZ1NTdLSy0tVDdfN1pyRHYtYmo2NFd5TjFWenpYS1JGZ3c3Um9RS1NOTnA5d0ZlNXBwTTh2M2xvTUx2SWc?oc=5"
+        }
+      ]
+    },
+    {
       "id": "754301e8b20fe54a1e2d",
       "company": "Quest Diagnostics",
       "category": "Partnership, M&A",
@@ -43,6 +85,25 @@
         {
           "name": "GuruFocus",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbUxLcklDWnFZb2JpZTh3T1lEVXNZOXhLWkFOZV9kUk9CbldlVndqYnRlQmRjcFlnMHZ4OU5udlVpTGcxR0k3M0JSZnNjalVLMGRaenRweG9QcTdFV0ZGcDlzaTk4Ym5SdDNKU2ZzZGpEbzdNWmtuMmk0eDdGSVZuX1M1Tmo4RF9Wdl8xT0ZtOFEtbW1SVXFpcC1pU3h0cUZHQ1A3MnR4LWNGZUxNT2tjQm5UZEg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "4a70ec6d8a4375197716",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics Collaborates With Delve Bio Further Access to Delve Detect Testing Platform",
+      "source": "marketscreener.com",
+      "description": "Quest Diagnostics Collaborates With Delve Bio Further Access to Delve Detect Testing Platform marketscreener.com",
+      "published_at": "2026-12-14T13:51:17+00:00",
+      "published_display": "14 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWTNlUEprN2V0MEhfdDlYY1dLR3d3d1FaMEMzQkdYYkMxajM1WjhDUUFhVVliZkE1OFFpVW14cE04MXhYWVZid0dDdlpINXc3dDhOc0FtSmFlUnJWMnhTclBLMUhCQUNuNF9YdTMzQ2k5UlEzclpMS2pVWjNEQW9GMHpPRmRlN0dTb3hIWHNhY19sVG5BUE9MeUlITVFxQVdTS1luUWdEU18yZWd3UHNxbEZ4Zm5RMm5xSzJxbnZla0pQc1diOFF1bWxRUDB2WTFjNTFuYWlQbWRoWGRzWmJV?oc=5",
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWTNlUEprN2V0MEhfdDlYY1dLR3d3d1FaMEMzQkdYYkMxajM1WjhDUUFhVVliZkE1OFFpVW14cE04MXhYWVZid0dDdlpINXc3dDhOc0FtSmFlUnJWMnhTclBLMUhCQUNuNF9YdTMzQ2k5UlEzclpMS2pVWjNEQW9GMHpPRmRlN0dTb3hIWHNhY19sVG5BUE9MeUlITVFxQVdTS1luUWdEU18yZWd3UHNxbEZ4Zm5RMm5xSzJxbnZla0pQc1diOFF1bWxRUDB2WTFjNTFuYWlQbWRoWGRzWmJV?oc=5"
         }
       ]
     },
@@ -253,29 +314,6 @@
       ]
     },
     {
-      "id": "7494af9c8c3e33c05b79",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp to Acquire Select Mako Medical Assets in NC",
-      "source": "Hoodline",
-      "description": "Labcorp to acquire select assets of MAKO Medical Medical Buyer",
-      "published_at": "2026-12-01T20:28:07+00:00",
-      "published_display": "01 Dec 2026",
-      "official_source": false,
-      "coverage_count": 2,
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
-      "sources": [
-        {
-          "name": "Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5"
-        },
-        {
-          "name": "Medical Buyer",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpwX1MtQzV5Tm81QW9Mc1k3VzZNZnpsSk9hT1B3ejFrdU1LQzRnSzcxZExheEJJeXI1SFZReGc3UDhoaTZJVTRhZHMwUEtMTktHVjVaMkZHdVdaWngzVHNCTXFkMk9ZQVUwUjFUUGF4SjE5ZVJDN0R1SVV2MG1nb0dR?oc=5"
-        }
-      ]
-    },
-    {
       "id": "f6cbe252140540549a07",
       "company": "Quest Diagnostics",
       "category": "Partnership, M&A",
@@ -295,6 +333,29 @@
         {
           "name": "TipRanks",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZDBVZW5WTTBwcVNzbU1WMGlyV2luLVVCb0JXWUZqN3VaVENpSHQzdjdSdzZXV0tPQ194YkFOWVFlUFNRbzBwUzFIcy1pUEJBZHFGRmZnZnZGNm1PV0JlbjhiVU5SYW9FenlXM0VnMlVHc0FqZ1hXaWZhckx6UklaREQ0eDhRc2pKNFhvckpvdjlBaDZNR0dTNWU3LVhub1ZrYUFFQ19YbEI0OGFNaHRF?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "7494af9c8c3e33c05b79",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp to Acquire Select Mako Medical Assets in NC",
+      "source": "Hoodline",
+      "description": "Labcorp to acquire select assets of MAKO Medical Medical Buyer",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "published_display": "01 Dec 2026",
+      "official_source": false,
+      "coverage_count": 2,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5",
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOHVqenVTb3VlY0JVNUJ6bm41QlBGajRrSlRXUk5pRm9fYnRCalh5Nm81aWpTX0RyN1owY1I1NWY5LXBTYm9RRGJlNkFSazhkSkNQcFJVVHdIeHZxcEFpRnF0ZnpjbzNPcm9qeUNkMXFVMWNBQ1ZYVlRkMlR3SS1ST2UxenlobDd3QkZfR0c3ckVsMW42aFVNZGhjWE96YTVHY3FHdXpRemVBLXc?oc=5"
+        },
+        {
+          "name": "Medical Buyer",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpwX1MtQzV5Tm81QW9Mc1k3VzZNZnpsSk9hT1B3ejFrdU1LQzRnSzcxZExheEJJeXI1SFZReGc3UDhoaTZJVTRhZHMwUEtMTktHVjVaMkZHdVdaWngzVHNCTXFkMk9ZQVUwUjFUUGF4SjE5ZVJDN0R1SVV2MG1nb0dR?oc=5"
         }
       ]
     },
@@ -566,67 +627,6 @@
         {
           "name": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0xkSnJ6UWRlcTdOcG9KdEUyX3RwZkl0dHhQdk9HSDJ1NnVjeG0wanc3aFRqWDA2bVE5V1p5cUlUVXM3ODV6YWlkTHVLa3RSaHBJRnpmdWV1bmtrSHhLd2ZMZmhvWnlvUzVlVTVnUGpSeTdjV0NDTUFUd1ZDcEpoUURiWDFxMzlJMHh5czNTR0ZWbXNJM0VJNHlkVFBPWURzNTJPZzB5cVNFeHNCLWhZUDVoOWxLR0FqTk1hOHBvUzBodVVRS01LNHFHbHNiRFExQjJ3QTFwcURNZDNiVmNOU3g4bW5DV3Q2NURn?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "aa6087ddc402896cc298",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp stock rallies as upward price move follows strong quarterly results and acquisition spree",
-      "source": "Traders Union",
-      "description": "Labcorp stock rallies as upward price move follows strong quarterly results and acquisition spree Traders Union",
-      "published_at": "2026-10-28T18:19:29+00:00",
-      "published_display": "28 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmVkS3c4alpicVNhNmtVekd5LWtIZGliOUVvcUxTRk5EX1lLdGpFVm81SWZGRHlmVktnZEMyUnF6Ymd3dTlvRzEtVWE3TGgzVWxpUS00elJVMkZ2bzA5RU41SUg5ZGc5a1Q5bDFfdERabVlqUTBoU3BNNnJ6eU12X21OcE5ia1NL?oc=5",
-      "sources": [
-        {
-          "name": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmVkS3c4alpicVNhNmtVekd5LWtIZGliOUVvcUxTRk5EX1lLdGpFVm81SWZGRHlmVktnZEMyUnF6Ymd3dTlvRzEtVWE3TGgzVWxpUS00elJVMkZ2bzA5RU41SUg5ZGc5a1Q5bDFfdERabVlqUTBoU3BNNnJ6eU12X21OcE5ia1NL?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "7a85b8b22e777b4fa7ee",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp Active on Acquisitions Front as Q3 Revenue Jumps 7 Percent",
-      "source": "GenomeWeb",
-      "description": "Labcorp Active on Acquisitions Front as Q3 Revenue Jumps 7 Percent GenomeWeb",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEhneUhvY01LZVU0VkNJT0tjRXFzaUZ3VXdjUWs2STJwWWVBWk5jMGdMU1RWOTJ0VW44b3UtTTN4VDU3djlGbHNjRnJZeERGdGRxY2lXZkNBWFhDc1JKeWtiNHhGVENpZHU0cGJfZ3JUNFdmbU90X3FIMm1ERTNjUTJQTEN1UElQQTN3X3R2Z0hrVE5fOFFlZ2hYWDAyOTZmS0E?oc=5",
-      "sources": [
-        {
-          "name": "GenomeWeb",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaEhneUhvY01LZVU0VkNJT0tjRXFzaUZ3VXdjUWs2STJwWWVBWk5jMGdMU1RWOTJ0VW44b3UtTTN4VDU3djlGbHNjRnJZeERGdGRxY2lXZkNBWFhDc1JKeWtiNHhGVENpZHU0cGJfZ3JUNFdmbU90X3FIMm1ERTNjUTJQTEN1UElQQTN3X3R2Z0hrVE5fOFFlZ2hYWDAyOTZmS0E?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "74e08bb30d53d86c0859",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp third-quarter profit up slightly as acquisition costs offset revenue gains",
-      "source": "Greensboro News and Record",
-      "description": "Labcorp third-quarter profit up slightly as acquisition costs offset revenue gains Greensboro News and Record",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "official_source": false,
-      "coverage_count": 2,
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQejB4R0VveUx2X29Wak9NSjZnNFdhYmx5ZzJ6S2l2VkxEQkRpOFMxSENYb3FEYnk1NjFqbzBpdVFKQUo0SnZoR3lGbkU5TVUxRUR5S3FmampDVUpvN2FQbmtpNUd4RFpKdGlEeHlIaU0zMi1NLWRKMUdwNlN0clBqN3RQcTFrUG9FbVBMUzNITXk5aVFTRGE0?oc=5",
-      "sources": [
-        {
-          "name": "Greensboro News and Record",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQejB4R0VveUx2X29Wak9NSjZnNFdhYmx5ZzJ6S2l2VkxEQkRpOFMxSENYb3FEYnk1NjFqbzBpdVFKQUo0SnZoR3lGbkU5TVUxRUR5S3FmampDVUpvN2FQbmtpNUd4RFpKdGlEeHlIaU0zMi1NLWRKMUdwNlN0clBqN3RQcTFrUG9FbVBMUzNITXk5aVFTRGE0?oc=5"
-        },
-        {
-          "name": "Winston-Salem Journal",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnJSSl9OUDByaUNCMVZEQ1p6YWV0dmNmclk1R24za056MlUtc1JxNTVzR2dTUTZXcnR1Z1hkU2pQSlBVT2NFbmlwc3Q2SUVfZjZyS3piemZjamp5Q0VHaHg2eGRNQUZHZi1OMnU5WGZ1V08xUnJENURCN09OUW51THJ5T1RvRExiOUhDU3ZTWXZiUEVmallj?oc=5"
         }
       ]
     }
