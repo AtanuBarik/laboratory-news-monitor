@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T20:17:09.997919+05:30",
-  "generated_at_display": "15 Dec 2026, 8:17 PM IST",
+  "generated_at": "2026-12-16T14:20:22.617437+05:30",
+  "generated_at_display": "16 Dec 2026, 2:20 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 496,
+  "remaining_unsummarized_count": 507,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -142,6 +142,25 @@
         {
           "name": "Traders Union",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOEZQbFdJUmtucHljVVhpd0NZSy0weUtwSldxcFE3a25uazdQbHZZZVl4aEJrejNiNXBNaXp5NExYTWxRb0R3cWwzQ1hJSnp6UnVDRUNCbERRc3A0R1N2NzhCSmRGSjZZQWppNlhVSjBMQkJBMm13dTl5d3VaZnlxaFZqTlZ5eWh5TzNsbmI0dl8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "18f575758f3599e64c65",
+      "company": "Labcorp",
+      "category": "Partnership, M&A",
+      "title": "Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics",
+      "source": "Femtech Insider",
+      "description": "Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics Femtech Insider",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_display": "11 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZiUElIWmhfaUQ5eUhJbzhvN09VZ0NleTJ3Z0ZmOUsydTR1RkthUWx1M1I3cWt0S2Uwc3k3S0NoVmtmN0JrVEZRd3FscVZYTnZXRmN0UW1kVHY2V2FfbFNJdEM0M3VyYmVBaDdHX1NPOGZzdUEtUjFLYXNXQXVzalQzTkxoZ3hRTHh6WjZjR2FtRmJBakpjeUl5YW02SUdKR3RQU0hEY09MUGh4RFlrZXNYVVdGRkhSSDVmTzJNQVk?oc=5",
+      "sources": [
+        {
+          "name": "Femtech Insider",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZiUElIWmhfaUQ5eUhJbzhvN09VZ0NleTJ3Z0ZmOUsydTR1RkthUWx1M1I3cWt0S2Uwc3k3S0NoVmtmN0JrVEZRd3FscVZYTnZXRmN0UW1kVHY2V2FfbFNJdEM0M3VyYmVBaDdHX1NPOGZzdUEtUjFLYXNXQXVzalQzTkxoZ3hRTHh6WjZjR2FtRmJBakpjeUl5YW02SUdKR3RQU0hEY09MUGh4RFlrZXNYVVdGRkhSSDVmTzJNQVk?oc=5"
         }
       ]
     },
@@ -604,29 +623,6 @@
         {
           "name": "grafa.com",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGdpbXV3bGVUZFhLXzRYeGFlMTVzdEdfWDJ2U2lLQXFpeEFkcTV2c3M2djFFdjlTSEtRbUZmNll4ZVJnQTBPZU1MTlVfWjA1UHlFbmVUMTN3bWdLcWFXTXdZTXI0MTYwbExfMWZPSWlYVU5Cb2JSREZFU3g5WDk5eW1WOUNqVFFNMXRsWFVYR2ZjOFFy?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "3638ad910e3db09e6b2e",
-      "company": "Labcorp",
-      "category": "Partnership, M&A",
-      "title": "Labcorp Q3 deep dive: specialty testing and acquisitions drive growth amid reimbursement uncertainty",
-      "source": "StockStory",
-      "description": "LH Q3 deep dive: specialty testing and acquisitions drive growth amid reimbursement uncertainty TradingView",
-      "published_at": "2026-10-29T07:00:00+00:00",
-      "published_display": "29 Oct 2026",
-      "official_source": false,
-      "coverage_count": 2,
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRll2QkU3TWV6UmhZLXhfemRrSnpORk9GMlZkM3hPcUUxaVY2Q0RRaEYyczhnZkFOd19QT0ZlOWVaYUN4VTQ2ZVpUZFFtUDU5bFVUOXhxdFM3TFFVaW9WLWNmQzZicmhrVDA3MUViZHVLdUlrMDk5ZW91S3F4SzNIemdfZmpZbFVqSEM0ZU9kR0t5V0xOV0g5c3M1VlE1cDBGdFRxT1RJeFQxNi1FUnZDaGhLMDdfZ1FxSDg3TndDMUwtX3V3U3lvNWMxT0xKSnZiNXpsbHctZVN6X0JtUXpteWtPc2VVTE9aVlE?oc=5",
-      "sources": [
-        {
-          "name": "StockStory",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRll2QkU3TWV6UmhZLXhfemRrSnpORk9GMlZkM3hPcUUxaVY2Q0RRaEYyczhnZkFOd19QT0ZlOWVaYUN4VTQ2ZVpUZFFtUDU5bFVUOXhxdFM3TFFVaW9WLWNmQzZicmhrVDA3MUViZHVLdUlrMDk5ZW91S3F4SzNIemdfZmpZbFVqSEM0ZU9kR0t5V0xOV0g5c3M1VlE1cDBGdFRxT1RJeFQxNi1FUnZDaGhLMDdfZ1FxSDg3TndDMUwtX3V3U3lvNWMxT0xKSnZiNXpsbHctZVN6X0JtUXpteWtPc2VVTE9aVlE?oc=5"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0xkSnJ6UWRlcTdOcG9KdEUyX3RwZkl0dHhQdk9HSDJ1NnVjeG0wanc3aFRqWDA2bVE5V1p5cUlUVXM3ODV6YWlkTHVLa3RSaHBJRnpmdWV1bmtrSHhLd2ZMZmhvWnlvUzVlVTVnUGpSeTdjV0NDTUFUd1ZDcEpoUURiWDFxMzlJMHh5czNTR0ZWbXNJM0VJNHlkVFBPWURzNTJPZzB5cVNFeHNCLWhZUDVoOWxLR0FqTk1hOHBvUzBodVVRS01LNHFHbHNiRFExQjJ3QTFwcURNZDNiVmNOU3g4bW5DV3Q2NURn?oc=5"
         }
       ]
     }

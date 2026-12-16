@@ -1,11 +1,155 @@
 {
-  "generated_at": "2026-12-15T19:56:55.491068+05:30",
-  "generated_at_display": "15 Dec 2026, 7:56 PM IST",
-  "item_count": 496,
-  "raw_relevant_item_count": 700,
-  "duplicates_merged": 100,
+  "generated_at": "2026-12-16T14:20:17.412002+05:30",
+  "generated_at_display": "16 Dec 2026, 2:20 PM IST",
+  "item_count": 507,
+  "raw_relevant_item_count": 687,
+  "duplicates_merged": 104,
   "failures": [],
   "items": [
+    {
+      "id": "812e3dc3aac9508ffdea",
+      "company": "Labcorp",
+      "title": "Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5",
+      "description": "Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News",
+      "source": "Bloomberg Law News",
+      "source_url": "https://news.bloomberglaw.com",
+      "source_domain": "news.bloomberglaw.com",
+      "published_at": "2026-12-15T22:28:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5",
+          "domain": "news.bloomberglaw.com",
+          "published_at": "2026-12-15T22:28:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "argue blood breadth fetal over patent ravgen test"
+    },
+    {
+      "id": "74670f1d2a23ef5865f1",
+      "company": "Quest Diagnostics",
+      "title": "AI-Powered Lab Insights: Quest Diagnostics Integrates Lab Results with ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTNjNIYnBDbmI2a3haZXZDdHl4X0NCcWRHX1pjZG92Q1A1VDhpTW5YVTBGNnc0X3B2Qm0ySGVSbEZhREVMbFlYdU9TQUlUdDVTd2pDZG9BcDJuRUVJcVFwU19KNzJ6XzlPdUE?oc=5",
+      "description": "AI-Powered Lab Insights: Quest Diagnostics Integrates Lab Results with ChatGPT Trend Hunter",
+      "source": "Trend Hunter",
+      "source_url": "https://www.trendhunter.com",
+      "source_domain": "trendhunter.com",
+      "published_at": "2026-12-15T21:18:24+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Trend Hunter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTNjNIYnBDbmI2a3haZXZDdHl4X0NCcWRHX1pjZG92Q1A1VDhpTW5YVTBGNnc0X3B2Qm0ySGVSbEZhREVMbFlYdU9TQUlUdDVTd2pDZG9BcDJuRUVJcVFwU19KNzJ6XzlPdUE?oc=5",
+          "domain": "trendhunter.com",
+          "published_at": "2026-12-15T21:18:24+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "chatgpt insights integrates lab powered results"
+    },
+    {
+      "id": "fc5055df810df8e123d6",
+      "company": "Labcorp",
+      "title": "Labcorp Announces Dividend of RUSD 0.7024 per BDR",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5",
+      "description": "Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum",
+      "source": "VZ VermögensZentrum",
+      "source_url": "https://www.vermoegenszentrum.ch",
+      "source_domain": "vermoegenszentrum.ch",
+      "published_at": "2026-12-15T20:09:51+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "VZ VermögensZentrum",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5",
+          "domain": "vermoegenszentrum.ch",
+          "published_at": "2026-12-15T20:09:51+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "7024 bdr dividend per rusd"
+    },
+    {
+      "id": "e64fdeabdf87502ada93",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics, OpenAI team to bring lab results to ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xeFpfdS1pVUpNZUlXVl8yRDV2V041SWJIdWM4dXh3b0RxUThwdFlRazh4NV9KLUQydXlWbWVLdGdkLUV6VmdjYWRJa2k1S3JBNkNaOGZpZm03UnJfa0JFMElyeVc2b0NCNHdaaWRORVVPa3pJa1YzUkJQczQ?oc=5",
+      "description": "Quest Diagnostics, OpenAI team to bring lab results to ChatGPT NJBIZ",
+      "source": "NJBIZ",
+      "source_url": "https://njbiz.com",
+      "source_domain": "njbiz.com",
+      "published_at": "2026-12-15T19:52:36+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "NJBIZ",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xeFpfdS1pVUpNZUlXVl8yRDV2V041SWJIdWM4dXh3b0RxUThwdFlRazh4NV9KLUQydXlWbWVLdGdkLUV6VmdjYWRJa2k1S3JBNkNaOGZpZm03UnJfa0JFMElyeVc2b0NCNHdaaWRORVVPa3pJa1YzUkJQczQ?oc=5",
+          "domain": "njbiz.com",
+          "published_at": "2026-12-15T19:52:36+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "bring chatgpt lab openai results team"
+    },
+    {
+      "id": "892e90a52d8b78e28594",
+      "company": "Labcorp",
+      "title": "Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5",
+      "description": "Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online",
+      "source": "Applied Clinical Trials Online",
+      "source_url": "https://www.appliedclinicaltrialsonline.com",
+      "source_domain": "appliedclinicaltrialsonline.com",
+      "published_at": "2026-12-15T19:33:47+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Applied Clinical Trials Online",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5",
+          "domain": "appliedclinicaltrialsonline.com",
+          "published_at": "2026-12-15T19:33:47+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "acclinate cardiometabolic launch pilot recruitment support trial"
+    },
+    {
+      "id": "498934ce31e7d474d454",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Brings $119 Lab Test Panel to Apple Health App",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmNxVVE5SjRTZW9DZVRQOWRIRUpvTUVuVXZqV014TVZCcmhmV2ctN1pHNllrQWZPNlJwUU4zc18zWkdEeV9ITlJLdGJJMFc1ZjZ2d29hSmZQUnpkekhITDh0NUVRakNKTEZDc0hET2FWLV90OC1jWElvRE1nZGJhQUJkcWYwYmdTNGZKZXJMY1ZfcW9JZ0VTZ0FWeGN1RXFXdkNYV0hKdmpLZw?oc=5",
+      "description": "Quest Diagnostics (DGX) Brings $119 Lab Test Panel to Apple Health App GuruFocus",
+      "source": "GuruFocus",
+      "source_url": "https://www.gurufocus.com",
+      "source_domain": "gurufocus.com",
+      "published_at": "2026-12-15T14:38:26+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmNxVVE5SjRTZW9DZVRQOWRIRUpvTUVuVXZqV014TVZCcmhmV2ctN1pHNllrQWZPNlJwUU4zc18zWkdEeV9ITlJLdGJJMFc1ZjZ2d29hSmZQUnpkekhITDh0NUVRakNKTEZDc0hET2FWLV90OC1jWElvRE1nZGJhQUJkcWYwYmdTNGZKZXJMY1ZfcW9JZ0VTZ0FWeGN1RXFXdkNYV0hKdmpLZw?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-12-15T14:38:26+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "119 app apple brings health lab panel test"
+    },
     {
       "id": "3aebcbf7708040c31acb",
       "company": "Quest Diagnostics",
@@ -31,6 +175,36 @@
       "event_signature": "119 adds apple health lab nationwide testing"
     },
     {
+      "id": "a3015465bcb8340df435",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXNHNVJLVk9ySEtNMkw2RFVMRkgxSUk3LTRvT0RzYUgtTW9QbFpHUk9Fc0Vhb0hxbG9DdkJVdGh3TkhnM0t5aXhHb2tjUXV0eDZYT01VVEl4VXRnZjV4RXVPcUMzd1ZUbDkyWGtLcG5lUl9kWmRuTGcwOW9SZDFiUC1aMXNKdjcyUHB5eTNSTmtudC1CWE5ocXpKelJVWG5vUUYtTzVGNA?oc=5",
+      "description": "Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App Clinical Lab Products",
+      "source": "kalkine.com",
+      "source_url": "https://kalkine.com",
+      "source_domain": "kalkine.com",
+      "published_at": "2026-12-15T13:53:08+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXNHNVJLVk9ySEtNMkw2RFVMRkgxSUk3LTRvT0RzYUgtTW9QbFpHUk9Fc0Vhb0hxbG9DdkJVdGh3TkhnM0t5aXhHb2tjUXV0eDZYT01VVEl4VXRnZjV4RXVPcUMzd1ZUbDkyWGtLcG5lUl9kWmRuTGcwOW9SZDFiUC1aMXNKdjcyUHB5eTNSTmtudC1CWE5ocXpKelJVWG5vUUYtTzVGNA?oc=5",
+          "domain": "kalkine.com",
+          "published_at": "2026-12-15T13:53:08+00:00"
+        },
+        {
+          "name": "Clinical Lab Products",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY1BzZVFMMFgxd1haMmh6NGhSc1lTZlRZRGZNUkNDNnZQMEl3ZXdnUW5hS3JBVjA0enFiU2pQT1BVYklmbTU5eVhZcWlQaU5iWUNRck04dC1VZXhKODNPOHU4M21vck1GOUEzYmlXOEVhcFFtNklsTng1c0gyOGhXSjh2X3VGRnVLMU5TSmUza2FRaHk4YU5NWXEzUUQxRDU2YVpzenNZX1k?oc=5",
+          "domain": "clpmag.com",
+          "published_at": "2026-12-15T18:22:50+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "app apple biomarker health launches panel"
+    },
+    {
       "id": "a72b1f0ccf2db8a97c95",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
@@ -49,10 +223,94 @@
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTZzVzZSWFFFeHhfdTVZaHEwbjU0dVRBNERnd2xTSFk3TUZIb2paZ3NveVhoejFVZkhYT3FfT19JY2Mwa1Nrc1g4NW9QRkFiU2tjb3l2WjZnSjIyRlBBcUZjb0daQ2dGbURvUWpjb09yeDJySVZZZDVtUDkzYk55ajdfRkdudWlXeHpMeEdlamg1LU9LV0dOdXlEQ1puc3NiSWdMVUdCRldvVVdST1VCdGtkNlhqaUw2dEYycm1VaGJSeTBheFE?oc=5",
           "domain": "prnewswire.com",
           "published_at": "2026-12-15T13:52:00+00:00"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajVtR3FHZVhIS2lBX1hSUjkyTkNPak40MmNCZ1hZaTB5R1BEbWlmSUpLaTdjNkcyaXZreWhOV2FvUGs4UFdFUTJZaHRZbDlpOUtuWEZSNkU3a2U4cmwxeHhGbmRLVjNsYlNHRHlBLUtlZF9FaEdLOEZrNG9IOEY5NkM2M0R0Z1oybjFsODhvS2t4RC1kQWpiVzdhUU5IbVpwYjVOaC1mTGs3ZlJBZmJrOXZHQ0xLME1KbXU4SndsSXU?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-15T13:55:27+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "app apple available health labs nationwide now"
+    },
+    {
+      "id": "7d060e3ea335d7599451",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Launches $119 Test Panel in Apple Health",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5",
+      "description": "Quest Diagnostics (DGX) Launches $119 Test Panel in Apple Health TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-15T13:52:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-15T13:52:00+00:00"
         }
       ],
       "coverage_count": 1,
-      "event_signature": "app apple available health labs nationwide now"
+      "event_signature": "119 apple health launches panel test"
+    },
+    {
+      "id": "230fae6728b97ace65a2",
+      "company": "Labcorp",
+      "title": "Is Labcorp Stock Worth Keeping in Your Portfolio Now?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkEyaHlidmlEa3ZlaDBjNHZoSldRLURLaFV1ckk3RWRsVG8weDc1NUJXbFJxQnc5U1M3bm5ma3VicDBaRENNLU12eml6QTNBMnp0a1lVV0V5LVFuRTYyV2FQSUFVaERBdHBJV0Q5Y1prVE1xd20zUkxqOG0xUHRDbnlYa0g?oc=5",
+      "description": "Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-15T13:31:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkEyaHlidmlEa3ZlaDBjNHZoSldRLURLaFV1ckk3RWRsVG8weDc1NUJXbFJxQnc5U1M3bm5ma3VicDBaRENNLU12eml6QTNBMnp0a1lVV0V5LVFuRTYyV2FQSUFVaERBdHBJV0Q5Y1prVE1xd20zUkxqOG0xUHRDbnlYa0g?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-15T13:31:00+00:00"
+        },
+        {
+          "name": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHFjdmFpRF9OYzNhVERfVHR0dE55QUFmTkU2clg1NzRwZG55VkxaeDR3T0UxVHFlZ3JKZzRNRjgwbFB1ejJ4YjhrNGwxQ1R4Yi1QWF9QWVNwaER4TFpYS3RtY194TzNRVTlYQWNtOXlzaFZSZ2tWaXJtZUEwdjhEb002Zm42WjNhbXl1UHhManVCRGpvRVVSOA?oc=5",
+          "domain": "zacks.com",
+          "published_at": "2026-12-15T16:50:09+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "keeping now portfolio stock worth your"
+    },
+    {
+      "id": "dbea3895f9765337cbfa",
+      "company": "Quest Diagnostics",
+      "title": "Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFFkdE9SdS0tVm96YzVwWl92WWpwaTR0NnVIcVlVX0FZd0JyeHBQUmVnV0Z2S3NpM1FHWEFGak1YWmNBdDlaRTdfMFNlU0Z6eTZmNHViczZXc1NROXh3bkk4NGxFTXBUb3hYRHFSODQyVnpnRmpiQzZ6aVJjaGRMOUUzVV9yUlBtS3NMQk1fdm9WNUJhQ0dYRjB4ZzdvTFA1RVJnUlhxdDlkWmxlYlBLdENUMGpOcjhSb2xF?oc=5",
+      "description": "Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks Medical Professionals Reference",
+      "source": "Medical Professionals Reference",
+      "source_url": "https://www.empr.com",
+      "source_domain": "empr.com",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Medical Professionals Reference",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFFkdE9SdS0tVm96YzVwWl92WWpwaTR0NnVIcVlVX0FZd0JyeHBQUmVnV0Z2S3NpM1FHWEFGak1YWmNBdDlaRTdfMFNlU0Z6eTZmNHViczZXc1NROXh3bkk4NGxFTXBUb3hYRHFSODQyVnpnRmpiQzZ6aVJjaGRMOUUzVV9yUlBtS3NMQk1fdm9WNUJhQ0dYRjB4ZzdvTFA1RVJnUlhxdDlkWmxlYlBLdENUMGpOcjhSb2xF?oc=5",
+          "domain": "empr.com",
+          "published_at": "2026-12-15T05:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "allegations brief illegal kickbacks legal million pays settle"
     },
     {
       "id": "767cdee9f82d79721517",
@@ -517,6 +775,30 @@
       "event_signature": "blood chatgpt expands integration lab results scheduling test"
     },
     {
+      "id": "18f575758f3599e64c65",
+      "company": "Labcorp",
+      "title": "Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZiUElIWmhfaUQ5eUhJbzhvN09VZ0NleTJ3Z0ZmOUsydTR1RkthUWx1M1I3cWt0S2Uwc3k3S0NoVmtmN0JrVEZRd3FscVZYTnZXRmN0UW1kVHY2V2FfbFNJdEM0M3VyYmVBaDdHX1NPOGZzdUEtUjFLYXNXQXVzalQzTkxoZ3hRTHh6WjZjR2FtRmJBakpjeUl5YW02SUdKR3RQU0hEY09MUGh4RFlrZXNYVVdGRkhSSDVmTzJNQVk?oc=5",
+      "description": "Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics Femtech Insider",
+      "source": "Femtech Insider",
+      "source_url": "https://femtechinsider.com",
+      "source_domain": "femtechinsider.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Femtech Insider",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZiUElIWmhfaUQ5eUhJbzhvN09VZ0NleTJ3Z0ZmOUsydTR1RkthUWx1M1I3cWt0S2Uwc3k3S0NoVmtmN0JrVEZRd3FscVZYTnZXRmN0UW1kVHY2V2FfbFNJdEM0M3VyYmVBaDdHX1NPOGZzdUEtUjFLYXNXQXVzalQzTkxoZ3hRTHh6WjZjR2FtRmJBakpjeUl5YW02SUdKR3RQU0hEY09MUGh4RFlrZXNYVVdGRkhSSDVmTzJNQVk?oc=5",
+          "domain": "femtechinsider.com",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "first genomic insights invasive non partner partners prenatal scale"
+    },
+    {
       "id": "3078978f7f571bd42bba",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT",
@@ -697,30 +979,6 @@
       "event_signature": "chatgpt collaboration connect data empower health lab openai people states united"
     },
     {
-      "id": "7a76de5a7298df96b41a",
-      "company": "Labcorp",
-      "title": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5",
-      "description": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research",
-      "source": "Zacks Investment Research",
-      "source_url": "https://www.zacks.com",
-      "source_domain": "zacks.com",
-      "published_at": "2026-12-10T16:40:40+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-12-10T16:40:40+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "behind fresh high hits rally stock week what"
-    },
-    {
       "id": "2395479e976ec3889d67",
       "company": "Labcorp",
       "title": "ChatGPT Health Now Reads Labcorp and Quest Lab Results",
@@ -769,6 +1027,42 @@
       "event_signature": "fetal first genomic insights licenses noninvasive sequencing test"
     },
     {
+      "id": "342caf959941f894fb83",
+      "company": "Labcorp",
+      "title": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5",
+      "description": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-10T15:02:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-10T15:02:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNblNaTDFubVdvdDJhTG5pNm9VLWRxSUhVUm41dEtpOUN4eGtaZ3lhWmJpNVRVLVhJRnROcVZkQkpzdXhnUGJmV1hLRndfRXk4ZWkwZG1nWEpFLXRVUkVDUU1iaTlMZTBoZzgtMGU3b2d6NjB4LU13Rk4tcXBWWGxzMzhZWTRHVGhXUnBncEJHWjRnQQ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-10T15:02:00+00:00"
+        },
+        {
+          "name": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5",
+          "domain": "zacks.com",
+          "published_at": "2026-12-10T16:40:40+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "behind fresh high hits rally stock week what"
+    },
+    {
       "id": "ad3532fed0671f448d6f",
       "company": "Labcorp",
       "title": "Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test",
@@ -793,19 +1087,25 @@
       "event_signature": "commercialize exome fetal invasive non sequencing test"
     },
     {
-      "id": "749cc5a4021fa99d8093",
+      "id": "d7d9c12674bfd9a17f8d",
       "company": "Labcorp",
-      "title": "Labcorp, FGI partner on next-gen prenatal genetic screening",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmxLTGo0bmV6OVQ4UUNlejA1ZUFwWDFNWTZvS3lwT2QwYVQzMFhtaHI0QnphLVIxVndDUFNieHp2RFhMOXJmR0R5S0dHMlpWOGQ2VTdxQUtzS0ktSzJZWDN4aEZTZVVaeHBBMHgxUUhPdk53TEZlTEMyZklKNmZjSmJoMzRGSkNibGNqZEg0RjJRVkM3emc3SXFucks2OGNPNUwtVFRCVmFxZHY2TkZNN05wa0c?oc=5",
-      "description": "Labcorp, FGI partner on next-gen prenatal genetic screening Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-12-10T13:45:12+00:00",
+      "title": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9Kci1Zbkt0RjBiMHlxN0NtYTh1ODcxYXR1ZHhkMldqb3JDeGtpV0h0ZFNQUGVUeER0YXJNZVdid2JfTkhFQ1pPT1ZpdHZvV2tOMUJZM2dzS0h1N2FnUVZFbzFxcnlZcXFxbWlETGxJSEdFemUxYUdBS05PWGx2bGVXNkVrREhHWFRLQ3NCekRjZUgxRHI0dU91TDZPOUg2Q1F6VEkzbkpsSkRrX0U1Ump3UGdJUnFacHc?oc=5",
+      "description": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com Investing.com UK",
+      "source": "Investing.com UK",
+      "source_url": "https://uk.investing.com",
+      "source_domain": "uk.investing.com",
+      "published_at": "2026-12-10T13:22:00+00:00",
       "published_display": "10 Dec 2026",
       "category": "Product & Services",
       "official_source": false,
       "sources": [
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9Kci1Zbkt0RjBiMHlxN0NtYTh1ODcxYXR1ZHhkMldqb3JDeGtpV0h0ZFNQUGVUeER0YXJNZVdid2JfTkhFQ1pPT1ZpdHZvV2tOMUJZM2dzS0h1N2FnUVZFbzFxcnlZcXFxbWlETGxJSEdFemUxYUdBS05PWGx2bGVXNkVrREhHWFRLQ3NCekRjZUgxRHI0dU91TDZPOUg2Q1F6VEkzbkpsSkRrX0U1Ump3UGdJUnFacHc?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-10T13:22:00+00:00"
+        },
         {
           "name": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmxLTGo0bmV6OVQ4UUNlejA1ZUFwWDFNWTZvS3lwT2QwYVQzMFhtaHI0QnphLVIxVndDUFNieHp2RFhMOXJmR0R5S0dHMlpWOGQ2VTdxQUtzS0ktSzJZWDN4aEZTZVVaeHBBMHgxUUhPdk53TEZlTEMyZklKNmZjSmJoMzRGSkNibGNqZEg0RjJRVkM3emc3SXFucks2OGNPNUwtVFRCVmFxZHY2TkZNN05wa0c?oc=5",
@@ -813,8 +1113,8 @@
           "published_at": "2026-12-10T13:45:12+00:00"
         }
       ],
-      "coverage_count": 1,
-      "event_signature": "fgi gen genetic next partner prenatal screening"
+      "coverage_count": 2,
+      "event_signature": "com fgi gen genetic investing next partner prenatal screening"
     },
     {
       "id": "042c91ccb36c40a81059",
@@ -14959,10 +15259,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 76,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-16T00:17:00+05:30",
-  "next_update_display": "16 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-16T18:17:00+05:30",
+  "next_update_display": "16 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
