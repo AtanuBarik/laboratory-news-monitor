@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T14:20:17.412002+05:30",
-  "generated_at_display": "16 Dec 2026, 2:20 PM IST",
+  "generated_at": "2026-12-17T02:54:33.613551+05:30",
+  "generated_at_display": "17 Dec 2026, 2:54 AM IST",
   "item_count": 507,
   "raw_relevant_item_count": 687,
-  "duplicates_merged": 104,
+  "duplicates_merged": 106,
   "failures": [],
   "items": [
     {
@@ -53,30 +53,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt insights integrates lab powered results"
-    },
-    {
-      "id": "fc5055df810df8e123d6",
-      "company": "Labcorp",
-      "title": "Labcorp Announces Dividend of RUSD 0.7024 per BDR",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5",
-      "description": "Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum",
-      "source": "VZ VermögensZentrum",
-      "source_url": "https://www.vermoegenszentrum.ch",
-      "source_domain": "vermoegenszentrum.ch",
-      "published_at": "2026-12-15T20:09:51+00:00",
-      "published_display": "15 Dec 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "VZ VermögensZentrum",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5",
-          "domain": "vermoegenszentrum.ch",
-          "published_at": "2026-12-15T20:09:51+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "7024 bdr dividend per rusd"
     },
     {
       "id": "e64fdeabdf87502ada93",
@@ -311,6 +287,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "allegations brief illegal kickbacks legal million pays settle"
+    },
+    {
+      "id": "fc5055df810df8e123d6",
+      "company": "Labcorp",
+      "title": "Labcorp Announces Dividend of RUSD 0.7024 per BDR",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5",
+      "description": "Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum",
+      "source": "VZ VermögensZentrum",
+      "source_url": "https://www.vermoegenszentrum.ch",
+      "source_domain": "vermoegenszentrum.ch",
+      "published_at": "2026-12-15T00:47:51+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "VZ VermögensZentrum",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5",
+          "domain": "vermoegenszentrum.ch",
+          "published_at": "2026-12-15T00:47:51+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "7024 bdr dividend per rusd"
     },
     {
       "id": "767cdee9f82d79721517",
@@ -587,7 +587,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics (0KSX.L) Seasonal returns chart",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORlV4Q1hFZDlxZ2o1bzU2QWJXY2RqVV81b0JwR1c0bW9Ncl9YT0xkUFNJbWc3cTY5S3VCaEs2TmlrQy0tRFFMaXhpRlQ4YTIzd1Rsc2I4WlQyMXp2R1MzX21ZUFk?oc=5",
-      "description": "Quest Diagnostics Incorporated (0KSX.L) Seasonal returns chart Yahoo Finance UK",
+      "description": "Quest Diagnostics Incorporated (1QDX.MI) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada",
       "source": "Yahoo Finance UK",
       "source_url": "https://uk.finance.yahoo.com",
       "source_domain": "uk.finance.yahoo.com",
@@ -601,9 +601,21 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORlV4Q1hFZDlxZ2o1bzU2QWJXY2RqVV81b0JwR1c0bW9Ncl9YT0xkUFNJbWc3cTY5S3VCaEs2TmlrQy0tRFFMaXhpRlQ4YTIzd1Rsc2I4WlQyMXp2R1MzX21ZUFk?oc=5",
           "domain": "uk.finance.yahoo.com",
           "published_at": "2026-12-12T22:22:33+00:00"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCb3J1bWlhazZuV1VzNkNDQXhnb2JtRTRSOTI2bGUxOExiT29YOW9SOHBRcnM0YWdaYl9wQjRlNFJRMnZjNjA1TmZLY3d0SXZKZEVlYVNwMVdCWG56WjYzR2RqYm4yQQ?oc=5",
+          "domain": "ca.finance.yahoo.com",
+          "published_at": "2026-12-13T04:00:25+00:00"
+        },
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSFFrTmZ5ajNBMDlRR3JSaFRIcDRxM0tqZ2pnSmNNRDRtY3M2NzVOdFlyeDNTc0pqTEVCSi0xNlB1eDdKVFZMV2lYTVA4bFNjOXRuTG53a3ppTjlnYUhQRXFCTFo?oc=5",
+          "domain": "uk.finance.yahoo.com",
+          "published_at": "2026-12-16T06:28:53+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 3,
       "event_signature": "0ksx chart returns seasonal"
     },
     {
@@ -1993,42 +2005,6 @@
       "event_signature": "ahead authorized companion diagnostic fda hepatitis launch out rolls"
     },
     {
-      "id": "60cfdd6a4c28e94b7677",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5",
-      "description": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-12-08T12:57:00+00:00",
-      "published_display": "08 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-12-08T12:57:00+00:00"
-        },
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-12-08T13:07:19+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-08T12:57:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "authorized automated chronic companion diagnostic fda hbsag hepatitis launches quantitative"
-    },
-    {
       "id": "2d09aef4d9ea5d23e24c",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics & Apple Health App",
@@ -2051,6 +2027,42 @@
       ],
       "coverage_count": 1,
       "event_signature": "app apple health"
+    },
+    {
+      "id": "da0333ab270d62cae05c",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5",
+      "description": "Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "published_display": "08 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-08T08:00:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-08T12:57:00+00:00"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-08T13:07:19+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "authorized automated chronic companion diagnostic fda hbsag hepatitis launches quantitative"
     },
     {
       "id": "ab82fee19888d767e237",
@@ -2785,36 +2797,6 @@
       "event_signature": "ham margin operating qdi"
     },
     {
-      "id": "9a74720c6ff760c9a6f3",
-      "company": "Labcorp",
-      "title": "Labcorp targets Mako Medical assets in latest expansion deal",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5",
-      "description": "Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com",
-      "source": "Greensboro News and Record",
-      "source_url": "https://greensboro.com",
-      "source_domain": "greensboro.com",
-      "published_at": "2026-12-01T16:00:00+00:00",
-      "published_display": "01 Dec 2026",
-      "category": "Organizational Updates",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Greensboro News and Record",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5",
-          "domain": "greensboro.com",
-          "published_at": "2026-12-01T16:00:00+00:00"
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-12-01T23:07:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "assets deal expansion mako medical targets"
-    },
-    {
       "id": "61a30a98e93857b7d59b",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test",
@@ -2927,6 +2909,36 @@
       ],
       "coverage_count": 2,
       "event_signature": "acquire assets mako medical select"
+    },
+    {
+      "id": "9a74720c6ff760c9a6f3",
+      "company": "Labcorp",
+      "title": "Labcorp targets Mako Medical assets in latest expansion deal",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5",
+      "description": "Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com",
+      "source": "Greensboro News and Record",
+      "source_url": "https://greensboro.com",
+      "source_domain": "greensboro.com",
+      "published_at": "2026-12-01T08:00:00+00:00",
+      "published_display": "01 Dec 2026",
+      "category": "Organizational Updates",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Greensboro News and Record",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5",
+          "domain": "greensboro.com",
+          "published_at": "2026-12-01T08:00:00+00:00"
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-01T23:07:00+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "assets deal expansion mako medical targets"
     },
     {
       "id": "d772e0397095fe0cad07",
@@ -3857,7 +3869,7 @@
       "company": "Labcorp",
       "title": "Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbXV5R2kwbzNndkpRWVhYQ1NrR1Z3c0l6MVUyU2I0dU9rODNrOGVLVFdYbmU3VW9QdGJEYjVuT0huWDB6WjNuWU1LdUNyYV9QbnpVVjNIWG5iYnhsbk8wc2YwMTd5dVRZa2M5ajNxTVltU3N5M3JacDlOc1hxOWtLczBjRE92VXY5dktQb1RSQnNac3p2UTJlellIekdkTHIwLXhZU3R3eW90d2xnUmJfbkd0YW5fdFNZaUxKSlBDZ0dOSlNsc0tR?oc=5",
-      "description": "Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest TradingView",
+      "description": "Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest The Globe and Mail",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
       "source_domain": "tradingview.com",
@@ -3871,9 +3883,15 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbXV5R2kwbzNndkpRWVhYQ1NrR1Z3c0l6MVUyU2I0dU9rODNrOGVLVFdYbmU3VW9QdGJEYjVuT0huWDB6WjNuWU1LdUNyYV9QbnpVVjNIWG5iYnhsbk8wc2YwMTd5dVRZa2M5ajNxTVltU3N5M3JacDlOc1hxOWtLczBjRE92VXY5dktQb1RSQnNac3p2UTJlellIekdkTHIwLXhZU3R3eW90d2xnUmJfbkd0YW5fdFNZaUxKSlBDZ0dOSlNsc0tR?oc=5",
           "domain": "tradingview.com",
           "published_at": "2026-11-18T08:00:00+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGJwZldJNmtjTVdiYUYwMjNiN1NhMUE0SFgtOHhzWG9lZnlNS1dnbUp4YkZqWWxpQ0Vfc1gxVVd2bkFsZHBZRjZ0dFdXM0d1X1BOMDhySXRGeXVUWUFsUW5QbjFXN1VJaTQ1Wlpsc0dHVlVrbTMwOURRYmFtYVhRWEdiYmJXdEdSaWk5R1RRTGVMNU02RXlFS2R4a2h3NTZrQVdUWFlYTzdyZHgxcEdtTjd6bnhPSmFfZ1JDQVpoQjF1VHZVOUt5VnVOZDdCYzBBSHM4TVF5bEY0ZjcxZFl5dEoxWVI?oc=5",
+          "domain": "theglobeandmail.com",
+          "published_at": "2026-11-18T08:00:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "rest services stocks teardown testing"
     },
     {
@@ -15259,10 +15277,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 74,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-16T18:17:00+05:30",
-  "next_update_display": "16 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-17T06:17:00+05:30",
+  "next_update_display": "17 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

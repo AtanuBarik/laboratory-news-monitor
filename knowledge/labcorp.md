@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 16 Dec 2026, 2:20 PM IST
+- **Repository generated:** 17 Dec 2026, 2:54 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -17,19 +17,7 @@
 
 **Feed description:** Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News
 
-## 2. Labcorp Announces Dividend of RUSD 0.7024 per BDR
-
-- **Company:** Labcorp
-- **Publication date:** 15 Dec 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - VZ VermögensZentrum: https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5
-
-**Feed description:** Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum
-
-## 3. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
+## 2. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -41,7 +29,7 @@
 
 **Feed description:** Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online
 
-## 4. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
+## 3. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -53,6 +41,18 @@
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHFjdmFpRF9OYzNhVERfVHR0dE55QUFmTkU2clg1NzRwZG55VkxaeDR3T0UxVHFlZ3JKZzRNRjgwbFB1ejJ4YjhrNGwxQ1R4Yi1QWF9QWVNwaER4TFpYS3RtY194TzNRVTlYQWNtOXlzaFZSZ2tWaXJtZUEwdjhEb002Zm42WjNhbXl1UHhManVCRGpvRVVSOA?oc=5
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
+
+## 4. Labcorp Announces Dividend of RUSD 0.7024 per BDR
+
+- **Company:** Labcorp
+- **Publication date:** 15 Dec 2026
+- **Category:** Financials
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - VZ VermögensZentrum: https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5
+
+**Feed description:** Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum
 
 ## 5. Acclinate Announces Collaboration with Labcorp to Support Patient Recruitment for Cardiometabolic Clinical Trials
 
@@ -490,20 +490,7 @@
 
 **Feed description:** Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? Zacks Investment Research
 
-## 39. Labcorp targets Mako Medical assets in latest expansion deal
-
-- **Company:** Labcorp
-- **Publication date:** 01 Dec 2026
-- **Category:** Organizational Updates
-- **Coverage count:** 2
-- **Official source involved:** No
-- **Sources:**
-  - Greensboro News and Record: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5
-  - www.marketscreener.com: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5
-
-**Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
-
-## 40. Labcorp to Acquire Select Mako Medical Assets in NC
+## 39. Labcorp to Acquire Select Mako Medical Assets in NC
 
 - **Company:** Labcorp
 - **Publication date:** 01 Dec 2026
@@ -515,6 +502,19 @@
   - Medical Buyer: https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpwX1MtQzV5Tm81QW9Mc1k3VzZNZnpsSk9hT1B3ejFrdU1LQzRnSzcxZExheEJJeXI1SFZReGc3UDhoaTZJVTRhZHMwUEtMTktHVjVaMkZHdVdaWngzVHNCTXFkMk9ZQVUwUjFUUGF4SjE5ZVJDN0R1SVV2MG1nb0dR?oc=5
 
 **Feed description:** Labcorp to acquire select assets of MAKO Medical Medical Buyer
+
+## 40. Labcorp targets Mako Medical assets in latest expansion deal
+
+- **Company:** Labcorp
+- **Publication date:** 01 Dec 2026
+- **Category:** Organizational Updates
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Greensboro News and Record: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5
+  - www.marketscreener.com: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5
+
+**Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
 
 ## 41. Labcorp Acquiring Select Assets of Clinical Lab Mako Medical
 
@@ -630,12 +630,13 @@
 - **Company:** Labcorp
 - **Publication date:** 18 Nov 2026
 - **Category:** Financials
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - TradingView: https://news.google.com/rss/articles/CBMixwFBVV95cUxNbXV5R2kwbzNndkpRWVhYQ1NrR1Z3c0l6MVUyU2I0dU9rODNrOGVLVFdYbmU3VW9QdGJEYjVuT0huWDB6WjNuWU1LdUNyYV9QbnpVVjNIWG5iYnhsbk8wc2YwMTd5dVRZa2M5ajNxTVltU3N5M3JacDlOc1hxOWtLczBjRE92VXY5dktQb1RSQnNac3p2UTJlellIekdkTHIwLXhZU3R3eW90d2xnUmJfbkd0YW5fdFNZaUxKSlBDZ0dOSlNsc0tR?oc=5
+  - The Globe and Mail: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGJwZldJNmtjTVdiYUYwMjNiN1NhMUE0SFgtOHhzWG9lZnlNS1dnbUp4YkZqWWxpQ0Vfc1gxVVd2bkFsZHBZRjZ0dFdXM0d1X1BOMDhySXRGeXVUWUFsUW5QbjFXN1VJaTQ1Wlpsc0dHVlVrbTMwOURRYmFtYVhRWEdiYmJXdEdSaWk5R1RRTGVMNU02RXlFS2R4a2h3NTZrQVdUWFlYTzdyZHgxcEdtTjd6bnhPSmFfZ1JDQVpoQjF1VHZVOUt5VnVOZDdCYzBBSHM4TVF5bEY0ZjcxZFl5dEoxWVI?oc=5
 
-**Feed description:** Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest TradingView
+**Feed description:** Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest The Globe and Mail
 
 ## 51. OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study
 

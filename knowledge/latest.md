@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 16 Dec 2026, 2:20 PM IST
+- **Repository generated:** 17 Dec 2026, 2:54 AM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -29,19 +29,7 @@
 
 **Feed description:** AI-Powered Lab Insights: Quest Diagnostics Integrates Lab Results with ChatGPT Trend Hunter
 
-## 3. Labcorp Announces Dividend of RUSD 0.7024 per BDR
-
-- **Company:** Labcorp
-- **Publication date:** 15 Dec 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - VZ VermögensZentrum: https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5
-
-**Feed description:** Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum
-
-## 4. Quest Diagnostics, OpenAI team to bring lab results to ChatGPT
+## 3. Quest Diagnostics, OpenAI team to bring lab results to ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -53,7 +41,7 @@
 
 **Feed description:** Quest Diagnostics, OpenAI team to bring lab results to ChatGPT NJBIZ
 
-## 5. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
+## 4. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -65,7 +53,7 @@
 
 **Feed description:** Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online
 
-## 6. Quest Diagnostics Brings $119 Lab Test Panel to Apple Health App
+## 5. Quest Diagnostics Brings $119 Lab Test Panel to Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -77,7 +65,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Brings $119 Lab Test Panel to Apple Health App GuruFocus
 
-## 7. Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide
+## 6. Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -89,7 +77,7 @@
 
 **Feed description:** Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide Securities.io
 
-## 8. Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App
+## 7. Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -102,7 +90,7 @@
 
 **Feed description:** Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App Clinical Lab Products
 
-## 9. Quest Diagnostics Labs Now Available in the Apple Health App Nationwide
+## 8. Quest Diagnostics Labs Now Available in the Apple Health App Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -115,7 +103,7 @@
 
 **Feed description:** Quest Diagnostics Labs Now Available in the Apple Health App Nationwide PR Newswire
 
-## 10. Quest Diagnostics Launches $119 Test Panel in Apple Health
+## 9. Quest Diagnostics Launches $119 Test Panel in Apple Health
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -127,7 +115,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Launches $119 Test Panel in Apple Health TradingView
 
-## 11. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
+## 10. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -140,7 +128,7 @@
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
 
-## 12. Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks
+## 11. Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -151,6 +139,18 @@
   - Medical Professionals Reference: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFFkdE9SdS0tVm96YzVwWl92WWpwaTR0NnVIcVlVX0FZd0JyeHBQUmVnV0Z2S3NpM1FHWEFGak1YWmNBdDlaRTdfMFNlU0Z6eTZmNHViczZXc1NROXh3bkk4NGxFTXBUb3hYRHFSODQyVnpnRmpiQzZ6aVJjaGRMOUUzVV9yUlBtS3NMQk1fdm9WNUJhQ0dYRjB4ZzdvTFA1RVJnUlhxdDlkWmxlYlBLdENUMGpOcjhSb2xF?oc=5
 
 **Feed description:** Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks Medical Professionals Reference
+
+## 12. Labcorp Announces Dividend of RUSD 0.7024 per BDR
+
+- **Company:** Labcorp
+- **Publication date:** 15 Dec 2026
+- **Category:** Financials
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - VZ VermögensZentrum: https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVhBcnNDd1Qxcmt6ZExsTVp0TEpEWHVidmRpZXUzdEgyR1Zjd1pYRThpaEdBLTZBM1owTXRaQ3RLYXdtcm1Tb2pVdE4wclZuZVNsbzJIMjNCUlFQRlRSbTJxUzN4THlWd3c0LTlXdC1SNEo5X1lHVm9NdWIwRTFfU3B2R2ZzTkZydU1jeXl5eUhQSHRVcW9LeTRfbEMza2F4c2ZMNkk4Q0ZRYk9kM1E?oc=5
+
+**Feed description:** Labcorp Announces Dividend of RUSD 0.7024 per BDR VZ VermögensZentrum
 
 ## 13. Quest Diagnostics to Offer Delve Bio’s Metagenomic Test for Meningitis and Encephalitis
 
@@ -290,12 +290,14 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 3
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORlV4Q1hFZDlxZ2o1bzU2QWJXY2RqVV81b0JwR1c0bW9Ncl9YT0xkUFNJbWc3cTY5S3VCaEs2TmlrQy0tRFFMaXhpRlQ4YTIzd1Rsc2I4WlQyMXp2R1MzX21ZUFk?oc=5
+  - Yahoo! Finance Canada: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCb3J1bWlhazZuV1VzNkNDQXhnb2JtRTRSOTI2bGUxOExiT29YOW9SOHBRcnM0YWdaYl9wQjRlNFJRMnZjNjA1TmZLY3d0SXZKZEVlYVNwMVdCWG56WjYzR2RqYm4yQQ?oc=5
+  - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSFFrTmZ5ajNBMDlRR3JSaFRIcDRxM0tqZ2pnSmNNRDRtY3M2NzVOdFlyeDNTc0pqTEVCSi0xNlB1eDdKVFZMV2lYTVA4bFNjOXRuTG53a3ppTjlnYUhQRXFCTFo?oc=5
 
-**Feed description:** Quest Diagnostics Incorporated (0KSX.L) Seasonal returns chart Yahoo Finance UK
+**Feed description:** Quest Diagnostics Incorporated (1QDX.MI) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada
 
 ## 25. Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform
 
@@ -936,21 +938,7 @@
 
 **Feed description:** Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch Indian Pharma Post
 
-## 76. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 08 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 3
-- **Official source involved:** No
-- **Sources:**
-  - PR Newswire: https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5
-  - TipRanks: https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5
-
-**Feed description:** Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance
-
-## 77. Quest Diagnostics & Apple Health App
+## 76. Quest Diagnostics & Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -961,6 +949,20 @@
   - Telehealth.org: https://news.google.com/rss/articles/CBMirwFBVV95cUxQR195SFJWTFdpdDgtaS00Y1FGLXhZSFNKWFppVEN2NHBLVDBIbVlYSmZvXzJveUdLU1RyRFBNb1NpbXJRNklEQXdFWFBVV3dmV2RYUXlvSU9GRmpjU1dMSUQ1N29zajVIcjhqclZsWUJxdi1XXzBkOFhtdTl4Q3BDUnNydVlHZFR0aDVLUTJBMHdHNTBCZFpOU25fMFgyd2l3UUJPQUpkYkljdlk0OElR?oc=5
 
 **Feed description:** Quest Diagnostics & Apple Health App Telehealth.org
+
+## 77. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 08 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 3
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5
+  - PR Newswire: https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5
+  - TipRanks: https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5
+
+**Feed description:** Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance
 
 ## 78. Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt
 
@@ -1268,20 +1270,7 @@
 
 **Feed description:** Operating margin % of Quest Diagnostics Incorporated – HAM:QDI TradingView
 
-## 101. Labcorp targets Mako Medical assets in latest expansion deal
-
-- **Company:** Labcorp
-- **Publication date:** 01 Dec 2026
-- **Category:** Organizational Updates
-- **Coverage count:** 2
-- **Official source involved:** No
-- **Sources:**
-  - Greensboro News and Record: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5
-  - www.marketscreener.com: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5
-
-**Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
-
-## 102. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
+## 101. Quest Diagnostics Expands Access to IsoPSA Prostate Cancer Blood Test
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1294,7 +1283,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Expands Access to IsoPSA Prostate Cancer Blood Test GuruFocus
 
-## 103. Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA
+## 102. Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1307,7 +1296,7 @@
 
 **Feed description:** Cleveland Diagnostics and Quest Diagnostics Expand Collaboration to Bring FDA-Approved IsoPSA Business Wire
 
-## 104. Quest Diagnostics Brings FDA Approved Prostate Cancer Risk Test Nationwide
+## 103. Quest Diagnostics Brings FDA Approved Prostate Cancer Risk Test Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 01 Dec 2026
@@ -1319,7 +1308,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Brings FDA Approved Prostate Cancer Risk Test Nationwide Yahoo Finance
 
-## 105. Labcorp to Acquire Select Mako Medical Assets in NC
+## 104. Labcorp to Acquire Select Mako Medical Assets in NC
 
 - **Company:** Labcorp
 - **Publication date:** 01 Dec 2026
@@ -1331,6 +1320,19 @@
   - Medical Buyer: https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmpwX1MtQzV5Tm81QW9Mc1k3VzZNZnpsSk9hT1B3ejFrdU1LQzRnSzcxZExheEJJeXI1SFZReGc3UDhoaTZJVTRhZHMwUEtMTktHVjVaMkZHdVdaWngzVHNCTXFkMk9ZQVUwUjFUUGF4SjE5ZVJDN0R1SVV2MG1nb0dR?oc=5
 
 **Feed description:** Labcorp to acquire select assets of MAKO Medical Medical Buyer
+
+## 105. Labcorp targets Mako Medical assets in latest expansion deal
+
+- **Company:** Labcorp
+- **Publication date:** 01 Dec 2026
+- **Category:** Organizational Updates
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Greensboro News and Record: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVpNNE1wYnppUXZGdFpWUzNyNllhTll2Y1BBU3JxYzlhSXFsU2VhZ0U5UWZQdDA3aUdyQlhGTlZUeUFFSzM2dXM3SExHbldrQWZ6QjNMZlpSTmp2LXhibWJQcl9SZTEtbDVCVTJwUXJ4Wm5zYll6LXRYWkxmaktTNTFZNDcyWnkxYXdHdjQxSUlBVW1nU29V?oc=5
+  - www.marketscreener.com: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc2FrSDNzTHdfWHJjampEMWVVaUxFbE0xaV8zMm1PRWhnOE9DZTk5OFpWZTZ3RnVHY1hzMndWTm1jWVdVY0V2cmYwaE54cmx1dUJqbWItQnBOTVktYVU0SDQxaXdsZXBDNkZUdm91SEtxUFpkUmQwMkpjd1lZemNZSi1hME9ERm84SVRhTjZ4eEIzc2NxY1VLMVpkN29XcmRnVGpDMEY5NXFTWXpySGMzeVE2TTRlWVV4ZU0xSU1ZU3FxUQ?oc=5
+
+**Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
 
 ## 106. Form 4 Quest Diagnostics orporated: Karthik Kuppusamy (SVP, Clinical Solutions) For: 25 November
 
@@ -1763,12 +1765,13 @@
 - **Company:** Labcorp
 - **Publication date:** 18 Nov 2026
 - **Category:** Financials
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - TradingView: https://news.google.com/rss/articles/CBMixwFBVV95cUxNbXV5R2kwbzNndkpRWVhYQ1NrR1Z3c0l6MVUyU2I0dU9rODNrOGVLVFdYbmU3VW9QdGJEYjVuT0huWDB6WjNuWU1LdUNyYV9QbnpVVjNIWG5iYnhsbk8wc2YwMTd5dVRZa2M5ajNxTVltU3N5M3JacDlOc1hxOWtLczBjRE92VXY5dktQb1RSQnNac3p2UTJlellIekdkTHIwLXhZU3R3eW90d2xnUmJfbkd0YW5fdFNZaUxKSlBDZ0dOSlNsc0tR?oc=5
+  - The Globe and Mail: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGJwZldJNmtjTVdiYUYwMjNiN1NhMUE0SFgtOHhzWG9lZnlNS1dnbUp4YkZqWWxpQ0Vfc1gxVVd2bkFsZHBZRjZ0dFdXM0d1X1BOMDhySXRGeXVUWUFsUW5QbjFXN1VJaTQ1Wlpsc0dHVlVrbTMwOURRYmFtYVhRWEdiYmJXdEdSaWk5R1RRTGVMNU02RXlFS2R4a2h3NTZrQVdUWFlYTzdyZHgxcEdtTjd6bnhPSmFfZ1JDQVpoQjF1VHZVOUt5VnVOZDdCYzBBSHM4TVF5bEY0ZjcxZFl5dEoxWVI?oc=5
 
-**Feed description:** Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest TradingView
+**Feed description:** Testing & diagnostics services stocks Q3 teardown: Labcorp vs the rest The Globe and Mail
 
 ## 141. Sonic Healthcare Says FY27 EBITDA Guidance Reaffirmed
 

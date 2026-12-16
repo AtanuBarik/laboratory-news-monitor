@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 16 Dec 2026, 2:20 PM IST
+- **Repository generated:** 17 Dec 2026, 2:54 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -192,12 +192,14 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 12 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 3
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ORlV4Q1hFZDlxZ2o1bzU2QWJXY2RqVV81b0JwR1c0bW9Ncl9YT0xkUFNJbWc3cTY5S3VCaEs2TmlrQy0tRFFMaXhpRlQ4YTIzd1Rsc2I4WlQyMXp2R1MzX21ZUFk?oc=5
+  - Yahoo! Finance Canada: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCb3J1bWlhazZuV1VzNkNDQXhnb2JtRTRSOTI2bGUxOExiT29YOW9SOHBRcnM0YWdaYl9wQjRlNFJRMnZjNjA1TmZLY3d0SXZKZEVlYVNwMVdCWG56WjYzR2RqYm4yQQ?oc=5
+  - Yahoo Finance UK: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSFFrTmZ5ajNBMDlRR3JSaFRIcDRxM0tqZ2pnSmNNRDRtY3M2NzVOdFlyeDNTc0pqTEVCSi0xNlB1eDdKVFZMV2lYTVA4bFNjOXRuTG53a3ppTjlnYUhQRXFCTFo?oc=5
 
-**Feed description:** Quest Diagnostics Incorporated (0KSX.L) Seasonal returns chart Yahoo Finance UK
+**Feed description:** Quest Diagnostics Incorporated (1QDX.MI) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada
 
 ## 17. Quest Diagnostics begins a collaboration with OpenAI as stock holds steady
 
@@ -530,21 +532,7 @@
 
 **Feed description:** Quest Diagnostics rolls out FDA-authorized hepatitis B companion diagnostic ahead of US launch Indian Pharma Post
 
-## 44. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 08 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 3
-- **Official source involved:** No
-- **Sources:**
-  - PR Newswire: https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5
-  - TipRanks: https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5
-
-**Feed description:** Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance
-
-## 45. Quest Diagnostics & Apple Health App
+## 44. Quest Diagnostics & Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 08 Dec 2026
@@ -555,6 +543,20 @@
   - Telehealth.org: https://news.google.com/rss/articles/CBMirwFBVV95cUxQR195SFJWTFdpdDgtaS00Y1FGLXhZSFNKWFppVEN2NHBLVDBIbVlYSmZvXzJveUdLU1RyRFBNb1NpbXJRNklEQXdFWFBVV3dmV2RYUXlvSU9GRmpjU1dMSUQ1N29zajVIcjhqclZsWUJxdi1XXzBkOFhtdTl4Q3BDUnNydVlHZFR0aDVLUTJBMHdHNTBCZFpOU25fMFgyd2l3UUJPQUpkYkljdlk0OElR?oc=5
 
 **Feed description:** Quest Diagnostics & Apple Health App Telehealth.org
+
+## 45. Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 08 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 3
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUV9fR29UWDhadGRtTVJ1ZUx1cVhSQ3hJRkxOUlRDTjB6OUNNa1EyUmZPcVRFdWtrNDduYllKUERzc3lYREZKaFd2Yi1GcVRUNFJjWW1uRng5dGVTOTJKLVF1S1NEN2ExaE16SnBkTG9CdEpfR2tPR1ZPd0ZxV0QtRFVId3hDZnU3VlpNMjhkUUVkRHFTTzN6QXpHS05zRVlaLWVCVQ?oc=5
+  - PR Newswire: https://news.google.com/rss/articles/CBMigAJBVV95cUxPaVhWMlpxVFFPUDNpaWd3OV9PeHA1RzlGdm83Sm1vVmF6bkN2anZDc2pjcS1YWjUydVRlTkl5cDJ2OTAyYmo1cUZlZ1ZLT3IxVU9zWFZ3UWVXZjdFQjQydlEzNzFiVm5CemZEVG5RSEQ5Y09MeTNTVE5tbm1PbUJ2OTNnTWJjSzE5cHlmZlBPbVlnczBWUlp5RVdWN3pUdVBaQ1lRUmExaU9pM3R2SGhFWG0zajNlbmdWQW9FYnlOYmQ4QWtjdXVRQ2FUNGFEcUMyaWVTZzZtN3VWSzE3M0VLUmVZYnRRdk9oRFBZeEhNVnFkY3Y5TXZIcklxTUVTZEFY?oc=5
+  - TipRanks: https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFNaY1dzT2pUNkc0ejVwVUp4LWhUVFM5aVE4SGJOeDgtblBsaUQ0RG1zaThOeU1GYkhkS1NkaVFBakZtc1phSE9IWWxXMC1Oa3hYZW9PYTlJMm84UV9hUVJmaGtENk54bDJLSFBvUFB3UGNtSVcwa2FxOGlJaUVzdEJSZm1hMVRCaEZUWWd5cHFxVnJldFpXU2JrVkNIb205cUVKMmk5dWdHV252SVRjX2hLSkYwaTR1Y2VLZU5NQ2c5TDA4?oc=5
+
+**Feed description:** Quest Diagnostics Launches FDA-Authorized Automated Quantitative HBsAg Companion Diagnostic for Chronic Hepatitis B Yahoo Finance
 
 ## 46. Quest Diagnostics stock hits all-time high at 272.42 USD
 
