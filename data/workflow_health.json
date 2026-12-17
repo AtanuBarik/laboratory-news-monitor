@@ -1,16 +1,18 @@
 {
-  "last_run_at": "2026-12-17T19:19:07.460065+05:30",
-  "last_run_display": "17 Dec 2026, 7:19 PM IST",
-  "next_update_at": "2026-12-18T00:17:00+05:30",
-  "next_update_display": "18 Dec 2026, 12:17 AM IST",
+  "last_run_at": "2026-12-18T04:01:19.767707+05:30",
+  "last_run_display": "18 Dec 2026, 4:01 AM IST",
+  "next_update_at": "2026-12-18T06:17:00+05:30",
+  "next_update_display": "18 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST",
-  "news_item_count": 510,
-  "raw_relevant_item_count": 675,
-  "duplicates_merged": 99,
-  "fetch_failures": [],
+  "news_item_count": 512,
+  "raw_relevant_item_count": 677,
+  "duplicates_merged": 100,
+  "fetch_failures": [
+    "ARUP Laboratories: HTTP Error 429: Too Many Requests"
+  ],
   "chatgpt_queue_count": 30,
-  "chatgpt_remaining_unsummarized": 510,
+  "chatgpt_remaining_unsummarized": 512,
   "email_status": "awaiting_chatgpt_summaries",
   "email_summary_provider": "Awaiting ChatGPT Scheduled Task",
-  "last_email_check": "17 Dec 2026, 1:13 PM IST"
+  "last_email_check": "18 Dec 2026, 12:06 AM IST"
 }

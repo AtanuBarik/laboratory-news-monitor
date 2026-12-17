@@ -1,11 +1,37 @@
 {
-  "generated_at": "2026-12-17T19:19:02.091125+05:30",
-  "generated_at_display": "17 Dec 2026, 7:19 PM IST",
-  "item_count": 510,
-  "raw_relevant_item_count": 675,
-  "duplicates_merged": 99,
-  "failures": [],
+  "generated_at": "2026-12-18T04:01:14.190826+05:30",
+  "generated_at_display": "18 Dec 2026, 4:01 AM IST",
+  "item_count": 512,
+  "raw_relevant_item_count": 677,
+  "duplicates_merged": 100,
+  "failures": [
+    "ARUP Laboratories: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "id": "42aaace74ac20349da98",
+      "company": "Labcorp",
+      "title": "Ballad Health, Labcorp expand partnership to enhance laboratory services",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5",
+      "description": "Ballad Health, Labcorp expand partnership to enhance laboratory services Elizabethton Star",
+      "source": "Elizabethton Star",
+      "source_url": "https://elizabethton.com",
+      "source_domain": "elizabethton.com",
+      "published_at": "2026-12-17T16:19:39+00:00",
+      "published_display": "17 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Elizabethton Star",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5",
+          "domain": "elizabethton.com",
+          "published_at": "2026-12-17T16:19:39+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ballad enhance expand health partnership services"
+    },
     {
       "id": "df4bdf268d16b07d4cbd",
       "company": "Labcorp",
@@ -55,19 +81,25 @@
       "event_signature": "access deal delve expands hospital stock through"
     },
     {
-      "id": "131a04cd4b17846e8707",
+      "id": "988678a9a4e83b83be7c",
       "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Stock Price, News, Quote & History",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5",
+      "title": "Quest Diagnostics stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
       "description": "Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "source_url": "https://ca.finance.yahoo.com",
-      "source_domain": "ca.finance.yahoo.com",
-      "published_at": "2026-12-16T12:38:05+00:00",
+      "source": "Yahoo Finance UK",
+      "source_url": "https://uk.finance.yahoo.com",
+      "source_domain": "uk.finance.yahoo.com",
+      "published_at": "2026-12-16T07:16:24+00:00",
       "published_display": "16 Dec 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
+          "domain": "uk.finance.yahoo.com",
+          "published_at": "2026-12-16T07:16:24+00:00"
+        },
         {
           "name": "Yahoo! Finance Canada",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5",
@@ -75,7 +107,7 @@
           "published_at": "2026-12-16T12:38:05+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "history price quote stock"
     },
     {
@@ -425,6 +457,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "bio delve encephalitis meningitis metagenomic offer test"
+    },
+    {
+      "id": "68b9e20195765b1f0378",
+      "company": "Quest Diagnostics",
+      "title": "Female passes out and loses consciousness at Quest Diagnostics, Marrero LA",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHhPUFdqWHBGREx1LVVGdlFaWjNUZ05xb2lpVUktNXh6RmVib1VWazNpb3NiWkRlcVhHVW1sMGxHVFl6VkRNYUtDQ0w4a2hnNExiVFM0TDJLZUJaX1A5aGpsWThWb3M5Y1JoaVhsWmRrS1Q3MTZSQWttRENwX2ZNVnBTTHBTMVhmQjc1b0tNLUZ6TG11MWhTRUpPODJLQWdNbDgzeHBWUWxrTGtJLTlMSGw4NGJGMVJOU3QxQWtqbGhXUnE5Q3JuWXdoUmZkbXdyYlE?oc=5",
+      "description": "Female passes out and loses consciousness at Quest Diagnostics, Marrero LA NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_url": "https://www.newsbreak.com",
+      "source_domain": "newsbreak.com",
+      "published_at": "2026-12-14T17:04:56+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHhPUFdqWHBGREx1LVVGdlFaWjNUZ05xb2lpVUktNXh6RmVib1VWazNpb3NiWkRlcVhHVW1sMGxHVFl6VkRNYUtDQ0w4a2hnNExiVFM0TDJLZUJaX1A5aGpsWThWb3M5Y1JoaVhsWmRrS1Q3MTZSQWttRENwX2ZNVnBTTHBTMVhmQjc1b0tNLUZ6TG11MWhTRUpPODJLQWdNbDgzeHBWUWxrTGtJLTlMSGw4NGJGMVJOU3QxQWtqbGhXUnE5Q3JuWXdoUmZkbXdyYlE?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-14T17:04:56+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "consciousness female loses marrero out passes"
     },
     {
       "id": "7b15f0ad5b82d90ad667",
@@ -2199,7 +2255,7 @@
       "source": "Investing.com",
       "source_url": "https://www.investing.com",
       "source_domain": "investing.com",
-      "published_at": "2026-12-07T14:59:32+00:00",
+      "published_at": "2026-12-07T08:00:00+00:00",
       "published_display": "07 Dec 2026",
       "category": "Other",
       "official_source": false,
@@ -2208,7 +2264,7 @@
           "name": "Investing.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjRDbXdjYmg4QlE3WEUxT1hhTFpaTXB5d1dHNE9UQlh1Tkx3eUduRlRVZmZpLUxjMXoxRmVvMFJOVmFvVWhhQmZQSHY5eFdGbGc2eWVTMFUzdTFyUHo1eUtGV2dldk04c0xGaDFiNE4tcTBDbFN3ZTBmWFVKUUlUeDhLTkxaRXZ6amVSQldzekFiS1E2VHpra194UG9hY2FqWlB3UU9GQ2VjQzNxSlFDMw?oc=5",
           "domain": "investing.com",
-          "published_at": "2026-12-07T14:59:32+00:00"
+          "published_at": "2026-12-07T08:00:00+00:00"
         },
         {
           "name": "Investing.com South Africa",
@@ -2347,30 +2403,6 @@
       "event_signature": "ceo davis december director form orporated president"
     },
     {
-      "id": "d294acc2462e18191abf",
-      "company": "Labcorp",
-      "title": "LabCorp Contract Votes Scheduled!",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcEM1RExWNTI1c1pINjBsSGpGaVBWaC1wOUtfUWk4cVotNXlOTzdDQld3X0NPUFBUSzFGaXBOak9uMTBqRXBDU2Y5MUtVbndwdnBzUFE1a2ZwVm9qU05PM0hrLWNnR1laUHFjTndzSGpkdUtSUW9v?oc=5",
-      "description": "LabCorp Contract Votes Scheduled! UFCW 3000",
-      "source": "UFCW 3000",
-      "source_url": "https://ufcw3000.org",
-      "source_domain": "ufcw3000.org",
-      "published_at": "2026-12-04T23:31:45+00:00",
-      "published_display": "04 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "UFCW 3000",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcEM1RExWNTI1c1pINjBsSGpGaVBWaC1wOUtfUWk4cVotNXlOTzdDQld3X0NPUFBUSzFGaXBOak9uMTBqRXBDU2Y5MUtVbndwdnBzUFE1a2ZwVm9qU05PM0hrLWNnR1laUHFjTndzSGpkdUtSUW9v?oc=5",
-          "domain": "ufcw3000.org",
-          "published_at": "2026-12-04T23:31:45+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "contract scheduled votes"
-    },
-    {
       "id": "9846dded8d5c29fc0abf",
       "company": "Quest Diagnostics",
       "title": "Wrapped Quest Diagnostics Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
@@ -2417,6 +2449,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "440 acquired coo meltzer shares"
+    },
+    {
+      "id": "d294acc2462e18191abf",
+      "company": "Labcorp",
+      "title": "LabCorp Contract Votes Scheduled!",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcEM1RExWNTI1c1pINjBsSGpGaVBWaC1wOUtfUWk4cVotNXlOTzdDQld3X0NPUFBUSzFGaXBOak9uMTBqRXBDU2Y5MUtVbndwdnBzUFE1a2ZwVm9qU05PM0hrLWNnR1laUHFjTndzSGpkdUtSUW9v?oc=5",
+      "description": "LabCorp Contract Votes Scheduled! UFCW 3000",
+      "source": "UFCW 3000",
+      "source_url": "https://ufcw3000.org",
+      "source_domain": "ufcw3000.org",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "published_display": "04 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "UFCW 3000",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtcEM1RExWNTI1c1pINjBsSGpGaVBWaC1wOUtfUWk4cVotNXlOTzdDQld3X0NPUFBUSzFGaXBOak9uMTBqRXBDU2Y5MUtVbndwdnBzUFE1a2ZwVm9qU05PM0hrLWNnR1laUHFjTndzSGpkdUtSUW9v?oc=5",
+          "domain": "ufcw3000.org",
+          "published_at": "2026-12-04T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "contract scheduled votes"
     },
     {
       "id": "d817939e777c0809b5e0",
@@ -15379,10 +15435,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 65,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-18T00:17:00+05:30",
-  "next_update_display": "18 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-18T06:17:00+05:30",
+  "next_update_display": "18 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
