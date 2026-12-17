@@ -1,11 +1,83 @@
 {
-  "generated_at": "2026-12-17T02:54:33.613551+05:30",
-  "generated_at_display": "17 Dec 2026, 2:54 AM IST",
-  "item_count": 507,
-  "raw_relevant_item_count": 687,
-  "duplicates_merged": 106,
+  "generated_at": "2026-12-17T12:10:02.951107+05:30",
+  "generated_at_display": "17 Dec 2026, 12:10 PM IST",
+  "item_count": 510,
+  "raw_relevant_item_count": 682,
+  "duplicates_merged": 101,
   "failures": [],
   "items": [
+    {
+      "id": "df4bdf268d16b07d4cbd",
+      "company": "Labcorp",
+      "title": "Ballad Health, Labcorp enhancing regional laboratory services",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDNpYmpNZlZUMzdvOUhIVG1hakZQNVota1lBQWtRdmtMRjBvWjFoZF9zSlBZcERubV9CNFUzV3F2MmNHSTVMOWczc05neVJQNmNMaUF3eHMwZFVfZk5TaG5FVExmY3VDVW1MYWNMN2RRQ3ExdnhDZEloR3lxUF9ZS0o3VGhCVUh2Wk5fMXRWWXNwcVZSVlZuMFNrUQ?oc=5",
+      "description": "Ballad Health, Labcorp enhancing regional laboratory services The Bristol Herald Courier",
+      "source": "The Bristol Herald Courier",
+      "source_url": "https://heraldcourier.com",
+      "source_domain": "heraldcourier.com",
+      "published_at": "2026-12-17T06:00:00+00:00",
+      "published_display": "17 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The Bristol Herald Courier",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDNpYmpNZlZUMzdvOUhIVG1hakZQNVota1lBQWtRdmtMRjBvWjFoZF9zSlBZcERubV9CNFUzV3F2MmNHSTVMOWczc05neVJQNmNMaUF3eHMwZFVfZk5TaG5FVExmY3VDVW1MYWNMN2RRQ3ExdnhDZEloR3lxUF9ZS0o3VGhCVUh2Wk5fMXRWWXNwcVZSVlZuMFNrUQ?oc=5",
+          "domain": "heraldcourier.com",
+          "published_at": "2026-12-17T06:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ballad enhancing health regional services"
+    },
+    {
+      "id": "ec2d3db50c8acf482036",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics stock expands hospital access through Delve deal",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdktCMS0wMVFKZnlxamxFVU1rdTRFaGdBOEk4QlM3SXpkallJRzNJYVNxOGdFanI1WEV0Yk80UHZocWlPXzRzbnotOVY0Y2Qzc2VWeFFHR2VmcnVWdGtoTm1NZllyMWVqakdZeVZyZk15ZEFac2o1SW82MF9fd3ROS2lmVlZIMndkLVlpRktLZERQcEdlTUpIRmdqV05XblNuUFpna2VORFJLUEI1b3diQm93aHFITExGVVZMdU9mU2g3Rk0?oc=5",
+      "description": "Quest Diagnostics stock expands hospital access through Delve deal AD HOC NEWS",
+      "source": "AD HOC NEWS",
+      "source_url": "https://www.ad-hoc-news.de",
+      "source_domain": "ad-hoc-news.de",
+      "published_at": "2026-12-17T02:39:41+00:00",
+      "published_display": "17 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdktCMS0wMVFKZnlxamxFVU1rdTRFaGdBOEk4QlM3SXpkallJRzNJYVNxOGdFanI1WEV0Yk80UHZocWlPXzRzbnotOVY0Y2Qzc2VWeFFHR2VmcnVWdGtoTm1NZllyMWVqakdZeVZyZk15ZEFac2o1SW82MF9fd3ROS2lmVlZIMndkLVlpRktLZERQcEdlTUpIRmdqV05XblNuUFpna2VORFJLUEI1b3diQm93aHFITExGVVZMdU9mU2g3Rk0?oc=5",
+          "domain": "ad-hoc-news.de",
+          "published_at": "2026-12-17T02:39:41+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access deal delve expands hospital stock through"
+    },
+    {
+      "id": "131a04cd4b17846e8707",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Stock Price, News, Quote & History",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5",
+      "description": "Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "source": "Yahoo! Finance Canada",
+      "source_url": "https://ca.finance.yahoo.com",
+      "source_domain": "ca.finance.yahoo.com",
+      "published_at": "2026-12-16T12:38:05+00:00",
+      "published_display": "16 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5",
+          "domain": "ca.finance.yahoo.com",
+          "published_at": "2026-12-16T12:38:05+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "history price quote stock"
+    },
     {
       "id": "812e3dc3aac9508ffdea",
       "company": "Labcorp",
@@ -259,9 +331,15 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHFjdmFpRF9OYzNhVERfVHR0dE55QUFmTkU2clg1NzRwZG55VkxaeDR3T0UxVHFlZ3JKZzRNRjgwbFB1ejJ4YjhrNGwxQ1R4Yi1QWF9QWVNwaER4TFpYS3RtY194TzNRVTlYQWNtOXlzaFZSZ2tWaXJtZUEwdjhEb002Zm42WjNhbXl1UHhManVCRGpvRVVSOA?oc=5",
           "domain": "zacks.com",
           "published_at": "2026-12-15T16:50:09+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9fSUJlOUFUbDM5N3o2OWtXWHhuX1hxTU41WWFQbTZOVGdZWWNuWlVVOXZleEhaQUhvXzlZUnV3Y1YyYnB5WVMyd0NPRWg1MXZ3TkZXeU5MRkVRYk1DdG16UlJoZWNUbkctanQ1WEpZNGxVNDhBQmY1WWgzOVZsdDVBb3BQVFZLQ3k5bDFsZXljWXh6aWVKOWRBbU5zck9sTVctX0Rlek15dmQ4?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-15T13:31:00+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "keeping now portfolio stock worth your"
     },
     {
@@ -481,9 +559,15 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
           "domain": "finance.yahoo.com",
           "published_at": "2026-12-14T13:05:00+00:00"
+        },
+        {
+          "name": "SelectScience",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5",
+          "domain": "selectscience.net",
+          "published_at": "2026-12-17T04:36:33+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
     },
     {
@@ -961,9 +1045,15 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc202REpuX00zMEhiRF9HeEZ3aThOcWQ2TmRZU3pvN2RMT3dmdjkycjZCdGt4U0xzVG53bWFOUVRiak1JckRfdkFLdVhqTFdBT0Jtazh5XzR6WUlSQ0RDeGlVbjEzNUp6c1Q5VGFYb2NqNUdJZzFZSXN0X1Z4a3lJN3ZQMDhoUS14dmJfU3J2SHhWMERzRF9nT3VsSEpBaWU3Tmc2Ql9iX2hHU2JOcHU1U3Vyem9yQ1lseGl6V1FuTXEzSHFhdnoza25oOEt5Rmg2WXc2MFlR?oc=5",
           "domain": "marketscreener.com",
           "published_at": "2026-12-10T22:38:08+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3RaSkZLQnlOX09nSXRaRWVVLWl4TUhNX0ZUbThTY1JobndIR3VmWDA4akVlS0R2bFhpNnY0T3FtU2ZhMTRmUnM1Zl90eEdiajI2VkF2dHhWbHNQY0lyd1NnaHJWdHNvcDBISmJMenhJaUpzOEttcE14N1EzQzhFUUVocVlQSXFhMHpMWExBeUlfN080LWNLdDRBQ2laZw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-10T22:38:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "access chatgpt expands lab patient results scheduling through"
     },
     {
@@ -15277,10 +15367,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 71,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-17T06:17:00+05:30",
-  "next_update_display": "17 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-17T12:17:00+05:30",
+  "next_update_display": "17 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
