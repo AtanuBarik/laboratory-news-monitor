@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T12:10:02.951107+05:30",
-  "generated_at_display": "17 Dec 2026, 12:10 PM IST",
+  "generated_at": "2026-12-17T19:19:02.091125+05:30",
+  "generated_at_display": "17 Dec 2026, 7:19 PM IST",
   "item_count": 510,
-  "raw_relevant_item_count": 682,
-  "duplicates_merged": 101,
+  "raw_relevant_item_count": 675,
+  "duplicates_merged": 99,
   "failures": [],
   "items": [
     {
@@ -337,9 +337,15 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9fSUJlOUFUbDM5N3o2OWtXWHhuX1hxTU41WWFQbTZOVGdZWWNuWlVVOXZleEhaQUhvXzlZUnV3Y1YyYnB5WVMyd0NPRWg1MXZ3TkZXeU5MRkVRYk1DdG16UlJoZWNUbkctanQ1WEpZNGxVNDhBQmY1WWgzOVZsdDVBb3BQVFZLQ3k5bDFsZXljWXh6aWVKOWRBbU5zck9sTVctX0Rlek15dmQ4?oc=5",
           "domain": "tradingview.com",
           "published_at": "2026-12-15T13:31:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVE0WTVTdFJfSjBlRkZMWVQ2ODRfdGU4VFRWVURtRE16cDhNWDVkbUFVOGY4VFFzNDZVX2dTRWtIUFExdkF5bTI1N09EaXpNTUd5UXp4RGpJc014RHFKLVJBLWs4cW13cVh0VERyUjZjVUdqeXZac24wVE0wemp5eEM4ZE9aNVNnUjF2V0RRa0V4dGVMU29jb05CWjhWS1k?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-15T13:31:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "keeping now portfolio stock worth your"
     },
     {
@@ -361,9 +367,15 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFFkdE9SdS0tVm96YzVwWl92WWpwaTR0NnVIcVlVX0FZd0JyeHBQUmVnV0Z2S3NpM1FHWEFGak1YWmNBdDlaRTdfMFNlU0Z6eTZmNHViczZXc1NROXh3bkk4NGxFTXBUb3hYRHFSODQyVnpnRmpiQzZ6aVJjaGRMOUUzVV9yUlBtS3NMQk1fdm9WNUJhQ0dYRjB4ZzdvTFA1RVJnUlhxdDlkWmxlYlBLdENUMGpOcjhSb2xF?oc=5",
           "domain": "empr.com",
           "published_at": "2026-12-15T05:00:00+00:00"
+        },
+        {
+          "name": "Pulmonology Advisor",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0xXb2FVMGxvRklENy1TUVhPSXZxY29qMnF0QW1va0QtNnlJN0JRUF9uX1hZUFVwUFQ0MjFfaTZsOENpcVY3ekQ0cS0taWNjZFQ4cUFZVmxSRGpRX3pISmtpVm5LQzBYcWdqY2UzR1RiNmpKbDVtcnhkS2ZGSVh1OG9RY1dsdGE3TFgtbHUtZGduWmM?oc=5",
+          "domain": "pulmonologyadvisor.com",
+          "published_at": "2026-12-15T05:00:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "allegations brief illegal kickbacks legal million pays settle"
     },
     {
@@ -15367,10 +15379,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 66,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-17T12:17:00+05:30",
-  "next_update_display": "17 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-18T00:17:00+05:30",
+  "next_update_display": "18 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }

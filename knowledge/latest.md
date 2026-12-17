@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 17 Dec 2026, 12:10 PM IST
+- **Repository generated:** 17 Dec 2026, 7:19 PM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -156,12 +156,13 @@
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
 - **Category:** Clinical, R&D
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - Nasdaq: https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkEyaHlidmlEa3ZlaDBjNHZoSldRLURLaFV1ckk3RWRsVG8weDc1NUJXbFJxQnc5U1M3bm5ma3VicDBaRENNLU12eml6QTNBMnp0a1lVV0V5LVFuRTYyV2FQSUFVaERBdHBJV0Q5Y1prVE1xd20zUkxqOG0xUHRDbnlYa0g?oc=5
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHFjdmFpRF9OYzNhVERfVHR0dE55QUFmTkU2clg1NzRwZG55VkxaeDR3T0UxVHFlZ3JKZzRNRjgwbFB1ejJ4YjhrNGwxQ1R4Yi1QWF9QWVNwaER4TFpYS3RtY194TzNRVTlYQWNtOXlzaFZSZ2tWaXJtZUEwdjhEb002Zm42WjNhbXl1UHhManVCRGpvRVVSOA?oc=5
   - TradingView: https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9fSUJlOUFUbDM5N3o2OWtXWHhuX1hxTU41WWFQbTZOVGdZWWNuWlVVOXZleEhaQUhvXzlZUnV3Y1YyYnB5WVMyd0NPRWg1MXZ3TkZXeU5MRkVRYk1DdG16UlJoZWNUbkctanQ1WEpZNGxVNDhBQmY1WWgzOVZsdDVBb3BQVFZLQ3k5bDFsZXljWXh6aWVKOWRBbU5zck9sTVctX0Rlek15dmQ4?oc=5
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVE0WTVTdFJfSjBlRkZMWVQ2ODRfdGU4VFRWVURtRE16cDhNWDVkbUFVOGY4VFFzNDZVX2dTRWtIUFExdkF5bTI1N09EaXpNTUd5UXp4RGpJc014RHFKLVJBLWs4cW13cVh0VERyUjZjVUdqeXZac24wVE0wemp5eEM4ZE9aNVNnUjF2V0RRa0V4dGVMU29jb05CWjhWS1k?oc=5
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
 
@@ -170,10 +171,11 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Medical Professionals Reference: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFFkdE9SdS0tVm96YzVwWl92WWpwaTR0NnVIcVlVX0FZd0JyeHBQUmVnV0Z2S3NpM1FHWEFGak1YWmNBdDlaRTdfMFNlU0Z6eTZmNHViczZXc1NROXh3bkk4NGxFTXBUb3hYRHFSODQyVnpnRmpiQzZ6aVJjaGRMOUUzVV9yUlBtS3NMQk1fdm9WNUJhQ0dYRjB4ZzdvTFA1RVJnUlhxdDlkWmxlYlBLdENUMGpOcjhSb2xF?oc=5
+  - Pulmonology Advisor: https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0xXb2FVMGxvRklENy1TUVhPSXZxY29qMnF0QW1va0QtNnlJN0JRUF9uX1hZUFVwUFQ0MjFfaTZsOENpcVY3ekQ0cS0taWNjZFQ4cUFZVmxSRGpRX3pISmtpVm5LQzBYcWdqY2UzR1RiNmpKbDVtcnhkS2ZGSVh1OG9RY1dsdGE3TFgtbHUtZGduWmM?oc=5
 
 **Feed description:** Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks Medical Professionals Reference
 

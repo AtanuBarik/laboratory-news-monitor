@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 17 Dec 2026, 12:10 PM IST
+- **Repository generated:** 17 Dec 2026, 7:19 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -120,10 +120,11 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Medical Professionals Reference: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFFkdE9SdS0tVm96YzVwWl92WWpwaTR0NnVIcVlVX0FZd0JyeHBQUmVnV0Z2S3NpM1FHWEFGak1YWmNBdDlaRTdfMFNlU0Z6eTZmNHViczZXc1NROXh3bkk4NGxFTXBUb3hYRHFSODQyVnpnRmpiQzZ6aVJjaGRMOUUzVV9yUlBtS3NMQk1fdm9WNUJhQ0dYRjB4ZzdvTFA1RVJnUlhxdDlkWmxlYlBLdENUMGpOcjhSb2xF?oc=5
+  - Pulmonology Advisor: https://news.google.com/rss/articles/CBMikwFBVV95cUxQN0xXb2FVMGxvRklENy1TUVhPSXZxY29qMnF0QW1va0QtNnlJN0JRUF9uX1hZUFVwUFQ0MjFfaTZsOENpcVY3ekQ0cS0taWNjZFQ4cUFZVmxSRGpRX3pISmtpVm5LQzBYcWdqY2UzR1RiNmpKbDVtcnhkS2ZGSVh1OG9RY1dsdGE3TFgtbHUtZGduWmM?oc=5
 
 **Feed description:** Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks Medical Professionals Reference
 
