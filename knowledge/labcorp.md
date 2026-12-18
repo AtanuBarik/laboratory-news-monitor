@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 18 Dec 2026, 11:26 AM IST
+- **Repository generated:** 18 Dec 2026, 6:55 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -59,13 +59,14 @@
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
 - **Category:** Clinical, R&D
-- **Coverage count:** 4
+- **Coverage count:** 5
 - **Official source involved:** No
 - **Sources:**
   - Nasdaq: https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkEyaHlidmlEa3ZlaDBjNHZoSldRLURLaFV1ckk3RWRsVG8weDc1NUJXbFJxQnc5U1M3bm5ma3VicDBaRENNLU12eml6QTNBMnp0a1lVV0V5LVFuRTYyV2FQSUFVaERBdHBJV0Q5Y1prVE1xd20zUkxqOG0xUHRDbnlYa0g?oc=5
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHFjdmFpRF9OYzNhVERfVHR0dE55QUFmTkU2clg1NzRwZG55VkxaeDR3T0UxVHFlZ3JKZzRNRjgwbFB1ejJ4YjhrNGwxQ1R4Yi1QWF9QWVNwaER4TFpYS3RtY194TzNRVTlYQWNtOXlzaFZSZ2tWaXJtZUEwdjhEb002Zm42WjNhbXl1UHhManVCRGpvRVVSOA?oc=5
   - TradingView: https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9fSUJlOUFUbDM5N3o2OWtXWHhuX1hxTU41WWFQbTZOVGdZWWNuWlVVOXZleEhaQUhvXzlZUnV3Y1YyYnB5WVMyd0NPRWg1MXZ3TkZXeU5MRkVRYk1DdG16UlJoZWNUbkctanQ1WEpZNGxVNDhBQmY1WWgzOVZsdDVBb3BQVFZLQ3k5bDFsZXljWXh6aWVKOWRBbU5zck9sTVctX0Rlek15dmQ4?oc=5
   - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVE0WTVTdFJfSjBlRkZMWVQ2ODRfdGU4VFRWVURtRE16cDhNWDVkbUFVOGY4VFFzNDZVX2dTRWtIUFExdkF5bTI1N09EaXpNTUd5UXp4RGpJc014RHFKLVJBLWs4cW13cVh0VERyUjZjVUdqeXZac24wVE0wemp5eEM4ZE9aNVNnUjF2V0RRa0V4dGVMU29jb05CWjhWS1k?oc=5
+  - Zacks Investment Research: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjhPaW9PMy1xMXZ0X0lma1pNWFczNjlhR2liTndBR2VibWh2RjAxYUQ1REhCYXhrYmhfXzhMMlRFLUNYa0ltaTBPTUxvVkRvUmVBN2dHcW5CVlRJSTdaS0ZDX1NfRDBjdGNWblBJemlTX0ViWlhMV3E1Wm9oOVM0ajBIa1N0VDdTNHp1M0FYZm9IclBveUkzMENrQTN5bklmNmw3X0NzVVYxYmxNV3hkYUR5V1B6UUtPRS02Y1ZYanlLdTRSVnA4ZDBDRkR5WXJkb3VtSzJZTQ?oc=5
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
 
@@ -166,19 +167,7 @@
 
 **Feed description:** Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics Femtech Insider
 
-## 14. ChatGPT Health Now Reads Labcorp and Quest Lab Results
-
-- **Company:** Labcorp
-- **Publication date:** 10 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Tech: https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5
-
-**Feed description:** ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech
-
-## 15. First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp
+## 14. First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -190,21 +179,7 @@
 
 **Feed description:** First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp GenomeWeb
 
-## 16. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
-
-- **Company:** Labcorp
-- **Publication date:** 10 Dec 2026
-- **Category:** Clinical, R&D
-- **Coverage count:** 3
-- **Official source involved:** No
-- **Sources:**
-  - Nasdaq: https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMikgFBVV95cUxNblNaTDFubVdvdDJhTG5pNm9VLWRxSUhVUm41dEtpOUN4eGtaZ3lhWmJpNVRVLVhJRnROcVZkQkpzdXhnUGJmV1hLRndfRXk4ZWkwZG1nWEpFLXRVUkVDUU1iaTlMZTBoZzgtMGU3b2d6NjB4LU13Rk4tcXBWWGxzMzhZWTRHVGhXUnBncEJHWjRnQQ?oc=5
-  - Zacks Investment Research: https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5
-
-**Feed description:** Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research
-
-## 17. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
+## 15. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -216,7 +191,7 @@
 
 **Feed description:** Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test Clinical Lab Products
 
-## 18. Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com
+## 16. Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -229,7 +204,7 @@
 
 **Feed description:** Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com Investing.com UK
 
-## 19. First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.
+## 17. First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -242,7 +217,7 @@
 
 **Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
 
-## 20. Labcorp, First Genomic Insights announce collaboration
+## 18. Labcorp, First Genomic Insights announce collaboration
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -254,7 +229,7 @@
 
 **Feed description:** Labcorp, First Genomic Insights announce collaboration TipRanks
 
-## 21. Labcorp partners with FGI on prenatal genetic screening platform
+## 19. Labcorp partners with FGI on prenatal genetic screening platform
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -266,22 +241,23 @@
 
 **Feed description:** Labcorp partners with FGI on prenatal genetic screening platform StreetInsider
 
-## 22. Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents
+## 20. Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Product & Services
-- **Coverage count:** 4
+- **Coverage count:** 5
 - **Official source involved:** No
 - **Sources:**
   - PR Newswire: https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTFseGlMQkotMmZRX0dmOS1jNVN2UnZlM3RGUnNFWVdpU1RWUGVMbEtjV2RZSFNxUmJKMWxodm1pLWpwb1YtWXo2RTJWTkFLcTRET1B6NVpKRWxudXlOVWNMMUotYmd0cTlpN25LM0M1VnJEcTYxUWNSOFVqbUpDZ0pZaUtRbG1PMVRMR1dIbXIzVWJ4bHkyaENQQWY4MVlMbERfNDRnMFJCMEo4Zk5XUTlHWTJKcTRyUWlCSVFTckZTdVZDSFUtcDhJb2NDd0NUUmNwbU9tMHhEbi1DSV9yUGdfMXV6cnA2UXExYnQ5aDVDeXhrNm1jbS1kU1loQmsxWGJWZnF3?oc=5
   - Nasdaq: https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5
   - Fierce Biotech: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RPWlo2U1hZc2FOM2E0VHRrOU1hTURUNE9tV0VYbTdzbmZvS1FEbk5WM19hb3lPQ3d3U2g3Nkt5NngyMC1sUGZCU2ZRelpZbk1pRi1wblNQdWQ4WkxQNndmc0pnUENNa09hZnlmMU5aVmtjMlE0a2NLQS1yOXcyU01kLXpmNVh5c3FuelduakVlUXp4Y3laZkxsOHZqRTduTExaUUIyTS1SZDhoRjhaNGxoXzRDVkE?oc=5
   - Wisevoter: https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5
+  - Morningstar: https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5
 
 **Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
 
-## 23. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
+## 21. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -293,7 +269,7 @@
 
 **Feed description:** Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech
 
-## 24. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
+## 22. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -308,20 +284,33 @@
 
 **Feed description:** Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT Digital Health News
 
-## 25. Labcorp Connects Patient Lab Results to ChatGPT
+## 23. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
 
 - **Company:** Labcorp
-- **Publication date:** 09 Dec 2026
-- **Category:** Other
-- **Coverage count:** 2
+- **Publication date:** 10 Dec 2026
+- **Category:** Clinical, R&D
+- **Coverage count:** 3
 - **Official source involved:** No
 - **Sources:**
-  - Clinical Lab Products: https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NqRlVBSjlVV040YllfVElJOVZuTHJkR0V6cV9hNnNicHVQSzMwTEhkVnNSemlPYkFUVUFhdjdmVW1hcGJZOHBrQjBfamNncUdTX3V6Q01lSHYtR3NYeHY3NHRDN01ZdXRqQ3YwMXhPaVZ3NXczcm5RdFNWWEw5V1NOLVRWaFFySzQ5eVFDRzllbmNRX3Bv?oc=5
-  - Trend Hunter: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWHdKclVxWWFPczFyRDc0V3g2SFVXdzVLNEE1Y3R3MmtrU2ExNHlzNWlUOWhYRjBvQ0duOXdEOGhRS3RqYmlNc2UyTFd4Vk9NRmpqejR3Wk5kT1NfUFFYTlNnVUtnYm8?oc=5
+  - Nasdaq: https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMikgFBVV95cUxNblNaTDFubVdvdDJhTG5pNm9VLWRxSUhVUm41dEtpOUN4eGtaZ3lhWmJpNVRVLVhJRnROcVZkQkpzdXhnUGJmV1hLRndfRXk4ZWkwZG1nWEpFLXRVUkVDUU1iaTlMZTBoZzgtMGU3b2d6NjB4LU13Rk4tcXBWWGxzMzhZWTRHVGhXUnBncEJHWjRnQQ?oc=5
+  - Zacks Investment Research: https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5
 
-**Feed description:** AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter
+**Feed description:** Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research
 
-## 26. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
+## 24. ChatGPT Health Now Reads Labcorp and Quest Lab Results
+
+- **Company:** Labcorp
+- **Publication date:** 10 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Tech: https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5
+
+**Feed description:** ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech
+
+## 25. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -333,7 +322,7 @@
 
 **Feed description:** Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT Unite.AI
 
-## 27. Labcorp integrates with ChatGPT so patients can link results and book tests
+## 26. Labcorp integrates with ChatGPT so patients can link results and book tests
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -345,7 +334,7 @@
 
 **Feed description:** Labcorp integrates with ChatGPT so patients can link results and book tests MLQ.ai
 
-## 28. Labcorp integrates lab results and testing into ChatGPT By Investing.com
+## 27. Labcorp integrates lab results and testing into ChatGPT By Investing.com
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -359,7 +348,7 @@
 
 **Feed description:** Labcorp integrates lab results and testing into ChatGPT By Investing.com Investing.com Canada
 
-## 29. Labcorp links lab results to ChatGPT via OpenAI collaboration
+## 28. Labcorp links lab results to ChatGPT via OpenAI collaboration
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -371,7 +360,7 @@
 
 **Feed description:** Labcorp links lab results to ChatGPT via OpenAI collaboration StreetInsider
 
-## 30. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
+## 29. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -390,7 +379,7 @@
 
 **Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
 
-## 31. Labcorp Adds Lab Results and Testing Access Through ChatGPT
+## 30. Labcorp Adds Lab Results and Testing Access Through ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -401,6 +390,19 @@
   - TradingView: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5
 
 **Feed description:** Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView
+
+## 31. Labcorp Connects Patient Lab Results to ChatGPT
+
+- **Company:** Labcorp
+- **Publication date:** 09 Dec 2026
+- **Category:** Other
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Clinical Lab Products: https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NqRlVBSjlVV040YllfVElJOVZuTHJkR0V6cV9hNnNicHVQSzMwTEhkVnNSemlPYkFUVUFhdjdmVW1hcGJZOHBrQjBfamNncUdTX3V6Q01lSHYtR3NYeHY3NHRDN01ZdXRqQ3YwMXhPaVZ3NXczcm5RdFNWWEw5V1NOLVRWaFFySzQ5eVFDRzllbmNRX3Bv?oc=5
+  - Trend Hunter: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWHdKclVxWWFPczFyRDc0V3g2SFVXdzVLNEE1Y3R3MmtrU2ExNHlzNWlUOWhYRjBvQ0duOXdEOGhRS3RqYmlNc2UyTFd4Vk9NRmpqejR3Wk5kT1NfUFFYTlNnVUtnYm8?oc=5
+
+**Feed description:** AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter
 
 ## 32. Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement
 
@@ -670,14 +672,15 @@
 - **Company:** Labcorp
 - **Publication date:** 18 Nov 2026
 - **Category:** Clinical, R&D
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - GlobeNewswire: https://news.google.com/rss/articles/CBMilAJBVV95cUxOSGpxVlQ0bXpTZlhXc3BWbW5JSGpTM3VScm9STGJPbFVOWHphQ2I5ejN4R3ZwbVQ2ZkZyVmJ0SENhODhfM1cweVFvVXp4cTA5VzhzVnpWSDdHOWE0c1pweG9yeDd0ZkdMOXJvWm9tdEpObHU2OV9XclJLTTF6YmdQNk9QMmx2YUF1MElOdFdWbzhBQkt3dXZEYVFxT2NTNml0VEpkUlRsSE02c1ZBRTlkNDZoODM0aXJrdDEzZy1SMncybGIxVEtBZ3lBcjZtZXdmYi1QNTNXNHVMeU9GZFhTbEpZbkZsUG00Y1B5WTZXaS1Mb09UbEM2SldBOHRQRVo0VEkwVUdqbHZ5TDVfN3JTQ0prY3Q?oc=5
   - Mugglehead Investment Magazine: https://news.google.com/rss/articles/CBMihgFBVV95cUxQMF9lMXh3eUxibHdKWk5rQ3ZjalVQcHZPQTk3S3RTR3VMVVJhcm1ramF5bkZqTElyMlJ6dDJEaWwtU2RSVEhFYlV2ZXM0TFlLNUZPekl4bkM0Qi1ua0pRNzQycXVOTGJwTjVncmpyY3ktNGJzLXFIcnpURFNsOEtqWURwelRSQQ?oc=5
   - Yahoo Finance: https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1RyM04xTW5YZ05QVHNWU1Y3Yllza3lmM3hxMjBTZ2NhcXppTFdMQ29fczJRajNPUFVhWkxtUGZuek1ZTlRYeE81YnNSOXZDeUhDNFl2QzU1aTlPSTZsc0VnWTRETW1Ib3BBUnBkQjdLWXVqOWhMaFlfdlROaHV5c1A1SUJFbXFaeWxGejBpS21tZl9tM3pSWWR2WW54QjdVYklhcg?oc=5
+  - The Manila Times: https://news.google.com/rss/articles/CBMilwJBVV95cUxPbFFfM0N4WWlMNXQwbXU4aGRfNUp6ck9fZUlsZ0xjTDdpdDlIWHhRZzY5VklkMVdCS0xZR0owVEhNUkRXRC1GcEx6V3ZNdnJvRnZlSDEtV2VBRklqUk5CT3FDMDcyMy1QOXRlM0RjcjZON1p4cDJEZGNLM1YwdjR5c1N3ZDBFUmU4RWdvb0M5b1dJVW5ValJvaWdHeU9vZnZFajJCRDJVLWdXTHBZbEUxNjljQ0JzaTRybklWMHhzYU0yZzBVTGdHWGJEc0pTUm5hRHFFWU1QMXRRYkVXQ0JjNE1JNzduSXloemRNX1AzQWFBOHhpblAzWkYzTXBZTXZvOU1ZMGRaSnpXYmx3aFlmRVBjaTVJeGvSAZwCQVVfeXFMUFB0VU1kdWtPRTlTNnVCT3B1UnRiajhiZXZtRmFLdmYycjNaMVh5cERlMWlRazM4N1BtekZXVTR3aWxpc3NBcW1wZllnNEVsclN4T09iZFNpTzVFa25ZQmV5NFFtM3dlYzJ3VE9uR2paRHZnbE1OTzNTQU5pczd4WWI4QVBWXzlZcWZ4TS1IQkpRTFY1dkMycTZLamZtYnlMby0yWXllM29aSFQ5aHlYcUoxbFYydkZjZ0dEVm15dnVGWEZWWWZiQzdfNEN2WW1EMmJDNVNFZ2hkeW80ekkxTFpPNG5NYmpXYk5hZHl5cGdXVUJzT0ZuaE5xZTNUalFsN1dIZGFuN0pocEpJcWxqakMtT0twWGJCYXZPMFM?oc=5
 
-**Feed description:** OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study GlobeNewswire
+**Feed description:** OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health-Funded Prostate Cancer Study The Manila Times
 
 ## 54. Labcorp and Grupo Fleury Collaborate to Boost Clinical Trial Operations in Brazil
 

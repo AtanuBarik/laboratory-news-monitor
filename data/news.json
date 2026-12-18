@@ -1,10 +1,12 @@
 {
-  "generated_at": "2026-12-18T11:26:32.071558+05:30",
-  "generated_at_display": "18 Dec 2026, 11:26 AM IST",
-  "item_count": 514,
-  "raw_relevant_item_count": 681,
-  "duplicates_merged": 100,
-  "failures": [],
+  "generated_at": "2026-12-18T18:55:16.829684+05:30",
+  "generated_at_display": "18 Dec 2026, 6:55 PM IST",
+  "item_count": 515,
+  "raw_relevant_item_count": 679,
+  "duplicates_merged": 99,
+  "failures": [
+    "Mayo Clinic Laboratories: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
       "id": "f048d479c74774852120",
@@ -131,6 +133,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "access deal delve expands hospital stock through"
+    },
+    {
+      "id": "09d088f76723fc2048ee",
+      "company": "Quest Diagnostics",
+      "title": "QUEST DIAGNOSTICS: MIZUHO RAISES TARGET PRICE TO $300 FROM $260",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IcnVFM19UTnhiWWJNZVBaMkV3ajl4U1FmMUJMM0h5NnFlS2JLclBKMnJINjFjVFlZMHhCQzBaZjlzWkdkSUh4TnBKS3QybGQwZUZDaXIxNks?oc=5",
+      "description": "QUEST DIAGNOSTICS INC : MIZUHO RAISES TARGET PRICE TO $300 FROM $260 Webull",
+      "source": "Webull",
+      "source_url": "https://www.webull.com",
+      "source_domain": "webull.com",
+      "published_at": "2026-12-16T15:26:20+00:00",
+      "published_display": "16 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Webull",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IcnVFM19UTnhiWWJNZVBaMkV3ajl4U1FmMUJMM0h5NnFlS2JLclBKMnJINjFjVFlZMHhCQzBaZjlzWkdkSUh4TnBKS3QybGQwZUZDaXIxNks?oc=5",
+          "domain": "webull.com",
+          "published_at": "2026-12-16T15:26:20+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "260 300 mizuho price raises target"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -427,9 +453,15 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVE0WTVTdFJfSjBlRkZMWVQ2ODRfdGU4VFRWVURtRE16cDhNWDVkbUFVOGY4VFFzNDZVX2dTRWtIUFExdkF5bTI1N09EaXpNTUd5UXp4RGpJc014RHFKLVJBLWs4cW13cVh0VERyUjZjVUdqeXZac24wVE0wemp5eEM4ZE9aNVNnUjF2V0RRa0V4dGVMU29jb05CWjhWS1k?oc=5",
           "domain": "finance.yahoo.com",
           "published_at": "2026-12-15T13:31:00+00:00"
+        },
+        {
+          "name": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjhPaW9PMy1xMXZ0X0lma1pNWFczNjlhR2liTndBR2VibWh2RjAxYUQ1REhCYXhrYmhfXzhMMlRFLUNYa0ltaTBPTUxvVkRvUmVBN2dHcW5CVlRJSTdaS0ZDX1NfRDBjdGNWblBJemlTX0ViWlhMV3E1Wm9oOVM0ajBIa1N0VDdTNHp1M0FYZm9IclBveUkzMENrQTN5bklmNmw3X0NzVVYxYmxNV3hkYUR5V1B6UUtPRS02Y1ZYanlLdTRSVnA4ZDBDRkR5WXJkb3VtSzJZTQ?oc=5",
+          "domain": "zacks.com",
+          "published_at": "2026-12-15T15:45:00+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "keeping now portfolio stock worth your"
     },
     {
@@ -1201,30 +1233,6 @@
       "event_signature": "chatgpt collaboration connect data empower health lab openai people states united"
     },
     {
-      "id": "2395479e976ec3889d67",
-      "company": "Labcorp",
-      "title": "ChatGPT Health Now Reads Labcorp and Quest Lab Results",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5",
-      "description": "ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech",
-      "source": "Yahoo Tech",
-      "source_url": "https://tech.yahoo.com",
-      "source_domain": "tech.yahoo.com",
-      "published_at": "2026-12-10T16:15:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5",
-          "domain": "tech.yahoo.com",
-          "published_at": "2026-12-10T16:15:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "chatgpt health lab now reads results"
-    },
-    {
       "id": "0cd029fb9f08ac96a60d",
       "company": "Labcorp",
       "title": "First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp",
@@ -1247,42 +1255,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "fetal first genomic insights licenses noninvasive sequencing test"
-    },
-    {
-      "id": "342caf959941f894fb83",
-      "company": "Labcorp",
-      "title": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5",
-      "description": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research",
-      "source": "Nasdaq",
-      "source_url": "https://www.nasdaq.com",
-      "source_domain": "nasdaq.com",
-      "published_at": "2026-12-10T15:02:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5",
-          "domain": "nasdaq.com",
-          "published_at": "2026-12-10T15:02:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNblNaTDFubVdvdDJhTG5pNm9VLWRxSUhVUm41dEtpOUN4eGtaZ3lhWmJpNVRVLVhJRnROcVZkQkpzdXhnUGJmV1hLRndfRXk4ZWkwZG1nWEpFLXRVUkVDUU1iaTlMZTBoZzgtMGU3b2d6NjB4LU13Rk4tcXBWWGxzMzhZWTRHVGhXUnBncEJHWjRnQQ?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-10T15:02:00+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-12-10T16:40:40+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "behind fresh high hits rally stock week what"
     },
     {
       "id": "ad3532fed0671f448d6f",
@@ -1453,9 +1425,15 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5",
           "domain": "wisevoter.com",
           "published_at": "2026-12-11T19:34:00+00:00"
+        },
+        {
+          "name": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5",
+          "domain": "morningstar.com",
+          "published_at": "2026-12-10T13:00:00+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "bring collaborate expectant first generation genetic genomic insights next parents prenatal screening"
     },
     {
@@ -1523,6 +1501,66 @@
       ],
       "coverage_count": 4,
       "event_signature": "chatgpt collaborates integrate lab openai results services testing"
+    },
+    {
+      "id": "342caf959941f894fb83",
+      "company": "Labcorp",
+      "title": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5",
+      "description": "Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNblNaTDFubVdvdDJhTG5pNm9VLWRxSUhVUm41dEtpOUN4eGtaZ3lhWmJpNVRVLVhJRnROcVZkQkpzdXhnUGJmV1hLRndfRXk4ZWkwZG1nWEpFLXRVUkVDUU1iaTlMZTBoZzgtMGU3b2d6NjB4LU13Rk4tcXBWWGxzMzhZWTRHVGhXUnBncEJHWjRnQQ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-10T15:02:00+00:00"
+        },
+        {
+          "name": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5",
+          "domain": "zacks.com",
+          "published_at": "2026-12-10T16:40:40+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "behind fresh high hits rally stock week what"
+    },
+    {
+      "id": "2395479e976ec3889d67",
+      "company": "Labcorp",
+      "title": "ChatGPT Health Now Reads Labcorp and Quest Lab Results",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5",
+      "description": "ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech",
+      "source": "Yahoo Tech",
+      "source_url": "https://tech.yahoo.com",
+      "source_domain": "tech.yahoo.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5",
+          "domain": "tech.yahoo.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "chatgpt health lab now reads results"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -1697,36 +1735,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "dec filed form patrick plewman"
-    },
-    {
-      "id": "447ba42a17ef58fe8ab4",
-      "company": "Labcorp",
-      "title": "Labcorp Connects Patient Lab Results to ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NqRlVBSjlVV040YllfVElJOVZuTHJkR0V6cV9hNnNicHVQSzMwTEhkVnNSemlPYkFUVUFhdjdmVW1hcGJZOHBrQjBfamNncUdTX3V6Q01lSHYtR3NYeHY3NHRDN01ZdXRqQ3YwMXhPaVZ3NXczcm5RdFNWWEw5V1NOLVRWaFFySzQ5eVFDRzllbmNRX3Bv?oc=5",
-      "description": "AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter",
-      "source": "Clinical Lab Products",
-      "source_url": "https://clpmag.com",
-      "source_domain": "clpmag.com",
-      "published_at": "2026-12-09T21:47:07+00:00",
-      "published_display": "09 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Clinical Lab Products",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NqRlVBSjlVV040YllfVElJOVZuTHJkR0V6cV9hNnNicHVQSzMwTEhkVnNSemlPYkFUVUFhdjdmVW1hcGJZOHBrQjBfamNncUdTX3V6Q01lSHYtR3NYeHY3NHRDN01ZdXRqQ3YwMXhPaVZ3NXczcm5RdFNWWEw5V1NOLVRWaFFySzQ5eVFDRzllbmNRX3Bv?oc=5",
-          "domain": "clpmag.com",
-          "published_at": "2026-12-09T21:47:07+00:00"
-        },
-        {
-          "name": "Trend Hunter",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWHdKclVxWWFPczFyRDc0V3g2SFVXdzVLNEE1Y3R3MmtrU2ExNHlzNWlUOWhYRjBvQ0duOXdEOGhRS3RqYmlNc2UyTFd4Vk9NRmpqejR3Wk5kT1NfUFFYTlNnVUtnYm8?oc=5",
-          "domain": "trendhunter.com",
-          "published_at": "2026-12-10T09:58:16+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "chatgpt connects lab patient results"
     },
     {
       "id": "412ccfd4562bf6f62af3",
@@ -2009,6 +2017,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "before dna found relapse test tumour"
+    },
+    {
+      "id": "447ba42a17ef58fe8ab4",
+      "company": "Labcorp",
+      "title": "Labcorp Connects Patient Lab Results to ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NqRlVBSjlVV040YllfVElJOVZuTHJkR0V6cV9hNnNicHVQSzMwTEhkVnNSemlPYkFUVUFhdjdmVW1hcGJZOHBrQjBfamNncUdTX3V6Q01lSHYtR3NYeHY3NHRDN01ZdXRqQ3YwMXhPaVZ3NXczcm5RdFNWWEw5V1NOLVRWaFFySzQ5eVFDRzllbmNRX3Bv?oc=5",
+      "description": "AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter",
+      "source": "Clinical Lab Products",
+      "source_url": "https://clpmag.com",
+      "source_domain": "clpmag.com",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Clinical Lab Products",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3NqRlVBSjlVV040YllfVElJOVZuTHJkR0V6cV9hNnNicHVQSzMwTEhkVnNSemlPYkFUVUFhdjdmVW1hcGJZOHBrQjBfamNncUdTX3V6Q01lSHYtR3NYeHY3NHRDN01ZdXRqQ3YwMXhPaVZ3NXczcm5RdFNWWEw5V1NOLVRWaFFySzQ5eVFDRzllbmNRX3Bv?oc=5",
+          "domain": "clpmag.com",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        },
+        {
+          "name": "Trend Hunter",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWHdKclVxWWFPczFyRDc0V3g2SFVXdzVLNEE1Y3R3MmtrU2ExNHlzNWlUOWhYRjBvQ0duOXdEOGhRS3RqYmlNc2UyTFd4Vk9NRmpqejR3Wk5kT1NfUFFYTlNnVUtnYm8?oc=5",
+          "domain": "trendhunter.com",
+          "published_at": "2026-12-10T09:58:16+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "chatgpt connects lab patient results"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -4139,7 +4177,7 @@
       "company": "Labcorp",
       "title": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSGpxVlQ0bXpTZlhXc3BWbW5JSGpTM3VScm9STGJPbFVOWHphQ2I5ejN4R3ZwbVQ2ZkZyVmJ0SENhODhfM1cweVFvVXp4cTA5VzhzVnpWSDdHOWE0c1pweG9yeDd0ZkdMOXJvWm9tdEpObHU2OV9XclJLTTF6YmdQNk9QMmx2YUF1MElOdFdWbzhBQkt3dXZEYVFxT2NTNml0VEpkUlRsSE02c1ZBRTlkNDZoODM0aXJrdDEzZy1SMncybGIxVEtBZ3lBcjZtZXdmYi1QNTNXNHVMeU9GZFhTbEpZbkZsUG00Y1B5WTZXaS1Mb09UbEM2SldBOHRQRVo0VEkwVUdqbHZ5TDVfN3JTQ0prY3Q?oc=5",
-      "description": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health–Funded Prostate Cancer Study GlobeNewswire",
+      "description": "OTraces Selects Labcorp to Perform Biomarker Testing for Florida Department of Health-Funded Prostate Cancer Study The Manila Times",
       "source": "GlobeNewswire",
       "source_url": "https://www.globenewswire.com",
       "source_domain": "globenewswire.com",
@@ -4165,9 +4203,15 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1RyM04xTW5YZ05QVHNWU1Y3Yllza3lmM3hxMjBTZ2NhcXppTFdMQ29fczJRajNPUFVhWkxtUGZuek1ZTlRYeE81YnNSOXZDeUhDNFl2QzU1aTlPSTZsc0VnWTRETW1Ib3BBUnBkQjdLWXVqOWhMaFlfdlROaHV5c1A1SUJFbXFaeWxGejBpS21tZl9tM3pSWWR2WW54QjdVYklhcg?oc=5",
           "domain": "finance.yahoo.com",
           "published_at": "2026-11-18T13:30:00+00:00"
+        },
+        {
+          "name": "The Manila Times",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbFFfM0N4WWlMNXQwbXU4aGRfNUp6ck9fZUlsZ0xjTDdpdDlIWHhRZzY5VklkMVdCS0xZR0owVEhNUkRXRC1GcEx6V3ZNdnJvRnZlSDEtV2VBRklqUk5CT3FDMDcyMy1QOXRlM0RjcjZON1p4cDJEZGNLM1YwdjR5c1N3ZDBFUmU4RWdvb0M5b1dJVW5ValJvaWdHeU9vZnZFajJCRDJVLWdXTHBZbEUxNjljQ0JzaTRybklWMHhzYU0yZzBVTGdHWGJEc0pTUm5hRHFFWU1QMXRRYkVXQ0JjNE1JNzduSXloemRNX1AzQWFBOHhpblAzWkYzTXBZTXZvOU1ZMGRaSnpXYmx3aFlmRVBjaTVJeGvSAZwCQVVfeXFMUFB0VU1kdWtPRTlTNnVCT3B1UnRiajhiZXZtRmFLdmYycjNaMVh5cERlMWlRazM4N1BtekZXVTR3aWxpc3NBcW1wZllnNEVsclN4T09iZFNpTzVFa25ZQmV5NFFtM3dlYzJ3VE9uR2paRHZnbE1OTzNTQU5pczd4WWI4QVBWXzlZcWZ4TS1IQkpRTFY1dkMycTZLamZtYnlMby0yWXllM29aSFQ5aHlYcUoxbFYydkZjZ0dEVm15dnVGWEZWWWZiQzdfNEN2WW1EMmJDNVNFZ2hkeW80ekkxTFpPNG5NYmpXYk5hZHl5cGdXVUJzT0ZuaE5xZTNUalFsN1dIZGFuN0pocEpJcWxqakMtT0twWGJCYXZPMFM?oc=5",
+          "domain": "manilatimes.net",
+          "published_at": "2026-11-18T13:33:06+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "biomarker cancer department florida funded health otraces perform prostate selects study testing"
     },
     {
@@ -15487,10 +15531,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 65,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-18T12:17:00+05:30",
-  "next_update_display": "18 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-19T00:17:00+05:30",
+  "next_update_display": "19 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }
