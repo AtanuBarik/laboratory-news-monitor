@@ -1,13 +1,155 @@
 {
-  "generated_at": "2026-12-18T18:55:16.829684+05:30",
-  "generated_at_display": "18 Dec 2026, 6:55 PM IST",
-  "item_count": 515,
-  "raw_relevant_item_count": 679,
-  "duplicates_merged": 99,
-  "failures": [
-    "Mayo Clinic Laboratories: HTTP Error 429: Too Many Requests"
-  ],
+  "generated_at": "2026-12-19T03:57:48.355038+05:30",
+  "generated_at_display": "19 Dec 2026, 3:57 AM IST",
+  "item_count": 521,
+  "raw_relevant_item_count": 682,
+  "duplicates_merged": 94,
+  "failures": [],
   "items": [
+    {
+      "id": "bb80fae7c3f2e7acf80d",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says over 2 million people hit by October data breach",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
+      "description": "Quest Diagnostics says over 2 million people hit by October data breach WSAU",
+      "source": "WSAU",
+      "source_url": "https://wsau.com",
+      "source_domain": "wsau.com",
+      "published_at": "2026-12-18T22:20:18+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "WSAU",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
+          "domain": "wsau.com",
+          "published_at": "2026-12-18T22:20:18+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "breach data hit million october over people"
+    },
+    {
+      "id": "ff9bd9220b4122218e57",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
+      "description": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-18T21:48:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-18T21:48:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "affecting discloses incident lab manager quanum security services system"
+    },
+    {
+      "id": "21aeb9d084057c00fe81",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
+      "description": "Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people Crypto Briefing",
+      "source": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com",
+      "source_domain": "cryptobriefing.com",
+      "published_at": "2026-12-18T21:15:31+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
+          "domain": "cryptobriefing.com",
+          "published_at": "2026-12-18T21:15:31+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "cyberattack data exposed have may million october people"
+    },
+    {
+      "id": "0b483b4c2a86f562181f",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says breach has not materially disrupted business operations",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHF4SlpyN0ZpZi0wdzZWUU1lSUFOM1FCcFB0LWVWS0tFR0NwMFhVMzJUWnBWZW95b3hONkRNQUk2b3dZdnU0azVaSlNtZldEYjdoeHR4eFJTZ2lxMzFMVFVENEIwaE9jYzFRLV9HeTM0alY4bmJETlR2MTAyMXRFbzFRTDhaUjBJRThSNXZCVWhnV1JlY2duOUVBNmptZUZvcG1qMVRPb1htRkpza3VPMnprQ09QMXg2a0RzZDFJSTNyckVPTGUw?oc=5",
+      "description": "Quest Diagnostics says breach has not materially disrupted business operations TipRanks",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "source_domain": "tipranks.com",
+      "published_at": "2026-12-18T21:10:27+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUHF4SlpyN0ZpZi0wdzZWUU1lSUFOM1FCcFB0LWVWS0tFR0NwMFhVMzJUWnBWZW95b3hONkRNQUk2b3dZdnU0azVaSlNtZldEYjdoeHR4eFJTZ2lxMzFMVFVENEIwaE9jYzFRLV9HeTM0alY4bmJETlR2MTAyMXRFbzFRTDhaUjBJRThSNXZCVWhnV1JlY2duOUVBNmptZUZvcG1qMVRPb1htRkpza3VPMnprQ09QMXg2a0RzZDFJSTNyckVPTGUw?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-18T21:10:27+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "breach business disrupted has materially not operations"
+    },
+    {
+      "id": "435dbe92f67ce346ef45",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics data breach affects 2.45 million patients",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5",
+      "description": "Quest Diagnostics data breach affects 2.45 million patients StreetInsider",
+      "source": "StreetInsider",
+      "source_url": "https://www.streetinsider.com",
+      "source_domain": "streetinsider.com",
+      "published_at": "2026-12-18T21:04:54+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5",
+          "domain": "streetinsider.com",
+          "published_at": "2026-12-18T21:04:54+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "affects breach data million patients"
+    },
+    {
+      "id": "6b105be0bb1243c6f052",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
+      "description": "Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-18T21:01:25+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-18T21:01:25+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "data incident million notifies patient people"
+    },
     {
       "id": "f048d479c74774852120",
       "company": "Sonic Healthcare",
@@ -615,9 +757,15 @@
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWkN4cW0tQ2UtZEUzQzE0ZGpoTEdoVV9kRjlFVkdLdjQtd0x6LWtIbmVZRUo2OHZIeHZPd1BXS2doVE9JblJfM1NUdFA0OE1laVp2VjBPY0wzeGNjZF9vc3pMc0pXcjVpYTlRVVRpSG5VUjM4ZEhqRFhCWHF0dHJPSTZGeXBSd1dhVElKbW5rbDE0NEVRYk1Pajg4WVdfR0hFVEp6Y21MRk5OVkNHZTBQbHdfdjRyMnBIdURoOWFmdTU3S0stLVQ3XzdackR2LWJqNjRXeU4xVnp6WEtSRmd3N1JvUUtTTk5wOXdGZTVwcE04djNsb01Mdkln0gH6AUFVX3lxTE5aQ3hxbS1DZS1kRTNDMTRkamhMR2hVX2RGOUVWR0t2NC13THota0huZVlFSjY4dkh4dk93UFdLZ2hUT0luUl8zU1R0UDQ4TWVpWnZWME9jTDN4Y2NkX29zekxzSldyNWlhOVFVVGlIblVSMzhkSGpEWEJYcXR0ck9JNkZ5cFJ3V2FUSUptbmtsMTQ0RVFiTU9qODhZV19HSEVUSnpjbUxGTk5WQ0dlMFBsd192NHIycEh1RGg5YWZ1NTdLSy0tVDdfN1pyRHYtYmo2NFd5TjFWenpYS1JGZ3c3Um9RS1NOTnA5d0ZlNXBwTTh2M2xvTUx2SWc?oc=5",
           "domain": "newswise.com",
           "published_at": "2026-12-14T15:35:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclpMczc5UkZwZEN1WlNRSEZVZDRkSFBMWjVsZzBTMnRCT1MzWloya3MxdE12YVdNX1NLR2JaaHdRcjdXR0RpV3pHN3MwdzBNbE9VX3VHZ1BGSmF0RlY5YTZSQjVJU05EdGJhQzQxRW5nb0Q1SXJkNkFRWmg5TkhxczFFUzZXdTh5Mjc3bmQwYnlLZWlFZXFVYjByRmowX3l5d25EXzV1M1JOOWJ5eGRZ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-14T15:21:00+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "acclinate cardiometabolic clinical collaboration patient recruitment support trials"
     },
     {
@@ -3873,9 +4021,15 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkQ4X0ozZUMyaGNvaXY0aHA0dFkyMk1EdUhzSTVNcjBSbGlvWXhJMy1xeUVJczNQcHE0UFhMLUYyZF9MWG16dy1ld3RjWG1VY0g1anFvWkdmN3QzaWRYMmxsdy04bk5KYzlPc0VPQ25uNFRXcENXaVdHN0w3VVgtWEN4cUJxcS1KZHdtZEdEdzNpUDBRT0o3R1JnZXMtQXNaUGhucmdzZjhNUUdmcW0tWC1rckdMQQ?oc=5",
           "domain": "au.investing.com",
           "published_at": "2026-11-23T15:38:17+00:00"
+        },
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnctV1ItdVBfbC1pdTFUVHZIb3ZoZ3hmNkdRNWhPN2dMMGhDN2hwbW9kbUYtUWQ3UGtuWW5oc1Y2cVE4Ylc1QlFFSFZxT3pxM0pmY0tyQzRFNk5SNThNTkFIRDNnUTBxbEVhSjNrZjExd2ZUT1doZEZENnVZUmdJRndrZWY1VGxveGtCa1l2eEdmZXh3S3VQTnlDU2YzMXhBQ0tUWFo3UHd2OXlScW9FT28tVFpaQQ?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-11-23T15:40:03+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "263 all high hits stock time usd"
     },
     {
@@ -15531,10 +15685,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 67,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-19T00:17:00+05:30",
-  "next_update_display": "19 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-19T06:17:00+05:30",
+  "next_update_display": "19 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

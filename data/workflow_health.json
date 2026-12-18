@@ -1,18 +1,16 @@
 {
-  "last_run_at": "2026-12-18T18:55:21.766454+05:30",
-  "last_run_display": "18 Dec 2026, 6:55 PM IST",
-  "next_update_at": "2026-12-19T00:17:00+05:30",
-  "next_update_display": "19 Dec 2026, 12:17 AM IST",
+  "last_run_at": "2026-12-19T03:57:53.964685+05:30",
+  "last_run_display": "19 Dec 2026, 3:57 AM IST",
+  "next_update_at": "2026-12-19T06:17:00+05:30",
+  "next_update_display": "19 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST",
-  "news_item_count": 515,
-  "raw_relevant_item_count": 679,
-  "duplicates_merged": 99,
-  "fetch_failures": [
-    "Mayo Clinic Laboratories: HTTP Error 429: Too Many Requests"
-  ],
+  "news_item_count": 521,
+  "raw_relevant_item_count": 682,
+  "duplicates_merged": 94,
+  "fetch_failures": [],
   "chatgpt_queue_count": 30,
-  "chatgpt_remaining_unsummarized": 515,
+  "chatgpt_remaining_unsummarized": 521,
   "email_status": "awaiting_chatgpt_summaries",
   "email_summary_provider": "Awaiting ChatGPT Scheduled Task",
-  "last_email_check": "18 Dec 2026, 12:38 PM IST"
+  "last_email_check": "18 Dec 2026, 7:50 PM IST"
 }
