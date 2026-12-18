@@ -1,27 +1,79 @@
 {
-  "generated_at": "2026-12-18T04:01:14.190826+05:30",
-  "generated_at_display": "18 Dec 2026, 4:01 AM IST",
-  "item_count": 512,
-  "raw_relevant_item_count": 677,
+  "generated_at": "2026-12-18T11:26:32.071558+05:30",
+  "generated_at_display": "18 Dec 2026, 11:26 AM IST",
+  "item_count": 514,
+  "raw_relevant_item_count": 681,
   "duplicates_merged": 100,
-  "failures": [
-    "ARUP Laboratories: HTTP Error 429: Too Many Requests"
-  ],
+  "failures": [],
   "items": [
     {
-      "id": "42aaace74ac20349da98",
+      "id": "f048d479c74774852120",
+      "company": "Sonic Healthcare",
+      "title": "Sonic Healthcare: ASX 100 Pathology Group Keeps Service Demand and Product Delivery in Focus",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQTlyODRuS2JFaXY5Mmo5VS1ZQ3hnLVZVVWUxdmV5ZHU1dTFjT3VfUUFqNG1vNndDeExRRUIyV1d6ZzdnQWVyS1N0eGVCbTR2TDI4ZDI4Q182LW14QnBHaUhQOHFvbXFTNmxycU44YkpmOElYRUVlT1dya2Y0SktMRjdqOFljSm84bElkcWFXalg0OHpQeVdEMzdYSEljOUs3Wl9yUWFiTGdFR0RQSm1hT2tqbTh5RklVODZ0eGF1MnQweDljamF1RnYzOGhIanFuT2J2amtDelprY21u?oc=5",
+      "description": "Sonic Healthcare (ASX:SHL): ASX 100 Pathology Group Keeps Service Demand and Product Delivery in Focus Kalkine Media",
+      "source": "Kalkine Media",
+      "source_url": "https://kalkinemedia.com",
+      "source_domain": "kalkinemedia.com",
+      "published_at": "2026-12-18T05:07:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQTlyODRuS2JFaXY5Mmo5VS1ZQ3hnLVZVVWUxdmV5ZHU1dTFjT3VfUUFqNG1vNndDeExRRUIyV1d6ZzdnQWVyS1N0eGVCbTR2TDI4ZDI4Q182LW14QnBHaUhQOHFvbXFTNmxycU44YkpmOElYRUVlT1dya2Y0SktMRjdqOFljSm84bElkcWFXalg0OHpQeVdEMzdYSEljOUs3Wl9yUWFiTGdFR0RQSm1hT2tqbTh5RklVODZ0eGF1MnQweDljamF1RnYzOGhIanFuT2J2amtDelprY21u?oc=5",
+          "domain": "kalkinemedia.com",
+          "published_at": "2026-12-18T05:07:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "100 delivery demand focus keeps pathology product service"
+    },
+    {
+      "id": "e76b070de28fac132542",
+      "company": "Sonic Healthcare",
+      "title": "Ramsay Health Care vs Sonic Healthcare: Which healthcare stock is better value?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVQ2VlNWOC1hZkxrcDZKVDlsX3JoN2tpaWxlMlltSDRQbkI4b0NVMzRxeDdaMzlJVDNRQ0I4NU1VLWRyTnJFZ01aa0VVTzdLbUJSckw2NHdXek5TbmRUMnNBVE52X0dieWtTSTdzaVVBeWlPMWdtSDFxZlF2bzFyUWJjLTktV0RsdjRmRXVjUURRVjJheUdQbnVOVzBhS1ZaTHlqdA?oc=5",
+      "description": "Ramsay Health Care vs Sonic Healthcare: Which healthcare stock is better value? London School of Business and Research (LSBR)",
+      "source": "London School of Business and Research (LSBR)",
+      "source_url": "https://www.lsbr.uk",
+      "source_domain": "lsbr.uk",
+      "published_at": "2026-12-17T17:28:44+00:00",
+      "published_display": "17 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "London School of Business and Research (LSBR)",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVQ2VlNWOC1hZkxrcDZKVDlsX3JoN2tpaWxlMlltSDRQbkI4b0NVMzRxeDdaMzlJVDNRQ0I4NU1VLWRyTnJFZ01aa0VVTzdLbUJSckw2NHdXek5TbmRUMnNBVE52X0dieWtTSTdzaVVBeWlPMWdtSDFxZlF2bzFyUWJjLTktV0RsdjRmRXVjUURRVjJheUdQbnVOVzBhS1ZaTHlqdA?oc=5",
+          "domain": "lsbr.uk",
+          "published_at": "2026-12-17T17:28:44+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "better care health ramsay stock value which"
+    },
+    {
+      "id": "f187c6c5687e452eec94",
       "company": "Labcorp",
       "title": "Ballad Health, Labcorp expand partnership to enhance laboratory services",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjB0U2F3TTl1WjZ5UE1Qak5TMkQ3VGUtZEVoREpNaUlJZG40TU1VOU9iVHViaTA0WUdxWU1fcmxtTlJyM3c0WGVSdTNyM3JrMlVGQTQzbTJUR0VVMTZLQm1zbFBoWVdDLVpiVzdZeFU0bnhWMnlMeXNRQ0xjdzhyR2dybG1ZVmptSTBXNlVlUkQ0eDRTOU9VU2RnMldrTWNXcVhLVl8xMXNHVUpuN2NpVkZoXzJaZWNYLWFmUXktQ3hfckdNQndoN3hLendFc0RxSlNvVjA0aE9WclFqYjlYZVoxRE8tZnFvenNEaUJ4UFZQVU9aRU41NVNacmFqQTg?oc=5",
       "description": "Ballad Health, Labcorp expand partnership to enhance laboratory services Elizabethton Star",
       "source": "Elizabethton Star",
       "source_url": "https://elizabethton.com",
       "source_domain": "elizabethton.com",
-      "published_at": "2026-12-17T16:19:39+00:00",
+      "published_at": "2026-12-17T14:04:52+00:00",
       "published_display": "17 Dec 2026",
       "category": "Partnership, M&A",
       "official_source": false,
       "sources": [
+        {
+          "name": "Elizabethton Star",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjB0U2F3TTl1WjZ5UE1Qak5TMkQ3VGUtZEVoREpNaUlJZG40TU1VOU9iVHViaTA0WUdxWU1fcmxtTlJyM3c0WGVSdTNyM3JrMlVGQTQzbTJUR0VVMTZLQm1zbFBoWVdDLVpiVzdZeFU0bnhWMnlMeXNRQ0xjdzhyR2dybG1ZVmptSTBXNlVlUkQ0eDRTOU9VU2RnMldrTWNXcVhLVl8xMXNHVUpuN2NpVkZoXzJaZWNYLWFmUXktQ3hfckdNQndoN3hLendFc0RxSlNvVjA0aE9WclFqYjlYZVoxRE8tZnFvenNEaUJ4UFZQVU9aRU41NVNacmFqQTg?oc=5",
+          "domain": "elizabethton.com",
+          "published_at": "2026-12-17T14:04:52+00:00"
+        },
         {
           "name": "Elizabethton Star",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5",
@@ -29,7 +81,7 @@
           "published_at": "2026-12-17T16:19:39+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "ballad enhance expand health partnership services"
     },
     {
@@ -1875,30 +1927,6 @@
       "event_signature": "access adds chatgpt lab results testing through"
     },
     {
-      "id": "6dd10909a406c5b54838",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics test found tumour DNA before relapse",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5",
-      "description": "Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine",
-      "source": "Mugglehead Investment Magazine",
-      "source_url": "https://mugglehead.com",
-      "source_domain": "mugglehead.com",
-      "published_at": "2026-12-09T20:11:45+00:00",
-      "published_display": "09 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Mugglehead Investment Magazine",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5",
-          "domain": "mugglehead.com",
-          "published_at": "2026-12-09T20:11:45+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "before dna found relapse test tumour"
-    },
-    {
       "id": "5f4aa47d743bb72d4345",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics reports results from its ctDNA liquid biopsy test study",
@@ -1957,6 +1985,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "275 equal fargo gets rating stock target weight wells"
+    },
+    {
+      "id": "6dd10909a406c5b54838",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics test found tumour DNA before relapse",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5",
+      "description": "Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine",
+      "source": "Mugglehead Investment Magazine",
+      "source_url": "https://mugglehead.com",
+      "source_domain": "mugglehead.com",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Mugglehead Investment Magazine",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5",
+          "domain": "mugglehead.com",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "before dna found relapse test tumour"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -15435,10 +15487,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 67,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-18T06:17:00+05:30",
-  "next_update_display": "18 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-18T12:17:00+05:30",
+  "next_update_display": "18 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }

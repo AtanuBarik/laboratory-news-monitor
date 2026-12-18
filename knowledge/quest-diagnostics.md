@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 18 Dec 2026, 4:01 AM IST
+- **Repository generated:** 18 Dec 2026, 11:26 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -460,19 +460,7 @@
 
 **Feed description:** Form 4 QUEST DIAGNOSTICS INC For: Dec 07 Filed by: Plewman Patrick StreetInsider
 
-## 38. Quest Diagnostics test found tumour DNA before relapse
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 09 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Mugglehead Investment Magazine: https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5
-
-**Feed description:** Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine
-
-## 39. Quest Diagnostics reports results from its ctDNA liquid biopsy test study
+## 38. Quest Diagnostics reports results from its ctDNA liquid biopsy test study
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -484,7 +472,7 @@
 
 **Feed description:** Quest Diagnostics reports results from its ctDNA liquid biopsy test study TipRanks
 
-## 40. Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo
+## 39. Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 09 Dec 2026
@@ -497,6 +485,18 @@
   - Moomoo: https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRoOENZQXl2dDRPZVo0bFhyOFp2VFZKZi1DYjdQcUphVFFKT1N2bTUzeTdSWGNMZDI1Zm81UjRueHVmZElHOWVZUjJLbHpHLVVhc05JV0xveFpJa0xYWHprSDZJNld1NjJyNktjbm1oeW5oVXJTd05SN0RpU0xqbjJ5OVNCNUp6WUEySWhjLVBqU3BEVGZlQ3BYcXlxWGZvSDNYTA?oc=5
 
 **Feed description:** Quest Diagnostics stock gets Equal Weight rating, $275 target from Wells Fargo Investing.com India
+
+## 40. Quest Diagnostics test found tumour DNA before relapse
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 09 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Mugglehead Investment Magazine: https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5
+
+**Feed description:** Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine
 
 ## 41. Quest Diagnostics stock price, news, quote and history
 
