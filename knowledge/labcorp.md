@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 19 Dec 2026, 3:57 AM IST
+- **Repository generated:** 19 Dec 2026, 11:15 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -242,35 +242,7 @@
 
 **Feed description:** Labcorp partners with FGI on prenatal genetic screening platform StreetInsider
 
-## 20. Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents
-
-- **Company:** Labcorp
-- **Publication date:** 10 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 5
-- **Official source involved:** No
-- **Sources:**
-  - PR Newswire: https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTFseGlMQkotMmZRX0dmOS1jNVN2UnZlM3RGUnNFWVdpU1RWUGVMbEtjV2RZSFNxUmJKMWxodm1pLWpwb1YtWXo2RTJWTkFLcTRET1B6NVpKRWxudXlOVWNMMUotYmd0cTlpN25LM0M1VnJEcTYxUWNSOFVqbUpDZ0pZaUtRbG1PMVRMR1dIbXIzVWJ4bHkyaENQQWY4MVlMbERfNDRnMFJCMEo4Zk5XUTlHWTJKcTRyUWlCSVFTckZTdVZDSFUtcDhJb2NDd0NUUmNwbU9tMHhEbi1DSV9yUGdfMXV6cnA2UXExYnQ5aDVDeXhrNm1jbS1kU1loQmsxWGJWZnF3?oc=5
-  - Nasdaq: https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5
-  - Fierce Biotech: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RPWlo2U1hZc2FOM2E0VHRrOU1hTURUNE9tV0VYbTdzbmZvS1FEbk5WM19hb3lPQ3d3U2g3Nkt5NngyMC1sUGZCU2ZRelpZbk1pRi1wblNQdWQ4WkxQNndmc0pnUENNa09hZnlmMU5aVmtjMlE0a2NLQS1yOXcyU01kLXpmNVh5c3FuelduakVlUXp4Y3laZkxsOHZqRTduTExaUUIyTS1SZDhoRjhaNGxoXzRDVkE?oc=5
-  - Wisevoter: https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5
-  - Morningstar: https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5
-
-**Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
-
-## 21. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
-
-- **Company:** Labcorp
-- **Publication date:** 10 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Fierce Biotech: https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEY4NHRhSnptSGlmMEMwSGhWVUpkallQYnFpY09UcUtDUEZMa2RvUHJpUEJ4b3VJWnlWbmJwWkladGEtQ01qTjZGVHRXU3N2OElXNEkzeENPaWpxTWNnYjEtamJ2YU5fal90c250WF8wbXBoVjhOUnQ2ZTgweXpsaHRQUkFkeWJnZDdUZUs0ZEw2S041WGNTQUZUTDhxRnlk?oc=5
-
-**Feed description:** Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech
-
-## 22. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
+## 20. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -285,7 +257,7 @@
 
 **Feed description:** Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT Digital Health News
 
-## 23. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
+## 21. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -299,7 +271,7 @@
 
 **Feed description:** Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research
 
-## 24. ChatGPT Health Now Reads Labcorp and Quest Lab Results
+## 22. ChatGPT Health Now Reads Labcorp and Quest Lab Results
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -310,6 +282,34 @@
   - Yahoo Tech: https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0tGcGhYYUtCTEdPRW5BZFhYb1RSUWxMUUd2YlNtazBPei1UeUdiUzlfOUp3c1JYUDY2WHNaRm9XZWhiWllhak1XblFFNUNoSms2SnozWEMzd0ttZkhyWWZhOFNrWERKbXUtRV9iSjZCMk1FNFh0UmFEOVNld3dCMFE1YzNyMzNhSlhDUENfNkZQUGVm?oc=5
 
 **Feed description:** ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech
+
+## 23. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
+
+- **Company:** Labcorp
+- **Publication date:** 10 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Fierce Biotech: https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEY4NHRhSnptSGlmMEMwSGhWVUpkallQYnFpY09UcUtDUEZMa2RvUHJpUEJ4b3VJWnlWbmJwWkladGEtQ01qTjZGVHRXU3N2OElXNEkzeENPaWpxTWNnYjEtamJ2YU5fal90c250WF8wbXBoVjhOUnQ2ZTgweXpsaHRQUkFkeWJnZDdUZUs0ZEw2S041WGNTQUZUTDhxRnlk?oc=5
+
+**Feed description:** Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech
+
+## 24. Labcorp, First Genomic Insights Join To Develop Next-Generation Of Prenatal Genetic Screening
+
+- **Company:** Labcorp
+- **Publication date:** 10 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 5
+- **Official source involved:** No
+- **Sources:**
+  - Nasdaq: https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5
+  - PR Newswire: https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTFseGlMQkotMmZRX0dmOS1jNVN2UnZlM3RGUnNFWVdpU1RWUGVMbEtjV2RZSFNxUmJKMWxodm1pLWpwb1YtWXo2RTJWTkFLcTRET1B6NVpKRWxudXlOVWNMMUotYmd0cTlpN25LM0M1VnJEcTYxUWNSOFVqbUpDZ0pZaUtRbG1PMVRMR1dIbXIzVWJ4bHkyaENQQWY4MVlMbERfNDRnMFJCMEo4Zk5XUTlHWTJKcTRyUWlCSVFTckZTdVZDSFUtcDhJb2NDd0NUUmNwbU9tMHhEbi1DSV9yUGdfMXV6cnA2UXExYnQ5aDVDeXhrNm1jbS1kU1loQmsxWGJWZnF3?oc=5
+  - Fierce Biotech: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RPWlo2U1hZc2FOM2E0VHRrOU1hTURUNE9tV0VYbTdzbmZvS1FEbk5WM19hb3lPQ3d3U2g3Nkt5NngyMC1sUGZCU2ZRelpZbk1pRi1wblNQdWQ4WkxQNndmc0pnUENNa09hZnlmMU5aVmtjMlE0a2NLQS1yOXcyU01kLXpmNVh5c3FuelduakVlUXp4Y3laZkxsOHZqRTduTExaUUIyTS1SZDhoRjhaNGxoXzRDVkE?oc=5
+  - Wisevoter: https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5
+  - Morningstar: https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5
+
+**Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
 
 ## 25. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
 

@@ -1,17 +1,149 @@
 {
-  "generated_at": "2026-12-19T03:57:48.355038+05:30",
-  "generated_at_display": "19 Dec 2026, 3:57 AM IST",
-  "item_count": 521,
-  "raw_relevant_item_count": 682,
-  "duplicates_merged": 94,
+  "generated_at": "2026-12-19T11:15:15.313309+05:30",
+  "generated_at_display": "19 Dec 2026, 11:15 AM IST",
+  "item_count": 527,
+  "raw_relevant_item_count": 698,
+  "duplicates_merged": 104,
   "failures": [],
   "items": [
+    {
+      "id": "39f18d123274cd2f8692",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
+      "description": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data Inquisitr",
+      "source": "Inquisitr",
+      "source_url": "https://www.inquisitr.com",
+      "source_domain": "inquisitr.com",
+      "published_at": "2026-12-19T00:08:45+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Inquisitr",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
+          "domain": "inquisitr.com",
+          "published_at": "2026-12-19T00:08:45+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "about breach data exposed have may million notifies people that"
+    },
+    {
+      "id": "9b35f65087d85edd6735",
+      "company": "Quest Diagnostics",
+      "title": "Massive Healthcare Data Breach: Hackers Access Quest Diagnostics System, 2.45 Million Affected",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdHFvN05MdXZJMW1BUURYTTIwbWlqTk9oaUF6alRWMzFzZlJJUGZLelRGeENBQU5iRldKcWR6LUZ0cE9Bb1JYdXh6NVR1dkhfS1pyUHh4VjVYNTg4MWdxRWtKeFl2TnlQMW5rSkpHYUIydlp6cmZ0RFM5NnBzTFlvMlNEMjFtdmc1akFuWnpmMGI4QXNVa2dhc1F3NzFqUmhicTJKdUtiQTd1QkFYSm1TU1kyWDM3Zjd3RU15MEZNd1ZxOWRnYXd0UkVJUWdGR3RtMVhpeFhXNGdZN01D0gHiAUFVX3lxTE5vOHVfc29GYkFBblZURm53T18xOUhPWXgyaHN1T1p6Z0l5LUJ2bThsN1dwdkZsZWxaM1pneklXVTNfSXlyUWRLdGMxR2d4eS03VVN2N0UwUEoyM2pGdkdVV204SEJ6eVR0V0ZEclEtT0E0NE9BQ0xUZ2RVVlRnTmZScG5SOXBvU1FNSTJSOVpvWjlETGpoY3pib2hoSWZFb0F1XzVhZFFQdmdWQWlqUVdHNVdNMkd4d3RXRkpGS0xmckFkNXZLQ3VQb2FfOVo1eVdtODVvTnh6UUdnUC11SmQya1E?oc=5",
+      "description": "Massive Healthcare Data Breach: Hackers Access Quest Diagnostics System, 2.45 Million Affected Times Now",
+      "source": "Times Now",
+      "source_url": "https://www.timesnownews.com",
+      "source_domain": "timesnownews.com",
+      "published_at": "2026-12-19T00:02:33+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Times Now",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdHFvN05MdXZJMW1BUURYTTIwbWlqTk9oaUF6alRWMzFzZlJJUGZLelRGeENBQU5iRldKcWR6LUZ0cE9Bb1JYdXh6NVR1dkhfS1pyUHh4VjVYNTg4MWdxRWtKeFl2TnlQMW5rSkpHYUIydlp6cmZ0RFM5NnBzTFlvMlNEMjFtdmc1akFuWnpmMGI4QXNVa2dhc1F3NzFqUmhicTJKdUtiQTd1QkFYSm1TU1kyWDM3Zjd3RU15MEZNd1ZxOWRnYXd0UkVJUWdGR3RtMVhpeFhXNGdZN01D0gHiAUFVX3lxTE5vOHVfc29GYkFBblZURm53T18xOUhPWXgyaHN1T1p6Z0l5LUJ2bThsN1dwdkZsZWxaM1pneklXVTNfSXlyUWRLdGMxR2d4eS03VVN2N0UwUEoyM2pGdkdVV204SEJ6eVR0V0ZEclEtT0E0NE9BQ0xUZ2RVVlRnTmZScG5SOXBvU1FNSTJSOVpvWjlETGpoY3pib2hoSWZFb0F1XzVhZFFQdmdWQWlqUVdHNVdNMkd4d3RXRkpGS0xmckFkNXZLQ3VQb2FfOVo1eVdtODVvTnh6UUdnUC11SmQya1E?oc=5",
+          "domain": "timesnownews.com",
+          "published_at": "2026-12-19T00:02:33+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access affected breach data hackers massive million system"
+    },
+    {
+      "id": "5f147de50a616583699e",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5",
+      "description": "Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women NewsBreak: Local News & Alerts",
+      "source": "KSHB 41 Kansas City",
+      "source_url": "https://www.kshb.com",
+      "source_domain": "kshb.com",
+      "published_at": "2026-12-18T23:31:25+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "KSHB 41 Kansas City",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5",
+          "domain": "kshb.com",
+          "published_at": "2026-12-18T23:31:25+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQk9NZ0g2Y0FOd3J3b0J0QXhKWGR1aTM5ODBFR2YxUDl2UkpYVVlZaGtoYmVKLTduQXdXN2dkTFJ1MUF4VWVrOERIQzNTZVB0Rm9kUkFvT1lTblh3UF9MYV8yaFFMMVFXT3h0VjdtQm5hY0ZGT1ZmekhiUklBeUE2R190QWJuV3NTNDFFMG9JQ3JvNG1jd2ZiUEJyTTFoNGx0WEUwZ3EzOXp4dFF3SGk5eFhIeERqa0VkZHZaZU5tNWtMbGtSNHQ0VlRFR3dBb05VeDh2bzBmTXVvZnFJTC14WnV1X1o?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-19T00:09:01+00:00"
+        },
+        {
+          "name": "KSHB 41 Kansas City",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk5Eb3R0U3RDa0RFcUN6SmxIVVlfSDNtSlRaSDF3d09VR0w3ekdCUzR4dnNIekI0M2UxaVZncWw3MTRtS3dUNF84MHR2ZlJNQjByd082RTdxLWlMZjFFNjc2c2NIdFRxRXJhbGh4UHN5SURyWGRNWVZjcExJLUtMT1J0S2hqRG1MNlVEWDFNMUNoU0dZckExQVpjRmNVMUVlYnBqOG00dkFiTnJYQmZCWElDQmphd1B1MmJlR3RMSXZpVGhtdXZmSnIxcm84cFpIRHg4SW1vcDRxZk9uUE1LN1V4NA?oc=5",
+          "domain": "kshb.com",
+          "published_at": "2026-12-19T02:51:47+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "home hpv lab lenexa release screening set test women"
+    },
+    {
+      "id": "80a2328d63ebc2a11fab",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics reports unauthorized access to its Quanum lab services manager system and notifies about 2.45 million affected individuals",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUEk1Tm5aVTczd214VW0zOW9pMlg2d2p2dUxFb0d1TzNNMEtmckRaSy12OW43M3p2ejV4MzAxbUZ6STdSbkMtRzBYMUZGTFZkNHFST05YcGRBWWZ5RkxqZksxNnZsZHRJNVRYVFlRbUZVdjBCVndmeWlfYlg1b2pIQk5SVnlrSW1tZGVBZ3NEZFU1MFpyZ0NZeVBSOERhbmwxOGd6X2lMOTlDT2h5ZWZaTDhvcFplZjUzYk1OaUJ5Zm1nbFRIcUpuajJqLUJhQjZnb01VbXFyLUpod0x6eFM3dFBjYXkzeWM2?oc=5",
+      "description": "Quest Diagnostics reports unauthorized access to its Quanum lab services manager system and notifies about 2.45 million affected individuals marketscreener.com",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-12-18T23:19:04+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUEk1Tm5aVTczd214VW0zOW9pMlg2d2p2dUxFb0d1TzNNMEtmckRaSy12OW43M3p2ejV4MzAxbUZ6STdSbkMtRzBYMUZGTFZkNHFST05YcGRBWWZ5RkxqZksxNnZsZHRJNVRYVFlRbUZVdjBCVndmeWlfYlg1b2pIQk5SVnlrSW1tZGVBZ3NEZFU1MFpyZ0NZeVBSOERhbmwxOGd6X2lMOTlDT2h5ZWZaTDhvcFplZjUzYk1OaUJ5Zm1nbFRIcUpuajJqLUJhQjZnb01VbXFyLUpod0x6eFM3dFBjYXkzeWM2?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-18T23:19:04+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "about access affected individuals lab manager million notifies quanum services system unauthorized"
+    },
+    {
+      "id": "ac8ffe7ea49c1a0c5212",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says lab system hack exposed 2.45 million patients",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGExMTU2UTN0aFdtQ3Y0R0ozOTJObl94SE9zc1NaSWkwYTM4THh4SXBIaHVpSnBodDJGYnlkdFVPLTV5dnVRWDd6ZG9yN2JtVTlIeS1MazNmbThsUWF3dUtRcmh5U0xxVGNFUEFQTVRKN2p5eWJWeVpLeHkwMGxKOTZtQUhfNzJpa1Y5QlhpaUdOQQ?oc=5",
+      "description": "Quest Diagnostics says lab system hack exposed 2.45 million patients MLQ.ai",
+      "source": "MLQ.ai",
+      "source_url": "https://mlq.ai",
+      "source_domain": "mlq.ai",
+      "published_at": "2026-12-18T22:41:04+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGExMTU2UTN0aFdtQ3Y0R0ozOTJObl94SE9zc1NaSWkwYTM4THh4SXBIaHVpSnBodDJGYnlkdFVPLTV5dnVRWDd6ZG9yN2JtVTlIeS1MazNmbThsUWF3dUtRcmh5U0xxVGNFUEFQTVRKN2p5eWJWeVpLeHkwMGxKOTZtQUhfNzJpa1Y5QlhpaUdOQQ?oc=5",
+          "domain": "mlq.ai",
+          "published_at": "2026-12-18T22:41:04+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "exposed hack lab million patients system"
+    },
     {
       "id": "bb80fae7c3f2e7acf80d",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says over 2 million people hit by October data breach",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
-      "description": "Quest Diagnostics says over 2 million people hit by October data breach WSAU",
+      "description": "Quest Diagnostics says over 2 million people hit by October data breach SRN News",
       "source": "WSAU",
       "source_url": "https://wsau.com",
       "source_domain": "wsau.com",
@@ -25,9 +157,15 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
           "domain": "wsau.com",
           "published_at": "2026-12-18T22:20:18+00:00"
+        },
+        {
+          "name": "SRN News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2ptR0ZlQUZvWG5QanJCdXNYR0Mtd29fUUVTOHJSZjV2My0xRmZIbkNiQmljdFpCejh3RkN6Y20yNURyYXZXQzhrdjVvOERlbzhIcGFZeW5BVXRTbVZhNlJwbnN3emhrVWcySkZLUW1xUVRyLVpXTFl6eDRkeG5KRFVsck15bDJZbEgzTWVMOGgtVmhkSlBN?oc=5",
+          "domain": "srnnews.com",
+          "published_at": "2026-12-18T22:33:45+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "breach data hit million october over people"
     },
     {
@@ -107,11 +245,11 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics data breach affects 2.45 million patients",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5",
-      "description": "Quest Diagnostics data breach affects 2.45 million patients StreetInsider",
+      "description": "Quest Diagnostics breach exposes health data of 2.45 million patients BleepingComputer",
       "source": "StreetInsider",
       "source_url": "https://www.streetinsider.com",
       "source_domain": "streetinsider.com",
-      "published_at": "2026-12-18T21:04:54+00:00",
+      "published_at": "2026-12-18T21:04:31+00:00",
       "published_display": "18 Dec 2026",
       "category": "Other",
       "official_source": false,
@@ -120,10 +258,28 @@
           "name": "StreetInsider",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5",
           "domain": "streetinsider.com",
-          "published_at": "2026-12-18T21:04:54+00:00"
+          "published_at": "2026-12-18T21:04:31+00:00"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5",
+          "domain": "bleepingcomputer.com",
+          "published_at": "2026-12-18T22:41:27+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-18T22:49:40+00:00"
+        },
+        {
+          "name": "SecNews.gr",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZVdfeVhLT0RnVFI2REVEVktNcjRuQVVoZFVJQjA1NksxOGl5X0doQnBJV3o4YUQ5MWMxdkFndjVOOVQ2eWNXU2d4V2tkNDUxS2d5d1JNOUxhbTFHSzRRT2lCWTVXUTlZT0hMZDA3UWg2NlV1SXA3NTYwdW5mRW90d0xsNA?oc=5",
+          "domain": "secnews.gr",
+          "published_at": "2026-12-18T22:56:29+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 4,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -427,6 +583,30 @@
       "event_signature": "acclinate cardiometabolic launch pilot recruitment support trial"
     },
     {
+      "id": "8f47dc95fe2a900123b3",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Announces Laboratory Test Panel Distribution Through Apple Health App",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNemN4cEdZVjFVMGpjaVpVb2h1WTlWdkxnejlOU2dwN3ZMVHUwRnF5ZGdJbDhXaFJWeVg1V1l6V2g2REdYQVg4dHlvVmw3d1E2WlJVT0tlRTZ5Q1ZtTHhub1I3RkVVYmk2TWdWaGpXSTNaWGg0NkFyRDFWMEdCZ0ZuQk0taGlBRWpvMDBicVpVWUlodkVZcXF1cjhEZGFObF9YQ3pfMzRrT2NGZ1VyUDFmWWZhYUJheXpzQ3ZmYUQzY3pFTlJlRkxGdU1wV3pIZUpNVTl4LV9Sdw?oc=5",
+      "description": "Quest Diagnostics Announces Laboratory Test Panel Distribution Through Apple Health App marketscreener.com",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-12-15T16:07:13+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNemN4cEdZVjFVMGpjaVpVb2h1WTlWdkxnejlOU2dwN3ZMVHUwRnF5ZGdJbDhXaFJWeVg1V1l6V2g2REdYQVg4dHlvVmw3d1E2WlJVT0tlRTZ5Q1ZtTHhub1I3RkVVYmk2TWdWaGpXSTNaWGg0NkFyRDFWMEdCZ0ZuQk0taGlBRWpvMDBicVpVWUlodkVZcXF1cjhEZGFObF9YQ3pfMzRrT2NGZ1VyUDFmWWZhYUJheXpzQ3ZmYUQzY3pFTlJlRkxGdU1wV3pIZUpNVTl4LV9Sdw?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-15T16:07:13+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "app apple distribution health panel test through"
+    },
+    {
       "id": "498934ce31e7d474d454",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Brings $119 Lab Test Panel to Apple Health App",
@@ -509,7 +689,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcTZzVzZSWFFFeHhfdTVZaHEwbjU0dVRBNERnd2xTSFk3TUZIb2paZ3NveVhoejFVZkhYT3FfT19JY2Mwa1Nrc1g4NW9QRkFiU2tjb3l2WjZnSjIyRlBBcUZjb0daQ2dGbURvUWpjb09yeDJySVZZZDVtUDkzYk55ajdfRkdudWlXeHpMeEdlamg1LU9LV0dOdXlEQ1puc3NiSWdMVUdCRldvVVdST1VCdGtkNlhqaUw2dEYycm1VaGJSeTBheFE?oc=5",
-      "description": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide PR Newswire",
+      "description": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide Yahoo Finance",
       "source": "PR Newswire",
       "source_url": "https://www.prnewswire.com",
       "source_domain": "prnewswire.com",
@@ -529,9 +709,15 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNajVtR3FHZVhIS2lBX1hSUjkyTkNPak40MmNCZ1hZaTB5R1BEbWlmSUpLaTdjNkcyaXZreWhOV2FvUGs4UFdFUTJZaHRZbDlpOUtuWEZSNkU3a2U4cmwxeHhGbmRLVjNsYlNHRHlBLUtlZF9FaEdLOEZrNG9IOEY5NkM2M0R0Z1oybjFsODhvS2t4RC1kQWpiVzdhUU5IbVpwYjVOaC1mTGs3ZlJBZmJrOXZHQ0xLME1KbXU4SndsSXU?oc=5",
           "domain": "tipranks.com",
           "published_at": "2026-12-15T13:55:27+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlhyUEdLazl4ZnJXYVJyVEx1b1ZPSGRabkw0eG5nMUxSdVE0TUZhRVNpSUVNOGFpd1hiOU9Za242X29tY1B1X3dmUlRnR2xqQ2wwN0hWaEdRbF8xS3dNTWpjMXMyNUtSVGcxXzRLWGNpYXpjMTNhMVBIZzZLZWxZMUN2RzREYzBIRHc?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-15T13:52:00+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "app apple available health labs nationwide now"
     },
     {
@@ -1537,78 +1723,6 @@
       "event_signature": "fgi genetic partners platform prenatal screening"
     },
     {
-      "id": "eddef550a9fdb70b9d5e",
-      "company": "Labcorp",
-      "title": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTFseGlMQkotMmZRX0dmOS1jNVN2UnZlM3RGUnNFWVdpU1RWUGVMbEtjV2RZSFNxUmJKMWxodm1pLWpwb1YtWXo2RTJWTkFLcTRET1B6NVpKRWxudXlOVWNMMUotYmd0cTlpN25LM0M1VnJEcTYxUWNSOFVqbUpDZ0pZaUtRbG1PMVRMR1dIbXIzVWJ4bHkyaENQQWY4MVlMbERfNDRnMFJCMEo4Zk5XUTlHWTJKcTRyUWlCSVFTckZTdVZDSFUtcDhJb2NDd0NUUmNwbU9tMHhEbi1DSV9yUGdfMXV6cnA2UXExYnQ5aDVDeXhrNm1jbS1kU1loQmsxWGJWZnF3?oc=5",
-      "description": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-12-10T13:00:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTFseGlMQkotMmZRX0dmOS1jNVN2UnZlM3RGUnNFWVdpU1RWUGVMbEtjV2RZSFNxUmJKMWxodm1pLWpwb1YtWXo2RTJWTkFLcTRET1B6NVpKRWxudXlOVWNMMUotYmd0cTlpN25LM0M1VnJEcTYxUWNSOFVqbUpDZ0pZaUtRbG1PMVRMR1dIbXIzVWJ4bHkyaENQQWY4MVlMbERfNDRnMFJCMEo4Zk5XUTlHWTJKcTRyUWlCSVFTckZTdVZDSFUtcDhJb2NDd0NUUmNwbU9tMHhEbi1DSV9yUGdfMXV6cnA2UXExYnQ5aDVDeXhrNm1jbS1kU1loQmsxWGJWZnF3?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-12-10T13:00:00+00:00"
-        },
-        {
-          "name": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5",
-          "domain": "nasdaq.com",
-          "published_at": "2026-12-10T13:18:00+00:00"
-        },
-        {
-          "name": "Fierce Biotech",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RPWlo2U1hZc2FOM2E0VHRrOU1hTURUNE9tV0VYbTdzbmZvS1FEbk5WM19hb3lPQ3d3U2g3Nkt5NngyMC1sUGZCU2ZRelpZbk1pRi1wblNQdWQ4WkxQNndmc0pnUENNa09hZnlmMU5aVmtjMlE0a2NLQS1yOXcyU01kLXpmNVh5c3FuelduakVlUXp4Y3laZkxsOHZqRTduTExaUUIyTS1SZDhoRjhaNGxoXzRDVkE?oc=5",
-          "domain": "fiercebiotech.com",
-          "published_at": "2026-12-11T13:49:36+00:00"
-        },
-        {
-          "name": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5",
-          "domain": "wisevoter.com",
-          "published_at": "2026-12-11T19:34:00+00:00"
-        },
-        {
-          "name": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5",
-          "domain": "morningstar.com",
-          "published_at": "2026-12-10T13:00:00+00:00"
-        }
-      ],
-      "coverage_count": 5,
-      "event_signature": "bring collaborate expectant first generation genetic genomic insights next parents prenatal screening"
-    },
-    {
-      "id": "e50d3ad255d379ac9daa",
-      "company": "Labcorp",
-      "title": "Labcorp taps ChatGPT for lab results, testing services with OpenAI team up",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEY4NHRhSnptSGlmMEMwSGhWVUpkallQYnFpY09UcUtDUEZMa2RvUHJpUEJ4b3VJWnlWbmJwWkladGEtQ01qTjZGVHRXU3N2OElXNEkzeENPaWpxTWNnYjEtamJ2YU5fal90c250WF8wbXBoVjhOUnQ2ZTgweXpsaHRQUkFkeWJnZDdUZUs0ZEw2S041WGNTQUZUTDhxRnlk?oc=5",
-      "description": "Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech",
-      "source": "Fierce Biotech",
-      "source_url": "https://www.fiercebiotech.com",
-      "source_domain": "fiercebiotech.com",
-      "published_at": "2026-12-10T12:33:03+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Fierce Biotech",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEY4NHRhSnptSGlmMEMwSGhWVUpkallQYnFpY09UcUtDUEZMa2RvUHJpUEJ4b3VJWnlWbmJwWkladGEtQ01qTjZGVHRXU3N2OElXNEkzeENPaWpxTWNnYjEtamJ2YU5fal90c250WF8wbXBoVjhOUnQ2ZTgweXpsaHRQUkFkeWJnZDdUZUs0ZEw2S041WGNTQUZUTDhxRnlk?oc=5",
-          "domain": "fiercebiotech.com",
-          "published_at": "2026-12-10T12:33:03+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "chatgpt lab openai results services taps team testing"
-    },
-    {
       "id": "918f1802fc587f150a2e",
       "company": "Labcorp",
       "title": "Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT",
@@ -1709,6 +1823,78 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt health lab now reads results"
+    },
+    {
+      "id": "e50d3ad255d379ac9daa",
+      "company": "Labcorp",
+      "title": "Labcorp taps ChatGPT for lab results, testing services with OpenAI team up",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEY4NHRhSnptSGlmMEMwSGhWVUpkallQYnFpY09UcUtDUEZMa2RvUHJpUEJ4b3VJWnlWbmJwWkladGEtQ01qTjZGVHRXU3N2OElXNEkzeENPaWpxTWNnYjEtamJ2YU5fal90c250WF8wbXBoVjhOUnQ2ZTgweXpsaHRQUkFkeWJnZDdUZUs0ZEw2S041WGNTQUZUTDhxRnlk?oc=5",
+      "description": "Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech",
+      "source": "Fierce Biotech",
+      "source_url": "https://www.fiercebiotech.com",
+      "source_domain": "fiercebiotech.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdEY4NHRhSnptSGlmMEMwSGhWVUpkallQYnFpY09UcUtDUEZMa2RvUHJpUEJ4b3VJWnlWbmJwWkladGEtQ01qTjZGVHRXU3N2OElXNEkzeENPaWpxTWNnYjEtamJ2YU5fal90c250WF8wbXBoVjhOUnQ2ZTgweXpsaHRQUkFkeWJnZDdUZUs0ZEw2S041WGNTQUZUTDhxRnlk?oc=5",
+          "domain": "fiercebiotech.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "chatgpt lab openai results services taps team testing"
+    },
+    {
+      "id": "7cab096d0e33b55c05ec",
+      "company": "Labcorp",
+      "title": "Labcorp, First Genomic Insights Join To Develop Next-Generation Of Prenatal Genetic Screening",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5",
+      "description": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWTFseGlMQkotMmZRX0dmOS1jNVN2UnZlM3RGUnNFWVdpU1RWUGVMbEtjV2RZSFNxUmJKMWxodm1pLWpwb1YtWXo2RTJWTkFLcTRET1B6NVpKRWxudXlOVWNMMUotYmd0cTlpN25LM0M1VnJEcTYxUWNSOFVqbUpDZ0pZaUtRbG1PMVRMR1dIbXIzVWJ4bHkyaENQQWY4MVlMbERfNDRnMFJCMEo4Zk5XUTlHWTJKcTRyUWlCSVFTckZTdVZDSFUtcDhJb2NDd0NUUmNwbU9tMHhEbi1DSV9yUGdfMXV6cnA2UXExYnQ5aDVDeXhrNm1jbS1kU1loQmsxWGJWZnF3?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-10T13:00:00+00:00"
+        },
+        {
+          "name": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RPWlo2U1hZc2FOM2E0VHRrOU1hTURUNE9tV0VYbTdzbmZvS1FEbk5WM19hb3lPQ3d3U2g3Nkt5NngyMC1sUGZCU2ZRelpZbk1pRi1wblNQdWQ4WkxQNndmc0pnUENNa09hZnlmMU5aVmtjMlE0a2NLQS1yOXcyU01kLXpmNVh5c3FuelduakVlUXp4Y3laZkxsOHZqRTduTExaUUIyTS1SZDhoRjhaNGxoXzRDVkE?oc=5",
+          "domain": "fiercebiotech.com",
+          "published_at": "2026-12-11T13:49:36+00:00"
+        },
+        {
+          "name": "Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5",
+          "domain": "wisevoter.com",
+          "published_at": "2026-12-11T19:34:00+00:00"
+        },
+        {
+          "name": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5",
+          "domain": "morningstar.com",
+          "published_at": "2026-12-10T13:00:00+00:00"
+        }
+      ],
+      "coverage_count": 5,
+      "event_signature": "develop first generation genetic genomic insights join next prenatal screening"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -15685,10 +15871,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 67,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-19T06:17:00+05:30",
-  "next_update_display": "19 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-19T12:17:00+05:30",
+  "next_update_display": "19 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
