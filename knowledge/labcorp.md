@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 19 Dec 2026, 11:15 AM IST
+- **Repository generated:** 19 Dec 2026, 6:18 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -361,26 +361,7 @@
 
 **Feed description:** Labcorp links lab results to ChatGPT via OpenAI collaboration StreetInsider
 
-## 29. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
-
-- **Company:** Labcorp
-- **Publication date:** 09 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 8
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance Singapore: https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1PSWhxbG15Ynp2UmVNaDJscWR4a0VMMkMwWVMxci1EUTBMWFBzbnNBaW03WDRGc1ZBdzVJOHFfdzlGQ2FBTGt4TV92ZEVMWDE1MTQxSnNPemtNZzVYVzN4UktsS3JpeVV0ak1jUXVCelBCX01ISkowSzhfX1ZWMkYzMVF3S3Z4eThTb3JlejVIZmc4?oc=5
-  - Investing.com: https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWJNM1Bmb3F2RG5ZTFFMX3lVZjV6Njl1VUhWNHhYN0FWb1h5eHFCdzI3Y19uc09rTmltbDNlYktNV2FhX1hBSGs0UExIb2I1ckVDeW1wY3R5UEQ4NkdFYWpzSk9kdTFkdmtFbzZQNUY3WWRJTS12SjN3Mll2X3VIMFFEdzJxLVRRUXVQRlUtRmh5S1RLZTcxREZfNlg3NGZDYll1dDlyWko5Zms4dW5fMWJ3?oc=5
-  - HIT Consultant: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUIycm1QWDdKZS03ME12Tk1MTFp0d3FzcHUtS2VWWEhCRDRuQkJkUktjaXVUZXNUeFdyY3ZsSFlieGpZWS0zQlEwZkl4SEE1d093bzlJWUtreE9UVXhXYUEtN3V1LUY0QUFwVVdhU1JaLVpMM2F5Z0pjMk8yWWhXNzhzRnBHOHR1Uy1ES3Rwa0ptRWNpYzRLMGZMcHllUTlKN0t6TmxLOUVkSmM?oc=5
-  - MobiHealthNews: https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThfaVJKRHBkZGtkYlB2S3R6ZldqYXdFN2FYWXVVclN3cFo0R2ktcmh0RmRlTWhCTE9hdGJ3cHRwMFl2TDhmYWx1akJXekh1ZXozRl82Z0djYjZZdFNWNjItQ2JhWnQzdk1DSHlUdThkSWg4SDF5cUtVc01aVWpmU1Zlci0tZFd4NjhFVXFZTk02UDNFQjc2Qw?oc=5
-  - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHJVZERoUGtQLWJteGRHbk03QnNwNkxYUEw3eWxSWWRISFdQdlMyTmpiY0gxUy1URkNobXdSY0s1OTBPRThhLWg1cVYxVm5Jb25ZdkFuMjl0NDFWR0F6emJ5cmZPTGxJa1RsTV9NOVFHSmRxWF85eXBiVG5GQ2VWeU40T0JEOTQyd3hVcS1tWkhoTDBqMGFRZ3gwRFFmMmU0UlFzeXJuaFl5V1B3NXJZR1dJMzRkQV9JdWN6RzREVGszdFdlVmZteEZaaGpnVjB6ak1uX2ZUNzNwWWdpR3YybHMyMkt5VURCMnQyamk3NEZIYldB?oc=5
-  - HLTH: https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBLcktZTXFaRjFUNm9nelJMT0l4enVIb0ZSSHh6Xy1MYXFPeURldnRfUS0yZTh6aEdwdmREcExfYUtNRnAwVFBmWVV1dHN2ZFZ5cjJDdzVDZEFfZHh4aUpzSGR4YWtQcjZZVWl3RXpaRERuMWYycVM2MHdWME1Ea0tmS0YtY3RwTUwtcU1YdkR4Mk5ZLWRIakFVbw?oc=5
-  - TradingView: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5
-  - PR Newswire: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkZSTlZQUUl4UVhseEgxcDlYRWJWVDVFM3hyUEFBZjZyY1MwMk9BdThobGd6Q3JkaFdRekpLWWlxZl8waEhqQnE2QWJTNzJUbzEzQ2JpMmZ4MTJVZEpSR1hVWDFmWkVQVjZvZC1YU1EzNkNEM19wbjB4N0RoYlVVNzVJRW5kSnlQaGtmcjAtUHU1empJX2E3WmhxWnlPbkg5NU1GekU0WFNtV3c4N0I4cDBpNFQyTjl1Q1ZMMFE4WGpkbmRRSHVrZGdGYnpJZ0pYUlFCY2c4cWlFLW5JeVFRSXlOaFlRVnlJYXVTdg?oc=5
-
-**Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
-
-## 30. Labcorp Adds Lab Results and Testing Access Through ChatGPT
+## 29. Labcorp Adds Lab Results and Testing Access Through ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -392,7 +373,7 @@
 
 **Feed description:** Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView
 
-## 31. Labcorp Connects Patient Lab Results to ChatGPT
+## 30. Labcorp Connects Patient Lab Results to ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -404,6 +385,25 @@
   - Trend Hunter: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWHdKclVxWWFPczFyRDc0V3g2SFVXdzVLNEE1Y3R3MmtrU2ExNHlzNWlUOWhYRjBvQ0duOXdEOGhRS3RqYmlNc2UyTFd4Vk9NRmpqejR3Wk5kT1NfUFFYTlNnVUtnYm8?oc=5
 
 **Feed description:** AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter
+
+## 31. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
+
+- **Company:** Labcorp
+- **Publication date:** 09 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 8
+- **Official source involved:** No
+- **Sources:**
+  - PR Newswire: https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkZSTlZQUUl4UVhseEgxcDlYRWJWVDVFM3hyUEFBZjZyY1MwMk9BdThobGd6Q3JkaFdRekpLWWlxZl8waEhqQnE2QWJTNzJUbzEzQ2JpMmZ4MTJVZEpSR1hVWDFmWkVQVjZvZC1YU1EzNkNEM19wbjB4N0RoYlVVNzVJRW5kSnlQaGtmcjAtUHU1empJX2E3WmhxWnlPbkg5NU1GekU0WFNtV3c4N0I4cDBpNFQyTjl1Q1ZMMFE4WGpkbmRRSHVrZGdGYnpJZ0pYUlFCY2c4cWlFLW5JeVFRSXlOaFlRVnlJYXVTdg?oc=5
+  - Yahoo Finance Singapore: https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1PSWhxbG15Ynp2UmVNaDJscWR4a0VMMkMwWVMxci1EUTBMWFBzbnNBaW03WDRGc1ZBdzVJOHFfdzlGQ2FBTGt4TV92ZEVMWDE1MTQxSnNPemtNZzVYVzN4UktsS3JpeVV0ak1jUXVCelBCX01ISkowSzhfX1ZWMkYzMVF3S3Z4eThTb3JlejVIZmc4?oc=5
+  - Investing.com: https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWJNM1Bmb3F2RG5ZTFFMX3lVZjV6Njl1VUhWNHhYN0FWb1h5eHFCdzI3Y19uc09rTmltbDNlYktNV2FhX1hBSGs0UExIb2I1ckVDeW1wY3R5UEQ4NkdFYWpzSk9kdTFkdmtFbzZQNUY3WWRJTS12SjN3Mll2X3VIMFFEdzJxLVRRUXVQRlUtRmh5S1RLZTcxREZfNlg3NGZDYll1dDlyWko5Zms4dW5fMWJ3?oc=5
+  - HIT Consultant: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUIycm1QWDdKZS03ME12Tk1MTFp0d3FzcHUtS2VWWEhCRDRuQkJkUktjaXVUZXNUeFdyY3ZsSFlieGpZWS0zQlEwZkl4SEE1d093bzlJWUtreE9UVXhXYUEtN3V1LUY0QUFwVVdhU1JaLVpMM2F5Z0pjMk8yWWhXNzhzRnBHOHR1Uy1ES3Rwa0ptRWNpYzRLMGZMcHllUTlKN0t6TmxLOUVkSmM?oc=5
+  - MobiHealthNews: https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThfaVJKRHBkZGtkYlB2S3R6ZldqYXdFN2FYWXVVclN3cFo0R2ktcmh0RmRlTWhCTE9hdGJ3cHRwMFl2TDhmYWx1akJXekh1ZXozRl82Z0djYjZZdFNWNjItQ2JhWnQzdk1DSHlUdThkSWg4SDF5cUtVc01aVWpmU1Zlci0tZFd4NjhFVXFZTk02UDNFQjc2Qw?oc=5
+  - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHJVZERoUGtQLWJteGRHbk03QnNwNkxYUEw3eWxSWWRISFdQdlMyTmpiY0gxUy1URkNobXdSY0s1OTBPRThhLWg1cVYxVm5Jb25ZdkFuMjl0NDFWR0F6emJ5cmZPTGxJa1RsTV9NOVFHSmRxWF85eXBiVG5GQ2VWeU40T0JEOTQyd3hVcS1tWkhoTDBqMGFRZ3gwRFFmMmU0UlFzeXJuaFl5V1B3NXJZR1dJMzRkQV9JdWN6RzREVGszdFdlVmZteEZaaGpnVjB6ak1uX2ZUNzNwWWdpR3YybHMyMkt5VURCMnQyamk3NEZIYldB?oc=5
+  - HLTH: https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBLcktZTXFaRjFUNm9nelJMT0l4enVIb0ZSSHh6Xy1MYXFPeURldnRfUS0yZTh6aEdwdmREcExfYUtNRnAwVFBmWVV1dHN2ZFZ5cjJDdzVDZEFfZHh4aUpzSGR4YWtQcjZZVWl3RXpaRERuMWYycVM2MHdWME1Ea0tmS0YtY3RwTUwtcU1YdkR4Mk5ZLWRIakFVbw?oc=5
+  - TradingView: https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5
+
+**Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
 
 ## 32. Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement
 

@@ -1,11 +1,59 @@
 {
-  "generated_at": "2026-12-19T11:15:15.313309+05:30",
-  "generated_at_display": "19 Dec 2026, 11:15 AM IST",
-  "item_count": 527,
-  "raw_relevant_item_count": 698,
-  "duplicates_merged": 104,
+  "generated_at": "2026-12-19T18:18:10.223359+05:30",
+  "generated_at_display": "19 Dec 2026, 6:18 PM IST",
+  "item_count": 529,
+  "raw_relevant_item_count": 706,
+  "duplicates_merged": 113,
   "failures": [],
   "items": [
+    {
+      "id": "e14856de9ad04ceb3ded",
+      "company": "Quest Diagnostics",
+      "title": "2.45 Million Hit by Quest Diagnostics Hack: Medical Test Results, Social Security Numbers Exposed",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN1VDZXl3cThuOHBMcklxaXQ4b3lSVEtEZHFFaF96bnVqMFRHOVBGdnQ1T09OOHlmaHZoU1VlTFhkeEVUYmJSem94TURxRDF4RWNiZ25uemlIQ0FpRGN0LWt0a2djMkF5eWloMkhFY3pBVG1aU1NqWVAzVm9tSG5ad3VjYTk5aGU4UXVWc3RpSG5IWjNyYVdBOXhrWmFoMTVWNXZMeVI5MXo2Y1huWUJOTnRkeDBmTjJiSEpCQm9wQktFQQ?oc=5",
+      "description": "2.45 Million Hit by Quest Diagnostics Hack: Medical Test Results, Social Security Numbers Exposed International Business Times, Singapore Edition",
+      "source": "International Business Times, Singapore Edition",
+      "source_url": "https://www.ibtimes.sg",
+      "source_domain": "ibtimes.sg",
+      "published_at": "2026-12-19T08:55:01+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "International Business Times, Singapore Edition",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN1VDZXl3cThuOHBMcklxaXQ4b3lSVEtEZHFFaF96bnVqMFRHOVBGdnQ1T09OOHlmaHZoU1VlTFhkeEVUYmJSem94TURxRDF4RWNiZ25uemlIQ0FpRGN0LWt0a2djMkF5eWloMkhFY3pBVG1aU1NqWVAzVm9tSG5ad3VjYTk5aGU4UXVWc3RpSG5IWjNyYVdBOXhrWmFoMTVWNXZMeVI5MXo2Y1huWUJOTnRkeDBmTjJiSEpCQm9wQktFQQ?oc=5",
+          "domain": "ibtimes.sg",
+          "published_at": "2026-12-19T08:55:01+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "exposed hack hit medical million numbers results security social test"
+    },
+    {
+      "id": "8d88a70401a4344516fd",
+      "company": "Quest Diagnostics",
+      "title": "Analysts Offer Insights on Healthcare Companies: Quest Diagnostics and Medtronic (MDT)",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVGNOU3RHRG5XY1V6MnhsdTJTRXJDUnRNYnFzMEVzNnRBbjBlNUNYNF9FQTR1eTBTa2xOdV9xbFRjZGJXeVNJcHRMZUtGQlhMRXYtalRKRHVXdE9jcV91TG40ckhkYzZWS3A3b012bEo4cGhBTzloRUg5NXNsT3pQWHNtQmZjMHNIQ2xIMkVrUllfSnVnSmpwdFFESlJ4VVlkejVVQjhTSTExMWFmbFZZSUtHeEktcG9sMThXbjJLalpPZlZkSWZzbFhIOEdOa1MwbVk4MFNpQnhQNVF0eFdkLTJKTVI4TnRwUUI2WGxXS1hYT1MxVVpYTDdBWEQ5MmFr?oc=5",
+      "description": "Analysts Offer Insights on Healthcare Companies: Quest Diagnostics (DGX) and Medtronic (MDT) The Globe and Mail",
+      "source": "The Globe and Mail",
+      "source_url": "https://www.theglobeandmail.com",
+      "source_domain": "theglobeandmail.com",
+      "published_at": "2026-12-19T05:56:17+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVGNOU3RHRG5XY1V6MnhsdTJTRXJDUnRNYnFzMEVzNnRBbjBlNUNYNF9FQTR1eTBTa2xOdV9xbFRjZGJXeVNJcHRMZUtGQlhMRXYtalRKRHVXdE9jcV91TG40ckhkYzZWS3A3b012bEo4cGhBTzloRUg5NXNsT3pQWHNtQmZjMHNIQ2xIMkVrUllfSnVnSmpwdFFESlJ4VVlkejVVQjhTSTExMWFmbFZZSUtHeEktcG9sMThXbjJLalpPZlZkSWZzbFhIOEdOa1MwbVk4MFNpQnhQNVF0eFdkLTJKTVI4TnRwUUI2WGxXS1hYT1MxVVpYTDdBWEQ5MmFr?oc=5",
+          "domain": "theglobeandmail.com",
+          "published_at": "2026-12-19T05:56:17+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "analysts companies insights mdt medtronic offer"
+    },
     {
       "id": "39f18d123274cd2f8692",
       "company": "Quest Diagnostics",
@@ -143,7 +191,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says over 2 million people hit by October data breach",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
-      "description": "Quest Diagnostics says over 2 million people hit by October data breach SRN News",
+      "description": "Quest Diagnostics says over 2 million people hit by October data breach ET HealthWorld",
       "source": "WSAU",
       "source_url": "https://wsau.com",
       "source_domain": "wsau.com",
@@ -163,9 +211,15 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT2ptR0ZlQUZvWG5QanJCdXNYR0Mtd29fUUVTOHJSZjV2My0xRmZIbkNiQmljdFpCejh3RkN6Y20yNURyYXZXQzhrdjVvOERlbzhIcGFZeW5BVXRTbVZhNlJwbnN3emhrVWcySkZLUW1xUVRyLVpXTFl6eDRkeG5KRFVsck15bDJZbEgzTWVMOGgtVmhkSlBN?oc=5",
           "domain": "srnnews.com",
           "published_at": "2026-12-18T22:33:45+00:00"
+        },
+        {
+          "name": "ET HealthWorld",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWi1LenV3cmlYWENGVWlyZWFQNGJERjN4bVdrYVc0QkNwRzBlS09yTXZYXzU2WFplWHMtOHRJOTlZS042Qy1nT0VGQlRSNk1pRzJkRTZmR2dJc01oQjllUjV2ZTRzX01GVzBBTHVrSUhUa1d4UnIweEZSUmU4MlZ2Zk5wWmRDSzM5akY4cXVuZGFKTl84LXg3UnZpNmxKMlRmdnREYy14TTdORWxFaTNfOTBkLU5rX25GYmJ1eUJ3bU1qRnd4cC1FTHdRWFZ5d3ROM3J1M291WWN6UdIB3wFBVV95cUxPeXRHYU1kcVZ5ZTV4YzZGQXRjNS02MDNUdk9Pc1RKYWtZZXNYXzl3VVhTRGhQZi1kdm1ZRll2bzVVYVA3X3ViMlVRYUl4bDFnSS1GeGdpYm5kRGdiZ2dzSWFOMDZYMUY0LVIxMHp1YkppY0Mtc3k2T0RuZHM3VFN1eTZkanNfbERxXzdtd28xblZlaWVUbjRTMzYtTTJHS2JPTjlFcHVkNGFYUzdsc3hXdTBtMlBFRE1WWHQ2cHJiMUw0V1VrRl9NSVNYYkMyaXp4c200eVVNZ2txSVdOMm9V?oc=5",
+          "domain": "health.economictimes.indiatimes.com",
+          "published_at": "2026-12-19T06:28:57+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "breach data hit million october over people"
     },
     {
@@ -211,9 +265,15 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
           "domain": "cryptobriefing.com",
           "published_at": "2026-12-18T21:15:31+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQU16WjZfek9oZ3gzOTRwZ240OEVxX0lkZmxITDhGNnJqM3hGaGlxUFo5M1VKV0ZycVlab2s5R2Nid1Y1enhVT3JXdUMxWk50OWlJdXRpSy1TWkh3N2diMVE1cGFqLXd4SE83T1A4SmtuNmxnLTV4dXRXUHBUUVZnQkRIYVkzSm9QTkc3RkJIaGpTaG9XWVZEWTZHZEd3M2hXVDdCSmpQcGtETkdmVHBxbU1pZnNiZXVpUWFlWVhmYVY3SHozOUtCWW9n?oc=5",
+          "domain": "urdupoint.com",
+          "published_at": "2026-12-19T06:20:02+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "cyberattack data exposed have may million october people"
     },
     {
@@ -277,9 +337,15 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZVdfeVhLT0RnVFI2REVEVktNcjRuQVVoZFVJQjA1NksxOGl5X0doQnBJV3o4YUQ5MWMxdkFndjVOOVQ2eWNXU2d4V2tkNDUxS2d5d1JNOUxhbTFHSzRRT2lCWTVXUTlZT0hMZDA3UWg2NlV1SXA3NTYwdW5mRW90d0xsNA?oc=5",
           "domain": "secnews.gr",
           "published_at": "2026-12-18T22:56:29+00:00"
+        },
+        {
+          "name": "The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5",
+          "domain": "the420.in",
+          "published_at": "2026-12-19T12:10:39+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -287,7 +353,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
-      "description": "Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident TradingView",
+      "description": "Quest Diagnostics notifies 2.45 million people after laboratory data breach www.razonysaber.com",
       "source": "TradingView",
       "source_url": "https://www.tradingview.com",
       "source_domain": "tradingview.com",
@@ -301,9 +367,15 @@
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
           "domain": "tradingview.com",
           "published_at": "2026-12-18T21:01:25+00:00"
+        },
+        {
+          "name": "www.razonysaber.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE0xYXNaMnFXenBCS2J1Zmc5WHRmUjJvUVcwcVdXaGV1WFZDWE1sWFlzanhOVlBnakZZVWR0eXVtbS1vV1hheWI4X0FIUEw2ZnZ1TlIybWFBSlphOU5nNmE3THQ5RnpqZ01US0pTRVYyQjVqWUxkWURIZHZYMzhId0lfZnZxbFh0ckRldFY0OVk5aklFU1FBb0JESjNIRmk2RU1FRHltLVEzb1hubWt3Z1otLXI?oc=5",
+          "domain": "razonysaber.com",
+          "published_at": "2026-12-19T06:05:08+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "data incident million notifies patient people"
     },
     {
@@ -1501,48 +1573,6 @@
       "event_signature": "access adds chatgpt data lab scheduling"
     },
     {
-      "id": "f316612b45c42be33da2",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHVQUFc3dXZZYVpMZ3ptd0FhSkhkcGwtVXFkNm1abGlkM0tPUWRpQ0Z1WTUzWnNDQWFwbF9FM0NKb0lHLXVzWFpJckZwZzE1X2M1MjFNb1I1b0NjMnBTRTJVOEJJWmFsZnlyUG5iYWFmNG5HdVRlX0JCb01jaVpLTzZ4Ry02U1NQSGVMSFo4OHhnZFRKc2NZX3NBMlBUNGRmZXVHOUNLcmxQRHJIOFVJTUJKVmdzRHZpd2JPa2YxSmw5S0hLMThNbndCR0RSTlMybWdWbWlPWDZzQQ?oc=5",
-      "description": "Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT www.marketscreener.com",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-12-10T22:38:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHVQUFc3dXZZYVpMZ3ptd0FhSkhkcGwtVXFkNm1abGlkM0tPUWRpQ0Z1WTUzWnNDQWFwbF9FM0NKb0lHLXVzWFpJckZwZzE1X2M1MjFNb1I1b0NjMnBTRTJVOEJJWmFsZnlyUG5iYWFmNG5HdVRlX0JCb01jaVpLTzZ4Ry02U1NQSGVMSFo4OHhnZFRKc2NZX3NBMlBUNGRmZXVHOUNLcmxQRHJIOFVJTUJKVmdzRHZpd2JPa2YxSmw5S0hLMThNbndCR0RSTlMybWdWbWlPWDZzQQ?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-12-10T22:38:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU01tUWFVUWdDcEVCUl9QZ2U2WDd1VF9LSEtQYzlwYjlOV2tPQWhQTHNsZHBzOWtwX2hSQWF0YmlFc3Brck1WQWZXOWx5RVJTWjJDYjJZSzBBcGo5ME51Q3lBU18yTmpwWWp3U0IwSWtfVWFYNUZxQzRuaU0xdF9yTEluZWNSeTNvc2swRHBGa1VhMHlBTDE4RVJrN0FGUU5YRTMtMWtKYkY0Tm5kaUpvNlBuRjF3bGRRcGhsNE5ndnNsQ001U2pFOXNXc0lZVXRoVTkyUS1JWlBmb3ZycnJIVVByV0VOeG5TNWl4TA?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-10T22:40:45+00:00"
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc202REpuX00zMEhiRF9HeEZ3aThOcWQ2TmRZU3pvN2RMT3dmdjkycjZCdGt4U0xzVG53bWFOUVRiak1JckRfdkFLdVhqTFdBT0Jtazh5XzR6WUlSQ0RDeGlVbjEzNUp6c1Q5VGFYb2NqNUdJZzFZSXN0X1Z4a3lJN3ZQMDhoUS14dmJfU3J2SHhWMERzRF9nT3VsSEpBaWU3Tmc2Ql9iX2hHU2JOcHU1U3Vyem9yQ1lseGl6V1FuTXEzSHFhdnoza25oOEt5Rmg2WXc2MFlR?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-12-10T22:38:08+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3RaSkZLQnlOX09nSXRaRWVVLWl4TUhNX0ZUbThTY1JobndIR3VmWDA4akVlS0R2bFhpNnY0T3FtU2ZhMTRmUnM1Zl90eEdiajI2VkF2dHhWbHNQY0lyd1NnaHJWdHNvcDBISmJMenhJaUpzOEttcE14N1EzQzhFUUVocVlQSXFhMHpMWExBeUlfN080LWNLdDRBQ2laZw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-10T22:38:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "access chatgpt expands lab patient results scheduling through"
-    },
-    {
       "id": "4682007cb645172a31a1",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT",
@@ -1897,6 +1927,48 @@
       "event_signature": "develop first generation genetic genomic insights join next prenatal screening"
     },
     {
+      "id": "77d4dc2213602c3ab4e2",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3RaSkZLQnlOX09nSXRaRWVVLWl4TUhNX0ZUbThTY1JobndIR3VmWDA4akVlS0R2bFhpNnY0T3FtU2ZhMTRmUnM1Zl90eEdiajI2VkF2dHhWbHNQY0lyd1NnaHJWdHNvcDBISmJMenhJaUpzOEttcE14N1EzQzhFUUVocVlQSXFhMHpMWExBeUlfN080LWNLdDRBQ2laZw?oc=5",
+      "description": "Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT www.marketscreener.com",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd3RaSkZLQnlOX09nSXRaRWVVLWl4TUhNX0ZUbThTY1JobndIR3VmWDA4akVlS0R2bFhpNnY0T3FtU2ZhMTRmUnM1Zl90eEdiajI2VkF2dHhWbHNQY0lyd1NnaHJWdHNvcDBISmJMenhJaUpzOEttcE14N1EzQzhFUUVocVlQSXFhMHpMWExBeUlfN080LWNLdDRBQ2laZw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOHVQUFc3dXZZYVpMZ3ptd0FhSkhkcGwtVXFkNm1abGlkM0tPUWRpQ0Z1WTUzWnNDQWFwbF9FM0NKb0lHLXVzWFpJckZwZzE1X2M1MjFNb1I1b0NjMnBTRTJVOEJJWmFsZnlyUG5iYWFmNG5HdVRlX0JCb01jaVpLTzZ4Ry02U1NQSGVMSFo4OHhnZFRKc2NZX3NBMlBUNGRmZXVHOUNLcmxQRHJIOFVJTUJKVmdzRHZpd2JPa2YxSmw5S0hLMThNbndCR0RSTlMybWdWbWlPWDZzQQ?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-10T22:38:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU01tUWFVUWdDcEVCUl9QZ2U2WDd1VF9LSEtQYzlwYjlOV2tPQWhQTHNsZHBzOWtwX2hSQWF0YmlFc3Brck1WQWZXOWx5RVJTWjJDYjJZSzBBcGo5ME51Q3lBU18yTmpwWWp3U0IwSWtfVWFYNUZxQzRuaU0xdF9yTEluZWNSeTNvc2swRHBGa1VhMHlBTDE4RVJrN0FGUU5YRTMtMWtKYkY0Tm5kaUpvNlBuRjF3bGRRcGhsNE5ndnNsQ001U2pFOXNXc0lZVXRoVTkyUS1JWlBmb3ZycnJIVVByV0VOeG5TNWl4TA?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-10T22:40:45+00:00"
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc202REpuX00zMEhiRF9HeEZ3aThOcWQ2TmRZU3pvN2RMT3dmdjkycjZCdGt4U0xzVG53bWFOUVRiak1JckRfdkFLdVhqTFdBT0Jtazh5XzR6WUlSQ0RDeGlVbjEzNUp6c1Q5VGFYb2NqNUdJZzFZSXN0X1Z4a3lJN3ZQMDhoUS14dmJfU3J2SHhWMERzRF9nT3VsSEpBaWU3Tmc2Ql9iX2hHU2JOcHU1U3Vyem9yQ1lseGl6V1FuTXEzSHFhdnoza25oOEt5Rmg2WXc2MFlR?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-10T22:38:08+00:00"
+        }
+      ],
+      "coverage_count": 4,
+      "event_signature": "access chatgpt expands lab patient results scheduling through"
+    },
+    {
       "id": "c5a2ebc5937859403a77",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Balance Sheet: Cash, Debt and Equity Explained",
@@ -2179,72 +2251,6 @@
       "event_signature": "chatgpt collaboration lab links openai results via"
     },
     {
-      "id": "8e6aa2ce5dd56ad7f6a9",
-      "company": "Labcorp",
-      "title": "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1PSWhxbG15Ynp2UmVNaDJscWR4a0VMMkMwWVMxci1EUTBMWFBzbnNBaW03WDRGc1ZBdzVJOHFfdzlGQ2FBTGt4TV92ZEVMWDE1MTQxSnNPemtNZzVYVzN4UktsS3JpeVV0ak1jUXVCelBCX01ISkowSzhfX1ZWMkYzMVF3S3Z4eThTb3JlejVIZmc4?oc=5",
-      "description": "Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts",
-      "source": "Yahoo Finance Singapore",
-      "source_url": "https://sg.finance.yahoo.com",
-      "source_domain": "sg.finance.yahoo.com",
-      "published_at": "2026-12-09T21:00:00+00:00",
-      "published_display": "09 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance Singapore",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1PSWhxbG15Ynp2UmVNaDJscWR4a0VMMkMwWVMxci1EUTBMWFBzbnNBaW03WDRGc1ZBdzVJOHFfdzlGQ2FBTGt4TV92ZEVMWDE1MTQxSnNPemtNZzVYVzN4UktsS3JpeVV0ak1jUXVCelBCX01ISkowSzhfX1ZWMkYzMVF3S3Z4eThTb3JlejVIZmc4?oc=5",
-          "domain": "sg.finance.yahoo.com",
-          "published_at": "2026-12-09T21:00:00+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWJNM1Bmb3F2RG5ZTFFMX3lVZjV6Njl1VUhWNHhYN0FWb1h5eHFCdzI3Y19uc09rTmltbDNlYktNV2FhX1hBSGs0UExIb2I1ckVDeW1wY3R5UEQ4NkdFYWpzSk9kdTFkdmtFbzZQNUY3WWRJTS12SjN3Mll2X3VIMFFEdzJxLVRRUXVQRlUtRmh5S1RLZTcxREZfNlg3NGZDYll1dDlyWko5Zms4dW5fMWJ3?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-09T21:14:22+00:00"
-        },
-        {
-          "name": "HIT Consultant",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUIycm1QWDdKZS03ME12Tk1MTFp0d3FzcHUtS2VWWEhCRDRuQkJkUktjaXVUZXNUeFdyY3ZsSFlieGpZWS0zQlEwZkl4SEE1d093bzlJWUtreE9UVXhXYUEtN3V1LUY0QUFwVVdhU1JaLVpMM2F5Z0pjMk8yWWhXNzhzRnBHOHR1Uy1ES3Rwa0ptRWNpYzRLMGZMcHllUTlKN0t6TmxLOUVkSmM?oc=5",
-          "domain": "hitconsultant.net",
-          "published_at": "2026-12-09T21:51:46+00:00"
-        },
-        {
-          "name": "MobiHealthNews",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThfaVJKRHBkZGtkYlB2S3R6ZldqYXdFN2FYWXVVclN3cFo0R2ktcmh0RmRlTWhCTE9hdGJ3cHRwMFl2TDhmYWx1akJXekh1ZXozRl82Z0djYjZZdFNWNjItQ2JhWnQzdk1DSHlUdThkSWg4SDF5cUtVc01aVWpmU1Zlci0tZFd4NjhFVXFZTk02UDNFQjc2Qw?oc=5",
-          "domain": "mobihealthnews.com",
-          "published_at": "2026-12-10T22:11:32+00:00"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHJVZERoUGtQLWJteGRHbk03QnNwNkxYUEw3eWxSWWRISFdQdlMyTmpiY0gxUy1URkNobXdSY0s1OTBPRThhLWg1cVYxVm5Jb25ZdkFuMjl0NDFWR0F6emJ5cmZPTGxJa1RsTV9NOVFHSmRxWF85eXBiVG5GQ2VWeU40T0JEOTQyd3hVcS1tWkhoTDBqMGFRZ3gwRFFmMmU0UlFzeXJuaFl5V1B3NXJZR1dJMzRkQV9JdWN6RzREVGszdFdlVmZteEZaaGpnVjB6ak1uX2ZUNzNwWWdpR3YybHMyMkt5VURCMnQyamk3NEZIYldB?oc=5",
-          "domain": "newsbreak.com",
-          "published_at": "2026-12-09T22:35:33+00:00"
-        },
-        {
-          "name": "HLTH",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBLcktZTXFaRjFUNm9nelJMT0l4enVIb0ZSSHh6Xy1MYXFPeURldnRfUS0yZTh6aEdwdmREcExfYUtNRnAwVFBmWVV1dHN2ZFZ5cjJDdzVDZEFfZHh4aUpzSGR4YWtQcjZZVWl3RXpaRERuMWYycVM2MHdWME1Ea0tmS0YtY3RwTUwtcU1YdkR4Mk5ZLWRIakFVbw?oc=5",
-          "domain": "hlth.com",
-          "published_at": "2026-12-11T20:14:16+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-09T21:00:00+00:00"
-        },
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkZSTlZQUUl4UVhseEgxcDlYRWJWVDVFM3hyUEFBZjZyY1MwMk9BdThobGd6Q3JkaFdRekpLWWlxZl8waEhqQnE2QWJTNzJUbzEzQ2JpMmZ4MTJVZEpSR1hVWDFmWkVQVjZvZC1YU1EzNkNEM19wbjB4N0RoYlVVNzVJRW5kSnlQaGtmcjAtUHU1empJX2E3WmhxWnlPbkg5NU1GekU0WFNtV3c4N0I4cDBpNFQyTjl1Q1ZMMFE4WGpkbmRRSHVrZGdGYnpJZ0pYUlFCY2c4cWlFLW5JeVFRSXlOaFlRVnlJYXVTdg?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-12-09T21:15:00+00:00"
-        }
-      ],
-      "coverage_count": 8,
-      "event_signature": "access chatgpt consumers help integrates lab results services testing"
-    },
-    {
       "id": "e4a19abe42f0b2ad8764",
       "company": "Labcorp",
       "title": "Labcorp Adds Lab Results and Testing Access Through ChatGPT",
@@ -2381,6 +2387,72 @@
       ],
       "coverage_count": 2,
       "event_signature": "chatgpt connects lab patient results"
+    },
+    {
+      "id": "3fc005f2671e306eef21",
+      "company": "Labcorp",
+      "title": "Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkZSTlZQUUl4UVhseEgxcDlYRWJWVDVFM3hyUEFBZjZyY1MwMk9BdThobGd6Q3JkaFdRekpLWWlxZl8waEhqQnE2QWJTNzJUbzEzQ2JpMmZ4MTJVZEpSR1hVWDFmWkVQVjZvZC1YU1EzNkNEM19wbjB4N0RoYlVVNzVJRW5kSnlQaGtmcjAtUHU1empJX2E3WmhxWnlPbkg5NU1GekU0WFNtV3c4N0I4cDBpNFQyTjl1Q1ZMMFE4WGpkbmRRSHVrZGdGYnpJZ0pYUlFCY2c4cWlFLW5JeVFRSXlOaFlRVnlJYXVTdg?oc=5",
+      "description": "Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts",
+      "source": "PR Newswire",
+      "source_url": "https://www.prnewswire.com",
+      "source_domain": "prnewswire.com",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbkZSTlZQUUl4UVhseEgxcDlYRWJWVDVFM3hyUEFBZjZyY1MwMk9BdThobGd6Q3JkaFdRekpLWWlxZl8waEhqQnE2QWJTNzJUbzEzQ2JpMmZ4MTJVZEpSR1hVWDFmWkVQVjZvZC1YU1EzNkNEM19wbjB4N0RoYlVVNzVJRW5kSnlQaGtmcjAtUHU1empJX2E3WmhxWnlPbkg5NU1GekU0WFNtV3c4N0I4cDBpNFQyTjl1Q1ZMMFE4WGpkbmRRSHVrZGdGYnpJZ0pYUlFCY2c4cWlFLW5JeVFRSXlOaFlRVnlJYXVTdg?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdC1PSWhxbG15Ynp2UmVNaDJscWR4a0VMMkMwWVMxci1EUTBMWFBzbnNBaW03WDRGc1ZBdzVJOHFfdzlGQ2FBTGt4TV92ZEVMWDE1MTQxSnNPemtNZzVYVzN4UktsS3JpeVV0ak1jUXVCelBCX01ISkowSzhfX1ZWMkYzMVF3S3Z4eThTb3JlejVIZmc4?oc=5",
+          "domain": "sg.finance.yahoo.com",
+          "published_at": "2026-12-09T21:00:00+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWJNM1Bmb3F2RG5ZTFFMX3lVZjV6Njl1VUhWNHhYN0FWb1h5eHFCdzI3Y19uc09rTmltbDNlYktNV2FhX1hBSGs0UExIb2I1ckVDeW1wY3R5UEQ4NkdFYWpzSk9kdTFkdmtFbzZQNUY3WWRJTS12SjN3Mll2X3VIMFFEdzJxLVRRUXVQRlUtRmh5S1RLZTcxREZfNlg3NGZDYll1dDlyWko5Zms4dW5fMWJ3?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-09T21:14:22+00:00"
+        },
+        {
+          "name": "HIT Consultant",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOUIycm1QWDdKZS03ME12Tk1MTFp0d3FzcHUtS2VWWEhCRDRuQkJkUktjaXVUZXNUeFdyY3ZsSFlieGpZWS0zQlEwZkl4SEE1d093bzlJWUtreE9UVXhXYUEtN3V1LUY0QUFwVVdhU1JaLVpMM2F5Z0pjMk8yWWhXNzhzRnBHOHR1Uy1ES3Rwa0ptRWNpYzRLMGZMcHllUTlKN0t6TmxLOUVkSmM?oc=5",
+          "domain": "hitconsultant.net",
+          "published_at": "2026-12-09T21:51:46+00:00"
+        },
+        {
+          "name": "MobiHealthNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThfaVJKRHBkZGtkYlB2S3R6ZldqYXdFN2FYWXVVclN3cFo0R2ktcmh0RmRlTWhCTE9hdGJ3cHRwMFl2TDhmYWx1akJXekh1ZXozRl82Z0djYjZZdFNWNjItQ2JhWnQzdk1DSHlUdThkSWg4SDF5cUtVc01aVWpmU1Zlci0tZFd4NjhFVXFZTk02UDNFQjc2Qw?oc=5",
+          "domain": "mobihealthnews.com",
+          "published_at": "2026-12-10T22:11:32+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdHJVZERoUGtQLWJteGRHbk03QnNwNkxYUEw3eWxSWWRISFdQdlMyTmpiY0gxUy1URkNobXdSY0s1OTBPRThhLWg1cVYxVm5Jb25ZdkFuMjl0NDFWR0F6emJ5cmZPTGxJa1RsTV9NOVFHSmRxWF85eXBiVG5GQ2VWeU40T0JEOTQyd3hVcS1tWkhoTDBqMGFRZ3gwRFFmMmU0UlFzeXJuaFl5V1B3NXJZR1dJMzRkQV9JdWN6RzREVGszdFdlVmZteEZaaGpnVjB6ak1uX2ZUNzNwWWdpR3YybHMyMkt5VURCMnQyamk3NEZIYldB?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-09T22:35:33+00:00"
+        },
+        {
+          "name": "HLTH",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOFBLcktZTXFaRjFUNm9nelJMT0l4enVIb0ZSSHh6Xy1MYXFPeURldnRfUS0yZTh6aEdwdmREcExfYUtNRnAwVFBmWVV1dHN2ZFZ5cjJDdzVDZEFfZHh4aUpzSGR4YWtQcjZZVWl3RXpaRERuMWYycVM2MHdWME1Ea0tmS0YtY3RwTUwtcU1YdkR4Mk5ZLWRIakFVbw?oc=5",
+          "domain": "hlth.com",
+          "published_at": "2026-12-11T20:14:16+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0pOVk51Nm5VNExnOV9HdDRka29JQ3RkdHUwVTU3WmY4bkpqdlBRSld3cHpCQlpYMU1BZW82U3NoOWZuTHR4SDNVR09ZZkloSllCRGVtSm9XaXE5OGU3eXZQd1JjV1U5WTBlY1VnXzhVbi1EWDRpRUlLeUZBUXdyQnlHR3RrWVU1aElEUV9ZWFRnWXhjWHFPSTQ3Q0NTSjZZQjlxU2w3anJyTjhqWnRkWGFFb3NVdzJieFN2TVROTWhBWE9Wc1BxZEV5U2otNzMzME16Ym1YUzlmcUR1Yk5raXhidGt5aEF1ZWJPRktSblNIQWs?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-09T21:00:00+00:00"
+        }
+      ],
+      "coverage_count": 8,
+      "event_signature": "access chatgpt consumers help integrates lab results services testing"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -15871,10 +15943,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 64,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-19T12:17:00+05:30",
-  "next_update_display": "19 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-20T00:17:00+05:30",
+  "next_update_display": "20 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }
