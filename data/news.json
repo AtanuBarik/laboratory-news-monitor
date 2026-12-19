@@ -1,11 +1,59 @@
 {
-  "generated_at": "2026-12-19T18:18:10.223359+05:30",
-  "generated_at_display": "19 Dec 2026, 6:18 PM IST",
-  "item_count": 529,
-  "raw_relevant_item_count": 706,
-  "duplicates_merged": 113,
+  "generated_at": "2026-12-20T03:12:49.096763+05:30",
+  "generated_at_display": "20 Dec 2026, 3:12 AM IST",
+  "item_count": 532,
+  "raw_relevant_item_count": 714,
+  "duplicates_merged": 120,
   "failures": [],
   "items": [
+    {
+      "id": "dd42f13fd2046f874ff7",
+      "company": "Quest Diagnostics",
+      "title": "Intrusion at Quest Diagnostics reportedly exposed data from 2.45 million people, Mario Nawfal says",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckJfdEZmSFllSFV6V1NoWDdwVFJjV3hCQjhFekZfYndEbHFIWEl6YzRUdzhubUY2cEpVYk9jbkJQdlF4MFhnN0k5UmR3RVFmU1JhLVJFUzBaUjJ4a3FfT3BjN3dORVBOTmxEYlJhbDhfZzltcTdZZ2UxVUxTUnBza21rcnJZQUcxX3V1UjlaTkM?oc=5",
+      "description": "Intrusion at Quest Diagnostics reportedly exposed data from 2.45 million people, Mario Nawfal says Traders Union",
+      "source": "Traders Union",
+      "source_url": "https://tradersunion.com",
+      "source_domain": "tradersunion.com",
+      "published_at": "2026-12-19T17:46:49+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckJfdEZmSFllSFV6V1NoWDdwVFJjV3hCQjhFekZfYndEbHFIWEl6YzRUdzhubUY2cEpVYk9jbkJQdlF4MFhnN0k5UmR3RVFmU1JhLVJFUzBaUjJ4a3FfT3BjN3dORVBOTmxEYlJhbDhfZzltcTdZZ2UxVUxTUnBza21rcnJZQUcxX3V1UjlaTkM?oc=5",
+          "domain": "tradersunion.com",
+          "published_at": "2026-12-19T17:46:49+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "data exposed intrusion mario million nawfal people reportedly"
+    },
+    {
+      "id": "4e1abe6f4d137e3ca339",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Tokenized Stock (Reality) (RDGX) Price, MarketCap, Charts and Fundamentals Info",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZFhvNjBBSWNwZEp3X2NBVm02bHhoMEkwUUVGX0VkdVNzMTBqUlg5MGNJaEc5V2NITEhQQzBhRENnRXhvZ2hfQ05HdGI4ME05OFhNZ0o4OTVvNjY5Y3ZqRmw1VlB1UHpwV0ZsS1NSNnRKWm1FRXc?oc=5",
+      "description": "Quest Diagnostics Tokenized Stock (Reality) (RDGX) Price, MarketCap, Charts and Fundamentals Info BeInCrypto",
+      "source": "BeInCrypto",
+      "source_url": "https://beincrypto.com",
+      "source_domain": "beincrypto.com",
+      "published_at": "2026-12-19T10:50:40+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZFhvNjBBSWNwZEp3X2NBVm02bHhoMEkwUUVGX0VkdVNzMTBqUlg5MGNJaEc5V2NITEhQQzBhRENnRXhvZ2hfQ05HdGI4ME05OFhNZ0o4OTVvNjY5Y3ZqRmw1VlB1UHpwV0ZsS1NSNnRKWm1FRXc?oc=5",
+          "domain": "beincrypto.com",
+          "published_at": "2026-12-19T10:50:40+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "charts fundamentals info marketcap price rdgx reality stock tokenized"
+    },
     {
       "id": "e14856de9ad04ceb3ded",
       "company": "Quest Diagnostics",
@@ -73,9 +121,15 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
           "domain": "inquisitr.com",
           "published_at": "2026-12-19T00:08:45+00:00"
+        },
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
+          "domain": "pasqualepillitteri.it",
+          "published_at": "2026-12-19T16:57:59+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "about breach data exposed have may million notifies people that"
     },
     {
@@ -305,7 +359,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics data breach affects 2.45 million patients",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5",
-      "description": "Quest Diagnostics breach exposes health data of 2.45 million patients BleepingComputer",
+      "description": "Quest Diagnostics Data Breach Exposes Medical Records of 2.45 Million Patients in the US Hokanews",
       "source": "StreetInsider",
       "source_url": "https://www.streetinsider.com",
       "source_domain": "streetinsider.com",
@@ -343,9 +397,15 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5",
           "domain": "the420.in",
           "published_at": "2026-12-19T12:10:39+00:00"
+        },
+        {
+          "name": "Hokanews",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHdqdlFaYXd2a1QtLTF6LWF4SUY2UW1aR0tsb053cmczQ0YyWGd5ZHI2VlBfSDhYYUdRS0R5enpkUnM3TzZiOWFKNlhvR2hVUUFKeDVyREFQbWZXemNtMUhPT3lZcWRHNmctX1ZxTElpYzFzei0tOWZWOTNMZmpBUA?oc=5",
+          "domain": "hokanews.com",
+          "published_at": "2026-12-19T13:15:00+00:00"
         }
       ],
-      "coverage_count": 5,
+      "coverage_count": 6,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -1181,7 +1241,7 @@
       "company": "Labcorp",
       "title": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
-      "description": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis HealthExec",
+      "description": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis Health Exec",
       "source": "HealthExec",
       "source_url": "https://healthexec.com",
       "source_domain": "healthexec.com",
@@ -1621,30 +1681,6 @@
       "event_signature": "fetal first genomic insights licenses noninvasive sequencing test"
     },
     {
-      "id": "ad3532fed0671f448d6f",
-      "company": "Labcorp",
-      "title": "Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzBWYXJCVlpjdFZSd1o2ZlM1bDJ2MWctcGtJR0xLcUJIaTE1bjRMZ3RUTzB3ZDZRdFA4TGxsblVYTXZwN2tvQ1FIdEtEVWhzYmJqcWZRNm5uUEJ3WDR0V2pUR2NIb1dNQmZEeHpPXzFYX0VTODVidWM4eUlBQ1dQTG40d2JRSzhXZ19ad0w5VXRsdlhUQllyLUQtcXpTc1pOV2dZT29Oem9QbHBQVjdoeHB3?oc=5",
-      "description": "Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test Clinical Lab Products",
-      "source": "Clinical Lab Products",
-      "source_url": "https://clpmag.com",
-      "source_domain": "clpmag.com",
-      "published_at": "2026-12-10T14:30:26+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Clinical Lab Products",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzBWYXJCVlpjdFZSd1o2ZlM1bDJ2MWctcGtJR0xLcUJIaTE1bjRMZ3RUTzB3ZDZRdFA4TGxsblVYTXZwN2tvQ1FIdEtEVWhzYmJqcWZRNm5uUEJ3WDR0V2pUR2NIb1dNQmZEeHpPXzFYX0VTODVidWM4eUlBQ1dQTG40d2JRSzhXZ19ad0w5VXRsdlhUQllyLUQtcXpTc1pOV2dZT29Oem9QbHBQVjdoeHB3?oc=5",
-          "domain": "clpmag.com",
-          "published_at": "2026-12-10T14:30:26+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "commercialize exome fetal invasive non sequencing test"
-    },
-    {
       "id": "d7d9c12674bfd9a17f8d",
       "company": "Labcorp",
       "title": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com",
@@ -1967,6 +2003,30 @@
       ],
       "coverage_count": 4,
       "event_signature": "access chatgpt expands lab patient results scheduling through"
+    },
+    {
+      "id": "ad3532fed0671f448d6f",
+      "company": "Labcorp",
+      "title": "Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzBWYXJCVlpjdFZSd1o2ZlM1bDJ2MWctcGtJR0xLcUJIaTE1bjRMZ3RUTzB3ZDZRdFA4TGxsblVYTXZwN2tvQ1FIdEtEVWhzYmJqcWZRNm5uUEJ3WDR0V2pUR2NIb1dNQmZEeHpPXzFYX0VTODVidWM4eUlBQ1dQTG40d2JRSzhXZ19ad0w5VXRsdlhUQllyLUQtcXpTc1pOV2dZT29Oem9QbHBQVjdoeHB3?oc=5",
+      "description": "Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test Clinical Lab Products",
+      "source": "Clinical Lab Products",
+      "source_url": "https://clpmag.com",
+      "source_domain": "clpmag.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Clinical Lab Products",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzBWYXJCVlpjdFZSd1o2ZlM1bDJ2MWctcGtJR0xLcUJIaTE1bjRMZ3RUTzB3ZDZRdFA4TGxsblVYTXZwN2tvQ1FIdEtEVWhzYmJqcWZRNm5uUEJ3WDR0V2pUR2NIb1dNQmZEeHpPXzFYX0VTODVidWM4eUlBQ1dQTG40d2JRSzhXZ19ad0w5VXRsdlhUQllyLUQtcXpTc1pOV2dZT29Oem9QbHBQVjdoeHB3?oc=5",
+          "domain": "clpmag.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "commercialize exome fetal invasive non sequencing test"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -4289,6 +4349,30 @@
       ],
       "coverage_count": 4,
       "event_signature": "263 all high hits stock time usd"
+    },
+    {
+      "id": "69b9e311b7bd4ca6724a",
+      "company": "Labcorp",
+      "title": "Reminder - Labcorp Goes Ex-Dividend Soon",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFNNRWJISV9EcWpNS3ludmp6U3ZkU2lKUVh1dEhUazVQRmdRenU5RjZqNWdBdWh2SHFHeTE5V2ViM0hyelkweWxqaUpHR1BCdGZZLW50LVhlaEtqem9yVTlqVU1ldjB5N3NOUG1zZ3hZY1lfRmE1RzI3ZU1rWmdkOUZwMlExSnZBUWc?oc=5",
+      "description": "Reminder - Labcorp Holdings (LH) Goes Ex-Dividend Soon Nasdaq",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-11-23T08:00:00+00:00",
+      "published_display": "23 Nov 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFNNRWJISV9EcWpNS3ludmp6U3ZkU2lKUVh1dEhUazVQRmdRenU5RjZqNWdBdWh2SHFHeTE5V2ViM0hyelkweWxqaUpHR1BCdGZZLW50LVhlaEtqem9yVTlqVU1ldjB5N3NOUG1zZ3hZY1lfRmE1RzI3ZU1rWmdkOUZwMlExSnZBUWc?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-11-23T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "dividend goes reminder soon"
     },
     {
       "id": "1c510da8964a781f6635",
@@ -15943,10 +16027,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 62,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-20T00:17:00+05:30",
-  "next_update_display": "20 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-20T06:17:00+05:30",
+  "next_update_display": "20 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
