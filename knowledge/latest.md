@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 20 Dec 2026, 11:11 AM IST
+- **Repository generated:** 20 Dec 2026, 6:23 PM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -610,19 +610,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (1QDX.MI) Seasonal Returns Chart - Yahoo Finance Yahoo! Finance Canada
 
-## 49. Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform
-
-- **Company:** Labcorp
-- **Publication date:** 11 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - BigGo Finance: https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSUJNeUY2d3h3VDRrbXNEV1BWMFZmNkdsNkpodElBNDY5eUhNbWNaSVdPRndoc0htZjdWQ2gtUmtYOFFuWWM4Z2pPZnpYOVdKSWh2OGljWEE4NU1FZ3JxYmFwamVYUWpURXpial9iTlREZFMwY1E?oc=5
-
-**Feed description:** Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform BigGo Finance
-
-## 50. Quest Diagnostics begins a collaboration with OpenAI as stock holds steady
+## 49. Quest Diagnostics begins a collaboration with OpenAI as stock holds steady
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -634,7 +622,7 @@
 
 **Feed description:** Quest Diagnostics begins a collaboration with OpenAI as stock holds steady Traders Union
 
-## 51. Quest Diagnostics brings lab results, appointment scheduling to ChatGPT
+## 50. Quest Diagnostics brings lab results, appointment scheduling to ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -646,7 +634,7 @@
 
 **Feed description:** Quest Diagnostics brings lab results, appointment scheduling to ChatGPT RamaOnHealthcare
 
-## 52. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
+## 51. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
 
 - **Company:** Labcorp
 - **Publication date:** 11 Dec 2026
@@ -658,7 +646,7 @@
 
 **Feed description:** How Prenatal Testing Deal At Labcorp Holdings (LH) Has Changed Its Investment Story Yahoo Finance
 
-## 53. Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027
+## 52. Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -670,7 +658,7 @@
 
 **Feed description:** Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027 TradingView
 
-## 54. Quest Diagnostics Lab Results Now Connect With ChatGPT Health
+## 53. Quest Diagnostics Lab Results Now Connect With ChatGPT Health
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -682,7 +670,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Lab Results Now Connect With ChatGPT Health GuruFocus
 
-## 55. Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling
+## 54. Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -694,7 +682,7 @@
 
 **Feed description:** Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling marketscreener.com
 
-## 56. Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics
+## 55. Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics
 
 - **Company:** Labcorp
 - **Publication date:** 11 Dec 2026
@@ -705,6 +693,18 @@
   - Femtech Insider: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUZiUElIWmhfaUQ5eUhJbzhvN09VZ0NleTJ3Z0ZmOUsydTR1RkthUWx1M1I3cWt0S2Uwc3k3S0NoVmtmN0JrVEZRd3FscVZYTnZXRmN0UW1kVHY2V2FfbFNJdEM0M3VyYmVBaDdHX1NPOGZzdUEtUjFLYXNXQXVzalQzTkxoZ3hRTHh6WjZjR2FtRmJBakpjeUl5YW02SUdKR3RQU0hEY09MUGh4RFlrZXNYVVdGRkhSSDVmTzJNQVk?oc=5
 
 **Feed description:** Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics Femtech Insider
+
+## 56. Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform
+
+- **Company:** Labcorp
+- **Publication date:** 11 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - BigGo Finance: https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSUJNeUY2d3h3VDRrbXNEV1BWMFZmNkdsNkpodElBNDY5eUhNbWNaSVdPRndoc0htZjdWQ2gtUmtYOFFuWWM4Z2pPZnpYOVdKSWh2OGljWEE4NU1FZ3JxYmFwamVYUWpURXpial9iTlREZFMwY1E?oc=5
+
+**Feed description:** Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform BigGo Finance
 
 ## 57. Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT
 
@@ -803,20 +803,7 @@
 
 **Feed description:** Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com Investing.com UK
 
-## 65. First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.
-
-- **Company:** Labcorp
-- **Publication date:** 10 Dec 2026
-- **Category:** Partnership, M&A
-- **Coverage count:** 2
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5
-  - StreetInsider: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5
-
-**Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
-
-## 66. Labcorp, First Genomic Insights announce collaboration
+## 65. Labcorp, First Genomic Insights announce collaboration
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -828,7 +815,7 @@
 
 **Feed description:** Labcorp, First Genomic Insights announce collaboration TipRanks
 
-## 67. Labcorp partners with FGI on prenatal genetic screening platform
+## 66. Labcorp partners with FGI on prenatal genetic screening platform
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -840,7 +827,7 @@
 
 **Feed description:** Labcorp partners with FGI on prenatal genetic screening platform StreetInsider
 
-## 68. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
+## 67. Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -855,7 +842,7 @@
 
 **Feed description:** Labcorp Collaborates with OpenAI to Integrate Lab Results & Testing Services with ChatGPT Digital Health News
 
-## 69. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
+## 68. Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally?
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -869,7 +856,7 @@
 
 **Feed description:** Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research
 
-## 70. ChatGPT Health Now Reads Labcorp and Quest Lab Results
+## 69. ChatGPT Health Now Reads Labcorp and Quest Lab Results
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -881,7 +868,7 @@
 
 **Feed description:** ChatGPT Health Now Reads Labcorp and Quest Lab Results Yahoo Tech
 
-## 71. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
+## 70. Labcorp taps ChatGPT for lab results, testing services with OpenAI team up
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -893,7 +880,7 @@
 
 **Feed description:** Labcorp taps ChatGPT for lab results, testing services with OpenAI team up Fierce Biotech
 
-## 72. Labcorp, First Genomic Insights Join To Develop Next-Generation Of Prenatal Genetic Screening
+## 71. Labcorp, First Genomic Insights Join To Develop Next-Generation Of Prenatal Genetic Screening
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -909,7 +896,7 @@
 
 **Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
 
-## 73. Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT
+## 72. Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 10 Dec 2026
@@ -924,7 +911,7 @@
 
 **Feed description:** Quest Diagnostics Expands Access to Lab Results and Patient Scheduling Through ChatGPT www.marketscreener.com
 
-## 74. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
+## 73. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
 
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
@@ -935,6 +922,19 @@
   - Clinical Lab Products: https://news.google.com/rss/articles/CBMisgFBVV95cUxPRzBWYXJCVlpjdFZSd1o2ZlM1bDJ2MWctcGtJR0xLcUJIaTE1bjRMZ3RUTzB3ZDZRdFA4TGxsblVYTXZwN2tvQ1FIdEtEVWhzYmJqcWZRNm5uUEJ3WDR0V2pUR2NIb1dNQmZEeHpPXzFYX0VTODVidWM4eUlBQ1dQTG40d2JRSzhXZ19ad0w5VXRsdlhUQllyLUQtcXpTc1pOV2dZT29Oem9QbHBQVjdoeHB3?oc=5
 
 **Feed description:** Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test Clinical Lab Products
+
+## 74. First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.
+
+- **Company:** Labcorp
+- **Publication date:** 10 Dec 2026
+- **Category:** Partnership, M&A
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5
+  - StreetInsider: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5
+
+**Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
 
 ## 75. Quest Diagnostics Balance Sheet: Cash, Debt and Equity Explained
 

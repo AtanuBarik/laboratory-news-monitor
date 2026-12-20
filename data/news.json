@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T11:11:36.153068+05:30",
-  "generated_at_display": "20 Dec 2026, 11:11 AM IST",
+  "generated_at": "2026-12-20T18:23:53.989069+05:30",
+  "generated_at_display": "20 Dec 2026, 6:23 PM IST",
   "item_count": 532,
   "raw_relevant_item_count": 717,
-  "duplicates_merged": 123,
+  "duplicates_merged": 126,
   "failures": [],
   "items": [
     {
@@ -1333,30 +1333,6 @@
       "event_signature": "0ksx chart returns seasonal"
     },
     {
-      "id": "2389001f4e394635113e",
-      "company": "Labcorp",
-      "title": "Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSUJNeUY2d3h3VDRrbXNEV1BWMFZmNkdsNkpodElBNDY5eUhNbWNaSVdPRndoc0htZjdWQ2gtUmtYOFFuWWM4Z2pPZnpYOVdKSWh2OGljWEE4NU1FZ3JxYmFwamVYUWpURXpial9iTlREZFMwY1E?oc=5",
-      "description": "Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform BigGo Finance",
-      "source": "BigGo Finance",
-      "source_url": "https://finance.biggo.com",
-      "source_domain": "finance.biggo.com",
-      "published_at": "2026-12-11T21:25:00+00:00",
-      "published_display": "11 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSUJNeUY2d3h3VDRrbXNEV1BWMFZmNkdsNkpodElBNDY5eUhNbWNaSVdPRndoc0htZjdWQ2gtUmtYOFFuWWM4Z2pPZnpYOVdKSWh2OGljWEE4NU1FZ3JxYmFwamVYUWpURXpial9iTlREZFMwY1E?oc=5",
-          "domain": "finance.biggo.com",
-          "published_at": "2026-12-11T21:25:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "000 exclusive gene platform prenatal rights sequencing takes"
-    },
-    {
       "id": "e104e7495f826be7de47",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics begins a collaboration with OpenAI as stock holds steady",
@@ -1523,6 +1499,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "first genomic insights invasive non partner partners prenatal scale"
+    },
+    {
+      "id": "2389001f4e394635113e",
+      "company": "Labcorp",
+      "title": "Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSUJNeUY2d3h3VDRrbXNEV1BWMFZmNkdsNkpodElBNDY5eUhNbWNaSVdPRndoc0htZjdWQ2gtUmtYOFFuWWM4Z2pPZnpYOVdKSWh2OGljWEE4NU1FZ3JxYmFwamVYUWpURXpial9iTlREZFMwY1E?oc=5",
+      "description": "Labcorp Takes Exclusive U.S. Rights to 23,000-Gene Prenatal Sequencing Platform BigGo Finance",
+      "source": "BigGo Finance",
+      "source_url": "https://finance.biggo.com",
+      "source_domain": "finance.biggo.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSUJNeUY2d3h3VDRrbXNEV1BWMFZmNkdsNkpodElBNDY5eUhNbWNaSVdPRndoc0htZjdWQ2gtUmtYOFFuWWM4Z2pPZnpYOVdKSWh2OGljWEE4NU1FZ3JxYmFwamVYUWpURXpial9iTlREZFMwY1E?oc=5",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 exclusive gene platform prenatal rights sequencing takes"
     },
     {
       "id": "3078978f7f571bd42bba",
@@ -1721,36 +1721,6 @@
       ],
       "coverage_count": 2,
       "event_signature": "com fgi gen genetic investing next partner prenatal screening"
-    },
-    {
-      "id": "042c91ccb36c40a81059",
-      "company": "Labcorp",
-      "title": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
-      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-12-10T13:15:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-10T13:15:00+00:00"
-        },
-        {
-          "name": "StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5",
-          "domain": "streetinsider.com",
-          "published_at": "2026-12-10T13:17:42+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "advance collaborates fetal first genomic insights invasive nifs non sequencing"
     },
     {
       "id": "d662b8ef048a75c1b256",
@@ -2039,6 +2009,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "commercialize exome fetal invasive non sequencing test"
+    },
+    {
+      "id": "042c91ccb36c40a81059",
+      "company": "Labcorp",
+      "title": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
+      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5",
+          "domain": "streetinsider.com",
+          "published_at": "2026-12-10T13:17:42+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "advance collaborates fetal first genomic insights invasive nifs non sequencing"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -16039,10 +16039,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 59,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-20T12:17:00+05:30",
-  "next_update_display": "20 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-21T00:17:00+05:30",
+  "next_update_display": "21 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }
