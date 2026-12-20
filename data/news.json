@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-20T18:23:53.989069+05:30",
-  "generated_at_display": "20 Dec 2026, 6:23 PM IST",
-  "item_count": 532,
+  "generated_at": "2026-12-21T03:26:45.651906+05:30",
+  "generated_at_display": "21 Dec 2026, 3:26 AM IST",
+  "item_count": 533,
   "raw_relevant_item_count": 717,
-  "duplicates_merged": 126,
+  "duplicates_merged": 125,
   "failures": [],
   "items": [
+    {
+      "id": "1879e0703a94a4ab1094",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Says Quanum Lab System Breach Exposed SSNs and Test Results of 2.45M Patients",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmhINllBd0ZXMEJzaTNROGZ2WXpRcFprMHVXdm5sTkRVc3ltRzhqMkh1cEFOLWpDRnl2M3dhX3B4MDByUmRWRGU5cTdwVXowQUp1XzIwdjBqbllCQ3Izalhfdm1CelFIaTEyTG5PZEZNcE9UTUh2RVE4Q3oyUWMtZDF6RmZidEJSa2VTVm9NWU1SOU5OQVh5aXBUd2Z4UlcxRWl1UjFwRQ?oc=5",
+      "description": "Quest Diagnostics Says Quanum Lab System Breach Exposed SSNs and Test Results of 2.45M Patients AI Weekly",
+      "source": "AI Weekly",
+      "source_url": "https://aiweekly.co",
+      "source_domain": "aiweekly.co",
+      "published_at": "2026-12-20T17:00:57+00:00",
+      "published_display": "20 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSmhINllBd0ZXMEJzaTNROGZ2WXpRcFprMHVXdm5sTkRVc3ltRzhqMkh1cEFOLWpDRnl2M3dhX3B4MDByUmRWRGU5cTdwVXowQUp1XzIwdjBqbllCQ3Izalhfdm1CelFIaTEyTG5PZEZNcE9UTUh2RVE4Q3oyUWMtZDF6RmZidEJSa2VTVm9NWU1SOU5OQVh5aXBUd2Z4UlcxRWl1UjFwRQ?oc=5",
+          "domain": "aiweekly.co",
+          "published_at": "2026-12-20T17:00:57+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "45m breach exposed lab patients quanum results ssns system test"
+    },
     {
       "id": "dd42f13fd2046f874ff7",
       "company": "Quest Diagnostics",
@@ -253,19 +277,25 @@
       "event_signature": "exposed hack lab million patients system"
     },
     {
-      "id": "bb80fae7c3f2e7acf80d",
+      "id": "9960ed2604b497c62924",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says over 2 million people hit by October data breach",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
-      "description": "Quest Diagnostics says over 2 million people hit by October data breach ET HealthWorld",
-      "source": "WSAU",
-      "source_url": "https://wsau.com",
-      "source_domain": "wsau.com",
-      "published_at": "2026-12-18T22:20:18+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTHNiNmdSVEwyaDVlSFlLeDl3aTZSakJaeGNVME9qTlV0c0t3X0I4dTEzbmY3RXJ4N0VVVUpMM1M5SV8tZmg2a3F4WVExMm5xX0NfQ01nVjN1Q1RsOXU5WjZ4QWtRYWUxQTNXVllOcXQzeGRwcTgxcmdzN3FPMjNkUlNIb3BIWDdORWdBcFdrZFctV0d1WGZ4TGZ4SngwVkhWU2xoMkxldnluenEteWdEbkU4MkJmN21QTkpwNlQ0dzg4OFU4Z2lBUHBsYmZVYlRqbUlkQWZiMkQyUmdrb2cxZHZyV0w3SU9YTHNrWG4yWmJkUWd5dUREQ1JhNkdrdlNaUkk4eElMMXVHV2FOX0sxQU1VakJpcFpaZTFTU1U5cUFNZElsWlRYVXg4NEVxb3lfTEVOWmE3b2FGU2NaMUF1Tg?oc=5",
+      "description": "Quest Diagnostics says over 2 million people hit by October data breach www.marketscreener.com",
+      "source": "www.marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-12-18T21:55:14+00:00",
       "published_display": "18 Dec 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTHNiNmdSVEwyaDVlSFlLeDl3aTZSakJaeGNVME9qTlV0c0t3X0I4dTEzbmY3RXJ4N0VVVUpMM1M5SV8tZmg2a3F4WVExMm5xX0NfQ01nVjN1Q1RsOXU5WjZ4QWtRYWUxQTNXVllOcXQzeGRwcTgxcmdzN3FPMjNkUlNIb3BIWDdORWdBcFdrZFctV0d1WGZ4TGZ4SngwVkhWU2xoMkxldnluenEteWdEbkU4MkJmN21QTkpwNlQ0dzg4OFU4Z2lBUHBsYmZVYlRqbUlkQWZiMkQyUmdrb2cxZHZyV0w3SU9YTHNrWG4yWmJkUWd5dUREQ1JhNkdrdlNaUkk4eElMMXVHV2FOX0sxQU1VakJpcFpaZTFTU1U5cUFNZElsWlRYVXg4NEVxb3lfTEVOWmE3b2FGU2NaMUF1Tg?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-18T21:55:14+00:00"
+        },
         {
           "name": "WSAU",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhnYnpZRmo0b085cWVZVGVxSFBfS0x1d1ZpcGJtdkNxeHZEVTM0M1M1OVRKRFlLOEpaWUgyMWRMZnhDYTAtWDlOTlZwMVpZdkt5YzJ3NXFYTlE5b05yX2lDTUIzNmRiT29ISkl0cFowZnl4VEluVHVCRDBjTTVheEQwTWNvNnpPVjNxbWlJWWFINWNPRkhRVk42eDROR0pHYkE?oc=5",
@@ -285,7 +315,7 @@
           "published_at": "2026-12-19T06:28:57+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "breach data hit million october over people"
     },
     {
@@ -337,9 +367,15 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQU16WjZfek9oZ3gzOTRwZ240OEVxX0lkZmxITDhGNnJqM3hGaGlxUFo5M1VKV0ZycVlab2s5R2Nid1Y1enhVT3JXdUMxWk50OWlJdXRpSy1TWkh3N2diMVE1cGFqLXd4SE83T1A4SmtuNmxnLTV4dXRXUHBUUVZnQkRIYVkzSm9QTkc3RkJIaGpTaG9XWVZEWTZHZEd3M2hXVDdCSmpQcGtETkdmVHBxbU1pZnNiZXVpUWFlWVhmYVY3SHozOUtCWW9n?oc=5",
           "domain": "urdupoint.com",
           "published_at": "2026-12-19T06:20:02+00:00"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
+          "domain": "digg.com",
+          "published_at": "2026-12-20T17:04:18+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "cyberattack data exposed have may million october people"
     },
     {
@@ -415,9 +451,15 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcHdqdlFaYXd2a1QtLTF6LWF4SUY2UW1aR0tsb053cmczQ0YyWGd5ZHI2VlBfSDhYYUdRS0R5enpkUnM3TzZiOWFKNlhvR2hVUUFKeDVyREFQbWZXemNtMUhPT3lZcWRHNmctX1ZxTElpYzFzei0tOWZWOTNMZmpBUA?oc=5",
           "domain": "hokanews.com",
           "published_at": "2026-12-19T13:15:00+00:00"
+        },
+        {
+          "name": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdndQOWl2eGhHYlJJNUNWdklUX1VTeEIzZlpyaUlOLVd0V2tXcEJUUkNYeEkwWUNWOUZFN3EwczZHYnNIS1NzWHhzXzU2ZS1qS2pCWkdEaGVFSWxKZkZDZXo4S3BrMjF3Z2h1ZDN3S01FcldndUhYb0ZvU2MwVWZNczVFZC1uclQwdTdKa0tucExCWGktMlNJVXFHQlIzYVU?oc=5",
+          "domain": "news.lavx.hu",
+          "published_at": "2026-12-20T17:15:38+00:00"
         }
       ],
-      "coverage_count": 6,
+      "coverage_count": 7,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -1327,9 +1369,15 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FSFFrTmZ5ajNBMDlRR3JSaFRIcDRxM0tqZ2pnSmNNRDRtY3M2NzVOdFlyeDNTc0pqTEVCSi0xNlB1eDdKVFZMV2lYTVA4bFNjOXRuTG53a3ppTjlnYUhQRXFCTFo?oc=5",
           "domain": "uk.finance.yahoo.com",
           "published_at": "2026-12-16T06:28:53+00:00"
+        },
+        {
+          "name": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoaTc2el9mdWtiRjh0QWNqUjYtTTB2ZkV6MzFJVHRwcUVDcTF5WU1mdjF0VU1fU2FodWlVRTdKaEFrV1ZEaG5iTWpNQWJpbkJfWVdQTEVNY0Z0ZFMzYWZ0Z21BQ3M?oc=5",
+          "domain": "ca.finance.yahoo.com",
+          "published_at": "2026-12-18T20:55:48+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "0ksx chart returns seasonal"
     },
     {
@@ -2239,30 +2287,6 @@
       "event_signature": "booking chatgpt lab links ondemand results test"
     },
     {
-      "id": "3ad5c29e2152102f753e",
-      "company": "Labcorp",
-      "title": "Labcorp integrates with ChatGPT so patients can link results and book tests",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1FYdlBFUDd6TlNtRURWQTc4N1JubXJkM0M3VGZoM18yNDJ6TnhPcDlCNGtkdnNKY2k2S0hscHl0Njl6UDJTd0ViRE5pV2lhS0JrSUd1OTlyRWVqRWoyZG5jb3N3c2k2c21xWVVGUmJGVzZ3TndHNDB3RnRIeWwyb055WEtsWVpJdzVDQ3A4Uzl6Yy11dVhRai1PQjFHSGg3Y2c?oc=5",
-      "description": "Labcorp integrates with ChatGPT so patients can link results and book tests MLQ.ai",
-      "source": "MLQ.ai",
-      "source_url": "https://mlq.ai",
-      "source_domain": "mlq.ai",
-      "published_at": "2026-12-09T21:22:08+00:00",
-      "published_display": "09 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1FYdlBFUDd6TlNtRURWQTc4N1JubXJkM0M3VGZoM18yNDJ6TnhPcDlCNGtkdnNKY2k2S0hscHl0Njl6UDJTd0ViRE5pV2lhS0JrSUd1OTlyRWVqRWoyZG5jb3N3c2k2c21xWVVGUmJGVzZ3TndHNDB3RnRIeWwyb055WEtsWVpJdzVDQ3A4Uzl6Yy11dVhRai1PQjFHSGg3Y2c?oc=5",
-          "domain": "mlq.ai",
-          "published_at": "2026-12-09T21:22:08+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "book can chatgpt integrates link patients results tests"
-    },
-    {
       "id": "2cb92ac3cbab5dda97f7",
       "company": "Labcorp",
       "title": "Labcorp integrates lab results and testing into ChatGPT By Investing.com",
@@ -2525,6 +2549,30 @@
       ],
       "coverage_count": 8,
       "event_signature": "access chatgpt consumers help integrates lab results services testing"
+    },
+    {
+      "id": "3ad5c29e2152102f753e",
+      "company": "Labcorp",
+      "title": "Labcorp integrates with ChatGPT so patients can link results and book tests",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1FYdlBFUDd6TlNtRURWQTc4N1JubXJkM0M3VGZoM18yNDJ6TnhPcDlCNGtkdnNKY2k2S0hscHl0Njl6UDJTd0ViRE5pV2lhS0JrSUd1OTlyRWVqRWoyZG5jb3N3c2k2c21xWVVGUmJGVzZ3TndHNDB3RnRIeWwyb055WEtsWVpJdzVDQ3A4Uzl6Yy11dVhRai1PQjFHSGg3Y2c?oc=5",
+      "description": "Labcorp integrates with ChatGPT so patients can link results and book tests MLQ.ai",
+      "source": "MLQ.ai",
+      "source_url": "https://mlq.ai",
+      "source_domain": "mlq.ai",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1FYdlBFUDd6TlNtRURWQTc4N1JubXJkM0M3VGZoM18yNDJ6TnhPcDlCNGtkdnNKY2k2S0hscHl0Njl6UDJTd0ViRE5pV2lhS0JrSUd1OTlyRWVqRWoyZG5jb3N3c2k2c21xWVVGUmJGVzZ3TndHNDB3RnRIeWwyb055WEtsWVpJdzVDQ3A4Uzl6Yy11dVhRai1PQjFHSGg3Y2c?oc=5",
+          "domain": "mlq.ai",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "book can chatgpt integrates link patients results tests"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -16039,10 +16087,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 59,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-21T00:17:00+05:30",
-  "next_update_display": "21 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-21T06:17:00+05:30",
+  "next_update_display": "21 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
