@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T03:12:49.096763+05:30",
-  "generated_at_display": "20 Dec 2026, 3:12 AM IST",
+  "generated_at": "2026-12-20T11:11:36.153068+05:30",
+  "generated_at_display": "20 Dec 2026, 11:11 AM IST",
   "item_count": 532,
-  "raw_relevant_item_count": 714,
-  "duplicates_merged": 120,
+  "raw_relevant_item_count": 717,
+  "duplicates_merged": 123,
   "failures": [],
   "items": [
     {
@@ -107,7 +107,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
-      "description": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data Inquisitr",
+      "description": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data NewsBreak: Local News & Alerts",
       "source": "Inquisitr",
       "source_url": "https://www.inquisitr.com",
       "source_domain": "inquisitr.com",
@@ -127,9 +127,15 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
           "domain": "pasqualepillitteri.it",
           "published_at": "2026-12-19T16:57:59+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEQ5Ni1NM1hPU2hBaFQ4TGRsNlB3cVlmY3h4emxaS3BYcGMtdUt5WG1YQ0tld1hCc0M1SXk4MlRLRzZpaE4tbTJBYzBuWVBxcUUwYVZHeE16d0labmFsSHUyV0ZUcGs0ODVNdmI3akxIX1lkcEREclBOZHFXazlMMV8telplczZldUVLMTJ5SFZDemhTZFpXVTFvNXNJOGxZbm50bnh5TDFUdzY0SmNyYnZQN3RrWFdtM3ZIdktsSVNUVmtuTG5Id0czZ0JwVlpoVHdBcGR0TXQzMGY0eWVWY3VB?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-19T01:27:09+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "about breach data exposed have may million notifies people that"
     },
     {
@@ -187,9 +193,15 @@
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk5Eb3R0U3RDa0RFcUN6SmxIVVlfSDNtSlRaSDF3d09VR0w3ekdCUzR4dnNIekI0M2UxaVZncWw3MTRtS3dUNF84MHR2ZlJNQjByd082RTdxLWlMZjFFNjc2c2NIdFRxRXJhbGh4UHN5SURyWGRNWVZjcExJLUtMT1J0S2hqRG1MNlVEWDFNMUNoU0dZckExQVpjRmNVMUVlYnBqOG00dkFiTnJYQmZCWElDQmphd1B1MmJlR3RMSXZpVGhtdXZmSnIxcm84cFpIRHg4SW1vcDRxZk9uUE1LN1V4NA?oc=5",
           "domain": "kshb.com",
           "published_at": "2026-12-19T02:51:47+00:00"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ozWUJMazUzb1Z5ZC1vNWVoTzNaMl9JNk9Gak9wcFdMWW81dlZyUy0zbFA4d3RuMzZXdDZ3V2NHN3pmdV85RDZXcDFobXBSMzUzVnM3RkhwZ0Y1cldIR1NFREU5QlhNUFN1N2RyaFlDSElONHBSQlJma013UnF1MVBzWmRwY2NH?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-19T00:09:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "home hpv lab lenexa release screening set test women"
     },
     {
@@ -16027,10 +16039,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 62,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-20T06:17:00+05:30",
-  "next_update_display": "20 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-20T12:17:00+05:30",
+  "next_update_display": "20 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
