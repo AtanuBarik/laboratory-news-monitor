@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 21 Dec 2026, 3:26 AM IST
+- **Repository generated:** 21 Dec 2026, 11:54 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -546,19 +546,7 @@
 
 **Feed description:** Labcorp Reportedly Targets Mako Medical Assets in Latest Expansion Deal www.marketscreener.com
 
-## 43. Labcorp Acquiring Select Assets of Clinical Lab Mako Medical
-
-- **Company:** Labcorp
-- **Publication date:** 30 Nov 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - GenomeWeb: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5
-
-**Feed description:** Labcorp Acquiring Select Assets of Clinical Lab Mako Medical GenomeWeb
-
-## 44. Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings
+## 43. Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings
 
 - **Company:** Labcorp
 - **Publication date:** 30 Nov 2026
@@ -569,6 +557,18 @@
   - Fierce Biotech: https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0FSLV82d1gwQ01Jb3l6VjEyOVJQVi1CY1pjdHByQjdfUTFkSVJTZ2N0YWhpY1gxOUdBZHQ4RWRSdWtSMlptV2hVRk9RWDF6bmk3NFZ0TWdaVk1rOWpfM3lDY3lFdERFeXcyRHRRbjN2YkpPSVc0elI1eURQamU4dUMyNVluTlZhX1RiYWpyMEVfS3ZiX2dSazlVSE11LUNKazNqYXVnU29ERGpySFE?oc=5
 
 **Feed description:** Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings Fierce Biotech
+
+## 44. Labcorp Acquiring Select Assets of Clinical Lab Mako Medical
+
+- **Company:** Labcorp
+- **Publication date:** 30 Nov 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - GenomeWeb: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5
+
+**Feed description:** Labcorp Acquiring Select Assets of Clinical Lab Mako Medical GenomeWeb
 
 ## 45. Why Is Labcorp Up 0.2% Since Last Earnings Report?
 

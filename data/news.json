@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T03:26:45.651906+05:30",
-  "generated_at_display": "21 Dec 2026, 3:26 AM IST",
-  "item_count": 533,
-  "raw_relevant_item_count": 717,
-  "duplicates_merged": 125,
+  "generated_at": "2026-12-21T11:54:31.074139+05:30",
+  "generated_at_display": "21 Dec 2026, 11:54 AM IST",
+  "item_count": 534,
+  "raw_relevant_item_count": 723,
+  "duplicates_merged": 128,
   "failures": [],
   "items": [
     {
@@ -457,9 +457,15 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdndQOWl2eGhHYlJJNUNWdklUX1VTeEIzZlpyaUlOLVd0V2tXcEJUUkNYeEkwWUNWOUZFN3EwczZHYnNIS1NzWHhzXzU2ZS1qS2pCWkdEaGVFSWxKZkZDZXo4S3BrMjF3Z2h1ZDN3S01FcldndUhYb0ZvU2MwVWZNczVFZC1uclQwdTdKa0tucExCWGktMlNJVXFHQlIzYVU?oc=5",
           "domain": "news.lavx.hu",
           "published_at": "2026-12-20T17:15:38+00:00"
+        },
+        {
+          "name": "SC Media",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5",
+          "domain": "scworld.com",
+          "published_at": "2026-12-21T02:21:35+00:00"
         }
       ],
-      "coverage_count": 7,
+      "coverage_count": 8,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -487,10 +493,40 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE0xYXNaMnFXenBCS2J1Zmc5WHRmUjJvUVcwcVdXaGV1WFZDWE1sWFlzanhOVlBnakZZVWR0eXVtbS1vV1hheWI4X0FIUEw2ZnZ1TlIybWFBSlphOU5nNmE3THQ5RnpqZ01US0pTRVYyQjVqWUxkWURIZHZYMzhId0lfZnZxbFh0ckRldFY0OVk5aklFU1FBb0JESjNIRmk2RU1FRHltLVEzb1hubWt3Z1otLXI?oc=5",
           "domain": "razonysaber.com",
           "published_at": "2026-12-19T06:05:08+00:00"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
+          "domain": "digg.com",
+          "published_at": "2026-12-20T17:04:18+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "data incident million notifies patient people"
+    },
+    {
+      "id": "fa229fde76671db0f08e",
+      "company": "Quest Diagnostics",
+      "title": "Are Quest Diagnostics Prices Unfair?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVzMnhDbkpoZEhNZ2Z0Yjd5WnNqeTVzaktoX0xUQzFoZmZqaUYtcHFBTXk0cXl2QXQ4aVJNV1RRWmNubkR2Wk41Wkdjdk1hRFY1VmpCbUZ1QUZDNHM0LWI0eE9fVklMWnU1eTZjcFJsWjZ2dG9yR0F5bmdIQ1pmSkFjOVpJOWdkT0FfVUF5N3dwc3lwVEYxTGI1ckVOeXcxQmc?oc=5",
+      "description": "Are Quest Diagnostics Prices Unfair? Top Class Actions",
+      "source": "Top Class Actions",
+      "source_url": "https://topclassactions.com",
+      "source_domain": "topclassactions.com",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVzMnhDbkpoZEhNZ2Z0Yjd5WnNqeTVzaktoX0xUQzFoZmZqaUYtcHFBTXk0cXl2QXQ4aVJNV1RRWmNubkR2Wk41Wkdjdk1hRFY1VmpCbUZ1QUZDNHM0LWI0eE9fVklMWnU1eTZjcFJsWjZ2dG9yR0F5bmdIQ1pmSkFjOVpJOWdkT0FfVUF5N3dwc3lwVEYxTGI1ckVOeXcxQmc?oc=5",
+          "domain": "topclassactions.com",
+          "published_at": "2026-12-18T15:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "are prices unfair"
     },
     {
       "id": "f048d479c74774852120",
@@ -647,7 +683,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock price, news, quote and history",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
-      "description": "Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "description": "Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance Singapore",
       "source": "Yahoo Finance UK",
       "source_url": "https://uk.finance.yahoo.com",
       "source_domain": "uk.finance.yahoo.com",
@@ -667,9 +703,15 @@
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5",
           "domain": "ca.finance.yahoo.com",
           "published_at": "2026-12-16T12:38:05+00:00"
+        },
+        {
+          "name": "Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TN3lnWHZhU0pXd1lLUGx5b0J1NElvN25PZkdMb3RKb0NhbnRSTFdKdDl2anZlR0tybWYxNVZNd2syTzB0amNlN3FOLXVlVmVr?oc=5",
+          "domain": "sg.finance.yahoo.com",
+          "published_at": "2026-12-18T21:00:03+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "history price quote stock"
     },
     {
@@ -1501,30 +1543,6 @@
       "event_signature": "chatgpt connect health lab now results"
     },
     {
-      "id": "03ee0cfa199e8cb64798",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUlCckgtYVpGYXdiZlZiN0ViM0hJZTBJd3Z3N2RhQlpOWmlCT1Z1RFVyTUdsSE1IV3VTRGdCSldMVWRPQUpGYWtsU0hsejNjcG5GT0Nkd3lrV3l0UEdHRm5rNWQ1TWtZdXZWNnJxSVJHMTBkSmtzdTdDdGV6ZndXREEwYVdjT3UwM1dDdktqNlJkN1BWYm50bFpPMGU5Z2Z2YmhBTzYteTVmWnY5Y1hpVGtpZ2FSQS04eU9RV3ZJQ292NkJXRm5ldHc2WURGY0NI?oc=5",
-      "description": "Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-12-11T10:58:26+00:00",
-      "published_display": "11 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUlCckgtYVpGYXdiZlZiN0ViM0hJZTBJd3Z3N2RhQlpOWmlCT1Z1RFVyTUdsSE1IV3VTRGdCSldMVWRPQUpGYWtsU0hsejNjcG5GT0Nkd3lrV3l0UEdHRm5rNWQ1TWtZdXZWNnJxSVJHMTBkSmtzdTdDdGV6ZndXREEwYVdjT3UwM1dDdktqNlJkN1BWYm50bFpPMGU5Z2Z2YmhBTzYteTVmWnY5Y1hpVGtpZ2FSQS04eU9RV3ZJQ292NkJXRm5ldHc2WURGY0NI?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-12-11T10:58:26+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "blood chatgpt expands integration lab results scheduling test"
-    },
-    {
       "id": "18f575758f3599e64c65",
       "company": "Labcorp",
       "title": "Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics",
@@ -1571,6 +1589,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "000 exclusive gene platform prenatal rights sequencing takes"
+    },
+    {
+      "id": "03ee0cfa199e8cb64798",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUlCckgtYVpGYXdiZlZiN0ViM0hJZTBJd3Z3N2RhQlpOWmlCT1Z1RFVyTUdsSE1IV3VTRGdCSldMVWRPQUpGYWtsU0hsejNjcG5GT0Nkd3lrV3l0UEdHRm5rNWQ1TWtZdXZWNnJxSVJHMTBkSmtzdTdDdGV6ZndXREEwYVdjT3UwM1dDdktqNlJkN1BWYm50bFpPMGU5Z2Z2YmhBTzYteTVmWnY5Y1hpVGtpZ2FSQS04eU9RV3ZJQ292NkJXRm5ldHc2WURGY0NI?oc=5",
+      "description": "Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling marketscreener.com",
+      "source": "marketscreener.com",
+      "source_url": "https://www.marketscreener.com",
+      "source_domain": "marketscreener.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZUlCckgtYVpGYXdiZlZiN0ViM0hJZTBJd3Z3N2RhQlpOWmlCT1Z1RFVyTUdsSE1IV3VTRGdCSldMVWRPQUpGYWtsU0hsejNjcG5GT0Nkd3lrV3l0UEdHRm5rNWQ1TWtZdXZWNnJxSVJHMTBkSmtzdTdDdGV6ZndXREEwYVdjT3UwM1dDdktqNlJkN1BWYm50bFpPMGU5Z2Z2YmhBTzYteTVmWnY5Y1hpVGtpZ2FSQS04eU9RV3ZJQ292NkJXRm5ldHc2WURGY0NI?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "blood chatgpt expands integration lab results scheduling test"
     },
     {
       "id": "3078978f7f571bd42bba",
@@ -3769,30 +3811,6 @@
       "event_signature": "director form november orporated ring timothy"
     },
     {
-      "id": "fe28f527d0c0c05ea2b8",
-      "company": "Labcorp",
-      "title": "Labcorp Acquiring Select Assets of Clinical Lab Mako Medical",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5",
-      "description": "Labcorp Acquiring Select Assets of Clinical Lab Mako Medical GenomeWeb",
-      "source": "GenomeWeb",
-      "source_url": "https://www.genomeweb.com",
-      "source_domain": "genomeweb.com",
-      "published_at": "2026-11-30T14:58:00+00:00",
-      "published_display": "30 Nov 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GenomeWeb",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5",
-          "domain": "genomeweb.com",
-          "published_at": "2026-11-30T14:58:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "acquiring assets clinical lab mako medical select"
-    },
-    {
       "id": "0eed01ad1297ade4735f",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics SVP sells $265,150 in common stock By Investing.com",
@@ -3863,6 +3881,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "assets boost diagnostic lab mako medical offerings select snaps"
+    },
+    {
+      "id": "fe28f527d0c0c05ea2b8",
+      "company": "Labcorp",
+      "title": "Labcorp Acquiring Select Assets of Clinical Lab Mako Medical",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5",
+      "description": "Labcorp Acquiring Select Assets of Clinical Lab Mako Medical GenomeWeb",
+      "source": "GenomeWeb",
+      "source_url": "https://www.genomeweb.com",
+      "source_domain": "genomeweb.com",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_display": "30 Nov 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR016TmJSVmlpbU92MXN1RTZ1V05QeEpyTGJ3UzdheG16cXFCdzBNX1VsQy1aYkQwRFNfZEt3b29uMkM4bjk4TVAxWnd1S0N2YUcxZE02Nk9oamFWY2Iyci1KQzZJcTVMU01aQmVsVjZCRHZEaVNtaFRURWpvVlFNMVQydVo3OUozUVFSclBtWUM4VlY0QUh5dUYzdlhQZ0tPR3dJU0E1Rl9lRjZHWmdycTFwOVBPbEo1?oc=5",
+          "domain": "genomeweb.com",
+          "published_at": "2026-11-30T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "acquiring assets clinical lab mako medical select"
     },
     {
       "id": "65f901ff40bdf68a73d4",
@@ -16087,10 +16129,10 @@
       "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 61,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-21T06:17:00+05:30",
-  "next_update_display": "21 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-21T12:17:00+05:30",
+  "next_update_display": "21 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
