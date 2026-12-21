@@ -1,11 +1,155 @@
 {
-  "generated_at": "2026-12-21T11:54:31.074139+05:30",
-  "generated_at_display": "21 Dec 2026, 11:54 AM IST",
-  "item_count": 534,
-  "raw_relevant_item_count": 723,
-  "duplicates_merged": 128,
+  "generated_at": "2026-12-21T21:47:45.209341+05:30",
+  "generated_at_display": "21 Dec 2026, 9:47 PM IST",
+  "item_count": 536,
+  "raw_relevant_item_count": 724,
+  "duplicates_merged": 125,
   "failures": [],
   "items": [
+    {
+      "id": "a9a2a1ab56ad7800093f",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
+      "description": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people The Record from Recorded Future News",
+      "source": "The Record from Recorded Future News",
+      "source_url": "https://therecord.media",
+      "source_domain": "therecord.media",
+      "published_at": "2026-12-21T16:11:03+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The Record from Recorded Future News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
+          "domain": "therecord.media",
+          "published_at": "2026-12-21T16:11:03+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "affects cyberattack data million more people stolen than"
+    },
+    {
+      "id": "253634ba59a7b1c5baed",
+      "company": "Sonic Healthcare",
+      "title": "Sonic Healthcare UK commissions new pathology testing and sample processing hub",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUd5c3RVaXJjZTdtVXg4LUFSWGF5M1luT1ctWjFORmVoOTFrZXhLVEt5ZERXOFN4RlFpOHpoZXN6VWNJRURkMzN0VmZnVHhhRFBpcGJCRS1MamJwcVhMajQ3OE1FNDlzWkQtNnhjUTZkZllpX3otdGx4MXlPNEJOekV5R0JRcWEwMUwybERjdjFvTWpHNE05c291NA?oc=5",
+      "description": "Sonic Healthcare UK commissions new pathology testing and sample processing hub Cleanroom Technology",
+      "source": "Cleanroom Technology",
+      "source_url": "https://www.cleanroomtechnology.com",
+      "source_domain": "cleanroomtechnology.com",
+      "published_at": "2026-12-21T15:59:22+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Cleanroom Technology",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUd5c3RVaXJjZTdtVXg4LUFSWGF5M1luT1ctWjFORmVoOTFrZXhLVEt5ZERXOFN4RlFpOHpoZXN6VWNJRURkMzN0VmZnVHhhRFBpcGJCRS1MamJwcVhMajQ3OE1FNDlzWkQtNnhjUTZkZllpX3otdGx4MXlPNEJOekV5R0JRcWEwMUwybERjdjFvTWpHNE05c291NA?oc=5",
+          "domain": "cleanroomtechnology.com",
+          "published_at": "2026-12-21T15:59:22+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "commissions hub pathology processing sample testing"
+    },
+    {
+      "id": "2d25231e5813f3c7b634",
+      "company": "Quest Diagnostics",
+      "title": "79-year-old female injured from fall at Quest Diagnostics, Setauket East Setauket NY",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUhhQ0Y1VzhzanJBdEhIT0xZNEpTYnpUMDdUV0kxTXZyWjB3bkpqb05VdElWZ3BIUldpWFdTbmNwTmYwZm9wa05FNHowcmlac0Y4VjFXNmdJekpNazlsSDhxSkhJQ2RFdHdxZ1E2T0s4R2NOMERpT0xFaHBGRWN6SDJRblhld2REd2ZQOS1xOHRDNThhVzJEZUxDTGl6bnZpNWh0cVZrS3d2RUdrRGVZdXlRaTgtdk1mNmZnYXJmR3h4Q1oycjc0a253eHYyc3FKTkotdWhiN0l1Zw?oc=5",
+      "description": "79-year-old female injured from fall at Quest Diagnostics, Setauket East Setauket NY NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_url": "https://www.newsbreak.com",
+      "source_domain": "newsbreak.com",
+      "published_at": "2026-12-21T13:39:31+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUhhQ0Y1VzhzanJBdEhIT0xZNEpTYnpUMDdUV0kxTXZyWjB3bkpqb05VdElWZ3BIUldpWFdTbmNwTmYwZm9wa05FNHowcmlac0Y4VjFXNmdJekpNazlsSDhxSkhJQ2RFdHdxZ1E2T0s4R2NOMERpT0xFaHBGRWN6SDJRblhld2REd2ZQOS1xOHRDNThhVzJEZUxDTGl6bnZpNWh0cVZrS3d2RUdrRGVZdXlRaTgtdk1mNmZnYXJmR3h4Q1oycjc0a253eHYyc3FKTkotdWhiN0l1Zw?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-21T13:39:31+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "east fall female injured old setauket year"
+    },
+    {
+      "id": "6e56686a24e3b7a91a92",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QUDA2T3o1bkdRbVNzVFhBZ05FTVloWmtJRjVuMG52cUt1TkFTZnRDdVdtOWgtOWwxT1RUS0tUMWxpVlRXdFdNQUFBbFB3bm9mVTRPdExuaHVMb2EyUFM4aFdjVThWbHdFNndZUUlJcUtVQXNvZmhIQnY3TDM?oc=5",
+      "description": "Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident The HIPAA Journal",
+      "source": "The HIPAA Journal",
+      "source_url": "https://www.hipaajournal.com",
+      "source_domain": "hipaajournal.com",
+      "published_at": "2026-12-21T13:17:40+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The HIPAA Journal",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QUDA2T3o1bkdRbVNzVFhBZ05FTVloWmtJRjVuMG52cUt1TkFTZnRDdVdtOWgtOWwxT1RUS0tUMWxpVlRXdFdNQUFBbFB3bm9mVTRPdExuaHVMb2EyUFM4aFdjVThWbHdFNndZUUlJcUtVQXNvZmhIQnY3TDM?oc=5",
+          "domain": "hipaajournal.com",
+          "published_at": "2026-12-21T13:17:40+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 affected incident individuals million october security"
+    },
+    {
+      "id": "87534a95032dbf2f87cd",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEZzajAyN3VJeGZDWUlHQlpPTUY3MWw1WkNlZmlXYy1Ia0NvclJtRlo1UHpfNmxQM1NyRTdaN1N3TjFVeHNhUS1hV1ZRQWJvcEppVjRkRWRoLVAtR3ZjaXZnVG9xb0NCcW11dWxVVWtJMGpWTG14bmoweXBVcFMtSVcwRmdSRFVuSDU2U01TaVNmVHZhMlVQeXR2cGpiNXpFUldyc1c5UEpzUkpfMldpODF3cENjbGJzYkJrT0J4a2VhMm9hRHd2N3hQWGFXN01s?oc=5",
+      "description": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified Malwarebytes",
+      "source": "Malwarebytes",
+      "source_url": "https://www.malwarebytes.com",
+      "source_domain": "malwarebytes.com",
+      "published_at": "2026-12-21T12:25:05+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Malwarebytes",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVEZzajAyN3VJeGZDWUlHQlpPTUY3MWw1WkNlZmlXYy1Ia0NvclJtRlo1UHpfNmxQM1NyRTdaN1N3TjFVeHNhUS1hV1ZRQWJvcEppVjRkRWRoLVAtR3ZjaXZnVG9xb0NCcW11dWxVVWtJMGpWTG14bmoweXBVcFMtSVcwRmdSRFVuSDU2U01TaVNmVHZhMlVQeXR2cGpiNXpFUldyc1c5UEpzUkpfMldpODF3cENjbGJzYkJrT0J4a2VhMm9hRHd2N3hQWGFXN01s?oc=5",
+          "domain": "malwarebytes.com",
+          "published_at": "2026-12-21T12:25:05+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "are breach million notified patients reveals scale"
+    },
+    {
+      "id": "a295d869f9a03b4d2bfe",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5",
+      "description": "Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data CEO Economy",
+      "source": "CEO Economy",
+      "source_url": "https://ceoeconomy.com",
+      "source_domain": "ceoeconomy.com",
+      "published_at": "2026-12-21T11:35:22+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5",
+          "domain": "ceoeconomy.com",
+          "published_at": "2026-12-21T11:35:22+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "accessed data discloses hackers health million patients sec that"
+    },
     {
       "id": "1879e0703a94a4ab1094",
       "company": "Quest Diagnostics",
@@ -53,6 +197,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "data exposed intrusion mario million nawfal people reportedly"
+    },
+    {
+      "id": "0bee50c8ec2e80926fd6",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says October breach may have exposed patient information",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMW5BVEY0d0FiSXh5NUg4VXpWSnpQVmM3d3QyMjhJRGMyU1RKYm1qMG45Y2hYSXkzczhzemZjMHBsQXFxcjdEc2VYY05keGdWaWw2dTlQQ2tkbVFzSjNiXzc4bUVRUVhRQzQwYVJ6Sy11bzF6RVRjUXc1ejNUOG9fRFpTSjR0dlZHNGhvYzZzeVVvWWlKNVE?oc=5",
+      "description": "Quest Diagnostics says October breach may have exposed patient information Yahoo",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "source_domain": "yahoo.com",
+      "published_at": "2026-12-19T17:43:34+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMW5BVEY0d0FiSXh5NUg4VXpWSnpQVmM3d3QyMjhJRGMyU1RKYm1qMG45Y2hYSXkzczhzemZjMHBsQXFxcjdEc2VYY05keGdWaWw2dTlQQ2tkbVFzSjNiXzc4bUVRUVhRQzQwYVJ6Sy11bzF6RVRjUXc1ejNUOG9fRFpTSjR0dlZHNGhvYzZzeVVvWWlKNVE?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-19T17:43:34+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "breach exposed have information may october patient"
     },
     {
       "id": "4e1abe6f4d137e3ca339",
@@ -463,9 +631,27 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5",
           "domain": "scworld.com",
           "published_at": "2026-12-21T02:21:35+00:00"
+        },
+        {
+          "name": "Gridinsoft",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10X25sMmRYYVVTNl94aGtoZVlad2liMEYtYnNya0ZtSDJtUHdRdlN1b2haMWItS0sxX2d3YVFzdktQT3RkblJlSUpqeDg1QkJkV3RpU1B1TTFnTUZuUGFpNEJKZzUtUGpuV1ZIWlBxQnhack0?oc=5",
+          "domain": "blog.gridinsoft.com",
+          "published_at": "2026-12-21T12:38:32+00:00"
+        },
+        {
+          "name": "geekspin",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMHZic0h4MTdJTU9oTUJXZ05sa3hDQ0tmWWNpUlRDbF9uV1pHSml2Ni1wV1ZiN1dRZTU0alhtZWRIX09PSmFSSmtiQjBud3k1dXBKYlE2bV9xc01McEw3X0w0S2xlYjBPLVZSOHc2ZzBZYUoydDFvdDFFN0Y1eFlaaXBLekg2dGNhZ0dHY1hSRk4?oc=5",
+          "domain": "geekspin.co",
+          "published_at": "2026-12-21T13:00:12+00:00"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtTdG9adS1qeDNaeURhZWRXUldpLWx3eVpyeENyM1djQTFOUVVVQU9MZ1M4NVNYR3Byb196bHpvdGR5emNhb0w4MU9ZZ2RiZXh4MS1EN2hWMFhJWVFWbzdYUGpMa0J3TmNsYm5nbnRXLU5NREtianV4b1FKcW9WZ1FYbm9vcTEyUHRvbTlManHSAZYBQVVfeXFMT3NPazl6OGZuU013STB5WnJaeHI0bWVmYnIyczRWLWVrRkh1T21QOUJQOHJERE9Bang0WF9jcWU3T2E4WjlLNW5XVThNV3RHZUtpREdESDFROURtbmNNNUk1UUVKMm1XcUtpYlBlNzhFRVpMbm9YVXlBQTlTUlBEV0hkNzBVSTRYa1lhMlZwYmw3UlhXNjVB?oc=5",
+          "domain": "securityweek.com",
+          "published_at": "2026-12-21T13:45:35+00:00"
         }
       ],
-      "coverage_count": 8,
+      "coverage_count": 11,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -1759,30 +1945,6 @@
       "event_signature": "chatgpt collaboration connect data empower health lab openai people states united"
     },
     {
-      "id": "0cd029fb9f08ac96a60d",
-      "company": "Labcorp",
-      "title": "First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcC1Qc19KSWpzLU05QUt5Y1UwOUF1TW5kcXlOTll0dXJDQVJ5UXEyRjFtd1RWVnU5a3N0Tmp0bmNtQnQ4WVpCMDZCdUNHaDlQbWw1NGR6U1l6SFV2QVlTU1B1OXNOOW5qQ2EwenNpeXV4VGpoZ3FYZUFoU3owUklBS0JrSkhHVEFjTzdSLWlONFlhcFhVNUlJOVB2cGFuUDhtcTAybmVjc3FvQURVRnJVdWFFLTFDUmI1Wl9FRzR2MElmR0gyNEl2V3RmeGVKNl9BelBZelhn?oc=5",
-      "description": "First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp GenomeWeb",
-      "source": "GenomeWeb",
-      "source_url": "https://www.genomeweb.com",
-      "source_domain": "genomeweb.com",
-      "published_at": "2026-12-10T15:12:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GenomeWeb",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcC1Qc19KSWpzLU05QUt5Y1UwOUF1TW5kcXlOTll0dXJDQVJ5UXEyRjFtd1RWVnU5a3N0Tmp0bmNtQnQ4WVpCMDZCdUNHaDlQbWw1NGR6U1l6SFV2QVlTU1B1OXNOOW5qQ2EwenNpeXV4VGpoZ3FYZUFoU3owUklBS0JrSkhHVEFjTzdSLWlONFlhcFhVNUlJOVB2cGFuUDhtcTAybmVjc3FvQURVRnJVdWFFLTFDUmI1Wl9FRzR2MElmR0gyNEl2V3RmeGVKNl9BelBZelhn?oc=5",
-          "domain": "genomeweb.com",
-          "published_at": "2026-12-10T15:12:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "fetal first genomic insights licenses noninvasive sequencing test"
-    },
-    {
       "id": "d7d9c12674bfd9a17f8d",
       "company": "Labcorp",
       "title": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com",
@@ -2129,6 +2291,30 @@
       ],
       "coverage_count": 2,
       "event_signature": "advance collaborates fetal first genomic insights invasive nifs non sequencing"
+    },
+    {
+      "id": "0cd029fb9f08ac96a60d",
+      "company": "Labcorp",
+      "title": "First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcC1Qc19KSWpzLU05QUt5Y1UwOUF1TW5kcXlOTll0dXJDQVJ5UXEyRjFtd1RWVnU5a3N0Tmp0bmNtQnQ4WVpCMDZCdUNHaDlQbWw1NGR6U1l6SFV2QVlTU1B1OXNOOW5qQ2EwenNpeXV4VGpoZ3FYZUFoU3owUklBS0JrSkhHVEFjTzdSLWlONFlhcFhVNUlJOVB2cGFuUDhtcTAybmVjc3FvQURVRnJVdWFFLTFDUmI1Wl9FRzR2MElmR0gyNEl2V3RmeGVKNl9BelBZelhn?oc=5",
+      "description": "First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp GenomeWeb",
+      "source": "GenomeWeb",
+      "source_url": "https://www.genomeweb.com",
+      "source_domain": "genomeweb.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GenomeWeb",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcC1Qc19KSWpzLU05QUt5Y1UwOUF1TW5kcXlOTll0dXJDQVJ5UXEyRjFtd1RWVnU5a3N0Tmp0bmNtQnQ4WVpCMDZCdUNHaDlQbWw1NGR6U1l6SFV2QVlTU1B1OXNOOW5qQ2EwenNpeXV4VGpoZ3FYZUFoU3owUklBS0JrSkhHVEFjTzdSLWlONFlhcFhVNUlJOVB2cGFuUDhtcTAybmVjc3FvQURVRnJVdWFFLTFDUmI1Wl9FRzR2MElmR0gyNEl2V3RmeGVKNl9BelBZelhn?oc=5",
+          "domain": "genomeweb.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "fetal first genomic insights licenses noninvasive sequencing test"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -2743,30 +2929,6 @@
       "event_signature": "analysis ideas price stock trading"
     },
     {
-      "id": "da3c4baee7a77cf94655",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Opens Early Access to Roche’s HBsAg Test",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0dXMW41dTJEMHhEOUNlMGRQQW96QTV1bzN5c0JLY3gtMHM1OUU0R0xPb3ZsT2dOb2puTDNYZDZqOVk4bmgxWHgxS3FkVWZPSTh2R1dveFQxT2dJWkhDVHprSGhkZHlFRWwxQnk2TnYzMTZZZTJQR0tPMkIxcE56elZjLWI1dDNNT2pfSQ?oc=5",
-      "description": "Quest Diagnostics Opens Early Access to Roche’s HBsAg Test Securities.io",
-      "source": "Securities.io",
-      "source_url": "https://www.securities.io",
-      "source_domain": "securities.io",
-      "published_at": "2026-12-08T13:19:01+00:00",
-      "published_display": "08 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Securities.io",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0dXMW41dTJEMHhEOUNlMGRQQW96QTV1bzN5c0JLY3gtMHM1OUU0R0xPb3ZsT2dOb2puTDNYZDZqOVk4bmgxWHgxS3FkVWZPSTh2R1dveFQxT2dJWkhDVHprSGhkZHlFRWwxQnk2TnYzMTZZZTJQR0tPMkIxcE56elZjLWI1dDNNT2pfSQ?oc=5",
-          "domain": "securities.io",
-          "published_at": "2026-12-08T13:19:01+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "access early hbsag opens roche test"
-    },
-    {
       "id": "048e9d59bbc024b49e25",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics adds hepatitis B companion diagnostic at 2,000 centers",
@@ -2879,6 +3041,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "authorized automated chronic companion diagnostic fda hbsag hepatitis launches quantitative"
+    },
+    {
+      "id": "da3c4baee7a77cf94655",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Opens Early Access to Roche’s HBsAg Test",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0dXMW41dTJEMHhEOUNlMGRQQW96QTV1bzN5c0JLY3gtMHM1OUU0R0xPb3ZsT2dOb2puTDNYZDZqOVk4bmgxWHgxS3FkVWZPSTh2R1dveFQxT2dJWkhDVHprSGhkZHlFRWwxQnk2TnYzMTZZZTJQR0tPMkIxcE56elZjLWI1dDNNT2pfSQ?oc=5",
+      "description": "Quest Diagnostics Opens Early Access to Roche’s HBsAg Test Securities.io",
+      "source": "Securities.io",
+      "source_url": "https://www.securities.io",
+      "source_domain": "securities.io",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "published_display": "08 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT0dXMW41dTJEMHhEOUNlMGRQQW96QTV1bzN5c0JLY3gtMHM1OUU0R0xPb3ZsT2dOb2puTDNYZDZqOVk4bmgxWHgxS3FkVWZPSTh2R1dveFQxT2dJWkhDVHprSGhkZHlFRWwxQnk2TnYzMTZZZTJQR0tPMkIxcE56elZjLWI1dDNNT2pfSQ?oc=5",
+          "domain": "securities.io",
+          "published_at": "2026-12-08T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access early hbsag opens roche test"
     },
     {
       "id": "ab82fee19888d767e237",
@@ -15983,156 +16169,12 @@
       ],
       "coverage_count": 2,
       "event_signature": "action breach class data million settlement"
-    },
-    {
-      "id": "bcfa317b222afa4c8330",
-      "company": "Labcorp",
-      "title": "Labcorp Reaffirms Long-Term Earnings Outlook",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0pubkc3ZDQydVNhb0RUbGxIOWRzeEZXNlR0NXJhdHRISjgzOFM1ZjhLUGpvRUphY3RtMEEtRmYxWE1NWUU4RzJ5RGxqMXh4S1U2VEphbFAtM045SFVveGt4NUw1Znh2bHV6U3l0VXNoYk0zLUJiU29qLTZuZjFjLU9remN4elZDUWNJOGFwXzMtb0ZOZ3luZXFGdkJHZw?oc=5",
-      "description": "Labcorp Reaffirms Long-Term Earnings Outlook marketscreener.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ0pubkc3ZDQydVNhb0RUbGxIOWRzeEZXNlR0NXJhdHRISjgzOFM1ZjhLUGpvRUphY3RtMEEtRmYxWE1NWUU4RzJ5RGxqMXh4S1U2VEphbFAtM045SFVveGt4NUw1Znh2bHV6U3l0VXNoYk0zLUJiU29qLTZuZjFjLU9remN4elZDUWNJOGFwXzMtb0ZOZ3luZXFGdkJHZw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjFyUUxHN29tQldKOGdqSHlIZjlnenhIbWpLdWVHV0djMklHd2xfeC1hN05aRlNzcFpRNFp5amQ3dVAxb0EycjFCMWtFdkw1dTN4dUFGWXVKSnJHTTJDNkVyZVhXejNwakJ1YVFRUV9PSGZqSkE5aWdUS2tSWWpDSXVGbGN6WDlHY0xhcXlpTkRlNWhGdk9aUWVKRHluZw?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-22T21:38:19+00:00"
-        },
-        {
-          "name": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdTBxWTBILW1nM0FnOUZRSmhZMXJtX1pualNmSTNvdkxLUjUxdlhsRGQ5ZFlDSUtxQWdTRnFZWDFqUlVmZ0dFZnpUTUhYS0VFVkVNNUhDSVV0RHdQNkFtVVljX2dQUDI2UGlTZ3l2ZEN3VFZ4cW1WQl9GS1V6S2Zudms4ZHhVaEsxX1BhZm5kVHRQZw?oc=5",
-          "domain": "moomoo.com",
-          "published_at": "2026-09-23T20:51:37+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "earnings long outlook reaffirms term"
-    },
-    {
-      "id": "3f23faf7f64b6bcee085",
-      "company": "Labcorp",
-      "title": "Labcorp's Future Driven By Clinical Testing Demand, Despite Impact From Medicare Cuts",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2Q3VkVHR2Y4MkZIQzBTVzhFZlhDeVpuWDFZU1M1QjN5Vlo1aUc4Q0dndFU0Y2J1bXE3ZEVOa0c0WThLaUMxUTlfUmFYVVNLcThHWnJrdEZQMVF1dkNZOWVURVZ4MU9QWEswaUgtQTJSd0Rna1NsaGxlSGJkd0NTLTVtbllzVFQwODB3SmF2c0FvQUt1WjZ5eG50Z3FtNnc1OHF5eDU2ejhrN0h2YlZCY25oVzVLN3pEbW5oMDNrNjQ2Zw?oc=5",
-      "description": "Labcorp's Future Driven By Clinical Testing Demand, Despite Impact From Medicare Cuts (LH) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "source_domain": "seekingalpha.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2Q3VkVHR2Y4MkZIQzBTVzhFZlhDeVpuWDFZU1M1QjN5Vlo1aUc4Q0dndFU0Y2J1bXE3ZEVOa0c0WThLaUMxUTlfUmFYVVNLcThHWnJrdEZQMVF1dkNZOWVURVZ4MU9QWEswaUgtQTJSd0Rna1NsaGxlSGJkd0NTLTVtbllzVFQwODB3SmF2c0FvQUt1WjZ5eG50Z3FtNnc1OHF5eDU2ejhrN0h2YlZCY25oVzVLN3pEbW5oMDNrNjQ2Zw?oc=5",
-          "domain": "seekingalpha.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "clinical cuts demand despite driven future impact medicare testing"
-    },
-    {
-      "id": "06e5f082989e7c1d2ad3",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Study Finds High Tick-Borne Disease Co-Exposure",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFNOTXhZb1BTS0lzZFJWN0h4NmQwVVJxQ18tUUZuNTVKZ1JBY3dEb1ZFNEp2NUd3dlkyM0hRTWt4TklmLVNFWnE4SjdFd0ZIZzFQdlpwa3g2dEJzNy1SSExzS1ZBY0o4N2J4RGNERHk3ZEpUUG5oV0l1OTJWUmJ6Y0J6dDZYalBmeHNGbU12T0FJVGhOMXRDZlZycw?oc=5",
-      "description": "Quest Diagnostics Study Finds High Tick-Borne Disease Co-Exposure Zacks Investment Research",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFNOTXhZb1BTS0lzZFJWN0h4NmQwVVJxQ18tUUZuNTVKZ1JBY3dEb1ZFNEp2NUd3dlkyM0hRTWt4TklmLVNFWnE4SjdFd0ZIZzFQdlpwa3g2dEJzNy1SSExzS1ZBY0o4N2J4RGNERHk3ZEpUUG5oV0l1OTJWUmJ6Y0J6dDZYalBmeHNGbU12T0FJVGhOMXRDZlZycw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNREd3UzhvT2VHcVUxN1RBLS1uZFNXbHp3Q3VyTDlGdGR3OXBTMmpNb09LM2JfZWpScUVJYUF4ekRBbFktRm5Jck9OWWFsaXRRb21wLVBuay05cF8xcFhNY0N0Y3FYaGtlNHh2VTBVY0IwakZ3eWdQNzlnRHEyQTd3RVBuMHhOZjNCTGVVSVllemJockhiblRNcER5RGo3Z1lqQ1Q0S3g4VHJ0S3h3aFRseC1ZaWc5OUdqTVpYWmNfOTgtVGZtVzdmajFnSFVMc2d4Ti1IV3JETE83VWgwc0g5UXF4R2UtNG1ueWYwZXZGM0tPZUlEVnJFMGlvLXVrS0Z2?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-09-22T14:19:18+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOHU5Y2VEZU5HSUQ3WW15bk9rT0xDWVg1VEVlX29KcGpSR2hWaVBMZEdlS0w3dGpSR2ZKd1UyY3BiLXVkY3Rla1ZZNnl3Q3dCT0ltZHZlSjBOR1ZVU1FwNTdBaTNDSDFGak0xQ1p3Nl9QUjBPTklxWUJEZFZWUVpGczB5YUtXNkUtVTVfQXR5N25HYXMwSTRZOHdyQW5jcjNNeWJ4c3g3amFFdw?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-09-22T16:41:15+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "borne disease exposure finds high study tick"
-    },
-    {
-      "id": "0807c85a76b15a295cc0",
-      "company": "Labcorp",
-      "title": "Labcorp Reaffirms 2026-2029 Outlook Including 5%-8% Compound Annual Revenue Growth",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVk9CMFV0YzltS0RTVE14MWwwdkY1c2dJbVFPaHU0cGNRQjNSbE9VRlpoSnpQRGRsUGVZMDF5QkY2cklNQTQ3dFcxNi0wQ2RxdzkyS2NsdGRIVXNRM2VORWg2SzJKcUIzUGxOYlk4MXY4VWpYcmtMU2wyMFAyajFRcmZsV3JFUGhIRjh4alNabEV6QVE1Q0I2eHl5cVV5UWpvLXBfVlYtUGJseFJuandhdlVSUmNkWFZEUHA3dk8zbFdhVTNRZEVlVkpQOG8yTE90blVWXzdsUWNDOUxoeFdLYk83alA?oc=5",
-      "description": "Labcorp Reaffirms 2026-2029 Outlook Including 5%-8% Compound Annual Revenue Growth tradingview.com",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVk9CMFV0YzltS0RTVE14MWwwdkY1c2dJbVFPaHU0cGNRQjNSbE9VRlpoSnpQRGRsUGVZMDF5QkY2cklNQTQ3dFcxNi0wQ2RxdzkyS2NsdGRIVXNRM2VORWg2SzJKcUIzUGxOYlk4MXY4VWpYcmtMU2wyMFAyajFRcmZsV3JFUGhIRjh4alNabEV6QVE1Q0I2eHl5cVV5UWpvLXBfVlYtUGJseFJuandhdlVSUmNkWFZEUHA3dk8zbFdhVTNRZEVlVkpQOG8yTE90blVWXzdsUWNDOUxoeFdLYk83alA?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 2029 annual compound growth including outlook reaffirms revenue"
-    },
-    {
-      "id": "4ff6081157bcc4de7a20",
-      "company": "Quest Diagnostics",
-      "title": "Stocks making the biggest moves premarket: Alibaba, Quest Diagnostics, On Holding, GameStop & more",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXNpVjNnd1BUM0hEZXE3VVlQQnFCQUhRUlltUGtTT2ZUSnNOdU1KNVJrMUtCY0ZqUnhBd0hzUVZySmdHcVlrcmxfNi00OEduUHEyMWgzUEVVTFozRG81UVpPT1BaYk5XZ3BrTm1TR1BVVmtfWjdxbjFRSGEyblBiZko5b18zTktMZTB4bnI0V3h1LWRoaEVqdVlqOWc?oc=5",
-      "description": "Stocks making the biggest moves premarket: Alibaba, Quest Diagnostics, On Holding, GameStop & more cnbc.com",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com",
-      "source_domain": "cnbc.com",
-      "published_at": "2026-09-22T07:00:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXNpVjNnd1BUM0hEZXE3VVlQQnFCQUhRUlltUGtTT2ZUSnNOdU1KNVJrMUtCY0ZqUnhBd0hzUVZySmdHcVlrcmxfNi00OEduUHEyMWgzUEVVTFozRG81UVpPT1BaYk5XZ3BrTm1TR1BVVmtfWjdxbjFRSGEyblBiZko5b18zTktMZTB4bnI0V3h1LWRoaEVqdVlqOWc?oc=5",
-          "domain": "cnbc.com",
-          "published_at": "2026-09-22T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "alibaba biggest gamestop holding making more moves premarket stocks"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 63,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-21T12:17:00+05:30",
-  "next_update_display": "21 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-22T00:17:00+05:30",
+  "next_update_display": "22 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }
