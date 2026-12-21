@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-21T04:15:28.367056+05:30",
-  "checked_at_display": "21 Dec 2026, 4:15 AM IST",
+  "checked_at": "2026-12-21T13:19:51.991234+05:30",
+  "checked_at_display": "21 Dec 2026, 1:19 PM IST",
   "status": "awaiting_chatgpt_summaries",
-  "ranked_candidate_count": 530,
+  "ranked_candidate_count": 531,
   "low_value_dismissed_count": 0,
   "attempted_summary_count": 80,
   "verified_summary_count": 0,
