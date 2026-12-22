@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 22 Dec 2026, 8:09 PM IST
+- **Repository generated:** 23 Dec 2026, 5:04 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -361,19 +361,7 @@
 
 **Feed description:** Labcorp links lab results to ChatGPT via OpenAI collaboration StreetInsider
 
-## 29. Labcorp Adds Lab Results and Testing Access Through ChatGPT
-
-- **Company:** Labcorp
-- **Publication date:** 09 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - TradingView: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5
-
-**Feed description:** Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView
-
-## 30. Labcorp Connects Patient Lab Results to ChatGPT
+## 29. Labcorp Connects Patient Lab Results to ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -386,7 +374,7 @@
 
 **Feed description:** AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter
 
-## 31. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
+## 30. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -405,7 +393,7 @@
 
 **Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
 
-## 32. Labcorp integrates with ChatGPT so patients can link results and book tests
+## 31. Labcorp integrates with ChatGPT so patients can link results and book tests
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -416,6 +404,18 @@
   - MLQ.ai: https://news.google.com/rss/articles/CBMiogFBVV95cUxPd1FYdlBFUDd6TlNtRURWQTc4N1JubXJkM0M3VGZoM18yNDJ6TnhPcDlCNGtkdnNKY2k2S0hscHl0Njl6UDJTd0ViRE5pV2lhS0JrSUd1OTlyRWVqRWoyZG5jb3N3c2k2c21xWVVGUmJGVzZ3TndHNDB3RnRIeWwyb055WEtsWVpJdzVDQ3A4Uzl6Yy11dVhRai1PQjFHSGg3Y2c?oc=5
 
 **Feed description:** Labcorp integrates with ChatGPT so patients can link results and book tests MLQ.ai
+
+## 32. Labcorp Adds Lab Results and Testing Access Through ChatGPT
+
+- **Company:** Labcorp
+- **Publication date:** 09 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - TradingView: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5
+
+**Feed description:** Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView
 
 ## 33. Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement
 

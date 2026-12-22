@@ -1,11 +1,107 @@
 {
-  "generated_at": "2026-12-22T20:09:19.179424+05:30",
-  "generated_at_display": "22 Dec 2026, 8:09 PM IST",
-  "item_count": 534,
-  "raw_relevant_item_count": 725,
-  "duplicates_merged": 130,
+  "generated_at": "2026-12-23T05:04:18.456870+05:30",
+  "generated_at_display": "23 Dec 2026, 5:04 AM IST",
+  "item_count": 539,
+  "raw_relevant_item_count": 733,
+  "duplicates_merged": 133,
   "failures": [],
   "items": [
+    {
+      "id": "c0b00247047a9bde27af",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Data Breach Affects 246,000+ Individuals",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90NmpuREtWQklndEJJSEx5ZVJLbTZidlhlQkd3N2s1YmdaM3p6SDlhbTZfRm9XcWJIc0dCQ251dlFuZmhwWHpHeTFCSjZQZUdCTU1ieGpUNUdwcGJrVEhreGZTS1laYTVXd0lBQVQ2ZHR3dw?oc=5",
+      "description": "Quest Diagnostics Data Breach Affects 246,000+ Individuals Claim Depot",
+      "source": "Claim Depot",
+      "source_url": "https://www.claimdepot.com",
+      "source_domain": "claimdepot.com",
+      "published_at": "2026-12-22T21:48:11+00:00",
+      "published_display": "22 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Claim Depot",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90NmpuREtWQklndEJJSEx5ZVJLbTZidlhlQkd3N2s1YmdaM3p6SDlhbTZfRm9XcWJIc0dCQ251dlFuZmhwWHpHeTFCSjZQZUdCTU1ieGpUNUdwcGJrVEhreGZTS1laYTVXd0lBQVQ2ZHR3dw?oc=5",
+          "domain": "claimdepot.com",
+          "published_at": "2026-12-22T21:48:11+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 246 affects breach data individuals"
+    },
+    {
+      "id": "3ac879af498767d8ce21",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics had an intruder for nine days. Now come 2.45 million letters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTnk3NE1LQnAzazFvUF9ucDl5RHgxbDlMX2dYa1MzTDdQVUJHLXdVTi1aSzZYbXE5YXNTMlFncGpyMjluZ3JIdEVLOHdWT1JNaExLSmVMYk9SakhCRkUwdGFIYmZod3lINW93MW1YazFvMXE3RGRjRldFWVl6UXBlNGVkT0ZldW1xa2dKZ21XbTBJZjVveXZnVTFobw?oc=5",
+      "description": "Quest Diagnostics had an intruder for nine days. Now come 2.45 million letters PPC Land",
+      "source": "PPC Land",
+      "source_url": "https://ppc.land",
+      "source_domain": "ppc.land",
+      "published_at": "2026-12-22T20:26:27+00:00",
+      "published_display": "22 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "PPC Land",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTnk3NE1LQnAzazFvUF9ucDl5RHgxbDlMX2dYa1MzTDdQVUJHLXdVTi1aSzZYbXE5YXNTMlFncGpyMjluZ3JIdEVLOHdWT1JNaExLSmVMYk9SakhCRkUwdGFIYmZod3lINW93MW1YazFvMXE3RGRjRldFWVl6UXBlNGVkT0ZldW1xa2dKZ21XbTBJZjVveXZnVTFobw?oc=5",
+          "domain": "ppc.land",
+          "published_at": "2026-12-22T20:26:27+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "come days had intruder letters million nine now"
+    },
+    {
+      "id": "f6f0ad854b7fc5500e1e",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Market Cap – BX:QDI",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wbDMtZlFVYlZMcTBla1NSRVhodnZxd2dKaFBJZHM3TVN4Ymk1cFN0WDdsdHNtYmpwclpTVGVyNUQxamdDNW5zYURRUXZ2NU5OSW5MYXM1ZURCZFk0b3VfT1d1cjlZNHJqMjVkSFAxdDlCcHc?oc=5",
+      "description": "Quest Diagnostics Incorporated Market Cap – BX:QDI TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-22T18:33:24+00:00",
+      "published_display": "22 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wbDMtZlFVYlZMcTBla1NSRVhodnZxd2dKaFBJZHM3TVN4Ymk1cFN0WDdsdHNtYmpwclpTVGVyNUQxamdDNW5zYURRUXZ2NU5OSW5MYXM1ZURCZFk0b3VfT1d1cjlZNHJqMjVkSFAxdDlCcHc?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-22T18:33:24+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "cap market qdi"
+    },
+    {
+      "id": "2b8983d51564d2130736",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
+      "description": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans Houston Chronicle",
+      "source": "Houston Chronicle",
+      "source_url": "https://www.houstonchronicle.com",
+      "source_domain": "houstonchronicle.com",
+      "published_at": "2026-12-22T17:17:51+00:00",
+      "published_display": "22 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Houston Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
+          "domain": "houstonchronicle.com",
+          "published_at": "2026-12-22T17:17:51+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 212 affected breach including million people texans"
+    },
     {
       "id": "e3e857f8ad191dcf0114",
       "company": "Quest Diagnostics",
@@ -151,9 +247,15 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5",
           "domain": "finance.yahoo.com",
           "published_at": "2026-12-21T14:17:27+00:00"
+        },
+        {
+          "name": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT05Dc3pQNVVDZWhXbXJnWlcyY1A5eHA2V1ZEMU5DRnBzcENHSjFLODVrVUtHanlJSTRzQWVXdXEzdGFnNi1ZRFFnaGt5TDRId1RDYlItTEItbkpXeW5XZDVVVGNJZlhYWm54T0xTY0VkNHpDWGNnVXlTbTFtSVFsLVRBRW5ORmxNckE1djNGWlRTYVhJSWVv?oc=5",
+          "domain": "barchart.com",
+          "published_at": "2026-12-21T14:17:27+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "dow outperforming stock"
     },
     {
@@ -529,6 +631,30 @@
       "event_signature": "about access affected individuals lab manager million notifies quanum services system unauthorized"
     },
     {
+      "id": "e7a5667763fcc00759a3",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics - Reports Unauthorized Access To Quanum Lab Services Manager System On Oct 21, 2026 - SEC Filing",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPU1pMVkE0eGlLVjMxVjZZXzNkNlFnbHhGV25nNkYzVnFqanYtU01mWmhZelFBdUF5dFpoeU5qVXZfUEJvMThkZzNlYXowaEV3WmFzLVhYS0JmTW9CQl9zTXhCaFFtTGRzU21vTDloaklSSURCYUQxLWlPY3lBQjNqOVZRNFpsdE94enpqdG5rSVItQWw2WVA0TnE1QXBJX3prT21iVERBR3ZXVjlTQS1FLVZ4dXprRkhLNTB4ZW5sVnROVEF2dndGVWFjY3BwV1NQTGRJNjlNdUlEb2cxVHRIRE9nbjBkUDVvWWJZZGlhRkt2X201SmNuRlkyd0xtRmUwV0ZqcmxQUU1SdXc?oc=5",
+      "description": "Quest Diagnostics - Reports Unauthorized Access To Quanum Lab Services Manager System On Oct 21, 2026 - SEC Filing TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-18T23:14:50+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPU1pMVkE0eGlLVjMxVjZZXzNkNlFnbHhGV25nNkYzVnFqanYtU01mWmhZelFBdUF5dFpoeU5qVXZfUEJvMThkZzNlYXowaEV3WmFzLVhYS0JmTW9CQl9zTXhCaFFtTGRzU21vTDloaklSSURCYUQxLWlPY3lBQjNqOVZRNFpsdE94enpqdG5rSVItQWw2WVA0TnE1QXBJX3prT21iVERBR3ZXVjlTQS1FLVZ4dXprRkhLNTB4ZW5sVnROVEF2dndGVWFjY3BwV1NQTGRJNjlNdUlEb2cxVHRIRE9nbjBkUDVvWWJZZGlhRkt2X201SmNuRlkyd0xtRmUwV0ZqcmxQUU1SdXc?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-18T23:14:50+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 access filing lab manager oct quanum sec services system unauthorized"
+    },
+    {
       "id": "ac8ffe7ea49c1a0c5212",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says lab system hack exposed 2.45 million patients",
@@ -559,19 +685,25 @@
       "event_signature": "exposed hack lab million patients system"
     },
     {
-      "id": "9960ed2604b497c62924",
+      "id": "f509084f9b54efaa7709",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says over 2 million people hit by October data breach",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTHNiNmdSVEwyaDVlSFlLeDl3aTZSakJaeGNVME9qTlV0c0t3X0I4dTEzbmY3RXJ4N0VVVUpMM1M5SV8tZmg2a3F4WVExMm5xX0NfQ01nVjN1Q1RsOXU5WjZ4QWtRYWUxQTNXVllOcXQzeGRwcTgxcmdzN3FPMjNkUlNIb3BIWDdORWdBcFdrZFctV0d1WGZ4TGZ4SngwVkhWU2xoMkxldnluenEteWdEbkU4MkJmN21QTkpwNlQ0dzg4OFU4Z2lBUHBsYmZVYlRqbUlkQWZiMkQyUmdrb2cxZHZyV0w3SU9YTHNrWG4yWmJkUWd5dUREQ1JhNkdrdlNaUkk4eElMMXVHV2FOX0sxQU1VakJpcFpaZTFTU1U5cUFNZElsWlRYVXg4NEVxb3lfTEVOWmE3b2FGU2NaMUF1Tg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVU5XM2dpUEFXMl81WnRsUzczdHhvRlNROWxPRWNwc25DSk5TeV8tcm15N0JRRGpNX1l6QlpmTzZRR2taMWQtSFZlNWRlUGI4ZXltbGZDNG1HZjNmVE9vSnR2ZjQwTlk5TjlSR2JmVWxOUFpwM0RTTUtDU0VoS2ZlandrVF9kLU51bmFSRXo2cE55TnRSS19mR0hjeXBvUHhBS1hDRWk3R3dRSW5mZUdtZ1JuaHBSZkJ3OWpDRDN3aHdoZHh5SGx4a2ZvM2R2Ymt4Y1k1M0JZQTU?oc=5",
       "description": "Quest Diagnostics says over 2 million people hit by October data breach www.marketscreener.com",
-      "source": "www.marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-12-18T21:55:14+00:00",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-18T21:54:03+00:00",
       "published_display": "18 Dec 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVU5XM2dpUEFXMl81WnRsUzczdHhvRlNROWxPRWNwc25DSk5TeV8tcm15N0JRRGpNX1l6QlpmTzZRR2taMWQtSFZlNWRlUGI4ZXltbGZDNG1HZjNmVE9vSnR2ZjQwTlk5TjlSR2JmVWxOUFpwM0RTTUtDU0VoS2ZlandrVF9kLU51bmFSRXo2cE55TnRSS19mR0hjeXBvUHhBS1hDRWk3R3dRSW5mZUdtZ1JuaHBSZkJ3OWpDRDN3aHdoZHh5SGx4a2ZvM2R2Ymt4Y1k1M0JZQTU?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-18T21:54:03+00:00"
+        },
         {
           "name": "www.marketscreener.com",
           "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTHNiNmdSVEwyaDVlSFlLeDl3aTZSakJaeGNVME9qTlV0c0t3X0I4dTEzbmY3RXJ4N0VVVUpMM1M5SV8tZmg2a3F4WVExMm5xX0NfQ01nVjN1Q1RsOXU5WjZ4QWtRYWUxQTNXVllOcXQzeGRwcTgxcmdzN3FPMjNkUlNIb3BIWDdORWdBcFdrZFctV0d1WGZ4TGZ4SngwVkhWU2xoMkxldnluenEteWdEbkU4MkJmN21QTkpwNlQ0dzg4OFU4Z2lBUHBsYmZVYlRqbUlkQWZiMkQyUmdrb2cxZHZyV0w3SU9YTHNrWG4yWmJkUWd5dUREQ1JhNkdrdlNaUkk4eElMMXVHV2FOX0sxQU1VakJpcFpaZTFTU1U5cUFNZElsWlRYVXg4NEVxb3lfTEVOWmE3b2FGU2NaMUF1Tg?oc=5",
@@ -597,7 +729,7 @@
           "published_at": "2026-12-19T06:28:57+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "breach data hit million october over people"
     },
     {
@@ -769,9 +901,15 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXJfeGZvY25WbXVheXNDcVd4aEZyXzBIb0pJblZzdF82QjZ4dHlOTmhPRkNFTVJ2Rk9EamtBWU1wd2I4U0hXUmFqU2REOU03a1VYcGRXZjB5eEN0aUFPTkxlbV9VTHYyUnphMXNqdV9VcVVyN2ZTQnRVU0dfUnJxTkxBdGtKUG1OUnZzeGtGZmxpTGJwZS1mOHpzNUh6TEFnbFhnRFg0Y0dTRERTWXpzQXNuOHNCeGhzX3VfZnNB?oc=5",
           "domain": "karlobag.eu",
           "published_at": "2026-12-21T22:18:11+00:00"
+        },
+        {
+          "name": "eSecurity Planet",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmVkSXNOZ19PVDNFRUh4UHA2ZjNKTDZ1SWZSTHVIcW5sMGZYWjR4SVRDYldaVmQ5MVpRTm5IbDlHUWRqYzJwUzBNWnNsOW5QamtOUmJhWUY5MVhNWFBuN3lzOWZHcjdRZEZmTXlaZTJDWHBSaXE0Y3Bld0I0M1JlZDhTRFhZdw?oc=5",
+          "domain": "esecurityplanet.com",
+          "published_at": "2026-12-21T08:00:00+00:00"
         }
       ],
-      "coverage_count": 12,
+      "coverage_count": 13,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -1671,7 +1809,7 @@
       "source": "Voice of Healthcare",
       "source_url": "https://vohnetwork.com",
       "source_domain": "vohnetwork.com",
-      "published_at": "2026-12-13T09:15:00+00:00",
+      "published_at": "2026-12-13T08:00:00+00:00",
       "published_display": "13 Dec 2026",
       "category": "Other",
       "official_source": false,
@@ -1680,7 +1818,7 @@
           "name": "Voice of Healthcare",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPanBZczI2NUVKcjQtOEZuWU8zd3RDZjRKNWI3MjRMOEJSNVoxLVd1TGFSOTJIa1RhTUhDZWJ2LUtOeFk1a3ZNdTVKN3JnQXJHYWIxUmN2NEhHTlBHeURuNkxoaFJTXzMtcnRtNWY1ZGRubFBqVzZRa2l5S21JSV9rNE0wWUh2WlJNemc?oc=5",
           "domain": "vohnetwork.com",
-          "published_at": "2026-12-13T09:15:00+00:00"
+          "published_at": "2026-12-13T08:00:00+00:00"
         }
       ],
       "coverage_count": 1,
@@ -2719,30 +2857,6 @@
       "event_signature": "chatgpt collaboration lab links openai results via"
     },
     {
-      "id": "e4a19abe42f0b2ad8764",
-      "company": "Labcorp",
-      "title": "Labcorp Adds Lab Results and Testing Access Through ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5",
-      "description": "Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-12-09T21:00:00+00:00",
-      "published_display": "09 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-09T21:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "access adds chatgpt lab results testing through"
-    },
-    {
       "id": "5f4aa47d743bb72d4345",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics reports results from its ctDNA liquid biopsy test study",
@@ -2945,6 +3059,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "book can chatgpt integrates link patients results tests"
+    },
+    {
+      "id": "e4a19abe42f0b2ad8764",
+      "company": "Labcorp",
+      "title": "Labcorp Adds Lab Results and Testing Access Through ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5",
+      "description": "Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access adds chatgpt lab results testing through"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -16075,10 +16213,10 @@
       "event_signature": "234 after closing heads open stock usd"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 61,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-23T00:17:00+05:30",
-  "next_update_display": "23 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-23T06:17:00+05:30",
+  "next_update_display": "23 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
