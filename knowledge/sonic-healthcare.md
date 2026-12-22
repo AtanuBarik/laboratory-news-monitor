@@ -1,6 +1,6 @@
 # Sonic Healthcare News
 
-- **Repository generated:** 22 Dec 2026, 6:31 AM IST
+- **Repository generated:** 22 Dec 2026, 8:09 PM IST
 - **Distinct events in this file:** 30
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -10,9 +10,10 @@
 - **Company:** Sonic Healthcare
 - **Publication date:** 21 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
+  - Cleanroom Technology: https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDhDVnB2blBzNmk2OGJFc1BWUjAxaE9iTmRsNlVSazY3N0NVMDctaldjUXAxWkd4MHRtZUVOVkYwc3l5WjBTcDRtTHhwQmY0Q25ESld0ZDN6Z3YxZ29qa2pPazJPb2EtanVLM0JrTFNMdEpsSzdKa25RMmgzVnJVMTZfLTFqRUluam5rNDVIajF4NFdFQUE?oc=5
   - Cleanroom Technology: https://news.google.com/rss/articles/CBMimwFBVV95cUxOVUd5c3RVaXJjZTdtVXg4LUFSWGF5M1luT1ctWjFORmVoOTFrZXhLVEt5ZERXOFN4RlFpOHpoZXN6VWNJRURkMzN0VmZnVHhhRFBpcGJCRS1MamJwcVhMajQ3OE1FNDlzWkQtNnhjUTZkZllpX3otdGx4MXlPNEJOekV5R0JRcWEwMUwybERjdjFvTWpHNE05c291NA?oc=5
 
 **Feed description:** Sonic Healthcare UK commissions new pathology testing and sample processing hub Cleanroom Technology
