@@ -1,10 +1,14 @@
 {
-  "generated_at": "2026-12-21T21:47:45.209341+05:30",
-  "generated_at_display": "21 Dec 2026, 9:47 PM IST",
-  "item_count": 536,
-  "raw_relevant_item_count": 724,
-  "duplicates_merged": 125,
-  "failures": [],
+  "generated_at": "2026-12-22T06:31:34.073462+05:30",
+  "generated_at_display": "22 Dec 2026, 6:31 AM IST",
+  "item_count": 534,
+  "raw_relevant_item_count": 534,
+  "duplicates_merged": 0,
+  "failures": [
+    "Labcorp: HTTP Error 429: Too Many Requests",
+    "Quest Diagnostics: HTTP Error 429: Too Many Requests",
+    "Sonic Healthcare: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
       "id": "a9a2a1ab56ad7800093f",
@@ -16109,72 +16113,12 @@
       ],
       "coverage_count": 11,
       "event_signature": "advance asia genomics invests lifestrands medicine pathology precision"
-    },
-    {
-      "id": "dd66ce0940f383248ed3",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock underperforms Tuesday when compared to competitors",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlBtTG93VXdla0oyaE1HZkhLdFBJc3JSMlBxYjFGWDdCbjlHUFY3ZXdhTV9GX2lReHFNY2RPWDE5Y2p5ek5YaE93VjBUZnJrYkZiUWVYejFHc0RDTExhdFVLeTdLd0I1NGtiYlpPVTRPa2lYdXc4bUM0VUY0TTFDMmdMTUNVU3plWHBpWWZyM1lKZDNZSDcwQ2thNGRNeklxYTdWZFdZM0ZoZE1KLWlWcTBHc3BKRC14cVREWjhFMjVoMW5YbU90Y1kxT3BVMTFESUlaYlhzWnItZ1pFazUwNHhDbFdzcVlKNmQtYw?oc=5",
-      "description": "Quest Diagnostics Inc. stock underperforms Tuesday when compared to competitors marketwatch.com",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "source_domain": "marketwatch.com",
-      "published_at": "2026-09-22T20:58:00+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZlBtTG93VXdla0oyaE1HZkhLdFBJc3JSMlBxYjFGWDdCbjlHUFY3ZXdhTV9GX2lReHFNY2RPWDE5Y2p5ek5YaE93VjBUZnJrYkZiUWVYejFHc0RDTExhdFVLeTdLd0I1NGtiYlpPVTRPa2lYdXc4bUM0VUY0TTFDMmdMTUNVU3plWHBpWWZyM1lKZDNZSDcwQ2thNGRNeklxYTdWZFdZM0ZoZE1KLWlWcTBHc3BKRC14cVREWjhFMjVoMW5YbU90Y1kxT3BVMTFESUlaYlhzWnItZ1pFazUwNHhDbFdzcVlKNmQtYw?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-22T20:58:00+00:00"
-        },
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY043RE5qVmZCQXZ4TVpRWm9OYXY3enhmaXpwVk4zNTMyRDMySi0zRXpqalNfa1MzTkVzN2ZySnJGbXVaby1WaUwzeU1SaTFzTFZQUHFjUTF2N3N5OHJjcEJQcDM4QklZNFNHRmdtQmtIV2dtYUVaTS1NV0pjSjJFYVJnV3F4TzdrUTBBV1dvUlhWVm1OWEdQNnFzdjIxRFpDYlJxQVVkdG1DZW1SZ05LTDBiQmk4WFVFNDRkUDBGVm5ReDUwQ3VIalBLWTB2MjE0ajdlWg?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-22T20:58:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "compared competitors stock tuesday underperforms when"
-    },
-    {
-      "id": "3194b7f01df264d62497",
-      "company": "Labcorp",
-      "title": "Labcorp $6.1 Million Data Breach Class Action Settlement",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hRVFqYU00OW1NV1poRjBXb1ZiWEhmR2x4OWxZSklIenZkRnhZMXE4N3dSZzJfRVRJMnBMOXQ4Vll4dEswd2lTZzFXT2tnMTZ1bXEtX3RRZUl3OVBHX21ZOEFlSUZwX2JKOXc?oc=5",
-      "description": "Labcorp $6.1 Million Data Breach Class Action Settlement Claim Depot",
-      "source": "Claim Depot",
-      "source_url": "https://www.claimdepot.com",
-      "source_domain": "claimdepot.com",
-      "published_at": "2026-09-22T17:25:40+00:00",
-      "published_display": "22 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Claim Depot",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hRVFqYU00OW1NV1poRjBXb1ZiWEhmR2x4OWxZSklIenZkRnhZMXE4N3dSZzJfRVRJMnBMOXQ4Vll4dEswd2lTZzFXT2tnMTZ1bXEtX3RRZUl3OVBHX21ZOEFlSUZwX2JKOXc?oc=5",
-          "domain": "claimdepot.com",
-          "published_at": "2026-09-22T17:25:40+00:00"
-        },
-        {
-          "name": "WKTV",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXAtbEU2dGhZZFBJZDRqSVRnZFlQVF8tU2NTaFg3TmlnVEF3NUxWTVVpTkZnZzVRNDltTnd6N3hmVEZhMG05ZVVZT0RWRUx0NlJlR1h2NlhORGxHaGNIc3JINUQ5emgwNGdid0V3clR6enczckl4Y0l6VVYta0xMdmZXU2NCdHRzRHBrUUtEQzdYZDZMZHItdnRVWWdfUHljWlJMbWRHaDRjaE5xQmZoQzV3?oc=5",
-          "domain": "wktv.com",
-          "published_at": "2026-09-24T17:03:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "action breach class data million settlement"
     }
   ],
   "low_value_items_removed": 0,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-22T00:17:00+05:30",
-  "next_update_display": "22 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-22T12:17:00+05:30",
+  "next_update_display": "22 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }
