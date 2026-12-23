@@ -1,11 +1,107 @@
 {
-  "generated_at": "2026-12-23T19:53:59.393394+05:30",
-  "generated_at_display": "23 Dec 2026, 7:53 PM IST",
-  "item_count": 525,
-  "raw_relevant_item_count": 721,
-  "duplicates_merged": 138,
+  "generated_at": "2026-12-24T05:02:20.603536+05:30",
+  "generated_at_display": "24 Dec 2026, 5:02 AM IST",
+  "item_count": 527,
+  "raw_relevant_item_count": 723,
+  "duplicates_merged": 135,
   "failures": [],
   "items": [
+    {
+      "id": "b77e01747163b81e95ce",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics data breach may expose personal information of 212K Texans",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGx3SUdCbFR5OEFqRHdESlROQzRNVnVLdDNhS0t5WkFtYzhqZVFIYWVUZmNuWXJid011a3Zfb2FESmlvTTFWR0JRXzk4V3RhOUwtbzl2UzRNS0h6cUIzSTFZNUprN1lrMl80Uk5UN1hOYlFGTEFiOG5JSVFFd3ZuUXpNTG5abUs3eGd6TmJYaE1PcldESWxOYUo5UzVDajE3U2FfZlk0eHJSbzM0WjZRMEVFVFA3YWlqXzFHMHY3R0lhZ2ItRjhYX051OWNpaXZZR0ZSM2l1MXAxcTh1cDdrWXJxWQ?oc=5",
+      "description": "Quest Diagnostics data breach may expose personal information of 212K Texans KHOU",
+      "source": "KHOU",
+      "source_url": "https://www.khou.com",
+      "source_domain": "khou.com",
+      "published_at": "2026-12-23T23:02:52+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "KHOU",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVGx3SUdCbFR5OEFqRHdESlROQzRNVnVLdDNhS0t5WkFtYzhqZVFIYWVUZmNuWXJid011a3Zfb2FESmlvTTFWR0JRXzk4V3RhOUwtbzl2UzRNS0h6cUIzSTFZNUprN1lrMl80Uk5UN1hOYlFGTEFiOG5JSVFFd3ZuUXpNTG5abUs3eGd6TmJYaE1PcldESWxOYUo5UzVDajE3U2FfZlk0eHJSbzM0WjZRMEVFVFA3YWlqXzFHMHY3R0lhZ2ItRjhYX051OWNpaXZZR0ZSM2l1MXAxcTh1cDdrWXJxWQ?oc=5",
+          "domain": "khou.com",
+          "published_at": "2026-12-23T23:02:52+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "212k breach data expose information may personal texans"
+    },
+    {
+      "id": "863b0dcabdbcffaab957",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics data breach may affect more than 212,000 Texans",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUtfdEFaaHVwMENhZG5TenJQcmhEWm9FMlo1bnJHTmNmUTVrV3lCSjdtNEhMV0FNWVE2cUUzMGtmZ29FNXREX1RWdUFTM2VxTUhJMWhWWFMyTlh4eGp5bFlibjY3am5FdzFlTnVURGdzc1UtLXVhVFJqdjEydkF3NzFsZGE3MExYb25rQUk0SXNOMXI1OENtLThnYjFkRFZIcjJ2X1dGcV9LMVZWTWFoRFRJblJMakFkNnhFNC1vNVhqNjlOSVg1VkM3NkphQVZVbUZHVkU1UmNJM01hYnVv?oc=5",
+      "description": "Quest Diagnostics data breach may affect more than 212,000 Texans KHOU",
+      "source": "KHOU",
+      "source_url": "https://www.khou.com",
+      "source_domain": "khou.com",
+      "published_at": "2026-12-23T22:33:25+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "KHOU",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUtfdEFaaHVwMENhZG5TenJQcmhEWm9FMlo1bnJHTmNmUTVrV3lCSjdtNEhMV0FNWVE2cUUzMGtmZ29FNXREX1RWdUFTM2VxTUhJMWhWWFMyTlh4eGp5bFlibjY3am5FdzFlTnVURGdzc1UtLXVhVFJqdjEydkF3NzFsZGE3MExYb25rQUk0SXNOMXI1OENtLThnYjFkRFZIcjJ2X1dGcV9LMVZWTWFoRFRJblJMakFkNnhFNC1vNVhqNjlOSVg1VkM3NkphQVZVbUZHVkU1UmNJM01hYnVv?oc=5",
+          "domain": "khou.com",
+          "published_at": "2026-12-23T22:33:25+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 212 affect breach data may more texans than"
+    },
+    {
+      "id": "2afeafb8e67f6fa16b66",
+      "company": "Quest Diagnostics",
+      "title": "On Your Side: Quest Diagnostics warns patients about possible data exposure",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
+      "description": "On Your Side: Quest Diagnostics warns patients about possible data exposure KY3",
+      "source": "KY3",
+      "source_url": "https://www.ky3.com",
+      "source_domain": "ky3.com",
+      "published_at": "2026-12-23T19:55:00+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "KY3",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
+          "domain": "ky3.com",
+          "published_at": "2026-12-23T19:55:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "about data exposure patients possible side warns your"
+    },
+    {
+      "id": "42edc54c467769ec7738",
+      "company": "Quest Diagnostics",
+      "title": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
+      "description": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know Yahoo",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "source_domain": "yahoo.com",
+      "published_at": "2026-12-23T18:37:49+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-23T18:37:49+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 212 affected breach data know more texans than what"
+    },
     {
       "id": "55b2ddd3736bc4c74c3e",
       "company": "Labcorp",
@@ -25,9 +121,15 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0xfbGRnV09OQ2RvWXg0TkpSMDg2bUwxR0ItajJsZkJvTFBBOXlmZGQxcjRSbjU2UV82Q1YwYkMzazVZQWU0cnIyZWZOMnF4b0V3SDBLUHdySXlkejAtdnNXVGdBQU0zMTF4bHg2cC00MndIQ3pCR0VTdmc2R09KNU5rTTVyR2dHdUZodHVMVk9BdDZUVU5mOWUyVUI2dHA3UVRpME9R?oc=5",
           "domain": "quantisnow.com",
           "published_at": "2026-12-23T13:07:11+00:00"
+        },
+        {
+          "name": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUVZbXhlMHZkekpUUjdVWDFFT1pzXzBVdVFYRENnNmoyMHFfZ0hVTjBXMXpBQko5aEtTLXc0aUhidWhzdkZ4ZHRyS0tCeDNyR3lfM1ZEX3R5UEVncVhPMVdBWlhtN0dDSW9EUW5WM3lQMWxCVHBWSXdmSXhKRHlUaU1tQ2lsaUZaRHVXcTZmejhONEpqUE96aFRvcE54Ykl3dUFmaWQ1aHNiWmc?oc=5",
+          "domain": "quantisnow.com",
+          "published_at": "2026-12-23T13:16:22+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "disclosure exhibits filed financial form regulation sec statements"
     },
     {
@@ -15569,96 +15671,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "after gains percent raises stock target truist"
-    },
-    {
-      "id": "19ae2e77d8e5cce4a8bf",
-      "company": "Labcorp",
-      "title": "Nevada reaches settlement with Labcorp over 2019 data breach | Local News | 2news.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObklud1E1RkNOLXZaTW9iQmRPdk02clZFMGNFOUQxZlo0bGRnbzlGeUJqS2FNbUpPQS1qM2VIbmRyNnFwZlY1SjlieTJFRWZvd1ZqSi0zbGZISFg5LWt6UjE2dEVqbnZqdEFubUY4OTR1WmxaT3N4WnpQaW9FQzcyWF9tVlVZZlZMbEI1UTZDc2lEbkZXZmMwS2o3akVSSU55OEhrRHd5a1pfTTJ0VVJRUEluN0JzeUd5MnJTM25kRzhuWFB4LTk1QVhIWV9QbFBZRzhpUlhSU2o?oc=5",
-      "description": "Nevada reaches settlement with Labcorp over 2019 data breach | Local News | 2news.com KTVN",
-      "source": "KTVN",
-      "source_url": "http://www.ktvn.com",
-      "source_domain": "ktvn.com",
-      "published_at": "2026-09-24T22:04:00+00:00",
-      "published_display": "24 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "KTVN",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObklud1E1RkNOLXZaTW9iQmRPdk02clZFMGNFOUQxZlo0bGRnbzlGeUJqS2FNbUpPQS1qM2VIbmRyNnFwZlY1SjlieTJFRWZvd1ZqSi0zbGZISFg5LWt6UjE2dEVqbnZqdEFubUY4OTR1WmxaT3N4WnpQaW9FQzcyWF9tVlVZZlZMbEI1UTZDc2lEbkZXZmMwS2o3akVSSU55OEhrRHd5a1pfTTJ0VVJRUEluN0JzeUd5MnJTM25kRzhuWFB4LTk1QVhIWV9QbFBZRzhpUlhSU2o?oc=5",
-          "domain": "ktvn.com",
-          "published_at": "2026-09-24T22:04:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2019 2news breach com data local nevada over reaches settlement"
-    },
-    {
-      "id": "cd71897ece3bb74a0511",
-      "company": "Labcorp",
-      "title": "New Jersey joins $2.2 million multistate LabCorp settlement over 2019 data breach",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2RwelUxc0NBMjBGY3Zoc3piZjhhS1VDLTIyQ1hGd3NBc3VUTFZ4WTd5RE5uWl9jblJOQ08yeGdPMWlkaEcta05GbHpvVk5TaVFuWGlta28yb29BdFR4eHVLdGl2UmhaZ25lY0p2ak02T1dmNFlaWTAzLUZXWVlKZVNQOVY0aXY3MzBiRnBETUdSZF9DZTRIaTBSNVRFN3YySExseGhn?oc=5",
-      "description": "New Jersey joins $2.2 million multistate LabCorp settlement over 2019 data breach wrnjradio.com",
-      "source": "wrnjradio.com",
-      "source_url": "https://wrnjradio.com",
-      "source_domain": "wrnjradio.com",
-      "published_at": "2026-09-24T17:39:08+00:00",
-      "published_display": "24 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "wrnjradio.com",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2RwelUxc0NBMjBGY3Zoc3piZjhhS1VDLTIyQ1hGd3NBc3VUTFZ4WTd5RE5uWl9jblJOQ08yeGdPMWlkaEcta05GbHpvVk5TaVFuWGlta28yb29BdFR4eHVLdGl2UmhaZ25lY0p2ak02T1dmNFlaWTAzLUZXWVlKZVNQOVY0aXY3MzBiRnBETUdSZF9DZTRIaTBSNVRFN3YySExseGhn?oc=5",
-          "domain": "wrnjradio.com",
-          "published_at": "2026-09-24T17:39:08+00:00"
-        },
-        {
-          "name": "CoastTV",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZGN1VndXdHEzNnFlNTZPTUx4Qjc3YzBmTmxVVmRWUVNFOHU0OVg5YTZrWnFTNWtpS0RuOGxsQVlIeEF6TzVhT1ZXa1NmQlpoODJtZTZ1Vk5oY3RsNjlMNU5JNjFPMl9sVm9idUlWMVh2QjdBVlFnRjNOX1ZqcEF0SlpNcDA5NWxoc1c4a0lEZlo3S0NCTkRZRjFvdUFQWlFmMlI1MHBndG5vMXJsUk5nR1BNNUx1M1FteTh6MzNSNWZHUU03Q1BxcHo4a1pkamNf?oc=5",
-          "domain": "wrde.com",
-          "published_at": "2026-09-25T03:24:00+00:00"
-        },
-        {
-          "name": "CoastTV",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQkctSUNPcGRnTnlGUGFhUlg5aEw3MVk2S294dU51QThOaVV5aldoQ053V1RLUjhUelgwYmxKRkt2VFZPWmxuNWFVY1hnUlU2NHoxOG1vSGlRMkZ2N285SDVDOXRwR2JMY3U0YkFWZFhPM3FuZFl6dGRiWERzY1lvX3Q5dHBGcmpCT2pqbi1hSjNaZVRkNWpPM2wzQlAzRzFRUkRKYUtnNVZSU0NtV0hVeGF5NWtYVWktQmtySnBZTGZvMnk4cmtBdmMtRktxdUtVeW94akRDNGs5ZTQ?oc=5",
-          "domain": "coasttv.com",
-          "published_at": "2026-09-25T03:24:00+00:00"
-        },
-        {
-          "name": "Winston-Salem Journal",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlZfSGxnQVZkZzNGbnlNTmJLTklrVm4yYWluVENSMGxRR0hGaWg2V3FuSHJPZHFMR2xpbzRIVHRiZENHeDllSlZ5aDhfRFB6Qk1mX3hwd044MlpVR1NQTnV3TFlzUGcyakl4UWYzZTZTLTB6dkVyczh5Wm1EZ081OHF2aXk2LU15cVdFaGNjZk1kQy1OUEJ5WDFrYnh3MUFMUkJwQzE1dw?oc=5",
-          "domain": "journalnow.com",
-          "published_at": "2026-09-25T09:30:00+00:00"
-        },
-        {
-          "name": "WDEL",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaEtRSUx0VHlqRW9MNTMxQkp2UkgyY0FSZzNYcF91OWhGWkpNWVRRYjBJNXptVFo3OS16SmU2MC00Ui01Y2c3cFlWdG9xaUJESU5JaThyWXJiTjVDTERFbXdscUZlVmxkTUdTYnFtdHhISzN2MmZiNlI0YUdyVElmdWpGY2l3UVBmUnV0eEFsbDdzMWhvTzdUTmpIMzBOUFpLUTZNbGsyVFl1NWhNVGtVa1Q3SXFPaGRURWpzRTJ0czkyT0VRWnZNUXExZEhsa1hXeWtldjJ4OA?oc=5",
-          "domain": "wdel.com",
-          "published_at": "2026-09-25T03:24:00+00:00"
-        },
-        {
-          "name": "tech-insider.org",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92cnpMcGVpOVMyNk5KcDNkczV0UTdXVS1VSWRtN1AzRWRJSEFEQVgtNzFhZWM0TkdwZUxxdFFFcEoyN1h5X1llUUdWUDd6czFxdEN0U0FoM3pHc0lPRk1ZZWRPdm1FWUJmcHVublcwMlRkUXdWWUJoaUpuVQ?oc=5",
-          "domain": "tech-insider.org",
-          "published_at": "2026-09-25T22:58:33+00:00"
-        },
-        {
-          "name": "Hawaii News Now",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLTlrUEhYRjJJQ2VrUl96cGtJOGZWZEo1NzJFa1Z5eUZWOXhWUTBnNklQVi1NeDBsX00xcG95cnFpTThlS0UtY3hmdFFWcEdhN0dJbUNIYkNzMl9RVmJmYlBvSFBlQUhDTFE2ZUkxRmd3VWF1aERrMk9EMllmWVBfVDBMVmJ3R3VYSUtmbFlFTXVaMlRtdnpKTTBpeXE2OFFZRW9V0gG3AUFVX3lxTE90NW5Da0k2djVraXlDTFBFMHZzOVo4YzREcjJWMU5sME80WG1jYW5la1VNeUVRUGpkUWRGaXhWU2tpUkVjZWVVWUZCZDF1ZU1IeUVCb0RKTkF1MXZndjUzbU1fYTdBTDhUa0pfWFpIUWo1TjVQZjZ1T1pWTkxMVVNtYmlZcnEyZlU0MXQ3WnRFcXkwaWVkV18tUlNwUTVFa2RYS01YdURXNmE3Z0pLMmxha3NScndFUQ?oc=5",
-          "domain": "hawaiinewsnow.com",
-          "published_at": "2026-09-30T07:48:00+00:00"
-        }
-      ],
-      "coverage_count": 7,
-      "event_signature": "2019 breach data jersey joins million multistate over settlement"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 61,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-24T00:17:00+05:30",
-  "next_update_display": "24 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-24T06:17:00+05:30",
+  "next_update_display": "24 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

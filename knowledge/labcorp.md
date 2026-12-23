@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 23 Dec 2026, 7:53 PM IST
+- **Repository generated:** 24 Dec 2026, 5:02 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -10,10 +10,11 @@
 - **Company:** Labcorp
 - **Publication date:** 23 Dec 2026
 - **Category:** Financials
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Quantisnow: https://news.google.com/rss/articles/CBMipgFBVV95cUxNR0xfbGRnV09OQ2RvWXg0TkpSMDg2bUwxR0ItajJsZkJvTFBBOXlmZGQxcjRSbjU2UV82Q1YwYkMzazVZQWU0cnIyZWZOMnF4b0V3SDBLUHdySXlkejAtdnNXVGdBQU0zMTF4bHg2cC00MndIQ3pCR0VTdmc2R09KNU5rTTVyR2dHdUZodHVMVk9BdDZUVU5mOWUyVUI2dHA3UVRpME9R?oc=5
+  - Quantisnow: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUVZbXhlMHZkekpUUjdVWDFFT1pzXzBVdVFYRENnNmoyMHFfZ0hVTjBXMXpBQko5aEtTLXc0aUhidWhzdkZ4ZHRyS0tCeDNyR3lfM1ZEX3R5UEVncVhPMVdBWlhtN0dDSW9EUW5WM3lQMWxCVHBWSXdmSXhKRHlUaU1tQ2lsaUZaRHVXcTZmejhONEpqUE96aFRvcE54Ykl3dUFmaWQ1aHNiWmc?oc=5
 
 **Feed description:** LH: Labcorp Holdings Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits Quantisnow
 
