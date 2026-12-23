@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 23 Dec 2026, 12:04 PM IST
+- **Repository generated:** 23 Dec 2026, 7:53 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -372,7 +372,7 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
 - **Category:** Other
-- **Coverage count:** 13
+- **Coverage count:** 14
 - **Official source involved:** No
 - **Sources:**
   - StreetInsider: https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5
@@ -388,6 +388,7 @@
   - SecurityWeek: https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtTdG9adS1qeDNaeURhZWRXUldpLWx3eVpyeENyM1djQTFOUVVVQU9MZ1M4NVNYR3Byb196bHpvdGR5emNhb0w4MU9ZZ2RiZXh4MS1EN2hWMFhJWVFWbzdYUGpMa0J3TmNsYm5nbnRXLU5NREtianV4b1FKcW9WZ1FYbm9vcTEyUHRvbTlManHSAZYBQVVfeXFMT3NPazl6OGZuU013STB5WnJaeHI0bWVmYnIyczRWLWVrRkh1T21QOUJQOHJERE9Bang0WF9jcWU3T2E4WjlLNW5XVThNV3RHZUtpREdESDFROURtbmNNNUk1UUVKMm1XcUtpYlBlNzhFRVpMbm9YVXlBQTlTUlBEV0hkNzBVSTRYa1lhMlZwYmw3UlhXNjVB?oc=5
   - KarloBag.eu: https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXJfeGZvY25WbXVheXNDcVd4aEZyXzBIb0pJblZzdF82QjZ4dHlOTmhPRkNFTVJ2Rk9EamtBWU1wd2I4U0hXUmFqU2REOU03a1VYcGRXZjB5eEN0aUFPTkxlbV9VTHYyUnphMXNqdV9VcVVyN2ZTQnRVU0dfUnJxTkxBdGtKUG1OUnZzeGtGZmxpTGJwZS1mOHpzNUh6TEFnbFhnRFg0Y0dTRERTWXpzQXNuOHNCeGhzX3VfZnNB?oc=5
   - eSecurity Planet: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmVkSXNOZ19PVDNFRUh4UHA2ZjNKTDZ1SWZSTHVIcW5sMGZYWjR4SVRDYldaVmQ5MVpRTm5IbDlHUWRqYzJwUzBNWnNsOW5QamtOUmJhWUY5MVhNWFBuN3lzOWZHcjdRZEZmTXlaZTJDWHBSaXE0Y3Bld0I0M1JlZDhTRFhZdw?oc=5
+  - teiss: https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5
 
 **Feed description:** Quest Diagnostics Data Breach Exposes Medical Records of 2.45 Million Patients in the US Hokanews
 
