@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T05:04:18.456870+05:30",
-  "generated_at_display": "23 Dec 2026, 5:04 AM IST",
-  "item_count": 539,
-  "raw_relevant_item_count": 733,
-  "duplicates_merged": 133,
+  "generated_at": "2026-12-23T12:04:59.911497+05:30",
+  "generated_at_display": "23 Dec 2026, 12:04 PM IST",
+  "item_count": 538,
+  "raw_relevant_item_count": 736,
+  "duplicates_merged": 140,
   "failures": [],
   "items": [
     {
@@ -1699,36 +1699,6 @@
       "event_signature": "access bio collaborates delve detect further platform testing"
     },
     {
-      "id": "989b7d3db5946cd7bae1",
-      "company": "Quest Diagnostics",
-      "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
-      "description": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-12-14T13:05:00+00:00",
-      "published_display": "14 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-14T13:05:00+00:00"
-        },
-        {
-          "name": "SelectScience",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5",
-          "domain": "selectscience.net",
-          "published_at": "2026-12-17T04:36:33+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
-    },
-    {
       "id": "63439eebd8fe1273c8d0",
       "company": "Labcorp",
       "title": "Weekly Recap: Labcorp plans prenatal testing approach and teams with OpenAI on ChatGPT Health",
@@ -1775,6 +1745,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "access chatgpt expand lab partners patient results scheduling"
+    },
+    {
+      "id": "989b7d3db5946cd7bae1",
+      "company": "Quest Diagnostics",
+      "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
+      "description": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkVxTmZVV1MzcXZfeEw2ZnVqYlJ6RWt2aVpBeWx3ZWN2cEZrQkViVjdWT1FCX3BrQldqdC0wY1FaeGtYeUt2TEwzQnk5NWw5enhDZ3ctR0xqNU94dDNHbHBMdHhyS2hFM09mRm9vZzFaZUt6Z0JONEEydUR1YkdVMzVhSFRiNW9qNWZKQlgtSlRKNlk?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-14T08:00:00+00:00"
+        },
+        {
+          "name": "SelectScience",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5",
+          "domain": "selectscience.net",
+          "published_at": "2026-12-17T04:36:33+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
     },
     {
       "id": "54c988f38d809f66462c",
@@ -2425,9 +2425,15 @@
           "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5",
           "domain": "morningstar.com",
           "published_at": "2026-12-10T13:00:00+00:00"
+        },
+        {
+          "name": "TMCnet",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZm5rN0lIZDV0WDBIZ1BGZ1RBdHRkSi1TOTdXdXNSWndNeVRfaEFuM0ZMcTNDZXJBdXltV09uYURSaHU4cUxsaFJ2VHhBLXdXOG9HY2NseXNDel9acUR5SW9RdEM?oc=5",
+          "domain": "tmcnet.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "coverage_count": 5,
+      "coverage_count": 6,
       "event_signature": "develop first generation genetic genomic insights join next prenatal screening"
     },
     {
@@ -16181,42 +16187,12 @@
       ],
       "coverage_count": 2,
       "event_signature": "attorney breach data general national over phil settlement weiser"
-    },
-    {
-      "id": "7654be9154468d7bb086",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock heads into the open after closing at USD 234.76",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ0dkUFhfRXQ4b2xiVzQxMXE5NGFDTUI0bnMxcGFEdTVuWnc3NXM3RFVFZVZMMnBXYV8zemwxdENQbnRlU1VGREU3ckpPbkN1eXk4WWljZC0za3hOdmN2dU01N3ZoOXVkNmZqb3pPTktDS05sTGtNTXdNNE5OUkx0TUd5eFBBQlBsTEtvaUY4a1RRNDhOMUJodGE5NWdQNnJfaDFRcTQzNmZySUo1V0w3VXJBYVYzUE5UYWt0WWgtQjVhREFOVWpKc01tWF9UMDA?oc=5",
-      "description": "Quest Diagnostics stock heads into the open after closing at USD 234.76 ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-24T01:57:20+00:00",
-      "published_display": "24 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ0dkUFhfRXQ4b2xiVzQxMXE5NGFDTUI0bnMxcGFEdTVuWnc3NXM3RFVFZVZMMnBXYV8zemwxdENQbnRlU1VGREU3ckpPbkN1eXk4WWljZC0za3hOdmN2dU01N3ZoOXVkNmZqb3pPTktDS05sTGtNTXdNNE5OUkx0TUd5eFBBQlBsTEtvaUY4a1RRNDhOMUJodGE5NWdQNnJfaDFRcTQzNmZySUo1V0w3VXJBYVYzUE5UYWt0WWgtQjVhREFOVWpKc01tWF9UMDA?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-24T01:57:20+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSDNfX1dTYWkwb29XeldXY1NQQm9SQzB1RWJUbE1yWVVBMHA5Y21nc3JkZDNOTzkydkNSRFlpdE8yUl9Cb01tM29GWHFRSWQyTzNIMDhLWVJLTHNkN21TeDB5TWJOb2VJQmZoVm9CdDlGa0xsU2xWdlZseC1mcDFVYlJTLS12ZjNGU0dUdTlFbU8zSF9ncWxYQUx2dDlxZEtSX1JrTl84M3RrMDdoZjZmNWdILUlzVWEwTEpVSzRFRGlKdUZP?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-25T05:50:14+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "234 after closing heads open stock usd"
     }
   ],
-  "low_value_items_removed": 61,
+  "low_value_items_removed": 58,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-23T06:17:00+05:30",
-  "next_update_display": "23 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-23T12:17:00+05:30",
+  "next_update_display": "23 Dec 2026, 12:17 PM IST",
   "display_timezone": "IST"
 }

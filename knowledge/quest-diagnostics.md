@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 23 Dec 2026, 5:04 AM IST
+- **Repository generated:** 23 Dec 2026, 12:04 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -639,7 +639,19 @@
 
 **Feed description:** Quest Diagnostics Collaborates With Delve Bio Further Access to Delve Detect Testing Platform marketscreener.com
 
-## 51. Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis
+## 51. Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 14 Dec 2026
+- **Category:** Partnership, M&A
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - ROI-NJ: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5
+
+**Feed description:** Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ
+
+## 52. Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 14 Dec 2026
@@ -651,18 +663,6 @@
   - SelectScience: https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5
 
 **Feed description:** Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis Yahoo Finance
-
-## 52. Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 14 Dec 2026
-- **Category:** Partnership, M&A
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - ROI-NJ: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5
-
-**Feed description:** Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ
 
 ## 53. Quest Diagnostics (0KSX.L) Seasonal returns chart
 

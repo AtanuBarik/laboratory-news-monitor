@@ -1,6 +1,6 @@
 # Sonic Healthcare News
 
-- **Repository generated:** 23 Dec 2026, 5:04 AM IST
+- **Repository generated:** 23 Dec 2026, 12:04 PM IST
 - **Distinct events in this file:** 30
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.

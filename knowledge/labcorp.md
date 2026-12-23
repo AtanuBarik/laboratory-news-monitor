@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 23 Dec 2026, 5:04 AM IST
+- **Repository generated:** 23 Dec 2026, 12:04 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -251,7 +251,7 @@
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Product & Services
-- **Coverage count:** 5
+- **Coverage count:** 6
 - **Official source involved:** No
 - **Sources:**
   - Nasdaq: https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5
@@ -259,6 +259,7 @@
   - Fierce Biotech: https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RPWlo2U1hZc2FOM2E0VHRrOU1hTURUNE9tV0VYbTdzbmZvS1FEbk5WM19hb3lPQ3d3U2g3Nkt5NngyMC1sUGZCU2ZRelpZbk1pRi1wblNQdWQ4WkxQNndmc0pnUENNa09hZnlmMU5aVmtjMlE0a2NLQS1yOXcyU01kLXpmNVh5c3FuelduakVlUXp4Y3laZkxsOHZqRTduTExaUUIyTS1SZDhoRjhaNGxoXzRDVkE?oc=5
   - Wisevoter: https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5
   - Morningstar: https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5
+  - TMCnet: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZm5rN0lIZDV0WDBIZ1BGZ1RBdHRkSi1TOTdXdXNSWndNeVRfaEFuM0ZMcTNDZXJBdXltV09uYURSaHU4cUxsaFJ2VHhBLXdXOG9HY2NseXNDel9acUR5SW9RdEM?oc=5
 
 **Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
 
