@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-24T19:57:46.642246+05:30",
-  "generated_at_display": "24 Dec 2026, 7:57 PM IST",
-  "item_count": 525,
-  "raw_relevant_item_count": 718,
-  "duplicates_merged": 136,
-  "failures": [],
+  "generated_at": "2026-12-25T04:45:58.695711+05:30",
+  "generated_at_display": "25 Dec 2026, 4:45 AM IST",
+  "item_count": 523,
+  "raw_relevant_item_count": 632,
+  "duplicates_merged": 55,
+  "failures": [
+    "Quest Diagnostics: HTTP Error 429: Too Many Requests",
+    "Mayo Clinic Laboratories: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
       "id": "b77e01747163b81e95ce",
@@ -15551,78 +15554,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "abound expert questions regarding settlement tech"
-    },
-    {
-      "id": "988678a9a4e83b83be7c",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock price, news, quote and history",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
-      "description": "Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance Australia",
-      "source": "Yahoo Finance UK",
-      "source_url": "https://uk.finance.yahoo.com",
-      "source_domain": "uk.finance.yahoo.com",
-      "published_at": "2026-09-25T21:22:01+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
-          "domain": "uk.finance.yahoo.com",
-          "published_at": "2026-09-25T21:22:01+00:00"
-        },
-        {
-          "name": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMMFR3NEM4S3BsNFVUbXdfdnRSQWI2WEJlTlN0aDNxWnhnVmhTLXQyS2s0TllfUmVHWnh6QlFLblZBYW15eERmd2F5Y09TdzRt?oc=5",
-          "domain": "ca.finance.yahoo.com",
-          "published_at": "2026-09-26T06:32:01+00:00"
-        },
-        {
-          "name": "MarketBeat",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqM2xFRHBtd05CeTdrdWdFT3ZKbXY4RWptMk5BcWdFMzljSjhLZmdmeTE1V2NyWk0tcDl1ZWUtQjNlcTk4T1k1dXB4VVVONkJpVW0yazBn?oc=5",
-          "domain": "marketbeat.com",
-          "published_at": "2026-10-02T07:00:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05NHZGdGI1MlNUclAycjk0ZVRZWXBzN2pBZU0xUjViT3Y3bHhQMXN3c3lMM19vTHpWcEFBVmdDMFVVdUw1VTVlMXpUdWkxb2Vo?oc=5",
-          "domain": "au.finance.yahoo.com",
-          "published_at": "2026-10-02T05:24:08+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "history price quote stock"
-    },
-    {
-      "id": "f1d47c34343d3d4efdb0",
-      "company": "Labcorp",
-      "title": "LabCorp Pays States $2.2M in Settlement Over AMCA Hack",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1A4ajZsTUlZdXYzVU1YNms2RUhsTnE4enRud1NJMUx5bGQ4aDc1ZFlPRkY2RWFMLS03dTlGenRQaHBySFg2TDl4TDZGbDBaTjRYdHhGaTAxR3lzdnFESzlzQ2ctVmNuYlFlOUVXWVlOYVJVTVF3aDJKMS1QNERQOWJxeUM4TzZuVFlCNmFZdU5kYWNTdEwxdA?oc=5",
-      "description": "LabCorp Pays States $2.2M in Settlement Over AMCA Hack bankinfosecurity.com",
-      "source": "BankInfoSecurity",
-      "source_url": "https://www.bankinfosecurity.com",
-      "source_domain": "bankinfosecurity.com",
-      "published_at": "2026-09-25T20:12:32+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "BankInfoSecurity",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1A4ajZsTUlZdXYzVU1YNms2RUhsTnE4enRud1NJMUx5bGQ4aDc1ZFlPRkY2RWFMLS03dTlGenRQaHBySFg2TDl4TDZGbDBaTjRYdHhGaTAxR3lzdnFESzlzQ2ctVmNuYlFlOUVXWVlOYVJVTVF3aDJKMS1QNERQOWJxeUM4TzZuVFlCNmFZdU5kYWNTdEwxdA?oc=5",
-          "domain": "bankinfosecurity.com",
-          "published_at": "2026-09-25T20:12:32+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "amca hack over pays settlement states"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 54,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-25T00:17:00+05:30",
-  "next_update_display": "25 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-25T06:17:00+05:30",
+  "next_update_display": "25 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
