@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T13:19:46.442187+05:30",
-  "generated_at_display": "24 Dec 2026, 1:19 PM IST",
+  "generated_at": "2026-12-24T19:57:52.563137+05:30",
+  "generated_at_display": "24 Dec 2026, 7:57 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 527,
+  "remaining_unsummarized_count": 525,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -24,6 +24,25 @@
         {
           "name": "Quest Diagnostics Newsroom",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaGxHWkhWMElUdm1lSEtEeGVDdDN4clFiTEJoZFRKalQzQ1EybGI0M0hVd0VPRmVXOVczd0VXYTVhTG5JRy15NW5aeGtKS3V0cVpldWpwNWVOem9tRFE1RUpQWVd3VXN1QlhhOFlHZ3V4TkQwU25aUlZLcFdMWE95WHV2TVMxd0pVVmg3TjZFLXFZYUtVOHFGZ3NIZER1T3ZkZkVFeHdNY3NDX3IzaFVnQmdnMGF5RnEtaXZ4S1FSLWZTdElwcWFpTXk1MmtiSE1aUHhoRXRKMkhtTE1qNmNlZWZvczlmZ0E?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "18fa720ee8c70c1054a6",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics Form 144: Proposed Insider Sale of 109,005 Shares",
+      "source": "Minichart",
+      "description": "Quest Diagnostics (DGX) Form 144: Proposed Insider Sale of 109,005 Shares Minichart",
+      "published_at": "2026-12-23T16:47:00+00:00",
+      "published_display": "23 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUHhNMDVFSExOOXN3bDYzNVRyU01FVVYyQ0Z2eUpqZmpoLWtvOHM2WGRNMm9yX3h0bzVzX2F1c1o4dUx6bjhjWDFIVjVDVVZTT0Y0V2dQU2RKejJZZ256VUh6VWxTelVTV0FQS1lFVjM5MG5iY2ZkbEI4MW9kc1ZfanY5MHUxWlpzT3ZMOXM5T1FEMzhWZGZvTjR4Zy1uYl85Q2g3V0tqYzF4T0t2ejNpS2FSR3pQMS0xWW5fOGVHaEQ3cUh1TndURzR5WXRUZC1INVN4YTZob1RMZUFZVW82NGJsMjg0eTg?oc=5",
+      "sources": [
+        {
+          "name": "Minichart",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUHhNMDVFSExOOXN3bDYzNVRyU01FVVYyQ0Z2eUpqZmpoLWtvOHM2WGRNMm9yX3h0bzVzX2F1c1o4dUx6bjhjWDFIVjVDVVZTT0Y0V2dQU2RKejJZZ256VUh6VWxTelVTV0FQS1lFVjM5MG5iY2ZkbEI4MW9kc1ZfanY5MHUxWlpzT3ZMOXM5T1FEMzhWZGZvTjR4Zy1uYl85Q2g3V0tqYzF4T0t2ejNpS2FSR3pQMS0xWW5fOGVHaEQ3cUh1TndURzR5WXRUZC1INVN4YTZob1RMZUFZVW82NGJsMjg0eTg?oc=5"
         }
       ]
     },
@@ -612,25 +631,6 @@
         {
           "name": "Quantisnow",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSER4bzJjcEFkbVBFTVFpRWNTQWtIQzM3R2dESHh3RGI4UjBDNFlkQ1lyRU1OVy1pbHEzSl9FM0RUMXF1ZXdUYnBIbmhVeFBpWHNWemxITER0ZlBBbWxtNXI0NE5tWkFpTUdsdEo1VktTSm9jNi1wSnV2b2ZCakJHRmhTaXM1ZlFUNmQ2OTlyaDk4MFdYa1ZBODBaNl9fTTNGWmg5WGFmZVN2M3d0V0dz?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "ab2bdb24980e49e76b4d",
-      "company": "Sonic Healthcare",
-      "category": "Partnership, M&A",
-      "title": "INOVIQ Signs Agreement with Sonic Healthcare to Advance EXO-OC Ovarian Cancer Detection Test",
-      "source": "Small Caps",
-      "description": "INOVIQ Signs Agreement with Sonic Healthcare to Advance EXO-OC Ovarian Cancer Detection Test Small Caps",
-      "published_at": "2026-11-02T01:17:54+00:00",
-      "published_display": "02 Nov 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3VDTFpMYndVTW9jZzMxQ3dvMGY5aGtKTFU3WXpZUjJiTl90U1pfOFZPejFUblg1X1lPcmJheHlydThiYy00NmJmTmctc0MtWEpSVGNQMWxVelg2SVl3WF9McmxSbGJQdWczU1g3T0hmQnNxcXY4N0dCV3lGTnJfSWVoWExNeEZRNWViUU9NNnBvcUlLVXl5eS0tSjlFSmJJdUMtVjZ2ak0yV3FRNG5pekR2blJYaWRsMmJKdjZhZnQ1X28?oc=5",
-      "sources": [
-        {
-          "name": "Small Caps",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3VDTFpMYndVTW9jZzMxQ3dvMGY5aGtKTFU3WXpZUjJiTl90U1pfOFZPejFUblg1X1lPcmJheHlydThiYy00NmJmTmctc0MtWEpSVGNQMWxVelg2SVl3WF9McmxSbGJQdWczU1g3T0hmQnNxcXY4N0dCV3lGTnJfSWVoWExNeEZRNWViUU9NNnBvcUlLVXl5eS0tSjlFSmJJdUMtVjZ2ak0yV3FRNG5pekR2blJYaWRsMmJKdjZhZnQ1X28?oc=5"
         }
       ]
     }

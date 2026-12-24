@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 24 Dec 2026, 12:17 PM IST
+- **Repository generated:** 24 Dec 2026, 7:57 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -337,19 +337,7 @@
 
 **Feed description:** Labcorp reaches $2.3M multistate settlement over 2019 data breach CoastTV
 
-## 27. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
-
-- **Company:** Labcorp
-- **Publication date:** 09 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Unite.AI: https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWw3NHdGdG1EajdpeDF4QUNTang0elIwTUlBT2t0TDYtT2U1ZENpTWxVTThPcUc2MDVrbDNDcWhKbUduc1l5OE1QWEdPYmZOMmh6bmZnNFlYZ2t5dFpPTnUxS1BYXy1vazVtZUpYU013NnYyU0tWOENKUzcyaEdqbjNWSU9VdS1PeUMtOQ?oc=5
-
-**Feed description:** Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT Unite.AI
-
-## 28. Labcorp integrates lab results and testing into ChatGPT By Investing.com
+## 27. Labcorp integrates lab results and testing into ChatGPT By Investing.com
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -363,7 +351,7 @@
 
 **Feed description:** Labcorp integrates lab results and testing into ChatGPT By Investing.com Investing.com Canada
 
-## 29. Labcorp links lab results to ChatGPT via OpenAI collaboration
+## 28. Labcorp links lab results to ChatGPT via OpenAI collaboration
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -375,7 +363,7 @@
 
 **Feed description:** Labcorp links lab results to ChatGPT via OpenAI collaboration StreetInsider
 
-## 30. Labcorp Connects Patient Lab Results to ChatGPT
+## 29. Labcorp Connects Patient Lab Results to ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -388,7 +376,7 @@
 
 **Feed description:** AI-Linked Lab Results: Labcorp Connects MyLabcorp Accounts to ChatGPT for Results… Trend Hunter
 
-## 31. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
+## 30. Labcorp Integrates with ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -407,7 +395,7 @@
 
 **Feed description:** Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services NewsBreak: Local News & Alerts
 
-## 32. Labcorp integrates with ChatGPT so patients can link results and book tests
+## 31. Labcorp integrates with ChatGPT so patients can link results and book tests
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -419,7 +407,7 @@
 
 **Feed description:** Labcorp integrates with ChatGPT so patients can link results and book tests MLQ.ai
 
-## 33. Labcorp Adds Lab Results and Testing Access Through ChatGPT
+## 32. Labcorp Adds Lab Results and Testing Access Through ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 09 Dec 2026
@@ -430,6 +418,18 @@
   - TradingView: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaG4tVWRLQk1Fd2dacEtrMGRuN2hSSmw2VGZYSDJyUmk5dGV0ckhmYk5ncENBaGlWcUpKV1Q3NTZyVkVVWEZBUE1Ca2g4S0JPVEx5NHpWSExWVmJXY0RwMENIR0R0SUlFSzlrSC1ZNWo0b2RyWFRCLWdfSDFOV1hDRmRwV2ZOYi1jNkUyczZPZ1l3QXdNclVWYl9wUTM4MkJqTjJSWC1rZG4zSmFNRFhVUEFXYkZHUVBpLU1MLVk4Q0NOdw?oc=5
 
 **Feed description:** Labcorp (LH) Adds Lab Results and Testing Access Through ChatGPT TradingView
+
+## 33. Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT
+
+- **Company:** Labcorp
+- **Publication date:** 09 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Unite.AI: https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWw3NHdGdG1EajdpeDF4QUNTang0elIwTUlBT2t0TDYtT2U1ZENpTWxVTThPcUc2MDVrbDNDcWhKbUduc1l5OE1QWEdPYmZOMmh6bmZnNFlYZ2t5dFpPTnUxS1BYXy1vazVtZUpYU013NnYyU0tWOENKUzcyaEdqbjNWSU9VdS1PeUMtOQ?oc=5
+
+**Feed description:** Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT Unite.AI
 
 ## 34. Labcorp Agrees to Pay $81,100 to Remote Worker With Disability in EEOC Settlement
 

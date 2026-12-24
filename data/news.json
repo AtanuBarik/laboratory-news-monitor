@@ -1,16 +1,10 @@
 {
-  "generated_at": "2026-12-24T12:17:11.403222+05:30",
-  "generated_at_display": "24 Dec 2026, 12:17 PM IST",
-  "item_count": 527,
-  "raw_relevant_item_count": 527,
-  "duplicates_merged": 0,
-  "failures": [
-    "Labcorp: HTTP Error 503: Service Unavailable",
-    "Quest Diagnostics: HTTP Error 503: Service Unavailable",
-    "ARUP Laboratories: HTTP Error 503: Service Unavailable",
-    "Mayo Clinic Laboratories: HTTP Error 503: Service Unavailable",
-    "Sonic Healthcare: HTTP Error 503: Service Unavailable"
-  ],
+  "generated_at": "2026-12-24T19:57:46.642246+05:30",
+  "generated_at_display": "24 Dec 2026, 7:57 PM IST",
+  "item_count": 525,
+  "raw_relevant_item_count": 718,
+  "duplicates_merged": 136,
+  "failures": [],
   "items": [
     {
       "id": "b77e01747163b81e95ce",
@@ -79,9 +73,15 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
           "domain": "ky3.com",
           "published_at": "2026-12-23T19:55:00+00:00"
+        },
+        {
+          "name": "KY3",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn0gG6AUFVX3lxTE1NV3RPSGJQN0dzRTlObUtzYmZEVGZfZlhsR0lKSExId2JLWk9jYVR4MDBDbUtkOU96bGRVVFFYMzZYTTZUV0hxZ21uVDZFdjJncTBKdkh0TVVVc3c4MmRweThDcVdfdEtOVG9iUVAzWG43ZFlzelMtUGxsMURaM1o3YUpxR0FhdkVOSWVmeUZyNk5EZWdyazA0Z3YwNF8yWjNFaURaZkpWUlJ0QjJsODdzV2wtclBOSV93UQ?oc=5",
+          "domain": "ky3.com",
+          "published_at": "2026-12-23T19:55:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "about data exposure patients possible side warns your"
     },
     {
@@ -103,10 +103,64 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
           "domain": "yahoo.com",
           "published_at": "2026-12-23T18:37:49+00:00"
+        },
+        {
+          "name": "KHOU",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5",
+          "domain": "khou.com",
+          "published_at": "2026-12-23T18:40:45+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "000 212 affected breach data know more texans than what"
+    },
+    {
+      "id": "18fa720ee8c70c1054a6",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Form 144: Proposed Insider Sale of 109,005 Shares",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUHhNMDVFSExOOXN3bDYzNVRyU01FVVYyQ0Z2eUpqZmpoLWtvOHM2WGRNMm9yX3h0bzVzX2F1c1o4dUx6bjhjWDFIVjVDVVZTT0Y0V2dQU2RKejJZZ256VUh6VWxTelVTV0FQS1lFVjM5MG5iY2ZkbEI4MW9kc1ZfanY5MHUxWlpzT3ZMOXM5T1FEMzhWZGZvTjR4Zy1uYl85Q2g3V0tqYzF4T0t2ejNpS2FSR3pQMS0xWW5fOGVHaEQ3cUh1TndURzR5WXRUZC1INVN4YTZob1RMZUFZVW82NGJsMjg0eTg?oc=5",
+      "description": "Quest Diagnostics (DGX) Form 144: Proposed Insider Sale of 109,005 Shares Minichart",
+      "source": "Minichart",
+      "source_url": "https://www.minichart.com.sg",
+      "source_domain": "minichart.com.sg",
+      "published_at": "2026-12-23T16:47:00+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Minichart",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUHhNMDVFSExOOXN3bDYzNVRyU01FVVYyQ0Z2eUpqZmpoLWtvOHM2WGRNMm9yX3h0bzVzX2F1c1o4dUx6bjhjWDFIVjVDVVZTT0Y0V2dQU2RKejJZZ256VUh6VWxTelVTV0FQS1lFVjM5MG5iY2ZkbEI4MW9kc1ZfanY5MHUxWlpzT3ZMOXM5T1FEMzhWZGZvTjR4Zy1uYl85Q2g3V0tqYzF4T0t2ejNpS2FSR3pQMS0xWW5fOGVHaEQ3cUh1TndURzR5WXRUZC1INVN4YTZob1RMZUFZVW82NGJsMjg0eTg?oc=5",
+          "domain": "minichart.com.sg",
+          "published_at": "2026-12-23T16:47:00+00:00"
         }
       ],
       "coverage_count": 1,
-      "event_signature": "000 212 affected breach data know more texans than what"
+      "event_signature": "005 109 144 form insider proposed sale shares"
+    },
+    {
+      "id": "988678a9a4e83b83be7c",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
+      "description": "Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "source_url": "https://uk.finance.yahoo.com",
+      "source_domain": "uk.finance.yahoo.com",
+      "published_at": "2026-12-23T13:14:57+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
+          "domain": "uk.finance.yahoo.com",
+          "published_at": "2026-12-23T13:14:57+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "history price quote stock"
     },
     {
       "id": "55b2ddd3736bc4c74c3e",
@@ -2005,6 +2059,30 @@
       "event_signature": "0ksx chart returns seasonal"
     },
     {
+      "id": "6db2e3a4f229b77885eb",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Hired Firms, 2023",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHlybkNEc0o2RlltSUczRlR4RnltVzdHa3RrbDdvNGEwZXRzXzNtNF96U2NOazB2Tk44MGpNdndpWjNEejAtTXUzLVhrOExzNFljd2R3enRhWVV2TmxrTDVTMkxyM0ZmelVlckVQZGFRekoxVk5saUpmSVY0Qnh1UW5DbU55MlV3NF9meHhxdVBHbHpNaVpkdE84a3N6dUlIOWZrRHB4TmF2Rld1Xzd3?oc=5",
+      "description": "Quest Diagnostics Hired Firms, 2023 OpenSecrets",
+      "source": "OpenSecrets",
+      "source_url": "https://www.opensecrets.org",
+      "source_domain": "opensecrets.org",
+      "published_at": "2026-12-12T05:28:45+00:00",
+      "published_display": "12 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "OpenSecrets",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHlybkNEc0o2RlltSUczRlR4RnltVzdHa3RrbDdvNGEwZXRzXzNtNF96U2NOazB2Tk44MGpNdndpWjNEejAtTXUzLVhrOExzNFljd2R3enRhWVV2TmxrTDVTMkxyM0ZmelVlckVQZGFRekoxVk5saUpmSVY0Qnh1UW5DbU55MlV3NF9meHhxdVBHbHpNaVpkdE84a3N6dUlIOWZrRHB4TmF2Rld1Xzd3?oc=5",
+          "domain": "opensecrets.org",
+          "published_at": "2026-12-12T05:28:45+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2023 firms hired"
+    },
+    {
       "id": "e104e7495f826be7de47",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics begins a collaboration with OpenAI as stock holds steady",
@@ -2077,30 +2155,6 @@
       "event_signature": "changed deal has how investment prenatal story testing"
     },
     {
-      "id": "1e31c2d629f56593eba9",
-      "company": "Quest Diagnostics",
-      "title": "Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUk91dUtzYkJDMjVIbkNTbHlQMTJTMXVhSUE2NGRKbndUY1BjQjBMTmRHTzJKd2RPWUZhM25lcWFHUWhLOW5xeW8tYmJSSnZQUmh6MHU2ZnJXNllsNWdaOXZ3aXJINVNha0RjMVJlY1JBWUMwM0pBdnpmRTFoYXRKQVlyeVVvZ291d2JlRHRTblJWOC14R014cEFQNFZpdEg4VjlUYzc3b1lfTGk3VFlXdk51NFQ3NGhzb1NSV0NMNWJXX3E4cEsySjFQM3gzS2c1c284OUFBMW9OR21DeFFXR0pnalFRUV9IQWtpdXJrVVExeUJwRHhfSlB2Yk80Zw?oc=5",
-      "description": "Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027 TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-12-11T13:47:47+00:00",
-      "published_display": "11 Dec 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUk91dUtzYkJDMjVIbkNTbHlQMTJTMXVhSUE2NGRKbndUY1BjQjBMTmRHTzJKd2RPWUZhM25lcWFHUWhLOW5xeW8tYmJSSnZQUmh6MHU2ZnJXNllsNWdaOXZ3aXJINVNha0RjMVJlY1JBWUMwM0pBdnpmRTFoYXRKQVlyeVVvZ291d2JlRHRTblJWOC14R014cEFQNFZpdEg4VjlUYzc3b1lfTGk3VFlXdk51NFQ3NGhzb1NSV0NMNWJXX3E4cEsySjFQM3gzS2c1c284OUFBMW9OR21DeFFXR0pnalFRUV9IQWtpdXJrVVExeUJwRHhfSlB2Yk80Zw?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-11T13:47:47+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2027 dkd kidneyintelx launch national renalytix testing track"
-    },
-    {
       "id": "86e0ea91e3f755d1fee9",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Lab Results Now Connect With ChatGPT Health",
@@ -2171,6 +2225,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "blood chatgpt expands integration lab results scheduling test"
+    },
+    {
+      "id": "1e31c2d629f56593eba9",
+      "company": "Quest Diagnostics",
+      "title": "Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUk91dUtzYkJDMjVIbkNTbHlQMTJTMXVhSUE2NGRKbndUY1BjQjBMTmRHTzJKd2RPWUZhM25lcWFHUWhLOW5xeW8tYmJSSnZQUmh6MHU2ZnJXNllsNWdaOXZ3aXJINVNha0RjMVJlY1JBWUMwM0pBdnpmRTFoYXRKQVlyeVVvZ291d2JlRHRTblJWOC14R014cEFQNFZpdEg4VjlUYzc3b1lfTGk3VFlXdk51NFQ3NGhzb1NSV0NMNWJXX3E4cEsySjFQM3gzS2c1c284OUFBMW9OR21DeFFXR0pnalFRUV9IQWtpdXJrVVExeUJwRHhfSlB2Yk80Zw?oc=5",
+      "description": "Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027 TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUk91dUtzYkJDMjVIbkNTbHlQMTJTMXVhSUE2NGRKbndUY1BjQjBMTmRHTzJKd2RPWUZhM25lcWFHUWhLOW5xeW8tYmJSSnZQUmh6MHU2ZnJXNllsNWdaOXZ3aXJINVNha0RjMVJlY1JBWUMwM0pBdnpmRTFoYXRKQVlyeVVvZ291d2JlRHRTblJWOC14R014cEFQNFZpdEg4VjlUYzc3b1lfTGk3VFlXdk51NFQ3NGhzb1NSV0NMNWJXX3E4cEsySjFQM3gzS2c1c284OUFBMW9OR21DeFFXR0pnalFRUV9IQWtpdXJrVVExeUJwRHhfSlB2Yk80Zw?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2027 dkd kidneyintelx launch national renalytix testing track"
     },
     {
       "id": "3078978f7f571bd42bba",
@@ -2815,30 +2893,6 @@
       "event_signature": "authorized expands fda hepatitis stock testing"
     },
     {
-      "id": "a266b0c58104b687211d",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics CEO sells $29.5M in stock under trading plan",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGNSaE5qQThvWlotS0NXOGdZNjJoTW12c1FsVExOZHFTbzVkV3JaVmFvanpJcWExMk1TajNTaXk1QzhMaHE3MG5meHEzNVNZTjM2ZHBFV08wUnlIeW01OVF6Tm10emJIVFYzd3I0Z3ctV2xPZ3doMDBaVjhQWmdKMkFPUTFhZkU1dkZwNXZEZUdPakE2UmZwQjdMa18ycEhTRTRlelYtTGxqVEVHSFlTcnpNd204SG9mdDA3TjNqVXNybjA?oc=5",
-      "description": "Quest Diagnostics CEO sells $29.5M in stock under trading plan Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-12-10T00:45:16+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGNSaE5qQThvWlotS0NXOGdZNjJoTW12c1FsVExOZHFTbzVkV3JaVmFvanpJcWExMk1TajNTaXk1QzhMaHE3MG5meHEzNVNZTjM2ZHBFV08wUnlIeW01OVF6Tm10emJIVFYzd3I0Z3ctV2xPZ3doMDBaVjhQWmdKMkFPUTFhZkU1dkZwNXZEZUdPakE2UmZwQjdMa18ycEhTRTRlelYtTGxqVEVHSFlTcnpNd204SG9mdDA3TjNqVXNybjA?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-10T00:45:16+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "ceo plan sells stock trading under"
-    },
-    {
       "id": "cfc265c5372f77f06c35",
       "company": "Quest Diagnostics",
       "title": "Form 4 Quest Diagnostics orporated: Patrick Plewman (SVP for Diagnostic Services) For: 7 December",
@@ -2915,30 +2969,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "dec filed form patrick plewman"
-    },
-    {
-      "id": "412ccfd4562bf6f62af3",
-      "company": "Labcorp",
-      "title": "Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWw3NHdGdG1EajdpeDF4QUNTang0elIwTUlBT2t0TDYtT2U1ZENpTWxVTThPcUc2MDVrbDNDcWhKbUduc1l5OE1QWEdPYmZOMmh6bmZnNFlYZ2t5dFpPTnUxS1BYXy1vazVtZUpYU013NnYyU0tWOENKUzcyaEdqbjNWSU9VdS1PeUMtOQ?oc=5",
-      "description": "Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT Unite.AI",
-      "source": "Unite.AI",
-      "source_url": "https://www.unite.ai",
-      "source_domain": "unite.ai",
-      "published_at": "2026-12-09T21:23:02+00:00",
-      "published_display": "09 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWw3NHdGdG1EajdpeDF4QUNTang0elIwTUlBT2t0TDYtT2U1ZENpTWxVTThPcUc2MDVrbDNDcWhKbUduc1l5OE1QWEdPYmZOMmh6bmZnNFlYZ2t5dFpPTnUxS1BYXy1vazVtZUpYU013NnYyU0tWOENKUzcyaEdqbjNWSU9VdS1PeUMtOQ?oc=5",
-          "domain": "unite.ai",
-          "published_at": "2026-12-09T21:23:02+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "booking chatgpt lab links ondemand results test"
     },
     {
       "id": "2cb92ac3cbab5dda97f7",
@@ -3227,6 +3257,54 @@
       ],
       "coverage_count": 1,
       "event_signature": "access adds chatgpt lab results testing through"
+    },
+    {
+      "id": "412ccfd4562bf6f62af3",
+      "company": "Labcorp",
+      "title": "Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWw3NHdGdG1EajdpeDF4QUNTang0elIwTUlBT2t0TDYtT2U1ZENpTWxVTThPcUc2MDVrbDNDcWhKbUduc1l5OE1QWEdPYmZOMmh6bmZnNFlYZ2t5dFpPTnUxS1BYXy1vazVtZUpYU013NnYyU0tWOENKUzcyaEdqbjNWSU9VdS1PeUMtOQ?oc=5",
+      "description": "Labcorp Links Lab Results and OnDemand Test Booking to ChatGPT Unite.AI",
+      "source": "Unite.AI",
+      "source_url": "https://www.unite.ai",
+      "source_domain": "unite.ai",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZWw3NHdGdG1EajdpeDF4QUNTang0elIwTUlBT2t0TDYtT2U1ZENpTWxVTThPcUc2MDVrbDNDcWhKbUduc1l5OE1QWEdPYmZOMmh6bmZnNFlYZ2t5dFpPTnUxS1BYXy1vazVtZUpYU013NnYyU0tWOENKUzcyaEdqbjNWSU9VdS1PeUMtOQ?oc=5",
+          "domain": "unite.ai",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "booking chatgpt lab links ondemand results test"
+    },
+    {
+      "id": "a266b0c58104b687211d",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics CEO sells $29.5M in stock under trading plan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGNSaE5qQThvWlotS0NXOGdZNjJoTW12c1FsVExOZHFTbzVkV3JaVmFvanpJcWExMk1TajNTaXk1QzhMaHE3MG5meHEzNVNZTjM2ZHBFV08wUnlIeW01OVF6Tm10emJIVFYzd3I0Z3ctV2xPZ3doMDBaVjhQWmdKMkFPUTFhZkU1dkZwNXZEZUdPakE2UmZwQjdMa18ycEhTRTRlelYtTGxqVEVHSFlTcnpNd204SG9mdDA3TjNqVXNybjA?oc=5",
+      "description": "Quest Diagnostics CEO sells $29.5M in stock under trading plan Investing.com",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-09T08:00:00+00:00",
+      "published_display": "09 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcGNSaE5qQThvWlotS0NXOGdZNjJoTW12c1FsVExOZHFTbzVkV3JaVmFvanpJcWExMk1TajNTaXk1QzhMaHE3MG5meHEzNVNZTjM2ZHBFV08wUnlIeW01OVF6Tm10emJIVFYzd3I0Z3ctV2xPZ3doMDBaVjhQWmdKMkFPUTFhZkU1dkZwNXZEZUdPakE2UmZwQjdMa18ycEhTRTRlelYtTGxqVEVHSFlTcnpNd204SG9mdDA3TjNqVXNybjA?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-09T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "ceo plan sells stock trading under"
     },
     {
       "id": "988678a9a4e83b83be7c",
@@ -4889,7 +4967,7 @@
       "company": "Quest Diagnostics",
       "title": "Final Trades: Quest Diagnostics, Amazon, CrowdStrike and United Therapeutics",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcndCQkJ5WDJkLS1GZ3BaSlJNSkZCWFByN0IxbzE1SXNyMVJXWFFHVklPMUpyNUN4QUpMZ3ZQTXFNTGpvN0lqTERIRUlOMGxqd3Q0blNzcngzS0hYYnVRdXRzbmVfWlhGSjlpajRPY0wycF9hSGtPLXNIRWx5MnFrV29WUHRvQ3lvT0hhVmYtcUxmOG11Z2xuNklSNDR1QzFRQjlqWDBseHNabEhta3NjY29n?oc=5",
-      "description": "Amazon, Quest Diagnostics, United Therapeutics and a Tech Stock: CNBC’s ‘Final Trades’ Benzinga",
+      "description": "Amazon, Quest Diagnostics, United Therapeutics and a Tech Stock: CNBC’s ‘Final Trades’ - CrowdStrike Hold Benzinga",
       "source": "CNBC",
       "source_url": "https://www.cnbc.com",
       "source_domain": "cnbc.com",
@@ -15539,150 +15617,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "amca hack over pays settlement states"
-    },
-    {
-      "id": "90f6d0d020eab9539a66",
-      "company": "Labcorp",
-      "title": "USA: Labcorp reaches multistate settlement over 2019 data breach",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcExfZmJyVjZPU2pTcUFXVTBjb0hwSnI4ejkyMVg1OTJfTi0wVUkzOGtRNzc5VGdjaEZTc3Z5endRRS1pdDhKcURrVGVGY1dfOXBBRFR3WFpsQ1REX3o4NWg5RmZvZVd1enhURk1rb1B6N1RnNlJvVl8wcG9KRWhKVWMxc01ZNEdyYUtiaWRB?oc=5",
-      "description": "USA: Labcorp reaches multistate settlement over 2019 data breach DataGuidance",
-      "source": "DataGuidance",
-      "source_url": "https://www.dataguidance.com",
-      "source_domain": "dataguidance.com",
-      "published_at": "2026-09-25T13:50:12+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "DataGuidance",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcExfZmJyVjZPU2pTcUFXVTBjb0hwSnI4ejkyMVg1OTJfTi0wVUkzOGtRNzc5VGdjaEZTc3Z5endRRS1pdDhKcURrVGVGY1dfOXBBRFR3WFpsQ1REX3o4NWg5RmZvZVd1enhURk1rb1B6N1RnNlJvVl8wcG9KRWhKVWMxc01ZNEdyYUtiaWRB?oc=5",
-          "domain": "dataguidance.com",
-          "published_at": "2026-09-25T13:50:12+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2019 breach data multistate over reaches settlement usa"
-    },
-    {
-      "id": "fbc362fc6898c9f7c97a",
-      "company": "Labcorp",
-      "title": "Wisconsin DOJ announces $2.3 million Labcorp settlement over 2019 data breach",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEFoSzcwUmhQTUd1OFZWVF80M0lXYy1Ja2RzUFFPYkV1d2lCVHROTUpRU18xVzBncm9Zaml4SWx0SENGLWdJNGFzV0cwNzhVd3Z3MVhGUXNpbk8wZDZxSHFGRzl4WGMyZU1tYk80SFlMTmtlblhnQklic253VkMwVk5tbmJQVTk1WkkzNlEwMHQ1d2J5RURqN0dqWktWX3AyVVE?oc=5",
-      "description": "Wisconsin DOJ announces $2.3 million Labcorp settlement over 2019 data breach dailydodge.com",
-      "source": "Daily Dodge",
-      "source_url": "https://dailydodge.com",
-      "source_domain": "dailydodge.com",
-      "published_at": "2026-09-25T11:52:49+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Daily Dodge",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEFoSzcwUmhQTUd1OFZWVF80M0lXYy1Ja2RzUFFPYkV1d2lCVHROTUpRU18xVzBncm9Zaml4SWx0SENGLWdJNGFzV0cwNzhVd3Z3MVhGUXNpbk8wZDZxSHFGRzl4WGMyZU1tYk80SFlMTmtlblhnQklic253VkMwVk5tbmJQVTk1WkkzNlEwMHQ1d2J5RURqN0dqWktWX3AyVVE?oc=5",
-          "domain": "dailydodge.com",
-          "published_at": "2026-09-25T11:52:49+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2019 breach data doj million over settlement wisconsin"
-    },
-    {
-      "id": "0c434106aba31744f9c1",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Stock Gains 36.3% YTD: What's Behind the Rally?",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQamh1S0NVRVFlZDVzT3RadDdlTDU2dVJQSFdKdFdWZDB6QS1FaTZIVW9ESEd3dEdaNXFKQUY5ZHJxNTJJUlhQaXRvQlVVQlNoRmxIcDF5M2hzeHVWa29qYm42OFJTaVpSZEpBR2t3MnBHUWdKS3JCQU84SGV1MnVIM1ZnMUNXUkhHRXQ0dlQ3eGZDSzlxcktvVA?oc=5",
-      "description": "Quest Diagnostics Stock Gains 36.3% YTD: What's Behind the Rally? Zacks Investment Research",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQamh1S0NVRVFlZDVzT3RadDdlTDU2dVJQSFdKdFdWZDB6QS1FaTZIVW9ESEd3dEdaNXFKQUY5ZHJxNTJJUlhQaXRvQlVVQlNoRmxIcDF5M2hzeHVWa29qYm42OFJTaVpSZEpBR2t3MnBHUWdKS3JCQU84SGV1MnVIM1ZnMUNXUkhHRXQ0dlQ3eGZDSzlxcktvVA?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-25T07:00:00+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONU0wSVJ2ZVZ1cHUycnU5czRoRGRYb1dLQkRvTmJySWVVMlJRQ3QtTVdpeVRZdjVGY3VyYVdpbDlmdnNYOXc5U291TGxkdTFRc2pqdlptQXVXWDhOOHhST04tQWlFQjRIbkYxYllSWjlSZEp3ZGJ6bnNwTFBSelBoTEpSMzBfTTNnQkVZSHV3UHZmeFQzckN3MFRlckRuMkNjY0I4?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-09-25T11:32:10+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlgyckZwaGdlYjhTeDg0eGFHajZzTGwtZC0yY1haRWlOS01HckhNTThYcU4tTlRWd0NESFpVY0tZN2p0ay0xVmJ1Y1JsTTRLbVhtZ1lpWmZzRUFIUjhKLXROR1V6OW9qWlJET1FlYUtkSy0wNmt5emRGcU0tVFltbVRaT3FJOGRYS2JPVTlLQU9lY29pY0ZDVlNiQWNTM3VUdENaNWlnWW9JTl9jaHA2QUFveEZUODBZ?oc=5",
-          "domain": "es.tradingview.com",
-          "published_at": "2026-09-25T11:14:00+00:00"
-        },
-        {
-          "name": "Eastern Progress",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQalpnbTZCMHdoNHVYRTh6SUJBb0wzd1Rtc2ZvbUNyeURES3hoeWliT2hXMlNZMU5aQkRIQzZwV0t1RU1lMVpsemRBSVY4NWNQb2NyZEV3UmdLWnBmTm5KVjgwZWMycWdyUW5LSGIxSGt5MjBtdC14TnRfaFFQbmYtZXA0QkFHSWM4MXVrMFpVSzN3azhaU1hXNDdZdEtDemw5R1Q0ZHRvMmRmdHltUEE3aTRSUXExM2VKZDkwNjJzN1J6djFCX1RWaUw4a21KMTJ0NU13cUpaRGhmWFE?oc=5",
-          "domain": "easternprogress.com",
-          "published_at": "2026-09-25T11:14:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "behind gains rally stock what ytd"
-    },
-    {
-      "id": "15ff0dbaf87b1b770510",
-      "company": "Labcorp",
-      "title": "Wisconsin Joins $2.3M Labcorp Settlement, 16,615 Hit [2026]",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92cnpMcGVpOVMyNk5KcDNkczV0UTdXVS1VSWRtN1AzRWRJSEFEQVgtNzFhZWM0TkdwZUxxdFFFcEoyN1h5X1llUUdWUDd6czFxdEN0U0FoM3pHc0lPRk1ZZWRPdm1FWUJmcHVublcwMlRkUXdWWUJoaUpuVQ?oc=5",
-      "description": "Wisconsin Joins $2.3M Labcorp Settlement, 16,615 Hit [2026] https://tech-insider.org/",
-      "source": "https://tech-insider.org/",
-      "source_url": "https://tech-insider.org",
-      "source_domain": "tech-insider.org",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "https://tech-insider.org/",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92cnpMcGVpOVMyNk5KcDNkczV0UTdXVS1VSWRtN1AzRWRJSEFEQVgtNzFhZWM0TkdwZUxxdFFFcEoyN1h5X1llUUdWUDd6czFxdEN0U0FoM3pHc0lPRk1ZZWRPdm1FWUJmcHVublcwMlRkUXdWWUJoaUpuVQ?oc=5",
-          "domain": "tech-insider.org",
-          "published_at": "2026-09-25T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 615 hit joins settlement wisconsin"
-    },
-    {
-      "id": "7d1f5e90b73ad70b74ab",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock gains 1.48 percent after Truist raises target",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUM1ZFNCTEd5NEM0cHJnTXFEV1lVYWU4eFJWczc2Q2FCTS04VE1mbGVHR1huX0l4UExNUl9NLUhxUGRzUGFSUEhHdXdlRGRoSVpROU9Bc2VzT3JJMUk1QURQb0c3UTFUT2RCbExTMUUwUGpHRTRJcm1WVkpFbThBX2tMQ0tfWWswWV9VdnJfNUJWQUh0Z3RFa3RVVFJfSl92RzhXalFwR3AzeGFzVHc1M3FndnBlXzRmQmV4dmE4X1BrWVJUSmNxZmxDMVY?oc=5",
-      "description": "Quest Diagnostics stock gains 1.48 percent after Truist raises target ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-25T07:00:00+00:00",
-      "published_display": "25 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZUM1ZFNCTEd5NEM0cHJnTXFEV1lVYWU4eFJWczc2Q2FCTS04VE1mbGVHR1huX0l4UExNUl9NLUhxUGRzUGFSUEhHdXdlRGRoSVpROU9Bc2VzT3JJMUk1QURQb0c3UTFUT2RCbExTMUUwUGpHRTRJcm1WVkpFbThBX2tMQ0tfWWswWV9VdnJfNUJWQUh0Z3RFa3RVVFJfSl92RzhXalFwR3AzeGFzVHc1M3FndnBlXzRmQmV4dmE4X1BrWVJUSmNxZmxDMVY?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-25T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "after gains percent raises stock target truist"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 57,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-24T18:17:00+05:30",
-  "next_update_display": "24 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-25T00:17:00+05:30",
+  "next_update_display": "25 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }
