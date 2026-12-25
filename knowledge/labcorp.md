@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 25 Dec 2026, 4:45 AM IST
+- **Repository generated:** 25 Dec 2026, 12:31 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -75,10 +75,10 @@
 - **Coverage count:** 5
 - **Official source involved:** No
 - **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVE0WTVTdFJfSjBlRkZMWVQ2ODRfdGU4VFRWVURtRE16cDhNWDVkbUFVOGY4VFFzNDZVX2dTRWtIUFExdkF5bTI1N09EaXpNTUd5UXp4RGpJc014RHFKLVJBLWs4cW13cVh0VERyUjZjVUdqeXZac24wVE0wemp5eEM4ZE9aNVNnUjF2V0RRa0V4dGVMU29jb05CWjhWS1k?oc=5
   - Nasdaq: https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkEyaHlidmlEa3ZlaDBjNHZoSldRLURLaFV1ckk3RWRsVG8weDc1NUJXbFJxQnc5U1M3bm5ma3VicDBaRENNLU12eml6QTNBMnp0a1lVV0V5LVFuRTYyV2FQSUFVaERBdHBJV0Q5Y1prVE1xd20zUkxqOG0xUHRDbnlYa0g?oc=5
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHFjdmFpRF9OYzNhVERfVHR0dE55QUFmTkU2clg1NzRwZG55VkxaeDR3T0UxVHFlZ3JKZzRNRjgwbFB1ejJ4YjhrNGwxQ1R4Yi1QWF9QWVNwaER4TFpYS3RtY194TzNRVTlYQWNtOXlzaFZSZ2tWaXJtZUEwdjhEb002Zm42WjNhbXl1UHhManVCRGpvRVVSOA?oc=5
   - TradingView: https://news.google.com/rss/articles/CBMirAFBVV95cUxPVW9fSUJlOUFUbDM5N3o2OWtXWHhuX1hxTU41WWFQbTZOVGdZWWNuWlVVOXZleEhaQUhvXzlZUnV3Y1YyYnB5WVMyd0NPRWg1MXZ3TkZXeU5MRkVRYk1DdG16UlJoZWNUbkctanQ1WEpZNGxVNDhBQmY1WWgzOVZsdDVBb3BQVFZLQ3k5bDFsZXljWXh6aWVKOWRBbU5zck9sTVctX0Rlek15dmQ4?oc=5
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMinwFBVV95cUxNSVE0WTVTdFJfSjBlRkZMWVQ2ODRfdGU4VFRWVURtRE16cDhNWDVkbUFVOGY4VFFzNDZVX2dTRWtIUFExdkF5bTI1N09EaXpNTUd5UXp4RGpJc014RHFKLVJBLWs4cW13cVh0VERyUjZjVUdqeXZac24wVE0wemp5eEM4ZE9aNVNnUjF2V0RRa0V4dGVMU29jb05CWjhWS1k?oc=5
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjhPaW9PMy1xMXZ0X0lma1pNWFczNjlhR2liTndBR2VibWh2RjAxYUQ1REhCYXhrYmhfXzhMMlRFLUNYa0ltaTBPTUxvVkRvUmVBN2dHcW5CVlRJSTdaS0ZDX1NfRDBjdGNWblBJemlTX0ViWlhMV3E1Wm9oOVM0ajBIa1N0VDdTNHp1M0FYZm9IclBveUkzMENrQTN5bklmNmw3X0NzVVYxYmxNV3hkYUR5V1B6UUtPRS02Y1ZYanlLdTRSVnA4ZDBDRkR5WXJkb3VtSzJZTQ?oc=5
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
