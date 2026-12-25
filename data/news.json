@@ -1,13 +1,59 @@
 {
-  "generated_at": "2026-12-25T12:31:50.696254+05:30",
-  "generated_at_display": "25 Dec 2026, 12:31 PM IST",
-  "item_count": 522,
-  "raw_relevant_item_count": 630,
-  "duplicates_merged": 55,
-  "failures": [
-    "Quest Diagnostics: HTTP Error 429: Too Many Requests"
-  ],
+  "generated_at": "2026-12-26T00:32:39.934214+05:30",
+  "generated_at_display": "26 Dec 2026, 12:32 AM IST",
+  "item_count": 527,
+  "raw_relevant_item_count": 718,
+  "duplicates_merged": 137,
+  "failures": [],
   "items": [
+    {
+      "id": "9009822135ec339ea2d1",
+      "company": "Labcorp",
+      "title": "How ChatGPT Health Helps Users Understand Labcorp and Quest Test Results",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGpHZkltUkFNX1Y4aWxsUW9oWmF0M1J3Wi1iZGloT2lib2RTeWVUbHJrcjA3QnFUODNjN2R3OU9Nb3FiZnJJcXB1MF8wSGh3czB0ek5Ca2wxeVpfYnBGMmVfekZQTlozcTFSYW96aTlmNkxabVNlZi13T3YzSWdQTHpBMW1LajQ2REp2VUY1X3JSVUhROUVVaVB3WDNBNk92Q0VZNE9POVlreXo1YW9xN3dhcGllekd1Slo4WnNJSm8?oc=5",
+      "description": "How ChatGPT Health Helps Users Understand Labcorp and Quest Test Results Tech Times",
+      "source": "Tech Times",
+      "source_url": "https://www.techtimes.com",
+      "source_domain": "techtimes.com",
+      "published_at": "2026-12-25T16:01:02+00:00",
+      "published_display": "25 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGpHZkltUkFNX1Y4aWxsUW9oWmF0M1J3Wi1iZGloT2lib2RTeWVUbHJrcjA3QnFUODNjN2R3OU9Nb3FiZnJJcXB1MF8wSGh3czB0ek5Ca2wxeVpfYnBGMmVfekZQTlozcTFSYW96aTlmNkxabVNlZi13T3YzSWdQTHpBMW1LajQ2REp2VUY1X3JSVUhROUVVaVB3WDNBNk92Q0VZNE9POVlreXo1YW9xN3dhcGllekd1Slo4WnNJSm8?oc=5",
+          "domain": "techtimes.com",
+          "published_at": "2026-12-25T16:01:02+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "chatgpt health helps how results test understand users"
+    },
+    {
+      "id": "a099e039c34c4ba13914",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5",
+      "description": "Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide Hoodline",
+      "source": "Hoodline",
+      "source_url": "https://hoodline.com",
+      "source_domain": "hoodline.com",
+      "published_at": "2026-12-24T20:21:10+00:00",
+      "published_display": "24 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5",
+          "domain": "hoodline.com",
+          "published_at": "2026-12-24T20:21:10+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 212 breach data exposes million nationwide texans"
+    },
     {
       "id": "b77e01747163b81e95ce",
       "company": "Quest Diagnostics",
@@ -33,19 +79,25 @@
       "event_signature": "212k breach data expose information may personal texans"
     },
     {
-      "id": "863b0dcabdbcffaab957",
+      "id": "34f6ca8f92d75a30ddad",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics data breach may affect more than 212,000 Texans",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUtfdEFaaHVwMENhZG5TenJQcmhEWm9FMlo1bnJHTmNmUTVrV3lCSjdtNEhMV0FNWVE2cUUzMGtmZ29FNXREX1RWdUFTM2VxTUhJMWhWWFMyTlh4eGp5bFlibjY3am5FdzFlTnVURGdzc1UtLXVhVFJqdjEydkF3NzFsZGE3MExYb25rQUk0SXNOMXI1OENtLThnYjFkRFZIcjJ2X1dGcV9LMVZWTWFoRFRJblJMakFkNnhFNC1vNVhqNjlOSVg1VkM3NkphQVZVbUZHVkU1UmNJM01hYnVv?oc=5",
-      "description": "Quest Diagnostics data breach may affect more than 212,000 Texans KHOU",
-      "source": "KHOU",
-      "source_url": "https://www.khou.com",
-      "source_domain": "khou.com",
-      "published_at": "2026-12-23T22:33:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDIxTXpnaFlyLXF0SnFwVVRzM2diMm5zZGpRNlM5T2QwOGlSZy1EY3JsZlpHRlFKSXhpZVVxb19MUHVIMTd3VVYwdlBMbmRMT2ZrU3BSdVp6TElCQ0dCOVpjalRrRFJ2d3g3TFdtaDlEUTlFN2wyN3RCOW9CSmt2alpGcVF6eUpHU05pVWFQeG1GdDRFYzNEcEt6QmJVMmVxQUNrbVYwQ0FLZlNBU3p0Ml9XTjlGbjVo?oc=5",
+      "description": "Quest Diagnostics data breach may affect more than 212,000 Texans NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_url": "https://www.newsbreak.com",
+      "source_domain": "newsbreak.com",
+      "published_at": "2026-12-23T22:30:27+00:00",
       "published_display": "23 Dec 2026",
       "category": "Other",
       "official_source": false,
       "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTDIxTXpnaFlyLXF0SnFwVVRzM2diMm5zZGpRNlM5T2QwOGlSZy1EY3JsZlpHRlFKSXhpZVVxb19MUHVIMTd3VVYwdlBMbmRMT2ZrU3BSdVp6TElCQ0dCOVpjalRrRFJ2d3g3TFdtaDlEUTlFN2wyN3RCOW9CSmt2alpGcVF6eUpHU05pVWFQeG1GdDRFYzNEcEt6QmJVMmVxQUNrbVYwQ0FLZlNBU3p0Ml9XTjlGbjVo?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-23T22:30:27+00:00"
+        },
         {
           "name": "KHOU",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUtfdEFaaHVwMENhZG5TenJQcmhEWm9FMlo1bnJHTmNmUTVrV3lCSjdtNEhMV0FNWVE2cUUzMGtmZ29FNXREX1RWdUFTM2VxTUhJMWhWWFMyTlh4eGp5bFlibjY3am5FdzFlTnVURGdzc1UtLXVhVFJqdjEydkF3NzFsZGE3MExYb25rQUk0SXNOMXI1OENtLThnYjFkRFZIcjJ2X1dGcV9LMVZWTWFoRFRJblJMakFkNnhFNC1vNVhqNjlOSVg1VkM3NkphQVZVbUZHVkU1UmNJM01hYnVv?oc=5",
@@ -53,7 +105,7 @@
           "published_at": "2026-12-23T22:33:25+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "000 212 affect breach data may more texans than"
     },
     {
@@ -291,6 +343,30 @@
       "event_signature": "000 212 affected breach including million people texans"
     },
     {
+      "id": "32da3ca3ba41ef8df8fc",
+      "company": "Quest Diagnostics",
+      "title": "N399SA - Pilatus PC-12/45 - Quest Diagnostics",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TzlLTVNWSXd0V1BRelFwNU4tNlljc1ZxSVRyZGJNS214UFB3Z0FWcEpYWm5Zemgtekk1bFJyUUEzVHRIbHRtNVMtVDZ4OVNBc3ZEc1lvbjF4VW5mNW9Z?oc=5",
+      "description": "N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24",
+      "source": "Flightradar24",
+      "source_url": "https://www.flightradar24.com",
+      "source_domain": "flightradar24.com",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "published_display": "22 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Flightradar24",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TzlLTVNWSXd0V1BRelFwNU4tNlljc1ZxSVRyZGJNS214UFB3Z0FWcEpYWm5Zemgtekk1bFJyUUEzVHRIbHRtNVMtVDZ4OVNBc3ZEc1lvbjF4VW5mNW9Z?oc=5",
+          "domain": "flightradar24.com",
+          "published_at": "2026-12-22T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "n399sa pilatus"
+    },
+    {
       "id": "e3e857f8ad191dcf0114",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Data Breach Exposes Personal Information: Murphy Law Firm Investigates Legal Claims",
@@ -465,9 +541,15 @@
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMUhhQ0Y1VzhzanJBdEhIT0xZNEpTYnpUMDdUV0kxTXZyWjB3bkpqb05VdElWZ3BIUldpWFdTbmNwTmYwZm9wa05FNHowcmlac0Y4VjFXNmdJekpNazlsSDhxSkhJQ2RFdHdxZ1E2T0s4R2NOMERpT0xFaHBGRWN6SDJRblhld2REd2ZQOS1xOHRDNThhVzJEZUxDTGl6bnZpNWh0cVZrS3d2RUdrRGVZdXlRaTgtdk1mNmZnYXJmR3h4Q1oycjc0a253eHYyc3FKTkotdWhiN0l1Zw?oc=5",
           "domain": "newsbreak.com",
           "published_at": "2026-12-21T13:39:31+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWEFrTHUxUXlrWlZ3WDd6cHFRUnNJaURiZEpnSjZPVWZYZ0sybWFvRFVSNU5FM1JOY3ZXVWs3OHA5X3RCclMxQlRoZjdmeElfS0pXVWhkQXBGMHJLQ1A3ZFpRRk1tTDc0T2FDaThmS2MyUFhDaFZWTjJ3Wnc4M2NvNGtPQVpGdmlrc0dtZVAyTTc5WENxeUd1QWdUQXdJbXRQOV9wUVJiR0hsUnlhV1UwWUtpaGRCb1J0WjdfVVk3TWxtOUhoRE9sWlhfTEFGUmlTTTh3TDNWVnY?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-21T13:39:31+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "east fall female injured old setauket year"
     },
     {
@@ -693,42 +775,6 @@
       "event_signature": "analysts companies insights mdt medtronic offer"
     },
     {
-      "id": "39f18d123274cd2f8692",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
-      "description": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data NewsBreak: Local News & Alerts",
-      "source": "Inquisitr",
-      "source_url": "https://www.inquisitr.com",
-      "source_domain": "inquisitr.com",
-      "published_at": "2026-12-19T00:08:45+00:00",
-      "published_display": "19 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Inquisitr",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
-          "domain": "inquisitr.com",
-          "published_at": "2026-12-19T00:08:45+00:00"
-        },
-        {
-          "name": "Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
-          "domain": "pasqualepillitteri.it",
-          "published_at": "2026-12-19T16:57:59+00:00"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEQ5Ni1NM1hPU2hBaFQ4TGRsNlB3cVlmY3h4emxaS3BYcGMtdUt5WG1YQ0tld1hCc0M1SXk4MlRLRzZpaE4tbTJBYzBuWVBxcUUwYVZHeE16d0labmFsSHUyV0ZUcGs0ODVNdmI3akxIX1lkcEREclBOZHFXazlMMV8telplczZldUVLMTJ5SFZDemhTZFpXVTFvNXNJOGxZbm50bnh5TDFUdzY0SmNyYnZQN3RrWFdtM3ZIdktsSVNUVmtuTG5Id0czZ0JwVlpoVHdBcGR0TXQzMGY0eWVWY3VB?oc=5",
-          "domain": "newsbreak.com",
-          "published_at": "2026-12-19T01:27:09+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "about breach data exposed have may million notifies people that"
-    },
-    {
       "id": "9b35f65087d85edd6735",
       "company": "Quest Diagnostics",
       "title": "Massive Healthcare Data Breach: Hackers Access Quest Diagnostics System, 2.45 Million Affected",
@@ -843,6 +889,30 @@
       "event_signature": "2026 access filing lab manager oct quanum sec services system unauthorized"
     },
     {
+      "id": "e8876f38ed79740aa345",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics: Medical data of 2.45 million patients leaked – What to watch out for",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZVdfeVhLT0RnVFI2REVEVktNcjRuQVVoZFVJQjA1NksxOGl5X0doQnBJV3o4YUQ5MWMxdkFndjVOOVQ2eWNXU2d4V2tkNDUxS2d5d1JNOUxhbTFHSzRRT2lCWTVXUTlZT0hMZDA3UWg2NlV1SXA3NTYwdW5mRW90d0xsNA?oc=5",
+      "description": "Quest Diagnostics: Medical data of 2.45 million patients leaked – What to watch out for SecNews.gr",
+      "source": "SecNews.gr",
+      "source_url": "https://www.secnews.gr",
+      "source_domain": "secnews.gr",
+      "published_at": "2026-12-18T22:56:29+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "SecNews.gr",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZVdfeVhLT0RnVFI2REVEVktNcjRuQVVoZFVJQjA1NksxOGl5X0doQnBJV3o4YUQ5MWMxdkFndjVOOVQ2eWNXU2d4V2tkNDUxS2d5d1JNOUxhbTFHSzRRT2lCWTVXUTlZT0hMZDA3UWg2NlV1SXA3NTYwdW5mRW90d0xsNA?oc=5",
+          "domain": "secnews.gr",
+          "published_at": "2026-12-18T22:56:29+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "data leaked medical million out patients watch what"
+    },
+    {
       "id": "ac8ffe7ea49c1a0c5212",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says lab system hack exposed 2.45 million patients",
@@ -871,6 +941,42 @@
       ],
       "coverage_count": 2,
       "event_signature": "exposed hack lab million patients system"
+    },
+    {
+      "id": "923ee126da94382cee81",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEQ5Ni1NM1hPU2hBaFQ4TGRsNlB3cVlmY3h4emxaS3BYcGMtdUt5WG1YQ0tld1hCc0M1SXk4MlRLRzZpaE4tbTJBYzBuWVBxcUUwYVZHeE16d0labmFsSHUyV0ZUcGs0ODVNdmI3akxIX1lkcEREclBOZHFXazlMMV8telplczZldUVLMTJ5SFZDemhTZFpXVTFvNXNJOGxZbm50bnh5TDFUdzY0SmNyYnZQN3RrWFdtM3ZIdktsSVNUVmtuTG5Id0czZ0JwVlpoVHdBcGR0TXQzMGY0eWVWY3VB?oc=5",
+      "description": "Quest Diagnostics notifies about 2.45 million people that breach may have exposed data NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "source_url": "https://www.newsbreak.com",
+      "source_domain": "newsbreak.com",
+      "published_at": "2026-12-18T21:56:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEQ5Ni1NM1hPU2hBaFQ4TGRsNlB3cVlmY3h4emxaS3BYcGMtdUt5WG1YQ0tld1hCc0M1SXk4MlRLRzZpaE4tbTJBYzBuWVBxcUUwYVZHeE16d0labmFsSHUyV0ZUcGs0ODVNdmI3akxIX1lkcEREclBOZHFXazlMMV8telplczZldUVLMTJ5SFZDemhTZFpXVTFvNXNJOGxZbm50bnh5TDFUdzY0SmNyYnZQN3RrWFdtM3ZIdktsSVNUVmtuTG5Id0czZ0JwVlpoVHdBcGR0TXQzMGY0eWVWY3VB?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-18T21:56:00+00:00"
+        },
+        {
+          "name": "Inquisitr",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4OGZvR2FTMVBqQi1yR2NNM2dhclFhYnNOdGg2eFM0cE50ODE2UURTY3l1UlZXbVRPcjFlN2lPam9aMWdqaVotTHNRbHEteXgxdG9xS0ZRb2gxTWNWelUyYW8ydW04VTdCY1I3Q01sM0k?oc=5",
+          "domain": "inquisitr.com",
+          "published_at": "2026-12-19T00:08:45+00:00"
+        },
+        {
+          "name": "Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeFBWWlVKNGRMa2JGTjExUGFPR0RpM2ZwSGl2OV9jejlxTm9xMEdGdm5LTU1YaXZBSTVFU1ZWX0s3M1lkZUNRUXduU0hYSmpvTEVjeDNUbS1uUVBtWGxPNkVHaTRKcXJvVjZReUVZbVNLZ05rYkpQY0NTTDRhbTN1VndIUTRpQzA5X19udHJjWQ?oc=5",
+          "domain": "pasqualepillitteri.it",
+          "published_at": "2026-12-19T16:57:59+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "about breach data exposed have may million notifies people that"
     },
     {
       "id": "f509084f9b54efaa7709",
@@ -1009,7 +1115,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics data breach affects 2.45 million patients",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYVIxTTM4WmJqSm4yNGVNS01HUUl2R2RzdjlJdTZBU3dWeGIzb2dkVGJPYjlabkNELVlBVjY5WEpxYW41X3dtLXh1RnZFNlR0TExsa3JVX3M2NUJBWmR4N2REYldmMTgwQ0hZcVVvZ1lkaG1va2RwZ0RjSVA1OVo4M3ZxOHRIUmJNM1A1cWVsckIzOVE1Wl8xa3JwSlZIOUVReDByT3FFU1JQWXM2aFl6LWIzRkJIWHpUZEE?oc=5",
-      "description": "Quest Diagnostics Data Breach Exposes Medical Records of 2.45 Million Patients in the US Hokanews",
+      "description": "Quest Diagnostics breach exposes 2.45 million patients’ health data NewsBreak: Local News & Alerts",
       "source": "StreetInsider",
       "source_url": "https://www.streetinsider.com",
       "source_domain": "streetinsider.com",
@@ -1101,9 +1207,15 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5",
           "domain": "teiss.co.uk",
           "published_at": "2026-12-23T08:49:30+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdk0yNnc4YkRvZVZiUGpmTnBaT1puVGhUSWI4aDg0VGs2MzBXM1JFV29JWnNtNkRUUktsVm5ta3QyWFp5OThuc1h2blYzYjNNLTdNaUhLS25wZnVGcHNUSzIzSUl3XzVoMTNYVkx0RHNmdkFGdVR2YU55RXpVUHVYeVNwemFuUlYzWTJTMlpRRVpfMnhWU1FYV2l6cGdyQk9xdEVkQld4bHRKRVJOQm1XOWtQcU0xNUo3V2pUZUdUSQ?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-18T21:56:00+00:00"
         }
       ],
-      "coverage_count": 14,
+      "coverage_count": 15,
       "event_signature": "affects breach data million patients"
     },
     {
@@ -1137,9 +1249,15 @@
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
           "domain": "digg.com",
           "published_at": "2026-12-20T17:04:18+00:00"
+        },
+        {
+          "name": "Gridinsoft",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10X25sMmRYYVVTNl94aGtoZVlad2liMEYtYnNya0ZtSDJtUHdRdlN1b2haMWItS0sxX2d3YVFzdktQT3RkblJlSUpqeDg1QkJkV3RpU1B1TTFnTUZuUGFpNEJKZzUtUGpuV1ZIWlBxQnhack0?oc=5",
+          "domain": "blog.gridinsoft.com",
+          "published_at": "2026-12-21T18:38:41+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "data incident million notifies patient people"
     },
     {
@@ -1965,9 +2083,15 @@
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhzcUpObVV5OE1sdUVqczM5QjZhN3ZKXzdwWEhLSTBlLWtCeVdvY0xkLXNoNjJxT0s4a1YwN09xNVJOblY2ZWNXbXViLVhHWS0zV3FaMUlKV1Q2czdzdVpPUDFVYTg0VFZjczlUSVFQWGdwTWZkQURTeXlOMTZFMUhuNi1oeXhkV0RTS0dycC1mTC1KU1ZVMnhscVRtR1BfZW9kOEloWEtvMHZXWTg5dUFkYzUyd2h1cFFock93cW1EdVhhSjQtQTRDVQ?oc=5",
           "domain": "selectscience.net",
           "published_at": "2026-12-17T04:36:33+00:00"
+        },
+        {
+          "name": "BioSpace",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1RvaG1mMmNJVEx3Mmg0VXYwQUxGTHl1ZktHNG9MVlVHVTkxS2tWS3p1ZDZzNm5OSUp5MnBWMWtqWGdnMXlENGtBUXhBb1Q4YVFuamppdUtTTlpQYVU2elRrazluOHpjZFc3aTJkcHVJMTdycmdWSkRPMWtGazJINkUyMDZXWW1rNnZWeWpYck52ZHRvSllCek5qTjNOOVRlN25WeWg4aW9CQVYwRWcyOHhZcTdjMmdqcGZ3ZDM1MGhOMjI2Ny1WUlVGU2NTQXhiT1dz?oc=5",
+          "domain": "biospace.com",
+          "published_at": "2026-12-14T15:32:15+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
     },
     {
@@ -2131,6 +2255,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "appointment brings chatgpt lab results scheduling"
+    },
+    {
+      "id": "1159287dbc84613c0eec",
+      "company": "Quest Diagnostics",
+      "title": "List of Investments by Quest Diagnostics (Dec, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
+      "description": "List of Investments by Quest Diagnostics (Dec, 2026) Tracxn",
+      "source": "Tracxn",
+      "source_url": "https://tracxn.com",
+      "source_domain": "tracxn.com",
+      "published_at": "2026-12-11T17:34:07+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Tracxn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
+          "domain": "tracxn.com",
+          "published_at": "2026-12-11T17:34:07+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 dec investments list"
     },
     {
       "id": "b748c077a6c5662e149f",
@@ -2395,36 +2543,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt collaboration connect data empower health lab openai people states united"
-    },
-    {
-      "id": "d7d9c12674bfd9a17f8d",
-      "company": "Labcorp",
-      "title": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9Kci1Zbkt0RjBiMHlxN0NtYTh1ODcxYXR1ZHhkMldqb3JDeGtpV0h0ZFNQUGVUeER0YXJNZVdid2JfTkhFQ1pPT1ZpdHZvV2tOMUJZM2dzS0h1N2FnUVZFbzFxcnlZcXFxbWlETGxJSEdFemUxYUdBS05PWGx2bGVXNkVrREhHWFRLQ3NCekRjZUgxRHI0dU91TDZPOUg2Q1F6VEkzbkpsSkRrX0U1Ump3UGdJUnFacHc?oc=5",
-      "description": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com Investing.com UK",
-      "source": "Investing.com UK",
-      "source_url": "https://uk.investing.com",
-      "source_domain": "uk.investing.com",
-      "published_at": "2026-12-10T13:22:00+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com UK",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9Kci1Zbkt0RjBiMHlxN0NtYTh1ODcxYXR1ZHhkMldqb3JDeGtpV0h0ZFNQUGVUeER0YXJNZVdid2JfTkhFQ1pPT1ZpdHZvV2tOMUJZM2dzS0h1N2FnUVZFbzFxcnlZcXFxbWlETGxJSEdFemUxYUdBS05PWGx2bGVXNkVrREhHWFRLQ3NCekRjZUgxRHI0dU91TDZPOUg2Q1F6VEkzbkpsSkRrX0U1Ump3UGdJUnFacHc?oc=5",
-          "domain": "uk.investing.com",
-          "published_at": "2026-12-10T13:22:00+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmxLTGo0bmV6OVQ4UUNlejA1ZUFwWDFNWTZvS3lwT2QwYVQzMFhtaHI0QnphLVIxVndDUFNieHp2RFhMOXJmR0R5S0dHMlpWOGQ2VTdxQUtzS0ktSzJZWDN4aEZTZVVaeHBBMHgxUUhPdk53TEZlTEMyZklKNmZjSmJoMzRGSkNibGNqZEg0RjJRVkM3emc3SXFucks2OGNPNUwtVFRCVmFxZHY2TkZNN05wa0c?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-10T13:45:12+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "com fgi gen genetic investing next partner prenatal screening"
     },
     {
       "id": "d662b8ef048a75c1b256",
@@ -2821,6 +2939,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "2019 breach data multistate over reaches settlement"
+    },
+    {
+      "id": "749cc5a4021fa99d8093",
+      "company": "Labcorp",
+      "title": "Labcorp, FGI partner on next-gen prenatal genetic screening",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmxLTGo0bmV6OVQ4UUNlejA1ZUFwWDFNWTZvS3lwT2QwYVQzMFhtaHI0QnphLVIxVndDUFNieHp2RFhMOXJmR0R5S0dHMlpWOGQ2VTdxQUtzS0ktSzJZWDN4aEZTZVVaeHBBMHgxUUhPdk53TEZlTEMyZklKNmZjSmJoMzRGSkNibGNqZEg0RjJRVkM3emc3SXFucks2OGNPNUwtVFRCVmFxZHY2TkZNN05wa0c?oc=5",
+      "description": "Labcorp, FGI partner on next-gen prenatal genetic screening By Investing.com Investing.com UK",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmxLTGo0bmV6OVQ4UUNlejA1ZUFwWDFNWTZvS3lwT2QwYVQzMFhtaHI0QnphLVIxVndDUFNieHp2RFhMOXJmR0R5S0dHMlpWOGQ2VTdxQUtzS0ktSzJZWDN4aEZTZVVaeHBBMHgxUUhPdk53TEZlTEMyZklKNmZjSmJoMzRGSkNibGNqZEg0RjJRVkM3emc3SXFucks2OGNPNUwtVFRCVmFxZHY2TkZNN05wa0c?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm9Kci1Zbkt0RjBiMHlxN0NtYTh1ODcxYXR1ZHhkMldqb3JDeGtpV0h0ZFNQUGVUeER0YXJNZVdid2JfTkhFQ1pPT1ZpdHZvV2tOMUJZM2dzS0h1N2FnUVZFbzFxcnlZcXFxbWlETGxJSEdFemUxYUdBS05PWGx2bGVXNkVrREhHWFRLQ3NCekRjZUgxRHI0dU91TDZPOUg2Q1F6VEkzbkpsSkRrX0U1Ump3UGdJUnFacHc?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-10T13:22:00+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "fgi gen genetic next partner prenatal screening"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -3493,7 +3641,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics & Apple Health App",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR195SFJWTFdpdDgtaS00Y1FGLXhZSFNKWFppVEN2NHBLVDBIbVlYSmZvXzJveUdLU1RyRFBNb1NpbXJRNklEQXdFWFBVV3dmV2RYUXlvSU9GRmpjU1dMSUQ1N29zajVIcjhqclZsWUJxdi1XXzBkOFhtdTl4Q3BDUnNydVlHZFR0aDVLUTJBMHdHNTBCZFpOU25fMFgyd2l3UUJPQUpkYkljdlk0OElR?oc=5",
-      "description": "Quest Diagnostics & Apple Health App Telehealth.org",
+      "description": "Quest Diagnostics Labs Now Available in the Apple Health App Nationwide Yahoo Finance",
       "source": "Telehealth.org",
       "source_url": "https://telehealth.org",
       "source_domain": "telehealth.org",
@@ -3507,9 +3655,15 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR195SFJWTFdpdDgtaS00Y1FGLXhZSFNKWFppVEN2NHBLVDBIbVlYSmZvXzJveUdLU1RyRFBNb1NpbXJRNklEQXdFWFBVV3dmV2RYUXlvSU9GRmpjU1dMSUQ1N29zajVIcjhqclZsWUJxdi1XXzBkOFhtdTl4Q3BDUnNydVlHZFR0aDVLUTJBMHdHNTBCZFpOU25fMFgyd2l3UUJPQUpkYkljdlk0OElR?oc=5",
           "domain": "telehealth.org",
           "published_at": "2026-12-08T12:05:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlhyUEdLazl4ZnJXYVJyVEx1b1ZPSGRabkw0eG5nMUxSdVE0TUZhRVNpSUVNOGFpd1hiOU9Za242X29tY1B1X3dmUlRnR2xqQ2wwN0hWaEdRbF8xS3dNTWpjMXMyNUtSVGcxXzRLWGNpYXpjMTNhMVBIZzZLZWxZMUN2RzREYzBIRHc?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-15T08:00:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "app apple health"
     },
     {
@@ -3687,36 +3841,6 @@
       "event_signature": "144 com december form investing"
     },
     {
-      "id": "ad181de75497c3b2336f",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics CEO sells $2.6M in common stock",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEIxd0NFMVFqOHhYT1E4ZGZ2eWZ2UHNEbGtEbGtYWjdZU1lLcVh1NzMybUNCUEY2Sk5RcmI5ZlNBaDhJMG1PaTJYckdxNU1LMVY1NW5Ha1oxNWhZYmFWb1dSaGVpNDFfYzIwWFJmMXlpdmxyajItbkloZUVhQmFWaHZNLTByclNrNWp6LVB2Zkgzb09LYVlqTGdrQ20zcW9HNVRrTHJoZjBQbERBY0RqM0dB?oc=5",
-      "description": "Quest Diagnostics executive sells $1.18M in company stock Investing.com",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-12-05T17:37:32+00:00",
-      "published_display": "05 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEIxd0NFMVFqOHhYT1E4ZGZ2eWZ2UHNEbGtEbGtYWjdZU1lLcVh1NzMybUNCUEY2Sk5RcmI5ZlNBaDhJMG1PaTJYckdxNU1LMVY1NW5Ha1oxNWhZYmFWb1dSaGVpNDFfYzIwWFJmMXlpdmxyajItbkloZUVhQmFWaHZNLTByclNrNWp6LVB2Zkgzb09LYVlqTGdrQ20zcW9HNVRrTHJoZjBQbERBY0RqM0dB?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-05T17:37:32+00:00"
-        },
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYlBjV21ydFFkTkJ6V25JTldzSlU2RnZXa2NSR1hIYUV4U2pWRW5OSjFDVG15c3JfUHpSakxOQllrYkdXNkltbFd1V0M1OWdEZ2dtbjdQWDFpWWg3YW0tVU9wMnAwVGl6aVgxUjJtMkg2dmJ6VlJaUWxvQzVJM2laVDVoM1VKUlhQRjFFVmxQUW9vT0s3VHdDcklkUUllTGRHZEtzcE5BejVTaFJoNUc4U0RKZ1pxNVFHaE83cw?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-12-10T00:45:16+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "ceo common sells stock"
-    },
-    {
       "id": "e12b7d9d3998faa6586a",
       "company": "Quest Diagnostics",
       "title": "Form 4 Quest Diagnostics orporated: J. E. Davis (Director, CEO and President) For: 1 December",
@@ -3751,6 +3875,36 @@
       ],
       "coverage_count": 3,
       "event_signature": "ceo davis december director form orporated president"
+    },
+    {
+      "id": "ad181de75497c3b2336f",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics CEO sells $2.6M in common stock",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEIxd0NFMVFqOHhYT1E4ZGZ2eWZ2UHNEbGtEbGtYWjdZU1lLcVh1NzMybUNCUEY2Sk5RcmI5ZlNBaDhJMG1PaTJYckdxNU1LMVY1NW5Ha1oxNWhZYmFWb1dSaGVpNDFfYzIwWFJmMXlpdmxyajItbkloZUVhQmFWaHZNLTByclNrNWp6LVB2Zkgzb09LYVlqTGdrQ20zcW9HNVRrTHJoZjBQbERBY0RqM0dB?oc=5",
+      "description": "Quest Diagnostics executive sells $1.18M in company stock Investing.com",
+      "source": "Investing.com",
+      "source_url": "https://www.investing.com",
+      "source_domain": "investing.com",
+      "published_at": "2026-12-05T08:00:00+00:00",
+      "published_display": "05 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWEIxd0NFMVFqOHhYT1E4ZGZ2eWZ2UHNEbGtEbGtYWjdZU1lLcVh1NzMybUNCUEY2Sk5RcmI5ZlNBaDhJMG1PaTJYckdxNU1LMVY1NW5Ha1oxNWhZYmFWb1dSaGVpNDFfYzIwWFJmMXlpdmxyajItbkloZUVhQmFWaHZNLTByclNrNWp6LVB2Zkgzb09LYVlqTGdrQ20zcW9HNVRrTHJoZjBQbERBY0RqM0dB?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-05T08:00:00+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYlBjV21ydFFkTkJ6V25JTldzSlU2RnZXa2NSR1hIYUV4U2pWRW5OSjFDVG15c3JfUHpSakxOQllrYkdXNkltbFd1V0M1OWdEZ2dtbjdQWDFpWWg3YW0tVU9wMnAwVGl6aVgxUjJtMkg2dmJ6VlJaUWxvQzVJM2laVDVoM1VKUlhQRjFFVmxQUW9vT0s3VHdDcklkUUllTGRHZEtzcE5BejVTaFJoNUc4U0RKZ1pxNVFHaE83cw?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-12-10T00:45:16+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "ceo common sells stock"
     },
     {
       "id": "9846dded8d5c29fc0abf",
@@ -15531,10 +15685,10 @@
       "event_signature": "451 558 breach data impacted marylanders million reaches settlement"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 54,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-25T18:17:00+05:30",
-  "next_update_display": "25 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-26T06:17:00+05:30",
+  "next_update_display": "26 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }
