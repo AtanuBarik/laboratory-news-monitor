@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T13:17:05.176883+05:30",
-  "generated_at_display": "26 Dec 2026, 1:17 PM IST",
+  "generated_at": "2026-12-26T19:16:55.871945+05:30",
+  "generated_at_display": "26 Dec 2026, 7:16 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 528,
+  "remaining_unsummarized_count": 527,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -327,7 +327,7 @@
       "published_at": "2026-12-10T08:00:00+00:00",
       "published_display": "10 Dec 2026",
       "official_source": false,
-      "coverage_count": 2,
+      "coverage_count": 3,
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
       "sources": [
         {
@@ -337,6 +337,10 @@
         {
           "name": "StreetInsider",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5"
+        },
+        {
+          "name": "BioSpace",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZW44RS0teEREN19ETmlOS3hSV0pMOS1zQXJCeG5rWEFLMVMxaHg4Vnlhdk1Pb2llSWZuNWstdzFpV21zQkRvTFp3cVJxMWdxY1l1b20tU2FkMG1CSlNhbExoQXFFNGhrNnNQV0hsU0MySXpDTXo0eFBHdzZWcG1veWViZjdBc1BCdDNiaVliT1E5S1JsLUN0eE5Ic09Wck9aal9OOUdWdldKU0tDZHQyU3JJR2xjTndabHAxcjF2eC0yRjdMUVpvNDVGT2VHc0xjbE1sVURGS0lXV1FWM3c?oc=5"
         }
       ]
     },

@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 26 Dec 2026, 12:14 PM IST
+- **Repository generated:** 26 Dec 2026, 7:16 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -225,12 +225,13 @@
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Clinical, R&D
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - Nasdaq: https://news.google.com/rss/articles/CBMikgFBVV95cUxOOFZ2VFRjTWh1NHgxcnVVT2FFeFZMWEIxcU55ZlQ2VFNfLXlXckduc2hTbTEtLXQyWlRKYjY0Z0Q4RUJvQzR0SEtNTGl0MXFhTk02VldoNDE3VEI3YXh3QmlQa0ZteklwLXVGZl82X1diTWpyWG5RVnk4QkphX0g1SWNMMmZSZE5hem44eG1oSjNCQQ?oc=5
   - Yahoo Finance: https://news.google.com/rss/articles/CBMikgFBVV95cUxNblNaTDFubVdvdDJhTG5pNm9VLWRxSUhVUm41dEtpOUN4eGtaZ3lhWmJpNVRVLVhJRnROcVZkQkpzdXhnUGJmV1hLRndfRXk4ZWkwZG1nWEpFLXRVUkVDUU1iaTlMZTBoZzgtMGU3b2d6NjB4LU13Rk4tcXBWWGxzMzhZWTRHVGhXUnBncEJHWjRnQQ?oc=5
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZoUnQ3UXVPd1pWMGZhR1ZzdmtoWG0xQWhpZ1J4ZkIta1NoNENmWHBGamt1c3huQVUwcHZ0ajMxVS00UGRGTWNfVzlPdjJ1dDBWRVZoMmpBZ1l6UkpyellmYUF1UV9SUGZmNjlFNE1kcVI1bU1PLWZyX05VT3dOalpZLU1ocjk4Sk03YkwwUzUwWTZJb051bzNrOHFhTV9HZjVz?oc=5
+  - TradingView: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE4yT2E1THZiZFQ0cGV1dlFKaXZQNFhKSWxqMmtaaGNZZXA4RGJ4X2ZVaXU4MWo5Qm56U3Z6alVXT3JIRTVRcXlJZV9ZeC1za2FEUVdFRXRxM1ZvTzd6S2RBMG1CdkNxbk5ob0JSbDBtMDdfQVFreC1QNkJEWUthREdKWFp4MVNFaFlIeURweEFReEVwY3NNZ0E1b2dKbGF4RFNKR3UzNkFMQ1hfYlA4aFRlRFp0TDA5?oc=5
 
 **Feed description:** Labcorp Stock Hits Fresh 52-Week High: What's Behind the Rally? Zacks Investment Research
 
@@ -292,11 +293,12 @@
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Partnership, M&A
-- **Coverage count:** 2
+- **Coverage count:** 3
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance: https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5
   - StreetInsider: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5
+  - BioSpace: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZW44RS0teEREN19ETmlOS3hSV0pMOS1zQXJCeG5rWEFLMVMxaHg4Vnlhdk1Pb2llSWZuNWstdzFpV21zQkRvTFp3cVJxMWdxY1l1b20tU2FkMG1CSlNhbExoQXFFNGhrNnNQV0hsU0MySXpDTXo0eFBHdzZWcG1veWViZjdBc1BCdDNiaVliT1E5S1JsLUN0eE5Ic09Wck9aal9OOUdWdldKU0tDZHQyU3JJR2xjTndabHAxcjF2eC0yRjdMUVpvNDVGT2VHc0xjbE1sVURGS0lXV1FWM3c?oc=5
 
 **Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
 
