@@ -1,10 +1,12 @@
 {
-  "generated_at": "2026-12-27T12:07:14.835926+05:30",
-  "generated_at_display": "27 Dec 2026, 12:07 PM IST",
-  "item_count": 530,
-  "raw_relevant_item_count": 717,
-  "duplicates_merged": 139,
-  "failures": [],
+  "generated_at": "2026-12-27T19:30:56.917196+05:30",
+  "generated_at_display": "27 Dec 2026, 7:30 PM IST",
+  "item_count": 525,
+  "raw_relevant_item_count": 702,
+  "duplicates_merged": 131,
+  "failures": [
+    "ARUP Laboratories: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
     {
       "id": "976f27391699a31f0a0e",
@@ -925,48 +927,6 @@
       "event_signature": "access affected breach data hackers massive million system"
     },
     {
-      "id": "5f147de50a616583699e",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5",
-      "description": "Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women NewsBreak: Local News & Alerts",
-      "source": "KSHB 41 Kansas City",
-      "source_url": "https://www.kshb.com",
-      "source_domain": "kshb.com",
-      "published_at": "2026-12-18T23:31:25+00:00",
-      "published_display": "18 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "KSHB 41 Kansas City",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5",
-          "domain": "kshb.com",
-          "published_at": "2026-12-18T23:31:25+00:00"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQk9NZ0g2Y0FOd3J3b0J0QXhKWGR1aTM5ODBFR2YxUDl2UkpYVVlZaGtoYmVKLTduQXdXN2dkTFJ1MUF4VWVrOERIQzNTZVB0Rm9kUkFvT1lTblh3UF9MYV8yaFFMMVFXT3h0VjdtQm5hY0ZGT1ZmekhiUklBeUE2R190QWJuV3NTNDFFMG9JQ3JvNG1jd2ZiUEJyTTFoNGx0WEUwZ3EzOXp4dFF3SGk5eFhIeERqa0VkZHZaZU5tNWtMbGtSNHQ0VlRFR3dBb05VeDh2bzBmTXVvZnFJTC14WnV1X1o?oc=5",
-          "domain": "newsbreak.com",
-          "published_at": "2026-12-19T00:09:01+00:00"
-        },
-        {
-          "name": "KSHB 41 Kansas City",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk5Eb3R0U3RDa0RFcUN6SmxIVVlfSDNtSlRaSDF3d09VR0w3ekdCUzR4dnNIekI0M2UxaVZncWw3MTRtS3dUNF84MHR2ZlJNQjByd082RTdxLWlMZjFFNjc2c2NIdFRxRXJhbGh4UHN5SURyWGRNWVZjcExJLUtMT1J0S2hqRG1MNlVEWDFNMUNoU0dZckExQVpjRmNVMUVlYnBqOG00dkFiTnJYQmZCWElDQmphd1B1MmJlR3RMSXZpVGhtdXZmSnIxcm84cFpIRHg4SW1vcDRxZk9uUE1LN1V4NA?oc=5",
-          "domain": "kshb.com",
-          "published_at": "2026-12-19T02:51:47+00:00"
-        },
-        {
-          "name": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ozWUJMazUzb1Z5ZC1vNWVoTzNaMl9JNk9Gak9wcFdMWW81dlZyUy0zbFA4d3RuMzZXdDZ3V2NHN3pmdV85RDZXcDFobXBSMzUzVnM3RkhwZ0Y1cldIR1NFREU5QlhNUFN1N2RyaFlDSElONHBSQlJma013UnF1MVBzWmRwY2NH?oc=5",
-          "domain": "yahoo.com",
-          "published_at": "2026-12-19T00:09:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "home hpv lab lenexa release screening set test women"
-    },
-    {
       "id": "80a2328d63ebc2a11fab",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics reports unauthorized access to its Quanum lab services manager system and notifies about 2.45 million affected individuals",
@@ -1211,30 +1171,6 @@
       ],
       "coverage_count": 9,
       "event_signature": "breach data hit million october over people"
-    },
-    {
-      "id": "ff9bd9220b4122218e57",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
-      "description": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq",
-      "source": "Nasdaq",
-      "source_url": "https://www.nasdaq.com",
-      "source_domain": "nasdaq.com",
-      "published_at": "2026-12-18T21:48:00+00:00",
-      "published_display": "18 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
-          "domain": "nasdaq.com",
-          "published_at": "2026-12-18T21:48:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "affecting discloses incident lab manager quanum security services system"
     },
     {
       "id": "21aeb9d084057c00fe81",
@@ -1493,6 +1429,72 @@
       ],
       "coverage_count": 19,
       "event_signature": "exposed hack lab million patients system"
+    },
+    {
+      "id": "ff9bd9220b4122218e57",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
+      "description": "Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq",
+      "source": "Nasdaq",
+      "source_url": "https://www.nasdaq.com",
+      "source_domain": "nasdaq.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5",
+          "domain": "nasdaq.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "affecting discloses incident lab manager quanum security services system"
+    },
+    {
+      "id": "eaa29d727cfe9804d7f0",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ozWUJMazUzb1Z5ZC1vNWVoTzNaMl9JNk9Gak9wcFdMWW81dlZyUy0zbFA4d3RuMzZXdDZ3V2NHN3pmdV85RDZXcDFobXBSMzUzVnM3RkhwZ0Y1cldIR1NFREU5QlhNUFN1N2RyaFlDSElONHBSQlJma013UnF1MVBzWmRwY2NH?oc=5",
+      "description": "Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women NewsBreak: Local News & Alerts",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "source_domain": "yahoo.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ozWUJMazUzb1Z5ZC1vNWVoTzNaMl9JNk9Gak9wcFdMWW81dlZyUy0zbFA4d3RuMzZXdDZ3V2NHN3pmdV85RDZXcDFobXBSMzUzVnM3RkhwZ0Y1cldIR1NFREU5QlhNUFN1N2RyaFlDSElONHBSQlJma013UnF1MVBzWmRwY2NH?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
+          "name": "KSHB 41 Kansas City",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5",
+          "domain": "kshb.com",
+          "published_at": "2026-12-18T23:31:25+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQk9NZ0g2Y0FOd3J3b0J0QXhKWGR1aTM5ODBFR2YxUDl2UkpYVVlZaGtoYmVKLTduQXdXN2dkTFJ1MUF4VWVrOERIQzNTZVB0Rm9kUkFvT1lTblh3UF9MYV8yaFFMMVFXT3h0VjdtQm5hY0ZGT1ZmekhiUklBeUE2R190QWJuV3NTNDFFMG9JQ3JvNG1jd2ZiUEJyTTFoNGx0WEUwZ3EzOXp4dFF3SGk5eFhIeERqa0VkZHZaZU5tNWtMbGtSNHQ0VlRFR3dBb05VeDh2bzBmTXVvZnFJTC14WnV1X1o?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-19T00:09:01+00:00"
+        },
+        {
+          "name": "KSHB 41 Kansas City",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk5Eb3R0U3RDa0RFcUN6SmxIVVlfSDNtSlRaSDF3d09VR0w3ekdCUzR4dnNIekI0M2UxaVZncWw3MTRtS3dUNF84MHR2ZlJNQjByd082RTdxLWlMZjFFNjc2c2NIdFRxRXJhbGh4UHN5SURyWGRNWVZjcExJLUtMT1J0S2hqRG1MNlVEWDFNMUNoU0dZckExQVpjRmNVMUVlYnBqOG00dkFiTnJYQmZCWElDQmphd1B1MmJlR3RMSXZpVGhtdXZmSnIxcm84cFpIRHg4SW1vcDRxZk9uUE1LN1V4NA?oc=5",
+          "domain": "kshb.com",
+          "published_at": "2026-12-19T02:51:47+00:00"
+        }
+      ],
+      "coverage_count": 4,
+      "event_signature": "home hpv lab lenexa release screening set test women"
     },
     {
       "id": "f048d479c74774852120",
@@ -15733,132 +15735,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "acting affected alaskans attorney breach cori data general mills over personal settlement that"
-    },
-    {
-      "id": "c2400a7ad09cecb58738",
-      "company": "Labcorp",
-      "title": "Trainee Clinical Research Role at Labcorp | Apply Now",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EeWkwdkI2dnRZNFFlYnBSZFNUeC1SQkFVSWpPeG51Z3FYM2Z0Mk9aMTVuNktkLVhtRlp4dVA2c1h4U21iQ3FGc0NBLURCVFhURlNBN0JTZ3hIbTR1Sy1xS3d2NWhfV0tKR2tMcFFlQ1EwVDZmMXl6ZVNFS3E4MGfSAYQBQVVfeXFMT3BabmlPYzNZQWZZYkRhNGhmb1BSZG85NzhQeXF0S1ZoSEk0aVRiYXRiNXlkdnFneDIzbDZ0STJoRkJCRElRakcyeFdnRkE2NlRFc3dGOEM0X3RJTU0xcXloX1ZHRXpVNkpWZ1lLSkcwdXJrQWRTdmYxOU1mSmV2Yy15OTNT?oc=5",
-      "description": "Trainee Clinical Research Role at Labcorp | Apply Now BioTecNika",
-      "source": "BioTecNika",
-      "source_url": "https://www.biotecnika.org",
-      "source_domain": "biotecnika.org",
-      "published_at": "2026-09-28T12:36:20+00:00",
-      "published_display": "28 Sep 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "BioTecNika",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EeWkwdkI2dnRZNFFlYnBSZFNUeC1SQkFVSWpPeG51Z3FYM2Z0Mk9aMTVuNktkLVhtRlp4dVA2c1h4U21iQ3FGc0NBLURCVFhURlNBN0JTZ3hIbTR1Sy1xS3d2NWhfV0tKR2tMcFFlQ1EwVDZmMXl6ZVNFS3E4MGfSAYQBQVVfeXFMT3BabmlPYzNZQWZZYkRhNGhmb1BSZG85NzhQeXF0S1ZoSEk0aVRiYXRiNXlkdnFneDIzbDZ0STJoRkJCRElRakcyeFdnRkE2NlRFc3dGOEM0X3RJTU0xcXloX1ZHRXpVNkpWZ1lLSkcwdXJrQWRTdmYxOU1mSmV2Yy15OTNT?oc=5",
-          "domain": "biotecnika.org",
-          "published_at": "2026-09-28T12:36:20+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "apply clinical now research role trainee"
-    },
-    {
-      "id": "76e94a5d917f78324aa2",
-      "company": "Labcorp",
-      "title": "Labcorp stock reports 2026 growth targets amid reimbursement risk",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTcxbEJYYXkxdWxFOEJYS3BNb3FYcFllX3Z3REtfUjVVM3ZYemphVF9zYUJONTNKNkhtRmR3dW14SVExUlYwczVJbVJSTXEtb0tydXM0LVJQZTM1U28wcVZTSWhBUTBIaXZ1VE1neU5aNlFEUkJCc3hPbzBnZDhuSW5sQTJ3OGpSZy1jT2tSX19HSzhpZXlaQVVTWURVRDdRenNYTnl1bkgtT3d3eW5PcFlsc3A4bmwwNDNvV2pKdzlBeGNxRmEw?oc=5",
-      "description": "Labcorp stock reports 2026 growth targets amid reimbursement risk ad-hoc-news.de",
-      "source": "ad-hoc-news.de",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-28T11:23:47+00:00",
-      "published_display": "28 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "ad-hoc-news.de",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTcxbEJYYXkxdWxFOEJYS3BNb3FYcFllX3Z3REtfUjVVM3ZYemphVF9zYUJONTNKNkhtRmR3dW14SVExUlYwczVJbVJSTXEtb0tydXM0LVJQZTM1U28wcVZTSWhBUTBIaXZ1VE1neU5aNlFEUkJCc3hPbzBnZDhuSW5sQTJ3OGpSZy1jT2tSX19HSzhpZXlaQVVTWURVRDdRenNYTnl1bkgtT3d3eW5PcFlsc3A4bmwwNDNvV2pKdzlBeGNxRmEw?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-28T11:23:47+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 amid growth reimbursement risk stock targets"
-    },
-    {
-      "id": "b154d1018209a32143b0",
-      "company": "Labcorp",
-      "title": "Maryland Joins $2.3 Million Labcorp Settlement Over Massive Data Breach",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTjQ4ZTlPcjZCWHhmcV9fdlpvQzkzdl9ENmhVRldTczJISG55dm5IT01NZ0FlM1BtZjNKZkpvb0pWc0NPYWRHbUNWWmljOGhzUHkzQ2hDWXlQYWtGMGoyMVpSUUFBYzNuYjMtRTE3VDlqZHJUODVvVmEzWkxwQUp5SFJLRmdhQ1hoZW92NmpfSTVaTklVU051YUlIcFlvdVBqckFKTG93?oc=5",
-      "description": "Maryland Joins $2.3 Million Labcorp Settlement Over Massive Data Breach 930 WFMD Free Talk",
-      "source": "930 WFMD Free Talk",
-      "source_url": "https://www.wfmd.com",
-      "source_domain": "wfmd.com",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "published_display": "28 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "930 WFMD Free Talk",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTjQ4ZTlPcjZCWHhmcV9fdlpvQzkzdl9ENmhVRldTczJISG55dm5IT01NZ0FlM1BtZjNKZkpvb0pWc0NPYWRHbUNWWmljOGhzUHkzQ2hDWXlQYWtGMGoyMVpSUUFBYzNuYjMtRTE3VDlqZHJUODVvVmEzWkxwQUp5SFJLRmdhQ1hoZW92NmpfSTVaTklVU051YUlIcFlvdVBqckFKTG93?oc=5",
-          "domain": "wfmd.com",
-          "published_at": "2026-09-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "breach data joins maryland massive million over settlement"
-    },
-    {
-      "id": "55fd4a739595b8fdbdd3",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock draws a USD 260.00 target after earnings",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ193Q3puWkxFdlZDNzVGVElaYkxsYmNsa1paZkZJYjd3ZkpNN3BiX1RYalZUd204ZnMyVDJEOTVnQVgyQjJCN0Ffdnp3N0s5N09zazR4Wk0zRFpLbFk5S05CQ3NzbFVpNHVMd0JjT0RBZzEwZ1c2eDJVSDFBbkRyWFhyQXJ4RjV2aEhyN0MxNEVqdUZtQzRFaUxmcklkM0NlVlB4aHUtWjR2ZFRtYVl5MncwMUtGTU14SDRKRzBJejNpTV9sTkE?oc=5",
-      "description": "Quest Diagnostics stock draws a USD 260.00 target after earnings ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "published_display": "28 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ193Q3puWkxFdlZDNzVGVElaYkxsYmNsa1paZkZJYjd3ZkpNN3BiX1RYalZUd204ZnMyVDJEOTVnQVgyQjJCN0Ffdnp3N0s5N09zazR4Wk0zRFpLbFk5S05CQ3NzbFVpNHVMd0JjT0RBZzEwZ1c2eDJVSDFBbkRyWFhyQXJ4RjV2aEhyN0MxNEVqdUZtQzRFaUxmcklkM0NlVlB4aHUtWjR2ZFRtYVl5MncwMUtGTU14SDRKRzBJejNpTV9sTkE?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "260 after draws earnings stock target usd"
-    },
-    {
-      "id": "79d0b6d0105ccca3c2f5",
-      "company": "Labcorp",
-      "title": "Labcorp AMCA Multistate Data Breach Settlement Finalized, Pays $2.28M",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmJpY1RobEVvQXp4bkhZV05uREVNcUxKUlpfc3Yzd05YRXYxWmtSbE9JSDBQTTdzYkg3NVpVN1dsSk93SG1GUlZwQ1VDU2o0bDU4S2xvb0EyNWxBZGYtdU5LaHRFeEJEQWlLQVhVaVQxeHNQOWp1V0RiOWtFQ3ZhWXFRbFNWYTdKV0ZCd1ppeW5SUEFnNlhWb05tRWptOGJyUm9VSW91MlRGWjFYMEJsMkpXZ0lxWDlHZmc?oc=5",
-      "description": "Labcorp AMCA Multistate Data Breach Settlement Finalized, Pays $2.28M Wansom AI",
-      "source": "Wansom AI",
-      "source_url": "https://www.wansom.ai",
-      "source_domain": "wansom.ai",
-      "published_at": "2026-09-28T07:00:00+00:00",
-      "published_display": "28 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Wansom AI",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZmJpY1RobEVvQXp4bkhZV05uREVNcUxKUlpfc3Yzd05YRXYxWmtSbE9JSDBQTTdzYkg3NVpVN1dsSk93SG1GUlZwQ1VDU2o0bDU4S2xvb0EyNWxBZGYtdU5LaHRFeEJEQWlLQVhVaVQxeHNQOWp1V0RiOWtFQ3ZhWXFRbFNWYTdKV0ZCd1ppeW5SUEFnNlhWb05tRWptOGJyUm9VSW91MlRGWjFYMEJsMkpXZ0lxWDlHZmc?oc=5",
-          "domain": "wansom.ai",
-          "published_at": "2026-09-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "28m amca breach data finalized multistate pays settlement"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 46,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-27T12:17:00+05:30",
-  "next_update_display": "27 Dec 2026, 12:17 PM IST",
+  "next_update_at": "2026-12-28T00:17:00+05:30",
+  "next_update_display": "28 Dec 2026, 12:17 AM IST",
   "display_timezone": "IST"
 }

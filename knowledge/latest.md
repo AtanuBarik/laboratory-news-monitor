@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 27 Dec 2026, 12:07 PM IST
+- **Repository generated:** 27 Dec 2026, 7:30 PM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -438,22 +438,7 @@
 
 **Feed description:** Massive Healthcare Data Breach: Hackers Access Quest Diagnostics System, 2.45 Million Affected Times Now
 
-## 36. Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 18 Dec 2026
-- **Category:** Product & Services
-- **Coverage count:** 4
-- **Official source involved:** No
-- **Sources:**
-  - KSHB 41 Kansas City: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5
-  - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQk9NZ0g2Y0FOd3J3b0J0QXhKWGR1aTM5ODBFR2YxUDl2UkpYVVlZaGtoYmVKLTduQXdXN2dkTFJ1MUF4VWVrOERIQzNTZVB0Rm9kUkFvT1lTblh3UF9MYV8yaFFMMVFXT3h0VjdtQm5hY0ZGT1ZmekhiUklBeUE2R190QWJuV3NTNDFFMG9JQ3JvNG1jd2ZiUEJyTTFoNGx0WEUwZ3EzOXp4dFF3SGk5eFhIeERqa0VkZHZaZU5tNWtMbGtSNHQ0VlRFR3dBb05VeDh2bzBmTXVvZnFJTC14WnV1X1o?oc=5
-  - KSHB 41 Kansas City: https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk5Eb3R0U3RDa0RFcUN6SmxIVVlfSDNtSlRaSDF3d09VR0w3ekdCUzR4dnNIekI0M2UxaVZncWw3MTRtS3dUNF84MHR2ZlJNQjByd082RTdxLWlMZjFFNjc2c2NIdFRxRXJhbGh4UHN5SURyWGRNWVZjcExJLUtMT1J0S2hqRG1MNlVEWDFNMUNoU0dZckExQVpjRmNVMUVlYnBqOG00dkFiTnJYQmZCWElDQmphd1B1MmJlR3RMSXZpVGhtdXZmSnIxcm84cFpIRHg4SW1vcDRxZk9uUE1LN1V4NA?oc=5
-  - Yahoo: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ozWUJMazUzb1Z5ZC1vNWVoTzNaMl9JNk9Gak9wcFdMWW81dlZyUy0zbFA4d3RuMzZXdDZ3V2NHN3pmdV85RDZXcDFobXBSMzUzVnM3RkhwZ0Y1cldIR1NFREU5QlhNUFN1N2RyaFlDSElONHBSQlJma013UnF1MVBzWmRwY2NH?oc=5
-
-**Feed description:** Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women NewsBreak: Local News & Alerts
-
-## 37. Quest Diagnostics reports unauthorized access to its Quanum lab services manager system and notifies about 2.45 million affected individuals
+## 36. Quest Diagnostics reports unauthorized access to its Quanum lab services manager system and notifies about 2.45 million affected individuals
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -465,7 +450,7 @@
 
 **Feed description:** Quest Diagnostics reports unauthorized access to its Quanum lab services manager system and notifies about 2.45 million affected individuals marketscreener.com
 
-## 38. Quest Diagnostics - Reports Unauthorized Access To Quanum Lab Services Manager System On Oct 21, 2026 - SEC Filing
+## 37. Quest Diagnostics - Reports Unauthorized Access To Quanum Lab Services Manager System On Oct 21, 2026 - SEC Filing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -477,7 +462,7 @@
 
 **Feed description:** Quest Diagnostics - Reports Unauthorized Access To Quanum Lab Services Manager System On Oct 21, 2026 - SEC Filing TradingView
 
-## 39. Quest Diagnostics: Medical data of 2.45 million patients leaked – What to watch out for
+## 38. Quest Diagnostics: Medical data of 2.45 million patients leaked – What to watch out for
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -489,7 +474,7 @@
 
 **Feed description:** Quest Diagnostics: Medical data of 2.45 million patients leaked – What to watch out for SecNews.gr
 
-## 40. Quest Diagnostics data breach impacts 2.45M customers
+## 39. Quest Diagnostics data breach impacts 2.45M customers
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -501,7 +486,7 @@
 
 **Feed description:** Quest Diagnostics data breach impacts 2.45M customers TradingView
 
-## 41. Quest Diagnostics breach exposes health data of 2.45 million patients
+## 40. Quest Diagnostics breach exposes health data of 2.45 million patients
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -516,7 +501,7 @@
 
 **Feed description:** Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide Hoodline
 
-## 42. Quest Diagnostics notifies about 2.45 million people that breach may have exposed data
+## 41. Quest Diagnostics notifies about 2.45 million people that breach may have exposed data
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -530,7 +515,7 @@
 
 **Feed description:** Quest Diagnostics notifies about 2.45 million people that breach may have exposed data NewsBreak: Local News & Alerts
 
-## 43. Quest Diagnostics says over 2 million people hit by October data breach
+## 42. Quest Diagnostics says over 2 million people hit by October data breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -550,19 +535,7 @@
 
 **Feed description:** Quest Diagnostics says over 2 million people hit by October data breach www.marketscreener.com
 
-## 44. Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 18 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Nasdaq: https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5
-
-**Feed description:** Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq
-
-## 45. Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people
+## 43. Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -576,7 +549,7 @@
 
 **Feed description:** Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people Crypto Briefing
 
-## 46. Quest Diagnostics says breach has not materially disrupted business operations
+## 44. Quest Diagnostics says breach has not materially disrupted business operations
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -588,7 +561,7 @@
 
 **Feed description:** Quest Diagnostics says breach has not materially disrupted business operations TipRanks
 
-## 47. Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident
+## 45. Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -603,7 +576,7 @@
 
 **Feed description:** Quest Diagnostics notifies 2.45 million people after laboratory data breach www.razonysaber.com
 
-## 48. Are Quest Diagnostics Prices Unfair?
+## 46. Are Quest Diagnostics Prices Unfair?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -615,7 +588,7 @@
 
 **Feed description:** Are Quest Diagnostics Prices Unfair? Top Class Actions
 
-## 49. Quest Diagnostics says lab system hack exposed 2.45 million patients
+## 47. Quest Diagnostics says lab system hack exposed 2.45 million patients
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -644,6 +617,33 @@
   - BankInfoSecurity: https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEVEalB6MFFlQkdCMHFMSUtfM2NkTGxnWjVtRG01Q1E3UWVxcXRHSXpVRmRGLTExbS1oRzkwT0VHOUdGQ3hQeDREVjNvdEVEOW1QNUlRSk1ZandZUnU2eXBGR3pGMjlMaGIwR1lhSk9QWWJ1MVc3X0dDdG01djNhOTZJRE8zT0RqejFHM1pjeDlURmxpSmFxWjNiNnJ4VVRKdWc?oc=5
 
 **Feed description:** Quest Diagnostics breach exposes 2.45 million patients’ health data NewsBreak: Local News & Alerts
+
+## 48. Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 18 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Nasdaq: https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXhPZEFtWVVYTGFrY1hOUDNHTkFIR0NCOHdRRmczeEYyMTFYcXJYOWd4S0tDd3NwWWlUUElrNkNZZ3VTU0NoMm1Lc3pTUlZ4M0NIbExlSmZMY09lRjNidGVnMFJhY1JsckNGVzZTdGlFRmFxUmVNTGtlTEVjY2FhMmtfa2laT01FOWdKVFk0N3JYdXRBSUFBdVNxb1VkSHNWOTNNN0VLQm15eHB1bFQxS2EyOTRpS2M3S19nSQ?oc=5
+
+**Feed description:** Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq
+
+## 49. Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 18 Dec 2026
+- **Category:** Product & Services
+- **Coverage count:** 4
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ozWUJMazUzb1Z5ZC1vNWVoTzNaMl9JNk9Gak9wcFdMWW81dlZyUy0zbFA4d3RuMzZXdDZ3V2NHN3pmdV85RDZXcDFobXBSMzUzVnM3RkhwZ0Y1cldIR1NFREU5QlhNUFN1N2RyaFlDSElONHBSQlJma013UnF1MVBzWmRwY2NH?oc=5
+  - KSHB 41 Kansas City: https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR2k3cmJiUi1feTV4ajdpc200QWVydGlmQXpmRzAxREdGdXRDTEZuYmF1a3hmR0s4MmtER1h1dXZSbkxlZWpSaXhHRG82RlM4OFZlMl8wcXRhRVNlYkgxQ1J6Z0JPWTZNcGo2S25fcTl3TDNBVTFOcFQ4MC1FYjdHNjFBZmZNbEZhZ3FLUE1XYWwtUUEtYzNaNE8xcDBtYm4wY1VGRWNFa0JKeWlXeEVJVzRWRVI2XzhCWHJFejZWQWFuYmR4Z0hFZXM2aHhFOEU4VWNoQXFFcm1pQQ?oc=5
+  - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQk9NZ0g2Y0FOd3J3b0J0QXhKWGR1aTM5ODBFR2YxUDl2UkpYVVlZaGtoYmVKLTduQXdXN2dkTFJ1MUF4VWVrOERIQzNTZVB0Rm9kUkFvT1lTblh3UF9MYV8yaFFMMVFXT3h0VjdtQm5hY0ZGT1ZmekhiUklBeUE2R190QWJuV3NTNDFFMG9JQ3JvNG1jd2ZiUEJyTTFoNGx0WEUwZ3EzOXp4dFF3SGk5eFhIeERqa0VkZHZaZU5tNWtMbGtSNHQ0VlRFR3dBb05VeDh2bzBmTXVvZnFJTC14WnV1X1o?oc=5
+  - KSHB 41 Kansas City: https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTk5Eb3R0U3RDa0RFcUN6SmxIVVlfSDNtSlRaSDF3d09VR0w3ekdCUzR4dnNIekI0M2UxaVZncWw3MTRtS3dUNF84MHR2ZlJNQjByd082RTdxLWlMZjFFNjc2c2NIdFRxRXJhbGh4UHN5SURyWGRNWVZjcExJLUtMT1J0S2hqRG1MNlVEWDFNMUNoU0dZckExQVpjRmNVMUVlYnBqOG00dkFiTnJYQmZCWElDQmphd1B1MmJlR3RMSXZpVGhtdXZmSnIxcm84cFpIRHg4SW1vcDRxZk9uUE1LN1V4NA?oc=5
+
+**Feed description:** Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women NewsBreak: Local News & Alerts
 
 ## 50. Sonic Healthcare: ASX 100 Pathology Group Keeps Service Demand and Product Delivery in Focus
 
