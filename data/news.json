@@ -1,13 +1,35 @@
 {
-  "generated_at": "2026-12-27T19:30:56.917196+05:30",
-  "generated_at_display": "27 Dec 2026, 7:30 PM IST",
-  "item_count": 525,
-  "raw_relevant_item_count": 702,
-  "duplicates_merged": 131,
-  "failures": [
-    "ARUP Laboratories: HTTP Error 429: Too Many Requests"
-  ],
+  "generated_at": "2026-12-28T04:10:14.177759+05:30",
+  "generated_at_display": "28 Dec 2026, 4:10 AM IST",
+  "item_count": 527,
+  "raw_relevant_item_count": 703,
+  "duplicates_merged": 129,
+  "failures": [],
   "items": [
+    {
+      "id": "c47c8ca53dc927e59636",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics: Data Breach Exposed 2.45 Million Patients’ Information",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1ZtOUpFSkZpcUp5bGhISkpVczV1WkhtUHc1VHh3ZEtDbGJZeGVjYThfb1pZSEhFNzRHT25PYVlqZ3dpcC14VTQxM2hnaldzTkw0S3dndVdaN2FvV3JTajUtRnd3Qm1kWHN5dExLb1lOTXpIbEY1WGVVdkJWcWpXZnRRckl4amhPb28yU2hyMno3MDV1MWFLWmRKVjhmMmFMYThwNmExbkEtTGoxMHppZno0S28?oc=5",
+      "description": "Quest Diagnostics: Data Breach Exposed 2.45 Million Patients’ Information Breitbart",
+      "source": "Breitbart",
+      "source_url": "https://www.breitbart.com",
+      "source_domain": "breitbart.com",
+      "published_at": "2026-12-27T22:01:00+00:00",
+      "published_display": "27 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Breitbart",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1ZtOUpFSkZpcUp5bGhISkpVczV1WkhtUHc1VHh3ZEtDbGJZeGVjYThfb1pZSEhFNzRHT25PYVlqZ3dpcC14VTQxM2hnaldzTkw0S3dndVdaN2FvV3JTajUtRnd3Qm1kWHN5dExLb1lOTXpIbEY1WGVVdkJWcWpXZnRRckl4amhPb28yU2hyMno3MDV1MWFLWmRKVjhmMmFMYThwNmExbkEtTGoxMHppZno0S28?oc=5",
+          "domain": "breitbart.com",
+          "published_at": "2026-12-27T22:01:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "breach data exposed information million patients"
+    },
     {
       "id": "976f27391699a31f0a0e",
       "company": "Sonic Healthcare",
@@ -79,6 +101,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt health helps how results test understand users"
+    },
+    {
+      "id": "9ede7b7792806c5e7e0a",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Earnings Dates, Call Summary & Reports",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByZGV6Ym9jYUZtOXhzWGFwNHYyaFNTSVhUVVQ0Z2dhc01iTnBDWTVxWWhMZlVpMkFXZFQzTWgxc3I0aldHand5Qi1ydVoySm4xU1UtaFFZNA?oc=5",
+      "description": "Quest Diagnostics (DGX) Earnings Dates, Call Summary & Reports TipRanks",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "source_domain": "tipranks.com",
+      "published_at": "2026-12-24T18:00:02+00:00",
+      "published_display": "24 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByZGV6Ym9jYUZtOXhzWGFwNHYyaFNTSVhUVVQ0Z2dhc01iTnBDWTVxWWhMZlVpMkFXZFQzTWgxc3I0aldHand5Qi1ydVoySm4xU1UtaFFZNA?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-24T18:00:02+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "call dates earnings summary"
     },
     {
       "id": "ddab1671bc5ee3a94927",
@@ -1173,42 +1219,6 @@
       "event_signature": "breach data hit million october over people"
     },
     {
-      "id": "21aeb9d084057c00fe81",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
-      "description": "Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people Crypto Briefing",
-      "source": "Crypto Briefing",
-      "source_url": "https://cryptobriefing.com",
-      "source_domain": "cryptobriefing.com",
-      "published_at": "2026-12-18T21:15:31+00:00",
-      "published_display": "18 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
-          "domain": "cryptobriefing.com",
-          "published_at": "2026-12-18T21:15:31+00:00"
-        },
-        {
-          "name": "UrduPoint",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQU16WjZfek9oZ3gzOTRwZ240OEVxX0lkZmxITDhGNnJqM3hGaGlxUFo5M1VKV0ZycVlab2s5R2Nid1Y1enhVT3JXdUMxWk50OWlJdXRpSy1TWkh3N2diMVE1cGFqLXd4SE83T1A4SmtuNmxnLTV4dXRXUHBUUVZnQkRIYVkzSm9QTkc3RkJIaGpTaG9XWVZEWTZHZEd3M2hXVDdCSmpQcGtETkdmVHBxbU1pZnNiZXVpUWFlWVhmYVY3SHozOUtCWW9n?oc=5",
-          "domain": "urdupoint.com",
-          "published_at": "2026-12-19T06:20:02+00:00"
-        },
-        {
-          "name": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
-          "domain": "digg.com",
-          "published_at": "2026-12-20T17:04:18+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "cyberattack data exposed have may million october people"
-    },
-    {
       "id": "0b483b4c2a86f562181f",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says breach has not materially disrupted business operations",
@@ -1495,6 +1505,42 @@
       ],
       "coverage_count": 4,
       "event_signature": "home hpv lab lenexa release screening set test women"
+    },
+    {
+      "id": "21aeb9d084057c00fe81",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
+      "description": "Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people Crypto Briefing",
+      "source": "Crypto Briefing",
+      "source_url": "https://cryptobriefing.com",
+      "source_domain": "cryptobriefing.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jamRTQlZYQzQ0bzN5Szl1elRPSTIxcE5qUjJZNXE4dGNrc0tyUll5WHY4SnBncU9BekdVMzQtZjBTZ0l6QnZYSVVkR2lUdUJoeF9sVTBTam83ZjdLam8xQ25iel80RjdGLXJWQnc1RkprV3djM1ExcnRB?oc=5",
+          "domain": "cryptobriefing.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
+          "name": "UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQU16WjZfek9oZ3gzOTRwZ240OEVxX0lkZmxITDhGNnJqM3hGaGlxUFo5M1VKV0ZycVlab2s5R2Nid1Y1enhVT3JXdUMxWk50OWlJdXRpSy1TWkh3N2diMVE1cGFqLXd4SE83T1A4SmtuNmxnLTV4dXRXUHBUUVZnQkRIYVkzSm9QTkc3RkJIaGpTaG9XWVZEWTZHZEd3M2hXVDdCSmpQcGtETkdmVHBxbU1pZnNiZXVpUWFlWVhmYVY3SHozOUtCWW9n?oc=5",
+          "domain": "urdupoint.com",
+          "published_at": "2026-12-19T06:20:02+00:00"
+        },
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
+          "domain": "digg.com",
+          "published_at": "2026-12-20T17:04:18+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "cyberattack data exposed have may million october people"
     },
     {
       "id": "f048d479c74774852120",
@@ -2307,30 +2353,6 @@
       "event_signature": "bio delve diagnosis encephalitis forces improve joins meningitis"
     },
     {
-      "id": "54c988f38d809f66462c",
-      "company": "Labcorp",
-      "title": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
-      "description": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis Health Exec",
-      "source": "HealthExec",
-      "source_url": "https://healthexec.com",
-      "source_domain": "healthexec.com",
-      "published_at": "2026-12-13T17:26:02+00:00",
-      "published_display": "13 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "HealthExec",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
-          "domain": "healthexec.com",
-          "published_at": "2026-12-13T17:26:02+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "analysis chatgpt integrates lab powered results support"
-    },
-    {
       "id": "f8cc24c710316d4bd239",
       "company": "Labcorp",
       "title": "Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT",
@@ -2353,6 +2375,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "access chatgpt collaborate expand health information openai testing through"
+    },
+    {
+      "id": "54c988f38d809f66462c",
+      "company": "Labcorp",
+      "title": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
+      "description": "Labcorp integrates with ChatGPT to support lab results with AI-powered analysis Health Exec",
+      "source": "HealthExec",
+      "source_url": "https://healthexec.com",
+      "source_domain": "healthexec.com",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "published_display": "13 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "HealthExec",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5",
+          "domain": "healthexec.com",
+          "published_at": "2026-12-13T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "analysis chatgpt integrates lab powered results support"
     },
     {
       "id": "7e5d96fd450efe72e511",
@@ -2613,30 +2659,6 @@
       "event_signature": "2027 dkd kidneyintelx launch national renalytix testing track"
     },
     {
-      "id": "3078978f7f571bd42bba",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
-      "description": "Quest Diagnostics (DGX) Partners With OpenAI to Link Lab Results to ChatGPT GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-12-10T23:44:23+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-12-10T23:44:23+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "chatgpt lab link openai partners results"
-    },
-    {
       "id": "860cd31c9d1e3414a5c8",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT",
@@ -2659,30 +2681,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt data lab links opt out rolls scheduling"
-    },
-    {
-      "id": "5045d4e5f4bf786325ba",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1N0WE1lektYbldEb0NxTFFvaFM1b0FNWkh4RWYxWFFuTXVuSW4zZnNtSE9yT0hCekFJWUZUZHl0bGxEdzdlaWgtMzQtOVZBbXVuamFlbmlEYU5Ealg5MFlBNm1RdExHTURpNmxvNkJBcnNQRlNkdnB3c09sUXpwandJckdsREJCR0ZidFBZTUN3OGtBOVJ1ZEFRc1YzcE5Gd09xeWNiemdfNU8tZ05ZSEhhZHVNUjdjUUZPWWtULWI4bG9fQTdxTg?oc=5",
-      "description": "Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT TipRanks",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "source_domain": "tipranks.com",
-      "published_at": "2026-12-10T22:45:15+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1N0WE1lektYbldEb0NxTFFvaFM1b0FNWkh4RWYxWFFuTXVuSW4zZnNtSE9yT0hCekFJWUZUZHl0bGxEdzdlaWgtMzQtOVZBbXVuamFlbmlEYU5Ealg5MFlBNm1RdExHTURpNmxvNkJBcnNQRlNkdnB3c09sUXpwandJckdsREJCR0ZidFBZTUN3OGtBOVJ1ZEFRc1YzcE5Gd09xeWNiemdfNU8tZ05ZSEhhZHVNUjdjUUZPWWtULWI4bG9fQTdxTg?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-12-10T22:45:15+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "can chatgpt connect data health lab patients"
     },
     {
       "id": "4682007cb645172a31a1",
@@ -3193,6 +3191,54 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt deal lab links openai results via"
+    },
+    {
+      "id": "3078978f7f571bd42bba",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
+      "description": "Quest Diagnostics (DGX) Partners With OpenAI to Link Lab Results to ChatGPT GuruFocus",
+      "source": "GuruFocus",
+      "source_url": "https://www.gurufocus.com",
+      "source_domain": "gurufocus.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "chatgpt lab link openai partners results"
+    },
+    {
+      "id": "5045d4e5f4bf786325ba",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1N0WE1lektYbldEb0NxTFFvaFM1b0FNWkh4RWYxWFFuTXVuSW4zZnNtSE9yT0hCekFJWUZUZHl0bGxEdzdlaWgtMzQtOVZBbXVuamFlbmlEYU5Ealg5MFlBNm1RdExHTURpNmxvNkJBcnNQRlNkdnB3c09sUXpwandJckdsREJCR0ZidFBZTUN3OGtBOVJ1ZEFRc1YzcE5Gd09xeWNiemdfNU8tZ05ZSEhhZHVNUjdjUUZPWWtULWI4bG9fQTdxTg?oc=5",
+      "description": "Quest Diagnostics says patients can connect Quest lab data to Health in ChatGPT TipRanks",
+      "source": "TipRanks",
+      "source_url": "https://www.tipranks.com",
+      "source_domain": "tipranks.com",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa1N0WE1lektYbldEb0NxTFFvaFM1b0FNWkh4RWYxWFFuTXVuSW4zZnNtSE9yT0hCekFJWUZUZHl0bGxEdzdlaWgtMzQtOVZBbXVuamFlbmlEYU5Ealg5MFlBNm1RdExHTURpNmxvNkJBcnNQRlNkdnB3c09sUXpwandJckdsREJCR0ZidFBZTUN3OGtBOVJ1ZEFRc1YzcE5Gd09xeWNiemdfNU8tZ05ZSEhhZHVNUjdjUUZPWWtULWI4bG9fQTdxTg?oc=5",
+          "domain": "tipranks.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "can chatgpt connect data health lab patients"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -15737,10 +15783,10 @@
       "event_signature": "acting affected alaskans attorney breach cori data general mills over personal settlement that"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 47,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-28T00:17:00+05:30",
-  "next_update_display": "28 Dec 2026, 12:17 AM IST",
+  "next_update_at": "2026-12-28T06:17:00+05:30",
+  "next_update_display": "28 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

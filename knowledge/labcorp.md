@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 27 Dec 2026, 7:30 PM IST
+- **Repository generated:** 28 Dec 2026, 4:10 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -133,19 +133,7 @@
 
 **Feed description:** Weekly Recap: Labcorp plans prenatal testing approach and teams with OpenAI on ChatGPT Health TradingView
 
-## 11. Labcorp integrates with ChatGPT to support lab results with AI-powered analysis
-
-- **Company:** Labcorp
-- **Publication date:** 13 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - HealthExec: https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5
-
-**Feed description:** Labcorp integrates with ChatGPT to support lab results with AI-powered analysis Health Exec
-
-## 12. Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT
+## 11. Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT
 
 - **Company:** Labcorp
 - **Publication date:** 13 Dec 2026
@@ -156,6 +144,18 @@
   - Voice of Healthcare: https://news.google.com/rss/articles/CBMiigFBVV95cUxPanBZczI2NUVKcjQtOEZuWU8zd3RDZjRKNWI3MjRMOEJSNVoxLVd1TGFSOTJIa1RhTUhDZWJ2LUtOeFk1a3ZNdTVKN3JnQXJHYWIxUmN2NEhHTlBHeURuNkxoaFJTXzMtcnRtNWY1ZGRubFBqVzZRa2l5S21JSV9rNE0wWUh2WlJNemc?oc=5
 
 **Feed description:** Labcorp and OpenAI Collaborate to Expand Access to Health Information and Laboratory Testing Through ChatGPT Voice of Healthcare
+
+## 12. Labcorp integrates with ChatGPT to support lab results with AI-powered analysis
+
+- **Company:** Labcorp
+- **Publication date:** 13 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - HealthExec: https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1FBSU1OUFRsemwteDlyMjZCLVFqUTJOV1VPeHpLWDZfM0stQy1ydF9yRTd1ckt3S3JNUS1IRi1kNWdmbGJrNWs3OE9pQmZMbzRIY0pMelExQVNJXzhRclhFSnFJTGJYMTg1SkxEbkVhd0U2Sk95X1ZySHkwempRVEpqMkVqaDh1ZHdlUThTb3ptN0hKUGtXYVNDS1JTUUprZDVuUjJjRnR6N0FxU3VaMlQzVGlyN2xOdHpBUA?oc=5
+
+**Feed description:** Labcorp integrates with ChatGPT to support lab results with AI-powered analysis Health Exec
 
 ## 13. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
 

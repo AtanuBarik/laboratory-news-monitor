@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-28T00:04:07.562332+05:30",
-  "generated_at_display": "28 Dec 2026, 12:04 AM IST",
+  "generated_at": "2026-12-28T04:10:19.371477+05:30",
+  "generated_at_display": "28 Dec 2026, 4:10 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 524,
+  "remaining_unsummarized_count": 526,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -211,25 +211,6 @@
       ]
     },
     {
-      "id": "3078978f7f571bd42bba",
-      "company": "Quest Diagnostics",
-      "category": "Partnership, M&A",
-      "title": "Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT",
-      "source": "GuruFocus",
-      "description": "Quest Diagnostics (DGX) Partners With OpenAI to Link Lab Results to ChatGPT GuruFocus",
-      "published_at": "2026-12-10T23:44:23+00:00",
-      "published_display": "10 Dec 2026",
-      "official_source": false,
-      "coverage_count": 1,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5"
-        }
-      ]
-    },
-    {
       "id": "4682007cb645172a31a1",
       "company": "Quest Diagnostics",
       "category": "Partnership, M&A",
@@ -341,6 +322,25 @@
         {
           "name": "BioSpace",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZW44RS0teEREN19ETmlOS3hSV0pMOS1zQXJCeG5rWEFLMVMxaHg4Vnlhdk1Pb2llSWZuNWstdzFpV21zQkRvTFp3cVJxMWdxY1l1b20tU2FkMG1CSlNhbExoQXFFNGhrNnNQV0hsU0MySXpDTXo0eFBHdzZWcG1veWViZjdBc1BCdDNiaVliT1E5S1JsLUN0eE5Ic09Wck9aal9OOUdWdldKU0tDZHQyU3JJR2xjTndabHAxcjF2eC0yRjdMUVpvNDVGT2VHc0xjbE1sVURGS0lXV1FWM3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "3078978f7f571bd42bba",
+      "company": "Quest Diagnostics",
+      "category": "Partnership, M&A",
+      "title": "Quest Diagnostics Partners With OpenAI to Link Lab Results to ChatGPT",
+      "source": "GuruFocus",
+      "description": "Quest Diagnostics (DGX) Partners With OpenAI to Link Lab Results to ChatGPT GuruFocus",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "official_source": false,
+      "coverage_count": 1,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5",
+      "sources": [
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeEtDaVRNOTRBbFlFMmdPdEdGMGhxOHFZcmloamFQemM2OWtZQUpIdG91UmlWYmdFYWJzT3ZaRmkxVnJzdE0wNml1dE9lNmtwT0xHUy1DZldpaDNBU2pCSXE1WW03V0dLR1pjUk1QWGJSY3R6M1ppeUFLRENOTUJKek9kdEVxcGpNdTVLNTdxLTNxc0RmaGp6MlVsSTA0NGtiWkhya21XNzlCUlFLM19yendB?oc=5"
         }
       ]
     },
