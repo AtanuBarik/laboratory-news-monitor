@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-28T12:57:54.433816+05:30",
-  "generated_at_display": "28 Dec 2026, 12:57 PM IST",
-  "item_count": 524,
-  "raw_relevant_item_count": 696,
-  "duplicates_merged": 127,
+  "generated_at": "2026-12-29T04:31:00.582599+05:30",
+  "generated_at_display": "29 Dec 2026, 4:31 AM IST",
+  "item_count": 523,
+  "raw_relevant_item_count": 692,
+  "duplicates_merged": 123,
   "failures": [],
   "items": [
+    {
+      "id": "bf21b66c42330618027f",
+      "company": "Quest Diagnostics",
+      "title": "Major Data Breaches reported at Vodafone, Quest Diagnostics and Nexi",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkotWXVfdGt4X1ZNWkUxWFhhaE1sZEFnVVRGdUdBLU1YVmNiTV9VSzJDTFhkSVlIcU1RTVQ1aWIwSjBMeUxlWlVpZVJIM0xteklSc1RmSzBVQ09mTVNoZFU2Z3ZUYnVVWDFKbkhYOUxVQ2hBQUY5TmZ5b3ZLeDVIRmI1Y1Y1akRINEV6Vm52cjBKVmF1RXlLSFhOTjNJaFl6cXRRdXpjQUZSNFE?oc=5",
+      "description": "Major Data Breaches reported at Vodafone, Quest Diagnostics and Nexi Cybersecurity Insiders",
+      "source": "Cybersecurity Insiders",
+      "source_url": "https://www.cybersecurity-insiders.com",
+      "source_domain": "cybersecurity-insiders.com",
+      "published_at": "2026-12-28T06:36:28+00:00",
+      "published_display": "28 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Cybersecurity Insiders",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZkotWXVfdGt4X1ZNWkUxWFhhaE1sZEFnVVRGdUdBLU1YVmNiTV9VSzJDTFhkSVlIcU1RTVQ1aWIwSjBMeUxlWlVpZVJIM0xteklSc1RmSzBVQ09mTVNoZFU2Z3ZUYnVVWDFKbkhYOUxVQ2hBQUY5TmZ5b3ZLeDVIRmI1Y1Y1akRINEV6Vm52cjBKVmF1RXlLSFhOTjNJaFl6cXRRdXpjQUZSNFE?oc=5",
+          "domain": "cybersecurity-insiders.com",
+          "published_at": "2026-12-28T06:36:28+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "breaches data major nexi vodafone"
+    },
     {
       "id": "c47c8ca53dc927e59636",
       "company": "Quest Diagnostics",
@@ -29,6 +53,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "breach data exposed information million patients"
+    },
+    {
+      "id": "fa229fde76671db0f08e",
+      "company": "Quest Diagnostics",
+      "title": "Are Quest Diagnostics Prices Unfair?",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVzMnhDbkpoZEhNZ2Z0Yjd5WnNqeTVzaktoX0xUQzFoZmZqaUYtcHFBTXk0cXl2QXQ4aVJNV1RRWmNubkR2Wk41Wkdjdk1hRFY1VmpCbUZ1QUZDNHM0LWI0eE9fVklMWnU1eTZjcFJsWjZ2dG9yR0F5bmdIQ1pmSkFjOVpJOWdkT0FfVUF5N3dwc3lwVEYxTGI1ckVOeXcxQmc?oc=5",
+      "description": "Are Quest Diagnostics Prices Unfair? Top Class Actions",
+      "source": "Top Class Actions",
+      "source_url": "https://topclassactions.com",
+      "source_domain": "topclassactions.com",
+      "published_at": "2026-12-27T17:04:55+00:00",
+      "published_display": "27 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnVzMnhDbkpoZEhNZ2Z0Yjd5WnNqeTVzaktoX0xUQzFoZmZqaUYtcHFBTXk0cXl2QXQ4aVJNV1RRWmNubkR2Wk41Wkdjdk1hRFY1VmpCbUZ1QUZDNHM0LWI0eE9fVklMWnU1eTZjcFJsWjZ2dG9yR0F5bmdIQ1pmSkFjOVpJOWdkT0FfVUF5N3dwc3lwVEYxTGI1ckVOeXcxQmc?oc=5",
+          "domain": "topclassactions.com",
+          "published_at": "2026-12-27T17:04:55+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "are prices unfair"
     },
     {
       "id": "976f27391699a31f0a0e",
@@ -817,36 +865,6 @@
       "event_signature": "data exposed intrusion mario million nawfal people reportedly"
     },
     {
-      "id": "0bee50c8ec2e80926fd6",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics says October breach may have exposed patient information",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMW5BVEY0d0FiSXh5NUg4VXpWSnpQVmM3d3QyMjhJRGMyU1RKYm1qMG45Y2hYSXkzczhzemZjMHBsQXFxcjdEc2VYY05keGdWaWw2dTlQQ2tkbVFzSjNiXzc4bUVRUVhRQzQwYVJ6Sy11bzF6RVRjUXc1ejNUOG9fRFpTSjR0dlZHNGhvYzZzeVVvWWlKNVE?oc=5",
-      "description": "Quest Diagnostics says October breach may have exposed patient information Yahoo",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "source_domain": "yahoo.com",
-      "published_at": "2026-12-19T17:43:34+00:00",
-      "published_display": "19 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMW5BVEY0d0FiSXh5NUg4VXpWSnpQVmM3d3QyMjhJRGMyU1RKYm1qMG45Y2hYSXkzczhzemZjMHBsQXFxcjdEc2VYY05keGdWaWw2dTlQQ2tkbVFzSjNiXzc4bUVRUVhRQzQwYVJ6Sy11bzF6RVRjUXc1ejNUOG9fRFpTSjR0dlZHNGhvYzZzeVVvWWlKNVE?oc=5",
-          "domain": "yahoo.com",
-          "published_at": "2026-12-19T17:43:34+00:00"
-        },
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHBLMXdOZzFUbHVvam1RRDFmTEdZc1c3ZHNMMFp3Y2haTi0wUHZ5VmhsNElwMEdQS0lNaGFNbjYtVHpOcEMyeW9lbTk4UkVMd29TMUhvTnZaa25SbndMYlZfbThHUXk2RkwxaGJENEpFM2hWUnJzOVV0THRQVDRycDVuY1p5Y25KY1V0bXc5RVdrUHQy?oc=5",
-          "domain": "pluang.com",
-          "published_at": "2026-12-22T01:36:28+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "breach exposed have information may october patient"
-    },
-    {
       "id": "6cceb05d17743d524a10",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients",
@@ -923,6 +941,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "exposed hack hit medical million numbers results security social test"
+    },
+    {
+      "id": "0bee50c8ec2e80926fd6",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says October breach may have exposed patient information",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMW5BVEY0d0FiSXh5NUg4VXpWSnpQVmM3d3QyMjhJRGMyU1RKYm1qMG45Y2hYSXkzczhzemZjMHBsQXFxcjdEc2VYY05keGdWaWw2dTlQQ2tkbVFzSjNiXzc4bUVRUVhRQzQwYVJ6Sy11bzF6RVRjUXc1ejNUOG9fRFpTSjR0dlZHNGhvYzZzeVVvWWlKNVE?oc=5",
+      "description": "Quest Diagnostics says October breach may have exposed patient information Yahoo",
+      "source": "Yahoo",
+      "source_url": "https://www.yahoo.com",
+      "source_domain": "yahoo.com",
+      "published_at": "2026-12-19T08:00:00+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMW5BVEY0d0FiSXh5NUg4VXpWSnpQVmM3d3QyMjhJRGMyU1RKYm1qMG45Y2hYSXkzczhzemZjMHBsQXFxcjdEc2VYY05keGdWaWw2dTlQQ2tkbVFzSjNiXzc4bUVRUVhRQzQwYVJ6Sy11bzF6RVRjUXc1ejNUOG9fRFpTSjR0dlZHNGhvYzZzeVVvWWlKNVE?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-19T08:00:00+00:00"
+        },
+        {
+          "name": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHBLMXdOZzFUbHVvam1RRDFmTEdZc1c3ZHNMMFp3Y2haTi0wUHZ5VmhsNElwMEdQS0lNaGFNbjYtVHpOcEMyeW9lbTk4UkVMd29TMUhvTnZaa25SbndMYlZfbThHUXk2RkwxaGJENEpFM2hWUnJzOVV0THRQVDRycDVuY1p5Y25KY1V0bXc5RVdrUHQy?oc=5",
+          "domain": "pluang.com",
+          "published_at": "2026-12-22T01:36:28+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "breach exposed have information may october patient"
     },
     {
       "id": "8d88a70401a4344516fd",
@@ -1747,30 +1795,6 @@
       "event_signature": "history price quote stock"
     },
     {
-      "id": "812e3dc3aac9508ffdea",
-      "company": "Labcorp",
-      "title": "Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5",
-      "description": "Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News",
-      "source": "Bloomberg Law News",
-      "source_url": "https://news.bloomberglaw.com",
-      "source_domain": "news.bloomberglaw.com",
-      "published_at": "2026-12-15T22:28:00+00:00",
-      "published_display": "15 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5",
-          "domain": "news.bloomberglaw.com",
-          "published_at": "2026-12-15T22:28:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "argue blood breadth fetal over patent ravgen test"
-    },
-    {
       "id": "74670f1d2a23ef5865f1",
       "company": "Quest Diagnostics",
       "title": "AI-Powered Lab Insights: Quest Diagnostics Integrates Lab Results with ChatGPT",
@@ -1981,30 +2005,6 @@
       "event_signature": "app apple available health labs nationwide now"
     },
     {
-      "id": "7d060e3ea335d7599451",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Launches $119 Test Panel in Apple Health",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5",
-      "description": "Quest Diagnostics (DGX) Launches $119 Test Panel in Apple Health TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-12-15T13:52:00+00:00",
-      "published_display": "15 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-15T13:52:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "119 apple health launches panel test"
-    },
-    {
       "id": "ed731c7080a59e62bc05",
       "company": "Labcorp",
       "title": "Is Labcorp Stock Worth Keeping in Your Portfolio Now?",
@@ -2051,6 +2051,54 @@
       ],
       "coverage_count": 5,
       "event_signature": "keeping now portfolio stock worth your"
+    },
+    {
+      "id": "812e3dc3aac9508ffdea",
+      "company": "Labcorp",
+      "title": "Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5",
+      "description": "Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News",
+      "source": "Bloomberg Law News",
+      "source_url": "https://news.bloomberglaw.com",
+      "source_domain": "news.bloomberglaw.com",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5",
+          "domain": "news.bloomberglaw.com",
+          "published_at": "2026-12-15T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "argue blood breadth fetal over patent ravgen test"
+    },
+    {
+      "id": "7d060e3ea335d7599451",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Launches $119 Test Panel in Apple Health",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5",
+      "description": "Quest Diagnostics (DGX) Launches $119 Test Panel in Apple Health TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-15T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "119 apple health launches panel test"
     },
     {
       "id": "dbea3895f9765337cbfa",
@@ -15637,90 +15685,12 @@
       ],
       "coverage_count": 13,
       "event_signature": "2026 earnings oct release"
-    },
-    {
-      "id": "8f2b8619985e71692714",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock underperforms Tuesday when compared to competitors",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNFVSS3ROeVFLbHR5MUJjWmhxaXJDWGJ4c2lQUG5mbzZrU0toaDVkaGZ0VHNiTmx2ZVlYX2hCbXFnWXdSUkgybEZvMFRqX1k4aURJNGVfY3NhRFRCaTlIWFJXQVhCSUVOeHk5aGYxVUhyWUVRRnpPcUw1NUVfSEt0TjVLMFFISGEzQ1NFaDd6bTcwWFlSRGR3SmVNV0FGUTU2Qzd1aGtJRjg3dHl4bXhMWWZNek9WMEZ5eVp2cEhFa0xGbXpDYTh3M0F4Z2JvYWRXV0RXTTdLVjV3dVJZQzFoVW90OFdNOVBFNGhySw?oc=5",
-      "description": "Quest Diagnostics Inc. stock underperforms Tuesday when compared to competitors marketwatch.com",
-      "source": "MarketWatch",
-      "source_url": "https://www.marketwatch.com",
-      "source_domain": "marketwatch.com",
-      "published_at": "2026-09-29T21:00:00+00:00",
-      "published_display": "29 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNFVSS3ROeVFLbHR5MUJjWmhxaXJDWGJ4c2lQUG5mbzZrU0toaDVkaGZ0VHNiTmx2ZVlYX2hCbXFnWXdSUkgybEZvMFRqX1k4aURJNGVfY3NhRFRCaTlIWFJXQVhCSUVOeHk5aGYxVUhyWUVRRnpPcUw1NUVfSEt0TjVLMFFISGEzQ1NFaDd6bTcwWFlSRGR3SmVNV0FGUTU2Qzd1aGtJRjg3dHl4bXhMWWZNek9WMEZ5eVp2cEhFa0xGbXpDYTh3M0F4Z2JvYWRXV0RXTTdLVjV3dVJZQzFoVW90OFdNOVBFNGhySw?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-09-29T21:00:00+00:00"
-        },
-        {
-          "name": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQclFQVThFa2lNbk05Z1ZjSU1fOWRrSm5KUk1nSjNXWGp0WW9vYnhqZkwyVUpuNXNQZHdoeWlWdWhrY2s5ZGZLQ3luX1VobVFwUHAxQjE4c2QybXA3YTZuVk0xQ1Z3NkotUF9JY3UtUWp4WWxwenhoWmdCMFRUckhDa29aOFlQb2lRemxGaWlNcFBSU3NkTnNIbmtvMkQ0czRCaFRiUWwxNkJocTF2bHVfVzU3azROaFAySFNFVHYyTlhqM1BxVWpwU0lXajNWTGxNODhETFpvMXFvWGhaRXVrX2VSdWYtRjNYS2puaA?oc=5",
-          "domain": "marketwatch.com",
-          "published_at": "2026-10-06T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "compared competitors stock tuesday underperforms when"
-    },
-    {
-      "id": "3896f4f36281f8127f6a",
-      "company": "Sonic Healthcare",
-      "title": "Sonic Healthcare Revenue Breakdown – HAN:SAB",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMXBQOFhWa1pCZTViOGNZZWl4am5lNzR1c3RiMm9OSzlwVDV1bFFFVEM0MFh5UVJ4TllYcVRfMnZ0bGdPX3pZYVUzckl4V2dibFNmREoyb0N1bnVxZzhsTmEyc19PREdwMlBieG9sYkVqZw?oc=5",
-      "description": "Sonic Healthcare Limited Revenue Breakdown – HAN:SAB TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-09-29T18:16:03+00:00",
-      "published_display": "29 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMXBQOFhWa1pCZTViOGNZZWl4am5lNzR1c3RiMm9OSzlwVDV1bFFFVEM0MFh5UVJ4TllYcVRfMnZ0bGdPX3pZYVUzckl4V2dibFNmREoyb0N1bnVxZzhsTmEyc19PREdwMlBieG9sYkVqZw?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-29T18:16:03+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "breakdown han revenue sab"
-    },
-    {
-      "id": "49fcc7ae7a7315ce462a",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock heads toward October 22 results",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3BsRW54Y3VWUHdtRzFpeHpnU0RBNTJRM3RCYW5MODN5eTkyTThERGtteDNDX1lKajhZTGx4S0xwMkR0SGFEcHNReC1DMGU0R01MMzdsd2NPREE2bkFkNEs2eWRrWjFSTE1qdGRES2s4RTdzcDA3dWpYN0pHd2hUUWlHOWc1X1hKUGdlcXVSX3ZuSnZPc3ZzVWVMdDBuS2dUSGYtNWQzc0Y5Y04zUlhnVG5lVWs1ckotSWc?oc=5",
-      "description": "Quest Diagnostics stock heads toward October 22 results ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-09-29T12:10:41+00:00",
-      "published_display": "29 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ3BsRW54Y3VWUHdtRzFpeHpnU0RBNTJRM3RCYW5MODN5eTkyTThERGtteDNDX1lKajhZTGx4S0xwMkR0SGFEcHNReC1DMGU0R01MMzdsd2NPREE2bkFkNEs2eWRrWjFSTE1qdGRES2s4RTdzcDA3dWpYN0pHd2hUUWlHOWc1X1hKUGdlcXVSX3ZuSnZPc3ZzVWVMdDBuS2dUSGYtNWQzc0Y5Y04zUlhnVG5lVWs1ckotSWc?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-09-29T12:10:41+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "heads october results stock toward"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 46,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-28T18:17:00+05:30",
-  "next_update_display": "28 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-29T06:17:00+05:30",
+  "next_update_display": "29 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

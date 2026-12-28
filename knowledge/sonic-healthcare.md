@@ -1,7 +1,7 @@
 # Sonic Healthcare News
 
-- **Repository generated:** 28 Dec 2026, 12:57 PM IST
-- **Distinct events in this file:** 31
+- **Repository generated:** 29 Dec 2026, 4:31 AM IST
+- **Distinct events in this file:** 30
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
 
@@ -367,15 +367,3 @@
   - AD HOC NEWS: https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3BfbDhHcUlhSXBLT0lzTWxzYVdPYVA5OTlYcjAyLVgteTJPeGR6bEs1SXQ0TFlSN0dlMml2WDd1RmtybWNHb09XWTVvX3ZNTVpZbUlSVXlxYlVCX18xWUl4NFVVME4xMUJzZkk5X19Hb1RSZG14eDBxcDY4ck83V2RpbE5ueHB4Z2hYMU1HZkV4MU9fcm9pLUM2cmVRTlJsbzJEZ2tQZ3hwbTVobWFvYmRMcUVzZkR4SmkzSVNDY2gwU2IwbWNwM2ZKZw?oc=5
 
 **Feed description:** Sonic Healthcare stock holds at AUD 18.72 as FY2026 growth sets the test ad-hoc-news.de
-
-## 31. Sonic Healthcare Revenue Breakdown – HAN:SAB
-
-- **Company:** Sonic Healthcare
-- **Publication date:** 29 Sep 2026
-- **Category:** Financials
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - TradingView: https://news.google.com/rss/articles/CBMickFVX3lxTE9RMXBQOFhWa1pCZTViOGNZZWl4am5lNzR1c3RiMm9OSzlwVDV1bFFFVEM0MFh5UVJ4TllYcVRfMnZ0bGdPX3pZYVUzckl4V2dibFNmREoyb0N1bnVxZzhsTmEyc19PREdwMlBieG9sYkVqZw?oc=5
-
-**Feed description:** Sonic Healthcare Limited Revenue Breakdown – HAN:SAB TradingView

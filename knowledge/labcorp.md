@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 28 Dec 2026, 12:57 PM IST
+- **Repository generated:** 29 Dec 2026, 4:31 AM IST
 - **Distinct events in this file:** 179
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -55,19 +55,7 @@
 
 **Feed description:** Ballad Health, Labcorp enhancing regional laboratory services The Bristol Herald Courier
 
-## 5. Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent
-
-- **Company:** Labcorp
-- **Publication date:** 15 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Bloomberg Law News: https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5
-
-**Feed description:** Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News
-
-## 6. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
+## 5. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -79,7 +67,7 @@
 
 **Feed description:** Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online
 
-## 7. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
+## 6. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -94,6 +82,18 @@
   - Zacks Investment Research: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSjhPaW9PMy1xMXZ0X0lma1pNWFczNjlhR2liTndBR2VibWh2RjAxYUQ1REhCYXhrYmhfXzhMMlRFLUNYa0ltaTBPTUxvVkRvUmVBN2dHcW5CVlRJSTdaS0ZDX1NfRDBjdGNWblBJemlTX0ViWlhMV3E1Wm9oOVM0ajBIa1N0VDdTNHp1M0FYZm9IclBveUkzMENrQTN5bklmNmw3X0NzVVYxYmxNV3hkYUR5V1B6UUtPRS02Y1ZYanlLdTRSVnA4ZDBDRkR5WXJkb3VtSzJZTQ?oc=5
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
+
+## 7. Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent
+
+- **Company:** Labcorp
+- **Publication date:** 15 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Bloomberg Law News: https://news.google.com/rss/articles/CBMingFBVV95cUxQS1Fmc1RqRjBkbWtSRXFnOE9XeVE1M01vbUp5dVpnZ19iVFBnQmc1LWJ2RUtRbnNUMmhucldZV09CN19iYjRQTXRJV2t0c0Y0NEhDTmVNaF9XZ3NnQktYUEU1cHg5TTA4U003aG9EWkx6MERXNEE3WkR4bGtRd3RmdmNzc0xuYmEyNUMxNDhSV3ViUjl2RzJ5OTdjVDNfQQ?oc=5
+
+**Feed description:** Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News
 
 ## 8. Labcorp Announces Dividend of RUSD 0.7024 per BDR
 
