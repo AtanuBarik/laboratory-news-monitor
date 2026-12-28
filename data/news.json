@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T04:10:14.177759+05:30",
-  "generated_at_display": "28 Dec 2026, 4:10 AM IST",
-  "item_count": 527,
-  "raw_relevant_item_count": 703,
-  "duplicates_merged": 129,
+  "generated_at": "2026-12-28T12:57:54.433816+05:30",
+  "generated_at_display": "28 Dec 2026, 12:57 PM IST",
+  "item_count": 524,
+  "raw_relevant_item_count": 696,
+  "duplicates_merged": 127,
   "failures": [],
   "items": [
     {
@@ -1243,48 +1243,6 @@
       "event_signature": "breach business disrupted has materially not operations"
     },
     {
-      "id": "6b105be0bb1243c6f052",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Notifies 2.45 Million People of Patient Data Incident",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
-      "description": "Quest Diagnostics notifies 2.45 million people after laboratory data breach www.razonysaber.com",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-12-18T21:01:25+00:00",
-      "published_display": "18 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-18T21:01:25+00:00"
-        },
-        {
-          "name": "www.razonysaber.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE0xYXNaMnFXenBCS2J1Zmc5WHRmUjJvUVcwcVdXaGV1WFZDWE1sWFlzanhOVlBnakZZVWR0eXVtbS1vV1hheWI4X0FIUEw2ZnZ1TlIybWFBSlphOU5nNmE3THQ5RnpqZ01US0pTRVYyQjVqWUxkWURIZHZYMzhId0lfZnZxbFh0ckRldFY0OVk5aklFU1FBb0JESjNIRmk2RU1FRHltLVEzb1hubWt3Z1otLXI?oc=5",
-          "domain": "razonysaber.com",
-          "published_at": "2026-12-19T06:05:08+00:00"
-        },
-        {
-          "name": "Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
-          "domain": "digg.com",
-          "published_at": "2026-12-20T17:04:18+00:00"
-        },
-        {
-          "name": "Gridinsoft",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10X25sMmRYYVVTNl94aGtoZVlad2liMEYtYnNya0ZtSDJtUHdRdlN1b2haMWItS0sxX2d3YVFzdktQT3RkblJlSUpqeDg1QkJkV3RpU1B1TTFnTUZuUGFpNEJKZzUtUGpuV1ZIWlBxQnhack0?oc=5",
-          "domain": "blog.gridinsoft.com",
-          "published_at": "2026-12-21T18:38:41+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "data incident million notifies patient people"
-    },
-    {
       "id": "fa229fde76671db0f08e",
       "company": "Quest Diagnostics",
       "title": "Are Quest Diagnostics Prices Unfair?",
@@ -1541,6 +1499,66 @@
       ],
       "coverage_count": 3,
       "event_signature": "cyberattack data exposed have may million october people"
+    },
+    {
+      "id": "164d9f9f821faf09f85b",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics is notifying about 2.45 million people after a patient-data breach",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
+      "description": "Quest Diagnostics notifies 2.45 million people after laboratory data breach www.razonysaber.com",
+      "source": "Digg",
+      "source_url": "https://digg.com",
+      "source_domain": "digg.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBaYXVKaEROVWU4U1I0ellnTlk2bl9IWGdLeVFDeDRwdjNoV0tma0QzbllaamdUWHJZQ0Fka093NkdodnF0?oc=5",
+          "domain": "digg.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWjFnQ05IeWhJdDhyTlJUSlhuVkpMblFXOHdabVB5dXBhcUJpeUFBV29wc0kzejF6Q21wNVE4SXQ2bzNXMDVpSmxySC13c2doQ2JoeWJxbVdGYms3OXNjYS14d1NiMWVNVWxuUWxsdHdMTGxQdHNsbW9lUXRBd2ZvOXpuZFNpbVFvdHlVVjBKUG1WS05WTzdXVFZDVmlhUDlaR0J5Zk4zYnF3MVZub2JZWVdQUTdTeVNOMmx2cWtoWnY1Vjh1OHA1UXREV2VmQQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-18T21:01:25+00:00"
+        },
+        {
+          "name": "www.razonysaber.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSE0xYXNaMnFXenBCS2J1Zmc5WHRmUjJvUVcwcVdXaGV1WFZDWE1sWFlzanhOVlBnakZZVWR0eXVtbS1vV1hheWI4X0FIUEw2ZnZ1TlIybWFBSlphOU5nNmE3THQ5RnpqZ01US0pTRVYyQjVqWUxkWURIZHZYMzhId0lfZnZxbFh0ckRldFY0OVk5aklFU1FBb0JESjNIRmk2RU1FRHltLVEzb1hubWt3Z1otLXI?oc=5",
+          "domain": "razonysaber.com",
+          "published_at": "2026-12-19T06:05:08+00:00"
+        },
+        {
+          "name": "Gridinsoft",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10X25sMmRYYVVTNl94aGtoZVlad2liMEYtYnNya0ZtSDJtUHdRdlN1b2haMWItS0sxX2d3YVFzdktQT3RkblJlSUpqeDg1QkJkV3RpU1B1TTFnTUZuUGFpNEJKZzUtUGpuV1ZIWlBxQnhack0?oc=5",
+          "domain": "blog.gridinsoft.com",
+          "published_at": "2026-12-21T18:38:41+00:00"
+        },
+        {
+          "name": "SecurityWeek",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRWtTdG9adS1qeDNaeURhZWRXUldpLWx3eVpyeENyM1djQTFOUVVVQU9MZ1M4NVNYR3Byb196bHpvdGR5emNhb0w4MU9ZZ2RiZXh4MS1EN2hWMFhJWVFWbzdYUGpMa0J3TmNsYm5nbnRXLU5NREtianV4b1FKcW9WZ1FYbm9vcTEyUHRvbTlManHSAZYBQVVfeXFMT3NPazl6OGZuU013STB5WnJaeHI0bWVmYnIyczRWLWVrRkh1T21QOUJQOHJERE9Bang0WF9jcWU3T2E4WjlLNW5XVThNV3RHZUtpREdESDFROURtbmNNNUk1UUVKMm1XcUtpYlBlNzhFRVpMbm9YVXlBQTlTUlBEV0hkNzBVSTRYa1lhMlZwYmw3UlhXNjVB?oc=5",
+          "domain": "securityweek.com",
+          "published_at": "2026-12-21T13:45:35+00:00"
+        },
+        {
+          "name": "KarloBag.eu",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcXJfeGZvY25WbXVheXNDcVd4aEZyXzBIb0pJblZzdF82QjZ4dHlOTmhPRkNFTVJ2Rk9EamtBWU1wd2I4U0hXUmFqU2REOU03a1VYcGRXZjB5eEN0aUFPTkxlbV9VTHYyUnphMXNqdV9VcVVyN2ZTQnRVU0dfUnJxTkxBdGtKUG1OUnZzeGtGZmxpTGJwZS1mOHpzNUh6TEFnbFhnRFg0Y0dTRERTWXpzQXNuOHNCeGhzX3VfZnNB?oc=5",
+          "domain": "karlobag.eu",
+          "published_at": "2026-12-21T22:18:11+00:00"
+        },
+        {
+          "name": "teiss",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5",
+          "domain": "teiss.co.uk",
+          "published_at": "2026-12-23T08:49:30+00:00"
+        }
+      ],
+      "coverage_count": 7,
+      "event_signature": "about after breach data million notifying patient people"
     },
     {
       "id": "f048d479c74774852120",
@@ -2659,30 +2677,6 @@
       "event_signature": "2027 dkd kidneyintelx launch national renalytix testing track"
     },
     {
-      "id": "860cd31c9d1e3414a5c8",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSDB4dy1lYzJQWXlqRE9Fc2trakhmUTc1eDcyUm5jbkhnbGduRXpOU2ViNEI4MkRnY3JNTHZQaDRFODc2ZGpZZWRFOFhxX295LXNCNFBwOTVqRmJWOGp6WDhwYjNDN1VBWWxrZU90Q3h3QVN2TFRTNGNqUEZjS0pkUnQ2NDhUVE9iTXJGTENnM3pnbjR1dzd2SEhKMHFZUQ?oc=5",
-      "description": "Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT Unite.AI",
-      "source": "Unite.AI",
-      "source_url": "https://www.unite.ai",
-      "source_domain": "unite.ai",
-      "published_at": "2026-12-10T23:13:03+00:00",
-      "published_display": "10 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSDB4dy1lYzJQWXlqRE9Fc2trakhmUTc1eDcyUm5jbkhnbGduRXpOU2ViNEI4MkRnY3JNTHZQaDRFODc2ZGpZZWRFOFhxX295LXNCNFBwOTVqRmJWOGp6WDhwYjNDN1VBWWxrZU90Q3h3QVN2TFRTNGNqUEZjS0pkUnQ2NDhUVE9iTXJGTENnM3pnbjR1dzd2SEhKMHFZUQ?oc=5",
-          "domain": "unite.ai",
-          "published_at": "2026-12-10T23:13:03+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "chatgpt data lab links opt out rolls scheduling"
-    },
-    {
       "id": "4682007cb645172a31a1",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT",
@@ -3239,6 +3233,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "can chatgpt connect data health lab patients"
+    },
+    {
+      "id": "860cd31c9d1e3414a5c8",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSDB4dy1lYzJQWXlqRE9Fc2trakhmUTc1eDcyUm5jbkhnbGduRXpOU2ViNEI4MkRnY3JNTHZQaDRFODc2ZGpZZWRFOFhxX295LXNCNFBwOTVqRmJWOGp6WDhwYjNDN1VBWWxrZU90Q3h3QVN2TFRTNGNqUEZjS0pkUnQ2NDhUVE9iTXJGTENnM3pnbjR1dzd2SEhKMHFZUQ?oc=5",
+      "description": "Quest Diagnostics Rolls Out Opt-In Lab Data and Scheduling Links in ChatGPT Unite.AI",
+      "source": "Unite.AI",
+      "source_url": "https://www.unite.ai",
+      "source_domain": "unite.ai",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "published_display": "10 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSDB4dy1lYzJQWXlqRE9Fc2trakhmUTc1eDcyUm5jbkhnbGduRXpOU2ViNEI4MkRnY3JNTHZQaDRFODc2ZGpZZWRFOFhxX295LXNCNFBwOTVqRmJWOGp6WDhwYjNDN1VBWWxrZU90Q3h3QVN2TFRTNGNqUEZjS0pkUnQ2NDhUVE9iTXJGTENnM3pnbjR1dzd2SEhKMHFZUQ?oc=5",
+          "domain": "unite.ai",
+          "published_at": "2026-12-10T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "chatgpt data lab links opt out rolls scheduling"
     },
     {
       "id": "c5a2ebc5937859403a77",
@@ -15697,96 +15715,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "heads october results stock toward"
-    },
-    {
-      "id": "931cd73c238f6ce39390",
-      "company": "Labcorp",
-      "title": "Is This the Right Time to Add Labcorp Stock to Your Portfolio?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXgwYWE5czNSNUd0RThnbDR1NktkWUtxR1FObVFpU0g0dzdoQ0tYUUVsRWJOZVB2NjlOdldmVV94amdqNTFMMWVVcDBNNGpRWTZsemFSeU5qY1V3ejNhekdpWTR4OHhJSFB3ODNiWElXUW1CWEJQeUVTelV5eGNHdUo5UTFwWTdBcGFTczhKWF8tZlVwWmdUX3FqWXBjQQ?oc=5",
-      "description": "Is This the Right Time to Add Labcorp Stock to Your Portfolio? Zacks Investment Research",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-29T07:00:00+00:00",
-      "published_display": "29 Sep 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXgwYWE5czNSNUd0RThnbDR1NktkWUtxR1FObVFpU0g0dzdoQ0tYUUVsRWJOZVB2NjlOdldmVV94amdqNTFMMWVVcDBNNGpRWTZsemFSeU5qY1V3ejNhekdpWTR4OHhJSFB3ODNiWElXUW1CWEJQeUVTelV5eGNHdUo5UTFwWTdBcGFTczhKWF8tZlVwWmdUX3FqWXBjQQ?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-29T07:00:00+00:00"
-        },
-        {
-          "name": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNalJBVUJfOTJsMzdkdkZlem82cDFHVU53LWduRE9CRnMwVkpLSDVTa1hNVjVPX2puYU9DQkQ1QjFyd2VHRGw2NWIzLXBvNEtQWlVnUnBaTGFkb3dYTXdSZ0REX2YzQmYtdkZQRU9Ia2lfb3B0MUxFQ2YyUENZNDZCSTJ3Nkpwd1U2bFF3cHNTWGJHdkNJREFoZU9LOFEtOC1OTi1TTlFqa3JlSGFXMzRHT1o0cVFBRi1LRzNCOElwTkNmQTNsY0FlY0lmN09SWDRkQ19yZ3RSVE44bmVmbzF1QThTbjRyQTA?oc=5",
-          "domain": "zacks.com",
-          "published_at": "2026-09-29T13:04:14+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTnJ1bHBOVFRWWkJaLUVUeDVscnFTWTRfVTN6S1l5VVF5UGxoWHlIQ05iZUxKZ2NEbU9hRE5aWGROUWtHX1otVlQ1cVc2R0hVR1c4eDFJTkJYbUpkcFJSV3NCbGNvODRhaHJXZzRCbjN0M3BuSVFzeDM4Y3hpN2ctY2wxRDNUMWJEM0d2MnNVc2JrTFRnQnRiQU1kRVNCTWZWSHNSSEp2enNuRGFaVExkaUxIM0pUeE0?oc=5",
-          "domain": "es.tradingview.com",
-          "published_at": "2026-09-29T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "add portfolio right stock this time your"
-    },
-    {
-      "id": "b7a70c830d22d6981dbf",
-      "company": "Quest Diagnostics",
-      "title": "RENX: Quest Diagnostics partnership enables national reach and margin gains for kidneyintelX.dkd",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVkJldlY1YWNLSnhLV0RHNUpFYnJBZVhkN0JMajVZenh5OElZcVVNbmhmRnVnV00yemJ6NFRPMmZhOUtHaGpNOVllbmhpdGJsUTVTWUY4WGM2cTZ2bU1xejNpblVQSkJUVloydk1KVXF5YlNXYnV2OVR5WkhFS0xhZmF6SkVHdG9YVXptWU5ESkE5LXVMZVU4ZFZqR3I2ODRsampfbFN0Wk1aRkVBR0NVNTkwWmxCYndzc0phdGlGZzJKYm5Cc0drVXd0WjNMRVNLNHVfUTlQZDZNUF9VTDlBZnQzbEZPdGdFdF9HZ3dSMjdGTHllMkFWVlhKTVJsVDJtSWN4Z1RVSl9HUQ?oc=5",
-      "description": "RENX: Quest Diagnostics partnership enables national reach and margin gains for kidneyintelX.dkd TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-09-29T07:00:00+00:00",
-      "published_display": "29 Sep 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVkJldlY1YWNLSnhLV0RHNUpFYnJBZVhkN0JMajVZenh5OElZcVVNbmhmRnVnV00yemJ6NFRPMmZhOUtHaGpNOVllbmhpdGJsUTVTWUY4WGM2cTZ2bU1xejNpblVQSkJUVloydk1KVXF5YlNXYnV2OVR5WkhFS0xhZmF6SkVHdG9YVXptWU5ESkE5LXVMZVU4ZFZqR3I2ODRsampfbFN0Wk1aRkVBR0NVNTkwWmxCYndzc0phdGlGZzJKYm5Cc0drVXd0WjNMRVNLNHVfUTlQZDZNUF9VTDlBZnQzbEZPdGdFdF9HZ3dSMjdGTHllMkFWVlhKTVJsVDJtSWN4Z1RVSl9HUQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-29T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "dkd enables gains kidneyintelx margin national partnership reach renx"
-    },
-    {
-      "id": "3849294c79045aab93dd",
-      "company": "Labcorp",
-      "title": "Acting Attorney General Cori Mills Announces Settlement with Labcorp over Data Breach That Affected the Personal Data of Alaskans",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYVFvMVZUZE80RXRCRGJKckRrbEhpdjJxTDNIWDFXc0M5SEFvaWtvN3lSZ1VTejZSakNOdTJhS0ljYXpxVHZaR0MyY0k0SEZ4NFpYX2I2Vk9UM0lKeUhjOS0wc2tYd1VBY1l1SENHaVFieDZJUmsyaDZEbHlESjkxOHM2YzBzdll3cGxHc1k0NzZyLW5pTGhuYlowckVwMXQxTnlEZ1p3NUdEbDdKX2hsNWFvQnotSFBHNXROYWhDbWpHaU9CS1FQSGtGMmUyODRCdXVxTkQ0MDMtZzB6bWdfd1VJdVlsejJLODZyRGJubG9rLTRzNXVQVDJUTQ?oc=5",
-      "description": "Acting Attorney General Cori Mills Announces Settlement with Labcorp over Data Breach That Affected the Personal Data of Alaskans alaska-native-news.com",
-      "source": "Alaska Native News",
-      "source_url": "https://alaska-native-news.com",
-      "source_domain": "alaska-native-news.com",
-      "published_at": "2026-09-29T07:00:00+00:00",
-      "published_display": "29 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Alaska Native News",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYVFvMVZUZE80RXRCRGJKckRrbEhpdjJxTDNIWDFXc0M5SEFvaWtvN3lSZ1VTejZSakNOdTJhS0ljYXpxVHZaR0MyY0k0SEZ4NFpYX2I2Vk9UM0lKeUhjOS0wc2tYd1VBY1l1SENHaVFieDZJUmsyaDZEbHlESjkxOHM2YzBzdll3cGxHc1k0NzZyLW5pTGhuYlowckVwMXQxTnlEZ1p3NUdEbDdKX2hsNWFvQnotSFBHNXROYWhDbWpHaU9CS1FQSGtGMmUyODRCdXVxTkQ0MDMtZzB6bWdfd1VJdVlsejJLODZyRGJubG9rLTRzNXVQVDJUTQ?oc=5",
-          "domain": "alaska-native-news.com",
-          "published_at": "2026-09-29T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "acting affected alaskans attorney breach cori data general mills over personal settlement that"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 45,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-28T06:17:00+05:30",
-  "next_update_display": "28 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-28T18:17:00+05:30",
+  "next_update_display": "28 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }
