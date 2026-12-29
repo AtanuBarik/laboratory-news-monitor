@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-29T04:31:00.582599+05:30",
-  "generated_at_display": "29 Dec 2026, 4:31 AM IST",
-  "item_count": 523,
-  "raw_relevant_item_count": 692,
-  "duplicates_merged": 123,
+  "generated_at": "2026-12-29T13:12:18.229305+05:30",
+  "generated_at_display": "29 Dec 2026, 1:12 PM IST",
+  "item_count": 498,
+  "raw_relevant_item_count": 688,
+  "duplicates_merged": 120,
   "failures": [],
   "items": [
+    {
+      "id": "0a7b05fa44a811c3f932",
+      "company": "Sonic Healthcare",
+      "title": "Sonic Healthcare Confirms Full-Year Outlook at Its Annual Meeting",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVRHYk5VVXZCQjRoWHk5SHI3eE0wSnMxQzVSdEkzZ252bjlIbl9zVlNuazhtWFBtZTIyNktPYWs1NTZuUGdKMzh2Ykh0V2xwbm9LbnZLM3VJQ2t3WGZhU0c0TjhPT1hPTUwzUVJSSDFSakFTN0dma3d5VWF1YmRfQm96Mzc5VGR3ejlYN3RQR0JVTXJ3Z193ZlpFMzFTUHYyb2l5NVNPSHJIV2g5bGcxaWZXdW1jMkRGc3c?oc=5",
+      "description": "Sonic Healthcare (ASX:SHL) Confirms Full-Year Outlook at Its Annual Meeting Kalkine Media",
+      "source": "Kalkine Media",
+      "source_url": "https://kalkinemedia.com",
+      "source_domain": "kalkinemedia.com",
+      "published_at": "2026-12-29T01:37:00+00:00",
+      "published_display": "29 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVRHYk5VVXZCQjRoWHk5SHI3eE0wSnMxQzVSdEkzZ252bjlIbl9zVlNuazhtWFBtZTIyNktPYWs1NTZuUGdKMzh2Ykh0V2xwbm9LbnZLM3VJQ2t3WGZhU0c0TjhPT1hPTUwzUVJSSDFSakFTN0dma3d5VWF1YmRfQm96Mzc5VGR3ejlYN3RQR0JVTXJ3Z193ZlpFMzFTUHYyb2l5NVNPSHJIV2g5bGcxaWZXdW1jMkRGc3c?oc=5",
+          "domain": "kalkinemedia.com",
+          "published_at": "2026-12-29T01:37:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "annual confirms full meeting outlook year"
+    },
     {
       "id": "bf21b66c42330618027f",
       "company": "Quest Diagnostics",
@@ -3581,7 +3605,7 @@
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics test found tumour DNA before relapse",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5",
-      "description": "Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine",
+      "description": "Quest Diagnostics test detected tumour DNA 66.7 months before a breast cancer relapse Mugglehead Investment Magazine",
       "source": "Mugglehead Investment Magazine",
       "source_url": "https://mugglehead.com",
       "source_domain": "mugglehead.com",
@@ -8361,30 +8385,6 @@
       "event_signature": "culture fungus nail o01y63jvn results review view"
     },
     {
-      "id": "a72c017c5f345cb689e8",
-      "company": "Labcorp",
-      "title": "Labcorp Reports Q3 2026 Revenue Growth to $3.81 Billion",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFPbXZLejR0MEhSaHFuS3ZhdHMzWjQ5bklzSzFLYlFzRlVacktKczFYbkxVMWFqSVpDdW5ZUXFvbmlCRzNPRTRzZHp5V25wXzBJdldKV1c2V21WUDdrTkkya2xsUGp5c2hEd2tjZ3lJR0xmbUh6Sk5iT2xHNVZ3ZUM5QlJCMHA3N2pqWmphNkxhTl9zNExEV3I5TDUwemIzVlRxdFE3ZmpCS3JTQlE?oc=5",
-      "description": "Labcorp Holdings Reports Q3 2026 Revenue Growth to $3.81 Billion Kalkine Media",
-      "source": "Kalkine Media",
-      "source_url": "https://kalkinemedia.com",
-      "source_domain": "kalkinemedia.com",
-      "published_at": "2026-10-30T21:40:36+00:00",
-      "published_display": "30 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Kalkine Media",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFPbXZLejR0MEhSaHFuS3ZhdHMzWjQ5bklzSzFLYlFzRlVacktKczFYbkxVMWFqSVpDdW5ZUXFvbmlCRzNPRTRzZHp5V25wXzBJdldKV1c2V21WUDdrTkkya2xsUGp5c2hEd2tjZ3lJR0xmbUh6Sk5iT2xHNVZ3ZUM5QlJCMHA3N2pqWmphNkxhTl9zNExEV3I5TDUwemIzVlRxdFE3ZmpCS3JTQlE?oc=5",
-          "domain": "kalkinemedia.com",
-          "published_at": "2026-10-30T21:40:36+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 billion growth revenue"
-    },
-    {
       "id": "1eaf1fffc97cfc22fdf6",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Seasonal returns chart",
@@ -8631,30 +8631,6 @@
       "event_signature": "drug expands hpv regulators safety teaming testing while"
     },
     {
-      "id": "8362db92e01d3dc1fc4e",
-      "company": "Labcorp",
-      "title": "Labcorp Stock Shrugs Off Q3 Earnings As PAMA Risk Looms",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3NqS2NmdkNFRjRtVmdQaHlWRHpEdk1OYjVPNjE3Sncxa044VjZLM3B1YTJNTy1IWGY4RFZpLWVsam9sOXBGcnZEdzNhU2JWNExYeWpmaEJBOEJKTXVFc2N3LVB6S1U2bU5BQzFhMm9mNGV6LVcxNDdxbTdrSWhONjg4TnBkVE9XRGJ5SXJZTV92SThzSDVr?oc=5",
-      "description": "Labcorp (LH) Stock Shrugs Off Q3 Earnings As PAMA Risk Looms Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-29T07:00:00+00:00",
-      "published_display": "29 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3NqS2NmdkNFRjRtVmdQaHlWRHpEdk1OYjVPNjE3Sncxa044VjZLM3B1YTJNTy1IWGY4RFZpLWVsam9sOXBGcnZEdzNhU2JWNExYeWpmaEJBOEJKTXVFc2N3LVB6S1U2bU5BQzFhMm9mNGV6LVcxNDdxbTdrSWhONjg4TnBkVE9XRGJ5SXJZTV92SThzSDVr?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-29T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "earnings looms off pama risk shrugs stock"
-    },
-    {
       "id": "ddbd390e6066e93922db",
       "company": "Labcorp",
       "title": "LabCorp LabCorp Is Stonewalling Us Join a Contract Action Team Meeting!",
@@ -8701,30 +8677,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "action alleges breach class data exposed medical patient records"
-    },
-    {
-      "id": "e0812e94d4a7e0b10611",
-      "company": "Labcorp",
-      "title": "Labcorp 2026 Q3 - Results - Earnings Call Presentation 2026-10-29",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXBuM1lEWG5XUzhHeHRpcTU1MnprZnVBRTJweHlZclRDY0JRMVg1QVNBUEx5V052OGZqVThDZ3ZaSXN3YmRWLW1ZaUw5bjVzeDktV2o3M2swVWRSeXlEZDJUNkFhcFZVRU83d05tSzM5VlJ6WTZzM09ncFlhX1ZPRFBWb0ZEZWUyNFAyR3N5RXhqczEySUw0ZXRFOElJUlRjYmt1VVYwQQ?oc=5",
-      "description": "Labcorp Holdings Inc. 2026 Q3 - Results - Earnings Call Presentation (NYSE:LH) 2026-10-29 Seeking Alpha",
-      "source": "Seeking Alpha",
-      "source_url": "https://seekingalpha.com",
-      "source_domain": "seekingalpha.com",
-      "published_at": "2026-10-29T04:45:27+00:00",
-      "published_display": "29 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXBuM1lEWG5XUzhHeHRpcTU1MnprZnVBRTJweHlZclRDY0JRMVg1QVNBUEx5V052OGZqVThDZ3ZaSXN3YmRWLW1ZaUw5bjVzeDktV2o3M2swVWRSeXlEZDJUNkFhcFZVRU83d05tSzM5VlJ6WTZzM09ncFlhX1ZPRFBWb0ZEZWUyNFAyR3N5RXhqczEySUw0ZXRFOElJUlRjYmt1VVYwQQ?oc=5",
-          "domain": "seekingalpha.com",
-          "published_at": "2026-10-29T04:45:27+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 call earnings presentation results"
     },
     {
       "id": "8cd4b1473f4028a6c6ff",
@@ -8907,30 +8859,6 @@
       "event_signature": "249 all high hits stock time usd"
     },
     {
-      "id": "fe5f4708c9ad9fcceb35",
-      "company": "Labcorp",
-      "title": "Labcorp: Q3 2026 Earnings Call Prepared Remarks (83c9f0a1 e699 4cea bbe8 1cf03f17acd6)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU5hUjF3aHRFZU9KOUh0MldwOWZxTHM4Z3laV0Z2UUZNSDNrV05Hb0dDbV9ROGlRamxRMXJxZjlkMXdTMkhRQnJpclZoR3k5cFFtVHlWUG9wQm1ENVlrMG5xdDF4OTlkTV9MeFhFTC1lajFzaklhS0FQSzFZZ3M3YkE5QlFWMW93NlMwang3blVHeGQxNkhEczB3RWl3bEkzMHFENDdiZlFjMzgybnhJODFyaUwzcmdJQzJLQ3RiVHdaY0dtYnA0MmsxTUFJZE80UlE?oc=5",
-      "description": "Labcorp : Q3 2026 Earnings Call Prepared Remarks (83c9f0a1 e699 4cea bbe8 1cf03f17acd6) www.marketscreener.com",
-      "source": "www.marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-10-28T13:48:10+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU5hUjF3aHRFZU9KOUh0MldwOWZxTHM4Z3laV0Z2UUZNSDNrV05Hb0dDbV9ROGlRamxRMXJxZjlkMXdTMkhRQnJpclZoR3k5cFFtVHlWUG9wQm1ENVlrMG5xdDF4OTlkTV9MeFhFTC1lajFzaklhS0FQSzFZZ3M3YkE5QlFWMW93NlMwang3blVHeGQxNkhEczB3RWl3bEkzMHFENDdiZlFjMzgybnhJODFyaUwzcmdJQzJLQ3RiVHdaY0dtYnA0MmsxTUFJZE80UlE?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-28T13:48:10+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "1cf03f17acd6 2026 4cea 83c9f0a1 bbe8 call e699 earnings prepared remarks"
-    },
-    {
       "id": "97defdb87779352ebb11",
       "company": "Labcorp",
       "title": "Labcorp reports results for the quarter ended September 30 - Earnings Summary",
@@ -8953,48 +8881,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "earnings ended quarter results september summary"
-    },
-    {
-      "id": "92afbb966c69a6335896",
-      "company": "Labcorp",
-      "title": "Labcorp R (N6B.MU) Q3 FY2026 earnings call transcript",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFdIWlZWamxxc3AyQ3JHU2hEQklpaFRxek04dzE3QV9mVjdzTkE2dFVRRjJ4djJNUE8yZGs0RTZldUVIXzEzeDBzZk9DcEVFR3hXOHp2UmFsTnp5aGdGZUJ6T0RNeGd4bjNFMXZERTdsM0ZPdkZXSllUWHJzaGktV3UwdzFXM05MUDRhMHlJTTRIdw?oc=5",
-      "description": "Earnings call transcript: Labcorp beats Q3 2026 estimates and raises outlook Investing.com Canada",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T13:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFdIWlZWamxxc3AyQ3JHU2hEQklpaFRxek04dzE3QV9mVjdzTkE2dFVRRjJ4djJNUE8yZGs0RTZldUVIXzEzeDBzZk9DcEVFR3hXOHp2UmFsTnp5aGdGZUJ6T0RNeGd4bjNFMXZERTdsM0ZPdkZXSllUWHJzaGktV3UwdzFXM05MUDRhMHlJTTRIdw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T13:00:00+00:00"
-        },
-        {
-          "name": "Benzinga",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd29VSHdvX0RaNkIyMHBJLXJLODVqMXViZ1lBWURGMGJYUGRaekE0TGpYc1pSNGU4MlRuS05DRWhlbVBUaUs4WVZwS2FJRVJXR3VsYkZXTzBPdzdPTmxLNEJxbGVHcjR4SlFzSmN2a0lmS0swalNCa1dId3JpbVdwZXphQ0VXTzB0V2xfZnlkSnNCMnUtaGc?oc=5",
-          "domain": "benzinga.com",
-          "published_at": "2026-10-28T14:15:16+00:00"
-        },
-        {
-          "name": "Investing.com India",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHFOS1JqOFZxZ1V4dmJwWHN2Z0hiMEZjcXVUbExGLUR2NXl6UE9CcHQ1SnNDSnJSaDlIdVQzZ2JvTDl2TWFWdjRKQkpKU1FQeVhPb2VIVWpCWnZYRW1IOVRZRF9oeDhkWGlkcmhBZlNTQUxEU3hfMk5XY18yUEY2TDB2UGw0dnc5S01qNXN1eEVueGZBRHZ5bU14Z1JtSEFFZmVyVG1jOFJLbUJtVEpGVnhMMVQtaXNMaFY2UW50QWV6dk5pMG9wRFZqRlJlZkZIdGc?oc=5",
-          "domain": "in.investing.com",
-          "published_at": "2026-10-28T14:24:22+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0gtb0hGLWNjRmpYeGpOTTNWalNENVNxbHdKY1ZBS0VtTXNveVprajVqY1hGVnNTemUxUjFLeERheFdDUTlhZHdKNjVOYUlvbUxSMGhPRGo0aHhmSm1mWWpLMGF2eTNUT3hyVk1HbHZTaUV0OHFMblprLXNmMVQ3eGxrR3YtVXlFaE5xdnZmWE9CN1Nma0dSOWd1cGxtT25OZmdLaGI0Y2RhdUZFQjdvbWY1SXpYZjcyY1ZKbmxPQzkwZnFlNUZwajhXNGRPT0ZpLWc?oc=5",
-          "domain": "ca.investing.com",
-          "published_at": "2026-10-28T14:27:54+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "call earnings fy2026 n6b transcript"
     },
     {
       "id": "aaba1b340f5f3b70d34a",
@@ -9021,54 +8907,6 @@
       "event_signature": "2027 against ban hack health lawsuits looks mental pile ratings star"
     },
     {
-      "id": "2660794bcc51a574f957",
-      "company": "Labcorp",
-      "title": "Labcorp Reports Strong Q3 Results, Revises Full-Year Outloo",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1NwTkhqNG5FX3RWQTNPOElQWS1zNFR4dk02ZG52UmVzSHZjWG1vOXB4UjFlS3dnZ0FfQ0JhalNjR2VDcDItd09VdzJrSk1lYUo3OXVtWEZSVXluQUdRNFhkNVg2ZlFWTTJ0c3hOMXVaeExiSXlhUGdBY3hrd3lSM0Y1UnBQa3pFTVhkeDRVMFF5OTN3ai1TS2kxc0hyTl95dk5NMXkzbFFCQmw5cWNsZElOZjROUlJFQlRGS09PUzNJUQ?oc=5",
-      "description": "Labcorp (LH) Reports Strong Q3 Results, Revises Full-Year Outloo GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-28T12:40:30+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1NwTkhqNG5FX3RWQTNPOElQWS1zNFR4dk02ZG52UmVzSHZjWG1vOXB4UjFlS3dnZ0FfQ0JhalNjR2VDcDItd09VdzJrSk1lYUo3OXVtWEZSVXluQUdRNFhkNVg2ZlFWTTJ0c3hOMXVaeExiSXlhUGdBY3hrd3lSM0Y1UnBQa3pFTVhkeDRVMFF5OTN3ai1TS2kxc0hyTl95dk5NMXkzbFFCQmw5cWNsZElOZjROUlJFQlRGS09PUzNJUQ?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-28T12:40:30+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "full outloo results revises strong year"
-    },
-    {
-      "id": "3ca09c077ca4c34800cd",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 2026 Earnings: EPS at $3.22, Revenue Hits $3.81 Billion, Beats Estimates",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGozMVpFRWRUc2JTdXgxSEVzNFhuYTVOdk9QWlVKYUx1RUlsLUVLV09yMVY0bkNsSWc3U3paYkNWWlkwdWFkMjdDd05oWEdjcmpYZnNfNVN6OHJUVEwxWURVUVhvbGxVMmlRZGxqTFhRaWt3OXF1Ql9nZmdRMjFEaEVlc3dqLUFWMEZlcWtrMk9oUGtCM1hHMlFPWk5DRDZSXzd2MUZ1akdLeHRnNkdKRzRxUGYwRTV0akxpOVJYX1lvamRENFNB?oc=5",
-      "description": "Labcorp Holdings Inc Q3 2026 Earnings: EPS at $3.22, Revenue Hits $3.81 Billion, Beats Estimates GuruFocus",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-28T12:40:29+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGozMVpFRWRUc2JTdXgxSEVzNFhuYTVOdk9QWlVKYUx1RUlsLUVLV09yMVY0bkNsSWc3U3paYkNWWlkwdWFkMjdDd05oWEdjcmpYZnNfNVN6OHJUVEwxWURVUVhvbGxVMmlRZGxqTFhRaWt3OXF1Ql9nZmdRMjFEaEVlc3dqLUFWMEZlcWtrMk9oUGtCM1hHMlFPWk5DRDZSXzd2MUZ1akdLeHRnNkdKRzRxUGYwRTV0akxpOVJYX1lvamRENFNB?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-28T12:40:29+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 beats billion earnings eps estimates hits revenue"
-    },
-    {
       "id": "7d7a53183e9c07683012",
       "company": "Labcorp",
       "title": "Labcorp Expects 2026 Revenue Range $14.78B - $14.89B, vs. FactSet Est of $14.75B",
@@ -9093,84 +8931,6 @@
       "event_signature": "2026 75b 78b 89b est expects factset range revenue"
     },
     {
-      "id": "a82e99e038e13d63923b",
-      "company": "Labcorp",
-      "title": "Earnings Flash Labcorp Reports Q3 Revenue $3.81B, vs. FactSet Est of $3.76B",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzFzODhoZFFwaG5yZTNkazdJM001Rjg1NFhSSlozenliY2RRMUhHS20wa2E1cnpydjQtaldjOFZDYnZBbjcxR3ZqVThNXzg5VkxEUXZaWURRR0xvZXhLRnEyaVBIeHBOR2IzNDNFT3BZZGxscE1SQjNNaFNTWjZxbmZoMF9VUk84eGZ2MXF6aEhCOVpOUDE2YUxuRUZuNmZqNzl1YnZUQkpQamVaaFJNazl2NUUwRUdDcHozd2JyUkFIRFJHT3hJY1lmdzJYTEZPN2tCa0dRWQ?oc=5",
-      "description": "Earnings Flash (LH) Labcorp Holdings Inc. Reports Q3 Revenue $3.81B, vs. FactSet Est of $3.76B marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-10-28T11:24:55+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzFzODhoZFFwaG5yZTNkazdJM001Rjg1NFhSSlozenliY2RRMUhHS20wa2E1cnpydjQtaldjOFZDYnZBbjcxR3ZqVThNXzg5VkxEUXZaWURRR0xvZXhLRnEyaVBIeHBOR2IzNDNFT3BZZGxscE1SQjNNaFNTWjZxbmZoMF9VUk84eGZ2MXF6aEhCOVpOUDE2YUxuRUZuNmZqNzl1YnZUQkpQamVaaFJNazl2NUUwRUdDcHozd2JyUkFIRFJHT3hJY1lmdzJYTEZPN2tCa0dRWQ?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-28T11:24:55+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "76b 81b earnings est factset flash revenue"
-    },
-    {
-      "id": "3702cb6a198efa10565f",
-      "company": "Labcorp",
-      "title": "Earnings Flash Labcorp Posts Q3 Adjusted EPS $4.78 per Share, vs. FactSet Est of $4.64",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS0VjU0ZheXlsM1owWS1wazlQenA1WWh5cmd5Y2Rxc193eEk3a2NWYUpwcDJQQlJtZ1dYeXNFUC1scG1WM2s5YVd2cWY5aGRYNVh5VWNGbDNtZWEzRXgtaXRqRnBNTEllanN3YWlraW94S3k4UGI2cFEzZW1JdXZYNzVnVFgxTElyMU5EOFJJUXhSUV84d0RVUXhRcmVveFVEaDJxMzhOR2JyXzAzQjdvLW4wNF82V2ptZU1iSmtxUlNkRXlEaE91R3pHb1pKTC1tZGY2bTNRQ1hsdEIyaGZr?oc=5",
-      "description": "Earnings Flash (LH) Labcorp Holdings Inc. Posts Q3 Adjusted EPS $4.78 per Share, vs. FactSet Est of $4.64 marketscreener.com",
-      "source": "marketscreener.com",
-      "source_url": "https://www.marketscreener.com",
-      "source_domain": "marketscreener.com",
-      "published_at": "2026-10-28T11:24:31+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS0VjU0ZheXlsM1owWS1wazlQenA1WWh5cmd5Y2Rxc193eEk3a2NWYUpwcDJQQlJtZ1dYeXNFUC1scG1WM2s5YVd2cWY5aGRYNVh5VWNGbDNtZWEzRXgtaXRqRnBNTEllanN3YWlraW94S3k4UGI2cFEzZW1JdXZYNzVnVFgxTElyMU5EOFJJUXhSUV84d0RVUXhRcmVveFVEaDJxMzhOR2JyXzAzQjdvLW4wNF82V2ptZU1iSmtxUlNkRXlEaE91R3pHb1pKTC1tZGY2bTNRQ1hsdEIyaGZr?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-28T11:24:31+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "adjusted earnings eps est factset flash per posts share"
-    },
-    {
-      "id": "455d4e00db0e76758f95",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 Adjusted Earnings, Revenue Rise; 2026 Guidance Raised",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFpMZldHS1NiV0RSakYzQW5zQzl4akxLRy16T0NjREdYd09XVTVwdHByaFlHSnp4TTRsZ2kyeXg0YnMtWWRyRUZXbEg1U29uNWNSNWpEaE1qSzRRVTVIVmtmRHloOTFESl83aS03NzFfOGpHNFBydVZaTGxNQU1FZ2YzcFA4QlpYYm0wajhRdmItN1ZVcTFkWTdlQ3NQQQ?oc=5",
-      "description": "Labcorp Q3 Adjusted Earnings, Revenue Rise; 2026 Guidance Raised www.marketscreener.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T11:20:25+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFpMZldHS1NiV0RSakYzQW5zQzl4akxLRy16T0NjREdYd09XVTVwdHByaFlHSnp4TTRsZ2kyeXg0YnMtWWRyRUZXbEg1U29uNWNSNWpEaE1qSzRRVTVIVmtmRHloOTFESl83aS03NzFfOGpHNFBydVZaTGxNQU1FZ2YzcFA4QlpYYm0wajhRdmItN1ZVcTFkWTdlQ3NQQQ?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T11:20:25+00:00"
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjl3NG5kRm12R1BXbi13SW9ydEZhTEppUzB6NmNNOE5hVG5QSXVFT0ppY3pKU2c0aWV1WGM4NGx1NExkY2VGZlc2M2p5SlJaa0lPZ2kxOHlRenAxWDFMWW9fdk5BZHN3YzJGeGI1aTUtWDdtOHhQRGNEZnlrOF9Fb0R3V1BwMDhMU21GTU9LRlVERElZbnZiRnVLWkh0cndONHg5WUcwemE1NUY5ZF9icE1meXZKdw?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-28T12:22:10+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 adjusted earnings guidance raised revenue rise"
-    },
-    {
       "id": "534f431bb826c7baff38",
       "company": "Labcorp",
       "title": "Labcorp raises 2026 earnings outlook as quarterly revenue reaches US$3.81B",
@@ -9193,36 +8953,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 81b earnings outlook quarterly raises reaches revenue"
-    },
-    {
-      "id": "8e827af6e396dc0b0417",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 Revenue Rises 6.9%; Adjusted EPS Climbs 14.5% and Guidance Increases",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUk16U0N3UzZvMFBERUIwMDU4WTNtVEFPd1ZBTXdUM2NJdDl1aERrdmZKNkpOR3hKZHJVTHlMSVRGcmZONXZ0ckw1dW9aVWVhanllbm15WExaeEM1Z0V2RTRVYVJkRDA4aGFqSWJjUW9NeDJsMDRJM1MzYWVzOHpJZHNKaEV2MUZnYjFyX1pleFdsSGNjbGNMNUNiZjl6dlZUODcxbkV6ekZxY0V1Um0zc2wyMjM1WXpXOGJJaVNVd29RZnpfSG1HeWx5Y1NJbGRialo5SQ?oc=5",
-      "description": "Labcorp Q3 Revenue Rises 6.9%; Adjusted EPS Climbs 14.5% and Guidance Increases TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-10-28T11:03:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUk16U0N3UzZvMFBERUIwMDU4WTNtVEFPd1ZBTXdUM2NJdDl1aERrdmZKNkpOR3hKZHJVTHlMSVRGcmZONXZ0ckw1dW9aVWVhanllbm15WExaeEM1Z0V2RTRVYVJkRDA4aGFqSWJjUW9NeDJsMDRJM1MzYWVzOHpJZHNKaEV2MUZnYjFyX1pleFdsSGNjbGNMNUNiZjl6dlZUODcxbkV6ekZxY0V1Um0zc2wyMjM1WXpXOGJJaVNVd29RZnpfSG1HeWx5Y1NJbGRialo5SQ?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-28T11:03:00+00:00"
-        },
-        {
-          "name": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcVItS1JITDRWRE1mOGwwd3dYTEZSOVE5UWRYaG15Y2RjZkVRaE1nODJfNlhYbVpGNUx6ck1ERi1PSFViUjJJbzk0TGFBd2VBbFEzaklpUGdQelpzcXhZeW1uVGdfSjRSUEpYZUZMeDBSQ2wxczdhWnlLbTRKOG56OVpTRWJhV2JTSWJlLXE3ZU42eDlOaXlKVmZOQjkyVXFxUjJ4U2c4cnY0MVB0allsZVZwbjk4Zw?oc=5",
-          "domain": "minichart.com.sg",
-          "published_at": "2026-10-28T14:15:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "adjusted climbs eps guidance increases revenue rises"
     },
     {
       "id": "3c855de82620f4fe0d16",
@@ -9267,258 +8997,6 @@
       "event_signature": "beat earnings estimates revenue topped"
     },
     {
-      "id": "6ff8bee865c847793546",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 Revenue Rises 6.9% to $3.81 Billion",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUhmcU9VSGJuZld5UjU3bFNPSm51akhCc3R4bjIxaEc3V0Z4WFVic0xIcUdrOG94dGNlckVjOEVqbFJENjJrclp6S0I2enpoaW1LTTRiODlWemRYWW9zUVktWDR1VXM0S211TURFRVB5Tm9KVjlwY19hQmhlWDVPVGVsemtZRmNvelFZ?oc=5",
-      "description": "Labcorp Q3 2026 Revenue Rises to $3.81 Billion, Diluted EPS $3.22 Minichart",
-      "source": "Quiver Quantitative",
-      "source_url": "https://www.quiverquant.com",
-      "source_domain": "quiverquant.com",
-      "published_at": "2026-10-28T11:01:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Quiver Quantitative",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUhmcU9VSGJuZld5UjU3bFNPSm51akhCc3R4bjIxaEc3V0Z4WFVic0xIcUdrOG94dGNlckVjOEVqbFJENjJrclp6S0I2enpoaW1LTTRiODlWemRYWW9zUVktWDR1VXM0S211TURFRVB5Tm9KVjlwY19hQmhlWDVPVGVsemtZRmNvelFZ?oc=5",
-          "domain": "quiverquant.com",
-          "published_at": "2026-10-28T11:01:00+00:00"
-        },
-        {
-          "name": "Minichart",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDZlbUw1czhma0d1dzBWN1BzUTNOa1N2X2ptYlNQc01zYk9GNmtMalNCZlpuQk1OcWgySFIyczlBME1jb3lhdVdrT0prcldIV2pqT0xRdXItSklWa19JWWlpVTM0T19VMk84OUtqS0RDYTlTVjVzQnVqMENjMy1pcmlLTVZNRGhiYTNzeUpCWTBXMHE2UHUxZFRNaWE0ZnIwQVZ5bjdn?oc=5",
-          "domain": "minichart.com.sg",
-          "published_at": "2026-10-31T07:51:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "billion revenue rises"
-    },
-    {
-      "id": "7d4a3904920d3cc6cce6",
-      "company": "Labcorp",
-      "title": "Labcorp Tops Q3 EPS by 13c",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLThpM2xyV2xIeTZ2VVlfaURZaktTeUIzYkZ2ekFuUVVfVXU1V3VEdi02S21GajJmeHM0dEFDM1dJdUZ6MEUzSXRnd0ZJYmhhYUNaVU5NbUxMeGMwTkR2ODlsdkE1SHhET08yQ0szd0h3Sk1UUGNwWl94bkFsd3lRa21VTThuV1BLRWdxX3pfRUpVQQ?oc=5",
-      "description": "Labcorp (LH) Tops Q3 EPS by 13c StreetInsider",
-      "source": "StreetInsider",
-      "source_url": "https://www.streetinsider.com",
-      "source_domain": "streetinsider.com",
-      "published_at": "2026-10-28T10:58:54+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLThpM2xyV2xIeTZ2VVlfaURZaktTeUIzYkZ2ekFuUVVfVXU1V3VEdi02S21GajJmeHM0dEFDM1dJdUZ6MEUzSXRnd0ZJYmhhYUNaVU5NbUxMeGMwTkR2ODlsdkE1SHhET08yQ0szd0h3Sk1UUGNwWl94bkFsd3lRa21VTThuV1BLRWdxX3pfRUpVQQ?oc=5",
-          "domain": "streetinsider.com",
-          "published_at": "2026-10-28T10:58:54+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "13c eps tops"
-    },
-    {
-      "id": "e54832d274efb8db1b79",
-      "company": "Labcorp",
-      "title": "Labcorp Posts Q3 Growth, Raises 2026 Guidance",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNE04S2FqRlN3cHhabU9uSVJlUW9XSkV0ZDVQX3ZjNXFsR1FxeU5sUkc3NUpkVFIwOV8zdnNLT1VTbDU0QkJXdFBXRGZCYUJ5R1RwTE55Y1JCMTl6OVl5Mm80SENJZEg1RFJyX21keUowTzBtdmhnU2NwZTBOdmY3QmhiQTIzeEt2S2F1bXNMLWNJMFgzUDVQaFlndEE3M2d5cEpQeGpRUlFOUEFIR0tPYTZWb3N5eXN4TkdLYlVlNA?oc=5",
-      "description": "Labcorp Holdings Inc. (LH) Posts Q3 Growth, Raises 2026 Guidance TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-10-28T10:50:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNE04S2FqRlN3cHhabU9uSVJlUW9XSkV0ZDVQX3ZjNXFsR1FxeU5sUkc3NUpkVFIwOV8zdnNLT1VTbDU0QkJXdFBXRGZCYUJ5R1RwTE55Y1JCMTl6OVl5Mm80SENJZEg1RFJyX21keUowTzBtdmhnU2NwZTBOdmY3QmhiQTIzeEt2S2F1bXNMLWNJMFgzUDVQaFlndEE3M2d5cEpQeGpRUlFOUEFIR0tPYTZWb3N5eXN4TkdLYlVlNA?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-28T10:50:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 growth guidance posts raises"
-    },
-    {
-      "id": "34338d1a5aefa1bf98f1",
-      "company": "Labcorp",
-      "title": "Labcorp (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and Raised ...",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQTNEcTBaUUFqazlnTjc5emY1TDFQV2xidDB0NUVRcktwbkpUM1R2Ry13Ql9qbXlSMG1zUU5EWFRwRlFWTWdqOV9zTkJldXFDNnBxVFh3TzFLeEQ0bHVwVkRtTVFaaURDQkFHb0VBNUtHUnUxSS1EUUd3ajdwSXRDZlJoelRVeG5Yd25rbmZyanE?oc=5",
-      "description": "Labcorp Holdings Inc (LH) (Q3 2026) Earnings Call Highlights: Strong Revenue Growth and Raised ... Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQTNEcTBaUUFqazlnTjc5emY1TDFQV2xidDB0NUVRcktwbkpUM1R2Ry13Ql9qbXlSMG1zUU5EWFRwRlFWTWdqOV9zTkJldXFDNnBxVFh3TzFLeEQ0bHVwVkRtTVFaaURDQkFHb0VBNUtHUnUxSS1EUUd3ajdwSXRDZlJoelRVeG5Yd25rbmZyanE?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "MarketBeat",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdW9nRk9Rd2t6V3QySGJxdzhnUE5wdzdXVDFLTHBmOXJNanQ5M3N0aU5BT1ZMbndrS2oxMnB6UDFsQ3ZObFRGUEQ4RFY2Qlp4bTU3YjVOTzdPWHh5REY5SXV1bHpGLVdsa2RLRlNjRHVGcmpFcWg4WlNNUUFYbW5GRFZnRUpnN2s3WnZKQVYzYnMybTNONkhUWE5rMGFsVnUtRFE?oc=5",
-          "domain": "marketbeat.com",
-          "published_at": "2026-10-28T19:32:24+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFBsbHVvUFR3VS0xRm45aEl1WHVtV1BJclY3VGJlRkprREFseFJUUmFST3B5ZTBVaC1KeFY2bE84X1JBNlBRX2JDbWVEZDROa3M0R1FvMXYzbnE4SGJoaDVtbUdxN3dBOVg0eHNaaVVIb2pPQ3hpSHJJeURkbmFPTnB4eWlKVHBPWkdTVEZYeXJIUGprcTZZNkNTQU0?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "2026 call earnings growth highlights raised revenue strong"
-    },
-    {
-      "id": "c21a9694762caad2bc01",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 Earnings and Revenues Surpass Estimates",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXRHZWROM0toSmMtc3JaM2VES2hDcDhaRDk5ZkdvSnNmOTNuUXdWYXJTVEtBTUhaTGs3eDhjWktBSmxwVW9xZDh6QXJiQjVlTDNaNWpMSnRvRHBzRUtjaWdhel9vUmgtV05vZ3VnSG9xX0YtbTBfYjk0a2dOZFR4ZFdTaVVXdWdDSjgzT0l2M2p6UHZlR3FHRHpnRFk?oc=5",
-      "description": "Labcorp Holdings (LH) Q3 Earnings and Revenues Surpass Estimates Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXRHZWROM0toSmMtc3JaM2VES2hDcDhaRDk5ZkdvSnNmOTNuUXdWYXJTVEtBTUhaTGs3eDhjWktBSmxwVW9xZDh6QXJiQjVlTDNaNWpMSnRvRHBzRUtjaWdhel9vUmgtV05vZ3VnSG9xX0YtbTBfYjk0a2dOZFR4ZFdTaVVXdWdDSjgzT0l2M2p6UHZlR3FHRHpnRFk?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "earnings estimates revenues surpass"
-    },
-    {
-      "id": "2400c13b3d4c1be55459",
-      "company": "Labcorp",
-      "title": "Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRlJYRkpwX0JxYlBLMGg5TGQ0R1JOUkw2dXZKQnV0YkNsLWQwYUFDYzZlVUlYckZOMmpBWENnU3llNDZ0WDRnVU9jaGRVUGR5clpUMklhWG5VQk16LW5zTkNCbDNRZG1jaExXbEJvZEFYUzFVNTRFNzdzYjN3U1RCVVNjVnJXTHVLTjlmYjZNZmlPMFotcmh5cjgwcExScHdDc1FKa1hGVjZPYUo1RldTdU9NY21nZ01ZUjNNaHNVRldvTFVCSWlsTl9RX0loUEI1bEE?oc=5",
-      "description": "Labcorp Reports Strong 2026 Third Quarter Results; Raises Full Year 2026 Guidance Yahoo Finance",
-      "source": "PR Newswire",
-      "source_url": "https://www.prnewswire.com",
-      "source_domain": "prnewswire.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "PR Newswire",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRlJYRkpwX0JxYlBLMGg5TGQ0R1JOUkw2dXZKQnV0YkNsLWQwYUFDYzZlVUlYckZOMmpBWENnU3llNDZ0WDRnVU9jaGRVUGR5clpUMklhWG5VQk16LW5zTkNCbDNRZG1jaExXbEJvZEFYUzFVNTRFNzdzYjN3U1RCVVNjVnJXTHVLTjlmYjZNZmlPMFotcmh5cjgwcExScHdDc1FKa1hGVjZPYUo1RldTdU9NY21nZ01ZUjNNaHNVRldvTFVCSWlsTl9RX0loUEI1bEE?oc=5",
-          "domain": "prnewswire.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80NXFMZTlCdWlkYlIyWXctTHFMXy0tRGZ0SGlqTFVLTXpXVC1JZzRScVA5T0FoVlM3MTh1T1k1d0pOUkpGdllIWklzWlU0UjJnOW5kN1QyN1gtaENnMWc0M2ZIekxBdld0MlB3?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-28T10:50:00+00:00"
-        },
-        {
-          "name": "Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN01tT3lpd3h4T0NsWkwxbzNDWXRkb1dmcHBraEhfelJ3TjNDdkNPU3Y0S3NtX1pnUWZqSnA3dXlUQzVfT1NvZFJaQ251VHVGdUVUREZvS3pxTkZvSU14NEFCZWJINjRKa3pKMENBVVFXTlpvbjUxd1VuQ0diMHo2TV9GY25aS3VKeVFfZVBrbHlrVFBNeW1MNklJeWw4TXUwU3o5OEZGaFU2U1V5S2JrRk9RWnZSOVBmcEZJ?oc=5",
-          "domain": "stocktitan.net",
-          "published_at": "2026-10-28T10:50:00+00:00"
-        },
-        {
-          "name": "marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMVNOZDZxUGFuZFhaQnlxbG95MXY3UFZ3Tm5PX3BKNVJMV0JSVWJtQUxkNVNCM2Jndzk0NDdkenEzMkdGbm1jbkpGWU4tUHoyRF9ub2RXZUg5TWZZQ0RDZU90TTZzenR1bXp2UDJuZHNuRWFIUVRhU1JIRWFwV0tyZmJnUGZ5QXJrQTlleXFFekNUUC1fR0RGYjVaQV90WGRiQXlMTENVRXFuSWhhZnkwTVZIYnJSb0FIdzZHZERn?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-10-28T11:51:13+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN2plcjdYN1FTbUJvNU05bUZpOEdDM1NZU2Y1Q3VhVGpNeHdPWXpidHU0RXh5MjhlODlPMVdKdGdUdkhaMDVtdnBOemZ1VEg0clY4VVBaWUVMc3N6N1lpdnIzel9FU3BicFVzcHZEdWd6bDVFR2NVbENxd1VKSTlvd2xsek1VNkhuZDhfcVVfa3ExNC1udm4tVWFUVEQxdkNDWXotLXZ2RG9BaDJES2VuRm1KZnRtRjVvY01pbHNPTE1tYXBiX2tWcmg2R2VHS0FFNWxmWXh3bVM?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-28T10:50:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlpNVm9pZWEySVVZVGdCYThVWE03MHVCN0RhY25POXJaamE5ZUlPSF83RXkwYldqQmR0b3JnbHEtQVVCRVNiemQtdWprWmZqZnEzTFF3Wk1udTBZN3ppN1M3TXh0RE9xUnpfMnBqUWllSFl1U0l0R3pwMkJtUW9YNVFsaFRMTWh3MUZkVjhGZ3pvR0RHcDA4dFN3?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 6,
-      "event_signature": "2026 full guidance quarter raises results strong third year"
-    },
-    {
-      "id": "e0da9c102db35073b68d",
-      "company": "Labcorp",
-      "title": "Compared to Estimates, Labcorp Q3 Earnings: A Look at Key Metrics",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2N5V3ktYnFQaEF3b2JsbFFFbUl0N3Z5TTFYQmZ3YkQ5NFJ6WW1PcVZwRVQzb3QwaGdqbHVodWN4TDdKYXlCLUJSWDBEZ3owSUNiU1Nqa196LVNZQjFyVGZmMXVRUlFWWlZxcS1aVEJ6X24wWWZTLUVKQU5hTms5eEMxRC11dUNFTGJVeVRQNmZNamNtNV9NemxwU0Fodw?oc=5",
-      "description": "Compared to Estimates, Labcorp (LH) Q3 Earnings: A Look at Key Metrics Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2N5V3ktYnFQaEF3b2JsbFFFbUl0N3Z5TTFYQmZ3YkQ5NFJ6WW1PcVZwRVQzb3QwaGdqbHVodWN4TDdKYXlCLUJSWDBEZ3owSUNiU1Nqa196LVNZQjFyVGZmMXVRUlFWWlZxcS1aVEJ6X24wWWZTLUVKQU5hTms5eEMxRC11dUNFTGJVeVRQNmZNamNtNV9NemxwU0Fodw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "compared earnings estimates key look metrics"
-    },
-    {
-      "id": "3dd2b4bc6436f86ace77",
-      "company": "Labcorp",
-      "title": "Labcorp: Q3 Earnings Snapshot",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzAxZDNMX1VsekhZdXltR3RCQ3ZLX3FCWEg1OUx1R0VRa040cXdLZFl3SU0tZG14cVZDaGtIZ1kzSldKcHo2WUlicUgzcm9DN3BKM1c4ZW1MZk5HOGdGR3VMNUtzQjdXQXh3N0RqTjRNMEozNFVLbXJXN2VxUUFkXzVScFVlOFVMeXRJNkJGZnc5aURVam1LVg?oc=5",
-      "description": "Labcorp: Q3 Earnings Snapshot Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzAxZDNMX1VsekhZdXltR3RCQ3ZLX3FCWEg1OUx1R0VRa040cXdLZFl3SU0tZG14cVZDaGtIZ1kzSldKcHo2WUlicUgzcm9DN3BKM1c4ZW1MZk5HOGdGR3VMNUtzQjdXQXh3N0RqTjRNMEozNFVLbXJXN2VxUUFkXzVScFVlOFVMeXRJNkJGZnc5aURVam1LVg?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "KTVB",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODhVSTlVa2JRNUt1T2FfRWVUMExzSThrM0lJdzVUUy1Xc004dVQxVjgxVjNYNTFIMkZpOWVMZ0pQbTI3Y0dvb0p0TE9SUkYtem0yWkdtd1M1aWZNX2tNcVkwc3h1MlVNSUU5T1BsOGZVVFN3ZnhaX0pVc2FRUDZzXzltUXlqVlBLemd0YUdVMHRvSmJaaGFrZFROakVhc0dsNHNmT2VDd1k4REJ5Q0J6ZjBiYk9pNzQ1LWVfN1R1X21PSU5k?oc=5",
-          "domain": "ktvb.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "KVUE",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXFfb0hkZVJ2RXEzdG4yeTYzRzByQkl4NS1MU1hMVGJ4bDZQbU1Yem9IQUlSejFlSWdRSGF1YVBtck51ZnNtMHdjdnAtQ2FoQXNjUHk4Mzc4ZDYxUTkzYktYenRQb3VrUFBYS2JMdWIwelU0QndwbE5Rd3MxeXRHb3k5M3U4R3dLTzBZMURHYjB3cTdhbVdiMWZNcUp5N0NUbzRFb19Bb2dxTWF3aFFNRElnUG5xM2JWSVpidG5Fb0Vwa29S?oc=5",
-          "domain": "kvue.com",
-          "published_at": "2026-10-28T18:37:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "earnings snapshot"
-    },
-    {
       "id": "800393acaf502c03b427",
       "company": "Labcorp",
       "title": "Labcorp’s Q3 2026 sales beat estimates",
@@ -9559,72 +9037,6 @@
       ],
       "coverage_count": 4,
       "event_signature": "2026 beat estimates sales"
-    },
-    {
-      "id": "91b5dd01f7f5f360520a",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 2026 Earnings Call Summary",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2NSTVhxRGxGTHFGVkhjY0NfclhvRWpGcGFuS1pBM09EN0szcWhpT0J1UzFadGI5ekltNk1YRmFyV0hSRm1CcXRlSzJMUGNIcGd1X01US1NINzNzNG1xbzlvTUFick4zaUdTU2tCVEV6OTdON0taMGVid1RGU2sydDNpTWtNcFBlU0pvUUJxT1FGLWs?oc=5",
-      "description": "Labcorp Holdings Inc. (LH) Q3 FY2026 earnings call transcript Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2NSTVhxRGxGTHFGVkhjY0NfclhvRWpGcGFuS1pBM09EN0szcWhpT0J1UzFadGI5ekltNk1YRmFyV0hSRm1CcXRlSzJMUGNIcGd1X01US1NINzNzNG1xbzlvTUFick4zaUdTU2tCVEV6OTdON0taMGVid1RGU2sydDNpTWtNcFBlU0pvUUJxT1FGLWs?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekpOZ2lId2VSTkppaExibFVNbUNlc04xY3NKczhhSTZHQU1yTmMwTnp6VTlpZnhwZ2JOdnQ1dkdrT2tGOWRQMW0zX0VSLUhxTEJpUU1rTEtFeHNWUEFLNTI2b3VWQzRJd2U5YURHMWl5Zm5xT09JWUF2anRCcEdickRUSjdUUmxGNWNBTzlMX1JEcWplQmhZMlZuM3ZwMXJyakxrd2NyYTJ4Zw?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-10-28T12:57:04+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFBsbHVvUFR3VS0xRm45aEl1WHVtV1BJclY3VGJlRkprREFseFJUUmFST3B5ZTBVaC1KeFY2bE84X1JBNlBRX2JDbWVEZDROa3M0R1FvMXYzbnE4SGJoaDVtbUdxN3dBOVg0eHNaaVVIb2pPQ3hpSHJJeURkbmFPTnB4eWlKVHBPWkdTVEZYeXJIUGprcTZZNkNTQU0?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T17:04:41+00:00"
-        },
-        {
-          "name": "MarketBeat",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWJmYWVKTUFtbXFUOU40UkFNTlJpMXJGRjNjeTdLakhkc3FJWE9qRmhLX2hvUEJOczhWWDlnbDlaandrMk42VFoteDJ5djd3MGk2VEg4YjRKZUdZUEpFVVlLQjFab0hoQzFLYXFvSl91alMwZm4yVWo1YkxuUXR1QWI2LVozMWZidlN4Snd0dVp3WF9JSXJPUFhZdkdKcVZGRG1QZTdQSW1FVmVTNGVySXFaVldka3lPTWliV3ZoZ1BuU1owMGlWZTRvajc1ODhrTUtpRldzVkN4NG1l?oc=5",
-          "domain": "marketbeat.com",
-          "published_at": "2026-10-28T17:19:43+00:00"
-        },
-        {
-          "name": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTl4ZzlTUmdxdGh4R0lyNEliYmhWUG5qT0VIT0FlVjExLUhJS3l5c05tcklUX0pTQXVOSlZ0Q2JkbnlfZzZwSmRtbEFySTVrUlhMb01YcE9SUy1na1dmR0NDdk5KT1BXSFR1OTBrcHJ5V0JHOHBhcU1LekF5UGxsZ05vRUtHUGFoeHZOZlJLb1lSS1RvUTNJYWZiOG9VbUEyZ0tjamVjdDNNenplb3p5YkVoU1pnNkpVS2FueGlzU3lnSkxIMzU2eQ?oc=5",
-          "domain": "theglobeandmail.com",
-          "published_at": "2026-10-28T18:23:47+00:00"
-        },
-        {
-          "name": "MarketBeat",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdW9nRk9Rd2t6V3QySGJxdzhnUE5wdzdXVDFLTHBmOXJNanQ5M3N0aU5BT1ZMbndrS2oxMnB6UDFsQ3ZObFRGUEQ4RFY2Qlp4bTU3YjVOTzdPWHh5REY5SXV1bHpGLVdsa2RLRlNjRHVGcmpFcWg4WlNNUUFYbW5GRFZnRUpnN2s3WnZKQVYzYnMybTNONkhUWE5rMGFsVnUtRFE?oc=5",
-          "domain": "marketbeat.com",
-          "published_at": "2026-10-28T19:30:00+00:00"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWnZMZVhibGZXOFYxZ2xlYi1OSTRpOFRsaHB6R002eXUtRmJuWVFTRkZJTnZlVjRFdTVacVZpdnVEYlVibTRrZ0UxUmlENlZLc2lCbjNZUG5LWlJhSVhLcElucks3VXNqUC1MMmZlRnJkcV9neXhfc2RYZ3k?oc=5",
-          "domain": "fortune.com",
-          "published_at": "2026-10-29T16:11:12+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2tUa202Vzg3Q3BnQ2JUUVpZRmpCQ0hJWHBNRkNSYXBYS3lucE5JTl9ubGlfQVI1SnZTeTRoTGUxUVlQQUxUSzRVUWNsbnV2UDFFWmtZMU1qTVBWcWxscHNjUWtZWmlkV2lSY3JEMTdBODIxQUVhTEt1QmhHTEVuTTUyLWdjLW8?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 8,
-      "event_signature": "2026 call earnings summary"
     },
     {
       "id": "d754630c79bab07831f2",
@@ -9717,30 +9129,6 @@
       "event_signature": "acquisitions active front jumps percent revenue"
     },
     {
-      "id": "8047f8b316923e0512b3",
-      "company": "Labcorp",
-      "title": "Labcorp Q3 2026: Earnings Beat, Guidance Raised, Four Deals Pending",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkVteUM5N05xa0c4R3R3eGtoMzB2V1dnS3A3X1JBMl9MaFB5SVkxSy1UVGN3NGJMYzJnZmVnQ3Vrb1FGdUFrLW0zTWJjYlB5Zk50cm1XZE5PeEVjaGNKOGI2UjZ0MUJNamdpamJNMkZYWHFwbm9KTFVwLVFyQThmd05jd3NLaGpLcmJCRG1memNFa1pNSUE?oc=5",
-      "description": "Labcorp (LH) Q3 2026: Earnings Beat, Guidance Raised, Four Deals Pending 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "source_url": "https://247wallst.com",
-      "source_domain": "247wallst.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkVteUM5N05xa0c4R3R3eGtoMzB2V1dnS3A3X1JBMl9MaFB5SVkxSy1UVGN3NGJMYzJnZmVnQ3Vrb1FGdUFrLW0zTWJjYlB5Zk50cm1XZE5PeEVjaGNKOGI2UjZ0MUJNamdpamJNMkZYWHFwbm9KTFVwLVFyQThmd05jd3NLaGpLcmJCRG1memNFa1pNSUE?oc=5",
-          "domain": "247wallst.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 beat deals earnings four guidance pending raised"
-    },
-    {
       "id": "74e08bb30d53d86c0859",
       "company": "Labcorp",
       "title": "Labcorp third-quarter profit up slightly as acquisition costs offset revenue gains",
@@ -9769,66 +9157,6 @@
       ],
       "coverage_count": 2,
       "event_signature": "acquisition costs gains offset profit quarter revenue slightly third"
-    },
-    {
-      "id": "8a414b1ed2cc45e0bc30",
-      "company": "Labcorp",
-      "title": "Labcorp Raises 2026 Guidance as Q3 Adjusted EPS Climbs 14.5%",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWEtbkNBRjd5b21rY1E1aTlCRXQ1bHpNM185WHdWeVNXekZ5bWFpeGx5TTFGUURtS0dkRmMwLWtSdWZwTUMxUTBveVp5NURHNEdROWhzU0ZBclNTWUNlbHh5NzNXZkR1VFVZTjhybjdWbFVmQTRTZTR0MHdtOThITmVlRVV6d2tPZkpBWVkxbw?oc=5",
-      "description": "[Labcorp Holdings Q3 2026 Earnings Call] Labcorp Raises Full-Year Guidance as Q3 Revenue Climbs 6.9% to $3.8 Billion and EPS Jumps 14.5% to $4.78 BigGo Finance",
-      "source": "Securities.io",
-      "source_url": "https://www.securities.io",
-      "source_domain": "securities.io",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Securities.io",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWEtbkNBRjd5b21rY1E1aTlCRXQ1bHpNM185WHdWeVNXekZ5bWFpeGx5TTFGUURtS0dkRmMwLWtSdWZwTUMxUTBveVp5NURHNEdROWhzU0ZBclNTWUNlbHh5NzNXZkR1VFVZTjhybjdWbFVmQTRTZTR0MHdtOThITmVlRVV6d2tPZkpBWVkxbw?oc=5",
-          "domain": "securities.io",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12T2Z3ZTFMbUdHYjVoLWtKcEM0R0ctbTdlUTRvZFR0VTVvRFBXUW5kQ3FNZzlkajVTWVRxR2xPUUtVaUZmYXV2NnVhcVhFZlg1bVJfTGh4ZTNIcU0?oc=5",
-          "domain": "finance.biggo.com",
-          "published_at": "2026-10-28T15:34:00+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 adjusted climbs eps guidance raises"
-    },
-    {
-      "id": "dcec0fc5f31660c1abf2",
-      "company": "Labcorp",
-      "title": "Earnings call transcript: Labcorp beats Q3 2026 estimates and raises outlook",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkdsdklsMllOejhRZlFGSWpPQmlZT3RUNnR6NVJaeW1Bd1IzYi1yTVFXbVVBTE9Fak83ODJKRnR6S2lmcUswU01idmJGMW9zRUJpdUpFSkRFMGgtV09tZFNxTnduWW5WMUFoMnc0V0M4SGFfRzFVTkhJM0ZrS1hXM1NPbUphdkZ3UjNKN19ZVWo5dkZXX0xqOUxMX2hKWlpFZnRzVDMxZnNKYTJfTkJFenpvYlFJX3g5VUFJamEwX2FuS2hVYjNJZWdUdw?oc=5",
-      "description": "Earnings call transcript: Labcorp beats Q3 2026 estimates and raises outlook Investing.com Canada",
-      "source": "Investing.com",
-      "source_url": "https://www.investing.com",
-      "source_domain": "investing.com",
-      "published_at": "2026-10-28T07:00:00+00:00",
-      "published_display": "28 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkdsdklsMllOejhRZlFGSWpPQmlZT3RUNnR6NVJaeW1Bd1IzYi1yTVFXbVVBTE9Fak83ODJKRnR6S2lmcUswU01idmJGMW9zRUJpdUpFSkRFMGgtV09tZFNxTnduWW5WMUFoMnc0V0M4SGFfRzFVTkhJM0ZrS1hXM1NPbUphdkZ3UjNKN19ZVWo5dkZXX0xqOUxMX2hKWlpFZnRzVDMxZnNKYTJfTkJFenpvYlFJX3g5VUFJamEwX2FuS2hVYjNJZWdUdw?oc=5",
-          "domain": "investing.com",
-          "published_at": "2026-10-28T07:00:00+00:00"
-        },
-        {
-          "name": "Investing.com Canada",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0gtb0hGLWNjRmpYeGpOTTNWalNENVNxbHdKY1ZBS0VtTXNveVprajVqY1hGVnNTemUxUjFLeERheFdDUTlhZHdKNjVOYUlvbUxSMGhPRGo0aHhmSm1mWWpLMGF2eTNUT3hyVk1HbHZTaUV0OHFMblprLXNmMVQ3eGxrR3YtVXlFaE5xdnZmWE9CN1Nma0dSOWd1cGxtT25OZmdLaGI0Y2RhdUZFQjdvbWY1SXpYZjcyY1ZKbmxPQzkwZnFlNUZwajhXNGRPT0ZpLWc?oc=5",
-          "domain": "ca.investing.com",
-          "published_at": "2026-10-28T14:27:54+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 beats call earnings estimates outlook raises transcript"
     },
     {
       "id": "6114f54e32a613da2b82",
@@ -12913,7 +12241,7 @@
       "company": "Labcorp",
       "title": "Labcorp Prepares to Report Q3 Earnings: What's in the Cards?",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHduMWt2SkdOOXlfMklrZmhGcGltR0Fsam43VlhtYklJLXBjdTJndjRJSzFtODEtMkRDTDJnRFlMUTR5NmpVZjltLUdKMmlkVzBpOXZrTFk2MDU4R09vSEJ0UE1RUVo0YWlweEc4Z1dFZlRxQzljVVNobTBGLVNuTlgtRXluYWxNbE1POU1uSGZHMnV5NUhOd0pXSHo?oc=5",
-      "description": "Labcorp Prepares to Report Q3 Earnings: What's in the Cards? Zacks Investment Research",
+      "description": "[Labcorp Holdings Q3 2026 Earnings Call] Labcorp Raises Full-Year Guidance as Q3 Revenue Climbs 6.9% to $3.8 Billion and EPS Jumps 14.5% to $4.78 BigGo Finance",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
       "source_domain": "finance.yahoo.com",
@@ -12939,9 +12267,273 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM0JDTDFaeG9KMDZtYjFnaEpTNTBzNnVNLUQyN2libjFoNTQ2U2FSMWNaNGdtUjdxb2JwOGpDSU9GWi0yR0pJTm9nQVRkNkNkQTRmMHh6emVSa2pPS0pnZnVENWtMRTF3N1FEbnBQTmpxRVBtOWlZbGJOdkZCczVCMmk3ZnJDRlFMTTBsZWxsYjE3VEVKNE84cWdLMHBkaEE?oc=5",
           "domain": "zacks.com",
           "published_at": "2026-10-21T16:25:36+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQTNEcTBaUUFqazlnTjc5emY1TDFQV2xidDB0NUVRcktwbkpUM1R2Ry13Ql9qbXlSMG1zUU5EWFRwRlFWTWdqOV9zTkJldXFDNnBxVFh3TzFLeEQ0bHVwVkRtTVFaaURDQkFHb0VBNUtHUnUxSS1EUUd3ajdwSXRDZlJoelRVeG5Yd25rbmZyanE?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdW9nRk9Rd2t6V3QySGJxdzhnUE5wdzdXVDFLTHBmOXJNanQ5M3N0aU5BT1ZMbndrS2oxMnB6UDFsQ3ZObFRGUEQ4RFY2Qlp4bTU3YjVOTzdPWHh5REY5SXV1bHpGLVdsa2RLRlNjRHVGcmpFcWg4WlNNUUFYbW5GRFZnRUpnN2s3WnZKQVYzYnMybTNONkhUWE5rMGFsVnUtRFE?oc=5",
+          "domain": "marketbeat.com",
+          "published_at": "2026-10-28T19:32:24+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFBsbHVvUFR3VS0xRm45aEl1WHVtV1BJclY3VGJlRkprREFseFJUUmFST3B5ZTBVaC1KeFY2bE84X1JBNlBRX2JDbWVEZDROa3M0R1FvMXYzbnE4SGJoaDVtbUdxN3dBOVg0eHNaaVVIb2pPQ3hpSHJJeURkbmFPTnB4eWlKVHBPWkdTVEZYeXJIUGprcTZZNkNTQU0?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeXRHZWROM0toSmMtc3JaM2VES2hDcDhaRDk5ZkdvSnNmOTNuUXdWYXJTVEtBTUhaTGs3eDhjWktBSmxwVW9xZDh6QXJiQjVlTDNaNWpMSnRvRHBzRUtjaWdhel9vUmgtV05vZ3VnSG9xX0YtbTBfYjk0a2dOZFR4ZFdTaVVXdWdDSjgzT0l2M2p6UHZlR3FHRHpnRFk?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRlJYRkpwX0JxYlBLMGg5TGQ0R1JOUkw2dXZKQnV0YkNsLWQwYUFDYzZlVUlYckZOMmpBWENnU3llNDZ0WDRnVU9jaGRVUGR5clpUMklhWG5VQk16LW5zTkNCbDNRZG1jaExXbEJvZEFYUzFVNTRFNzdzYjN3U1RCVVNjVnJXTHVLTjlmYjZNZmlPMFotcmh5cjgwcExScHdDc1FKa1hGVjZPYUo1RldTdU9NY21nZ01ZUjNNaHNVRldvTFVCSWlsTl9RX0loUEI1bEE?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80NXFMZTlCdWlkYlIyWXctTHFMXy0tRGZ0SGlqTFVLTXpXVC1JZzRScVA5T0FoVlM3MTh1T1k1d0pOUkpGdllIWklzWlU0UjJnOW5kN1QyN1gtaENnMWc0M2ZIekxBdld0MlB3?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-28T10:50:00+00:00"
+        },
+        {
+          "name": "Stock Titan",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN01tT3lpd3h4T0NsWkwxbzNDWXRkb1dmcHBraEhfelJ3TjNDdkNPU3Y0S3NtX1pnUWZqSnA3dXlUQzVfT1NvZFJaQ251VHVGdUVUREZvS3pxTkZvSU14NEFCZWJINjRKa3pKMENBVVFXTlpvbjUxd1VuQ0diMHo2TV9GY25aS3VKeVFfZVBrbHlrVFBNeW1MNklJeWw4TXUwU3o5OEZGaFU2U1V5S2JrRk9RWnZSOVBmcEZJ?oc=5",
+          "domain": "stocktitan.net",
+          "published_at": "2026-10-28T10:50:00+00:00"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMVNOZDZxUGFuZFhaQnlxbG95MXY3UFZ3Tm5PX3BKNVJMV0JSVWJtQUxkNVNCM2Jndzk0NDdkenEzMkdGbm1jbkpGWU4tUHoyRF9ub2RXZUg5TWZZQ0RDZU90TTZzenR1bXp2UDJuZHNuRWFIUVRhU1JIRWFwV0tyZmJnUGZ5QXJrQTlleXFFekNUUC1fR0RGYjVaQV90WGRiQXlMTENVRXFuSWhhZnkwTVZIYnJSb0FIdzZHZERn?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-28T11:51:13+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN2plcjdYN1FTbUJvNU05bUZpOEdDM1NZU2Y1Q3VhVGpNeHdPWXpidHU0RXh5MjhlODlPMVdKdGdUdkhaMDVtdnBOemZ1VEg0clY4VVBaWUVMc3N6N1lpdnIzel9FU3BicFVzcHZEdWd6bDVFR2NVbENxd1VKSTlvd2xsek1VNkhuZDhfcVVfa3ExNC1udm4tVWFUVEQxdkNDWXotLXZ2RG9BaDJES2VuRm1KZnRtRjVvY01pbHNPTE1tYXBiX2tWcmg2R2VHS0FFNWxmWXh3bVM?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-28T10:50:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlpNVm9pZWEySVVZVGdCYThVWE03MHVCN0RhY25POXJaamE5ZUlPSF83RXkwYldqQmR0b3JnbHEtQVVCRVNiemQtdWprWmZqZnEzTFF3Wk1udTBZN3ppN1M3TXh0RE9xUnpfMnBqUWllSFl1U0l0R3pwMkJtUW9YNVFsaFRMTWh3MUZkVjhGZ3pvR0RHcDA4dFN3?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2N5V3ktYnFQaEF3b2JsbFFFbUl0N3Z5TTFYQmZ3YkQ5NFJ6WW1PcVZwRVQzb3QwaGdqbHVodWN4TDdKYXlCLUJSWDBEZ3owSUNiU1Nqa196LVNZQjFyVGZmMXVRUlFWWlZxcS1aVEJ6X24wWWZTLUVKQU5hTms5eEMxRC11dUNFTGJVeVRQNmZNamNtNV9NemxwU0Fodw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMzAxZDNMX1VsekhZdXltR3RCQ3ZLX3FCWEg1OUx1R0VRa040cXdLZFl3SU0tZG14cVZDaGtIZ1kzSldKcHo2WUlicUgzcm9DN3BKM1c4ZW1MZk5HOGdGR3VMNUtzQjdXQXh3N0RqTjRNMEozNFVLbXJXN2VxUUFkXzVScFVlOFVMeXRJNkJGZnc5aURVam1LVg?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "KTVB",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODhVSTlVa2JRNUt1T2FfRWVUMExzSThrM0lJdzVUUy1Xc004dVQxVjgxVjNYNTFIMkZpOWVMZ0pQbTI3Y0dvb0p0TE9SUkYtem0yWkdtd1M1aWZNX2tNcVkwc3h1MlVNSUU5T1BsOGZVVFN3ZnhaX0pVc2FRUDZzXzltUXlqVlBLemd0YUdVMHRvSmJaaGFrZFROakVhc0dsNHNmT2VDd1k4REJ5Q0J6ZjBiYk9pNzQ1LWVfN1R1X21PSU5k?oc=5",
+          "domain": "ktvb.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "KVUE",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXFfb0hkZVJ2RXEzdG4yeTYzRzByQkl4NS1MU1hMVGJ4bDZQbU1Yem9IQUlSejFlSWdRSGF1YVBtck51ZnNtMHdjdnAtQ2FoQXNjUHk4Mzc4ZDYxUTkzYktYenRQb3VrUFBYS2JMdWIwelU0QndwbE5Rd3MxeXRHb3k5M3U4R3dLTzBZMURHYjB3cTdhbVdiMWZNcUp5N0NUbzRFb19Bb2dxTWF3aFFNRElnUG5xM2JWSVpidG5Fb0Vwa29S?oc=5",
+          "domain": "kvue.com",
+          "published_at": "2026-10-28T18:37:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2NSTVhxRGxGTHFGVkhjY0NfclhvRWpGcGFuS1pBM09EN0szcWhpT0J1UzFadGI5ekltNk1YRmFyV0hSRm1CcXRlSzJMUGNIcGd1X01US1NINzNzNG1xbzlvTUFick4zaUdTU2tCVEV6OTdON0taMGVid1RGU2sydDNpTWtNcFBlU0pvUUJxT1FGLWs?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekpOZ2lId2VSTkppaExibFVNbUNlc04xY3NKczhhSTZHQU1yTmMwTnp6VTlpZnhwZ2JOdnQ1dkdrT2tGOWRQMW0zX0VSLUhxTEJpUU1rTEtFeHNWUEFLNTI2b3VWQzRJd2U5YURHMWl5Zm5xT09JWUF2anRCcEdickRUSjdUUmxGNWNBTzlMX1JEcWplQmhZMlZuM3ZwMXJyakxrd2NyYTJ4Zw?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-28T12:57:04+00:00"
+        },
+        {
+          "name": "MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWJmYWVKTUFtbXFUOU40UkFNTlJpMXJGRjNjeTdLakhkc3FJWE9qRmhLX2hvUEJOczhWWDlnbDlaandrMk42VFoteDJ5djd3MGk2VEg4YjRKZUdZUEpFVVlLQjFab0hoQzFLYXFvSl91alMwZm4yVWo1YkxuUXR1QWI2LVozMWZidlN4Snd0dVp3WF9JSXJPUFhZdkdKcVZGRG1QZTdQSW1FVmVTNGVySXFaVldka3lPTWliV3ZoZ1BuU1owMGlWZTRvajc1ODhrTUtpRldzVkN4NG1l?oc=5",
+          "domain": "marketbeat.com",
+          "published_at": "2026-10-28T17:19:43+00:00"
+        },
+        {
+          "name": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWTl4ZzlTUmdxdGh4R0lyNEliYmhWUG5qT0VIT0FlVjExLUhJS3l5c05tcklUX0pTQXVOSlZ0Q2JkbnlfZzZwSmRtbEFySTVrUlhMb01YcE9SUy1na1dmR0NDdk5KT1BXSFR1OTBrcHJ5V0JHOHBhcU1LekF5UGxsZ05vRUtHUGFoeHZOZlJLb1lSS1RvUTNJYWZiOG9VbUEyZ0tjamVjdDNNenplb3p5YkVoU1pnNkpVS2FueGlzU3lnSkxIMzU2eQ?oc=5",
+          "domain": "theglobeandmail.com",
+          "published_at": "2026-10-28T18:23:47+00:00"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWnZMZVhibGZXOFYxZ2xlYi1OSTRpOFRsaHB6R002eXUtRmJuWVFTRkZJTnZlVjRFdTVacVZpdnVEYlVibTRrZ0UxUmlENlZLc2lCbjNZUG5LWlJhSVhLcElucks3VXNqUC1MMmZlRnJkcV9neXhfc2RYZ3k?oc=5",
+          "domain": "fortune.com",
+          "published_at": "2026-10-29T16:11:12+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV2tUa202Vzg3Q3BnQ2JUUVpZRmpCQ0hJWHBNRkNSYXBYS3lucE5JTl9ubGlfQVI1SnZTeTRoTGUxUVlQQUxUSzRVUWNsbnV2UDFFWmtZMU1qTVBWcWxscHNjUWtZWmlkV2lSY3JEMTdBODIxQUVhTEt1QmhHTEVuTTUyLWdjLW8?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVkVteUM5N05xa0c4R3R3eGtoMzB2V1dnS3A3X1JBMl9MaFB5SVkxSy1UVGN3NGJMYzJnZmVnQ3Vrb1FGdUFrLW0zTWJjYlB5Zk50cm1XZE5PeEVjaGNKOGI2UjZ0MUJNamdpamJNMkZYWHFwbm9KTFVwLVFyQThmd05jd3NLaGpLcmJCRG1memNFa1pNSUE?oc=5",
+          "domain": "247wallst.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWEtbkNBRjd5b21rY1E1aTlCRXQ1bHpNM185WHdWeVNXekZ5bWFpeGx5TTFGUURtS0dkRmMwLWtSdWZwTUMxUTBveVp5NURHNEdROWhzU0ZBclNTWUNlbHh5NzNXZkR1VFVZTjhybjdWbFVmQTRTZTR0MHdtOThITmVlRVV6d2tPZkpBWVkxbw?oc=5",
+          "domain": "securities.io",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12T2Z3ZTFMbUdHYjVoLWtKcEM0R0ctbTdlUTRvZFR0VTVvRFBXUW5kQ3FNZzlkajVTWVRxR2xPUUtVaUZmYXV2NnVhcVhFZlg1bVJfTGh4ZTNIcU0?oc=5",
+          "domain": "finance.biggo.com",
+          "published_at": "2026-10-28T15:34:00+00:00"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSkdsdklsMllOejhRZlFGSWpPQmlZT3RUNnR6NVJaeW1Bd1IzYi1yTVFXbVVBTE9Fak83ODJKRnR6S2lmcUswU01idmJGMW9zRUJpdUpFSkRFMGgtV09tZFNxTnduWW5WMUFoMnc0V0M4SGFfRzFVTkhJM0ZrS1hXM1NPbUphdkZ3UjNKN19ZVWo5dkZXX0xqOUxMX2hKWlpFZnRzVDMxZnNKYTJfTkJFenpvYlFJX3g5VUFJamEwX2FuS2hVYjNJZWdUdw?oc=5",
+          "domain": "investing.com",
+          "published_at": "2026-10-28T07:00:00+00:00"
+        },
+        {
+          "name": "Investing.com Canada",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0gtb0hGLWNjRmpYeGpOTTNWalNENVNxbHdKY1ZBS0VtTXNveVprajVqY1hGVnNTemUxUjFLeERheFdDUTlhZHdKNjVOYUlvbUxSMGhPRGo0aHhmSm1mWWpLMGF2eTNUT3hyVk1HbHZTaUV0OHFMblprLXNmMVQ3eGxrR3YtVXlFaE5xdnZmWE9CN1Nma0dSOWd1cGxtT25OZmdLaGI0Y2RhdUZFQjdvbWY1SXpYZjcyY1ZKbmxPQzkwZnFlNUZwajhXNGRPT0ZpLWc?oc=5",
+          "domain": "ca.investing.com",
+          "published_at": "2026-10-28T14:27:54+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNE04S2FqRlN3cHhabU9uSVJlUW9XSkV0ZDVQX3ZjNXFsR1FxeU5sUkc3NUpkVFIwOV8zdnNLT1VTbDU0QkJXdFBXRGZCYUJ5R1RwTE55Y1JCMTl6OVl5Mm80SENJZEg1RFJyX21keUowTzBtdmhnU2NwZTBOdmY3QmhiQTIzeEt2S2F1bXNMLWNJMFgzUDVQaFlndEE3M2d5cEpQeGpRUlFOUEFIR0tPYTZWb3N5eXN4TkdLYlVlNA?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-28T10:50:00+00:00"
+        },
+        {
+          "name": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQLThpM2xyV2xIeTZ2VVlfaURZaktTeUIzYkZ2ekFuUVVfVXU1V3VEdi02S21GajJmeHM0dEFDM1dJdUZ6MEUzSXRnd0ZJYmhhYUNaVU5NbUxMeGMwTkR2ODlsdkE1SHhET08yQ0szd0h3Sk1UUGNwWl94bkFsd3lRa21VTThuV1BLRWdxX3pfRUpVQQ?oc=5",
+          "domain": "streetinsider.com",
+          "published_at": "2026-10-28T10:58:54+00:00"
+        },
+        {
+          "name": "Quiver Quantitative",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSUhmcU9VSGJuZld5UjU3bFNPSm51akhCc3R4bjIxaEc3V0Z4WFVic0xIcUdrOG94dGNlckVjOEVqbFJENjJrclp6S0I2enpoaW1LTTRiODlWemRYWW9zUVktWDR1VXM0S211TURFRVB5Tm9KVjlwY19hQmhlWDVPVGVsemtZRmNvelFZ?oc=5",
+          "domain": "quiverquant.com",
+          "published_at": "2026-10-28T11:01:00+00:00"
+        },
+        {
+          "name": "Minichart",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDZlbUw1czhma0d1dzBWN1BzUTNOa1N2X2ptYlNQc01zYk9GNmtMalNCZlpuQk1OcWgySFIyczlBME1jb3lhdVdrT0prcldIV2pqT0xRdXItSklWa19JWWlpVTM0T19VMk84OUtqS0RDYTlTVjVzQnVqMENjMy1pcmlLTVZNRGhiYTNzeUpCWTBXMHE2UHUxZFRNaWE0ZnIwQVZ5bjdn?oc=5",
+          "domain": "minichart.com.sg",
+          "published_at": "2026-10-31T07:51:00+00:00"
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUk16U0N3UzZvMFBERUIwMDU4WTNtVEFPd1ZBTXdUM2NJdDl1aERrdmZKNkpOR3hKZHJVTHlMSVRGcmZONXZ0ckw1dW9aVWVhanllbm15WExaeEM1Z0V2RTRVYVJkRDA4aGFqSWJjUW9NeDJsMDRJM1MzYWVzOHpJZHNKaEV2MUZnYjFyX1pleFdsSGNjbGNMNUNiZjl6dlZUODcxbkV6ekZxY0V1Um0zc2wyMjM1WXpXOGJJaVNVd29RZnpfSG1HeWx5Y1NJbGRialo5SQ?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-10-28T11:03:00+00:00"
+        },
+        {
+          "name": "Minichart",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcVItS1JITDRWRE1mOGwwd3dYTEZSOVE5UWRYaG15Y2RjZkVRaE1nODJfNlhYbVpGNUx6ck1ERi1PSFViUjJJbzk0TGFBd2VBbFEzaklpUGdQelpzcXhZeW1uVGdfSjRSUEpYZUZMeDBSQ2wxczdhWnlLbTRKOG56OVpTRWJhV2JTSWJlLXE3ZU42eDlOaXlKVmZOQjkyVXFxUjJ4U2c4cnY0MVB0allsZVZwbjk4Zw?oc=5",
+          "domain": "minichart.com.sg",
+          "published_at": "2026-10-28T14:15:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFpMZldHS1NiV0RSakYzQW5zQzl4akxLRy16T0NjREdYd09XVTVwdHByaFlHSnp4TTRsZ2kyeXg0YnMtWWRyRUZXbEg1U29uNWNSNWpEaE1qSzRRVTVIVmtmRHloOTFESl83aS03NzFfOGpHNFBydVZaTGxNQU1FZ2YzcFA4QlpYYm0wajhRdmItN1ZVcTFkWTdlQ3NQQQ?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T11:20:25+00:00"
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjl3NG5kRm12R1BXbi13SW9ydEZhTEppUzB6NmNNOE5hVG5QSXVFT0ppY3pKU2c0aWV1WGM4NGx1NExkY2VGZlc2M2p5SlJaa0lPZ2kxOHlRenAxWDFMWW9fdk5BZHN3YzJGeGI1aTUtWDdtOHhQRGNEZnlrOF9Fb0R3V1BwMDhMU21GTU9LRlVERElZbnZiRnVLWkh0cndONHg5WUcwemE1NUY5ZF9icE1meXZKdw?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-28T12:22:10+00:00"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS0VjU0ZheXlsM1owWS1wazlQenA1WWh5cmd5Y2Rxc193eEk3a2NWYUpwcDJQQlJtZ1dYeXNFUC1scG1WM2s5YVd2cWY5aGRYNVh5VWNGbDNtZWEzRXgtaXRqRnBNTEllanN3YWlraW94S3k4UGI2cFEzZW1JdXZYNzVnVFgxTElyMU5EOFJJUXhSUV84d0RVUXhRcmVveFVEaDJxMzhOR2JyXzAzQjdvLW4wNF82V2ptZU1iSmtxUlNkRXlEaE91R3pHb1pKTC1tZGY2bTNRQ1hsdEIyaGZr?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-28T11:24:31+00:00"
+        },
+        {
+          "name": "marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTzFzODhoZFFwaG5yZTNkazdJM001Rjg1NFhSSlozenliY2RRMUhHS20wa2E1cnpydjQtaldjOFZDYnZBbjcxR3ZqVThNXzg5VkxEUXZaWURRR0xvZXhLRnEyaVBIeHBOR2IzNDNFT3BZZGxscE1SQjNNaFNTWjZxbmZoMF9VUk84eGZ2MXF6aEhCOVpOUDE2YUxuRUZuNmZqNzl1YnZUQkpQamVaaFJNazl2NUUwRUdDcHozd2JyUkFIRFJHT3hJY1lmdzJYTEZPN2tCa0dRWQ?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-28T11:24:55+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGozMVpFRWRUc2JTdXgxSEVzNFhuYTVOdk9QWlVKYUx1RUlsLUVLV09yMVY0bkNsSWc3U3paYkNWWlkwdWFkMjdDd05oWEdjcmpYZnNfNVN6OHJUVEwxWURVUVhvbGxVMmlRZGxqTFhRaWt3OXF1Ql9nZmdRMjFEaEVlc3dqLUFWMEZlcWtrMk9oUGtCM1hHMlFPWk5DRDZSXzd2MUZ1akdLeHRnNkdKRzRxUGYwRTV0akxpOVJYX1lvamRENFNB?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-28T12:40:29+00:00"
+        },
+        {
+          "name": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1NwTkhqNG5FX3RWQTNPOElQWS1zNFR4dk02ZG52UmVzSHZjWG1vOXB4UjFlS3dnZ0FfQ0JhalNjR2VDcDItd09VdzJrSk1lYUo3OXVtWEZSVXluQUdRNFhkNVg2ZlFWTTJ0c3hOMXVaeExiSXlhUGdBY3hrd3lSM0Y1UnBQa3pFTVhkeDRVMFF5OTN3ai1TS2kxc0hyTl95dk5NMXkzbFFCQmw5cWNsZElOZjROUlJFQlRGS09PUzNJUQ?oc=5",
+          "domain": "gurufocus.com",
+          "published_at": "2026-10-28T12:40:30+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcFdIWlZWamxxc3AyQ3JHU2hEQklpaFRxek04dzE3QV9mVjdzTkE2dFVRRjJ4djJNUE8yZGs0RTZldUVIXzEzeDBzZk9DcEVFR3hXOHp2UmFsTnp5aGdGZUJ6T0RNeGd4bjNFMXZERTdsM0ZPdkZXSllUWHJzaGktV3UwdzFXM05MUDRhMHlJTTRIdw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-28T13:00:00+00:00"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd29VSHdvX0RaNkIyMHBJLXJLODVqMXViZ1lBWURGMGJYUGRaekE0TGpYc1pSNGU4MlRuS05DRWhlbVBUaUs4WVZwS2FJRVJXR3VsYkZXTzBPdzdPTmxLNEJxbGVHcjR4SlFzSmN2a0lmS0swalNCa1dId3JpbVdwZXphQ0VXTzB0V2xfZnlkSnNCMnUtaGc?oc=5",
+          "domain": "benzinga.com",
+          "published_at": "2026-10-28T14:15:16+00:00"
+        },
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOHFOS1JqOFZxZ1V4dmJwWHN2Z0hiMEZjcXVUbExGLUR2NXl6UE9CcHQ1SnNDSnJSaDlIdVQzZ2JvTDl2TWFWdjRKQkpKU1FQeVhPb2VIVWpCWnZYRW1IOVRZRF9oeDhkWGlkcmhBZlNTQUxEU3hfMk5XY18yUEY2TDB2UGw0dnc5S01qNXN1eEVueGZBRHZ5bU14Z1JtSEFFZmVyVG1jOFJLbUJtVEpGVnhMMVQtaXNMaFY2UW50QWV6dk5pMG9wRFZqRlJlZkZIdGc?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-10-28T14:24:22+00:00"
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQU5hUjF3aHRFZU9KOUh0MldwOWZxTHM4Z3laV0Z2UUZNSDNrV05Hb0dDbV9ROGlRamxRMXJxZjlkMXdTMkhRQnJpclZoR3k5cFFtVHlWUG9wQm1ENVlrMG5xdDF4OTlkTV9MeFhFTC1lajFzaklhS0FQSzFZZ3M3YkE5QlFWMW93NlMwang3blVHeGQxNkhEczB3RWl3bEkzMHFENDdiZlFjMzgybnhJODFyaUwzcmdJQzJLQ3RiVHdaY0dtYnA0MmsxTUFJZE80UlE?oc=5",
+          "domain": "marketscreener.com",
+          "published_at": "2026-10-28T13:48:10+00:00"
+        },
+        {
+          "name": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWXBuM1lEWG5XUzhHeHRpcTU1MnprZnVBRTJweHlZclRDY0JRMVg1QVNBUEx5V052OGZqVThDZ3ZaSXN3YmRWLW1ZaUw5bjVzeDktV2o3M2swVWRSeXlEZDJUNkFhcFZVRU83d05tSzM5VlJ6WTZzM09ncFlhX1ZPRFBWb0ZEZWUyNFAyR3N5RXhqczEySUw0ZXRFOElJUlRjYmt1VVYwQQ?oc=5",
+          "domain": "seekingalpha.com",
+          "published_at": "2026-10-29T04:45:27+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa3NqS2NmdkNFRjRtVmdQaHlWRHpEdk1OYjVPNjE3Sncxa044VjZLM3B1YTJNTy1IWGY4RFZpLWVsam9sOXBGcnZEdzNhU2JWNExYeWpmaEJBOEJKTXVFc2N3LVB6S1U2bU5BQzFhMm9mNGV6LVcxNDdxbTdrSWhONjg4TnBkVE9XRGJ5SXJZTV92SThzSDVr?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-29T07:00:00+00:00"
+        },
+        {
+          "name": "Kalkine Media",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFPbXZLejR0MEhSaHFuS3ZhdHMzWjQ5bklzSzFLYlFzRlVacktKczFYbkxVMWFqSVpDdW5ZUXFvbmlCRzNPRTRzZHp5V25wXzBJdldKV1c2V21WUDdrTkkya2xsUGp5c2hEd2tjZ3lJR0xmbUh6Sk5iT2xHNVZ3ZUM5QlJCMHA3N2pqWmphNkxhTl9zNExEV3I5TDUwemIzVlRxdFE3ZmpCS3JTQlE?oc=5",
+          "domain": "kalkinemedia.com",
+          "published_at": "2026-10-30T21:40:36+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 47,
       "event_signature": "cards earnings prepares report what"
     },
     {
@@ -15541,156 +15133,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 call earnings transcript"
-    },
-    {
-      "id": "69ed1c7f6992f12cfdb3",
-      "company": "Labcorp",
-      "title": "Hawaiʻi Labcorp Data Breach Settlement: 17,347 Residents Affected",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUdPYWxmcWpiT2hDQVdyam9wcW9HZ1lVTVJ1bUpxR2o0MC03cW1QRmRJemliVFllMGc5a0lDRXM0NHZwNGUtSzcwdlVhZ1c4UFpzeC1tTFlZVWE0SFdXLXJ4bTFyY3ZZN1VqSjY3bTlsd0pBbWxpdzd5RUtaQUJ5QTh5WTAtTE4tWUxSdWFXVTFwZmdpWW1SeVdnZkNodFpiMVZOTTJR?oc=5",
-      "description": "Hawaiʻi Labcorp Data Breach Settlement: 17,347 Residents Affected Hoodline",
-      "source": "Hoodline",
-      "source_url": "https://hoodline.com",
-      "source_domain": "hoodline.com",
-      "published_at": "2026-09-30T07:00:00+00:00",
-      "published_display": "30 Sep 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUdPYWxmcWpiT2hDQVdyam9wcW9HZ1lVTVJ1bUpxR2o0MC03cW1QRmRJemliVFllMGc5a0lDRXM0NHZwNGUtSzcwdlVhZ1c4UFpzeC1tTFlZVWE0SFdXLXJ4bTFyY3ZZN1VqSjY3bTlsd0pBbWxpdzd5RUtaQUJ5QTh5WTAtTE4tWUxSdWFXVTFwZmdpWW1SeVdnZkNodFpiMVZOTTJR?oc=5",
-          "domain": "hoodline.com",
-          "published_at": "2026-09-30T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "347 affected breach data hawai residents settlement"
-    },
-    {
-      "id": "d01b7ce2b879aa1bda5e",
-      "company": "Quest Diagnostics",
-      "title": "Who We Play For and Myelai Launch Heart Screening Program at Quest Diagnostics in Tampa as Florida Becomes First State to Require ECGs for High School Athletes",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTlRclpHUUxlMTd4X0U2Z2Z1WHhxYkFVZE5wUTIxN21sbWd0aEpELWNxWU1IdmtCaWFITk15WXI5bGJhb1ZIcmY2SkxsdzdKRUE2OEp0c2xXWXptWEdvaWpwaHhGOXo5YVBaNGRqMXVJWVlwV3NiNURZWlhQSUtVd2xBNnREeW56Nm1XLVk2MldwNVVycVRFS1BfTQ?oc=5",
-      "description": "Who We Play For and Myelai Launch Heart Screening Program at Quest Diagnostics in Tampa as Florida Becomes First State to Require ECGs for High School Athletes finance.yahoo.com",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-09-30T07:00:00+00:00",
-      "published_display": "30 Sep 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWTlRclpHUUxlMTd4X0U2Z2Z1WHhxYkFVZE5wUTIxN21sbWd0aEpELWNxWU1IdmtCaWFITk15WXI5bGJhb1ZIcmY2SkxsdzdKRUE2OEp0c2xXWXptWEdvaWpwaHhGOXo5YVBaNGRqMXVJWVlwV3NiNURZWlhQSUtVd2xBNnREeW56Nm1XLVk2MldwNVVycVRFS1BfTQ?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-30T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "athletes becomes ecgs first florida heart high launch myelai play program require school screening state tampa who"
-    },
-    {
-      "id": "13708c39e138ffb240fe",
-      "company": "Labcorp",
-      "title": "Labcorp to release Q3 2026 earnings on Oct 28 w...",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkVvYzF1UEtOc1BmZTQ3NllPRlIzQVp0T1l5bXNNcWFLdkZxNlZHdlBveDBCOS1aQ3VNdU5QeGpnbzlZWm1fV093OVdya0MzcTIyMmNKcnJjLUNUTS1kUjAyQ0ZFWmVFT0U0QkhxaGJpdEtYN3lWZFBlNlZZbGxqY01HZw?oc=5",
-      "description": "Labcorp to Announce Third Quarter 2026 Financial Results on October 28, 2026 www.marketscreener.com",
-      "source": "Pluang",
-      "source_url": "https://pluang.com",
-      "source_domain": "pluang.com",
-      "published_at": "2026-09-30T07:00:00+00:00",
-      "published_display": "30 Sep 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUkVvYzF1UEtOc1BmZTQ3NllPRlIzQVp0T1l5bXNNcWFLdkZxNlZHdlBveDBCOS1aQ3VNdU5QeGpnbzlZWm1fV093OVdya0MzcTIyMmNKcnJjLUNUTS1kUjAyQ0ZFWmVFT0U0QkhxaGJpdEtYN3lWZFBlNlZZbGxqY01HZw?oc=5",
-          "domain": "pluang.com",
-          "published_at": "2026-09-30T07:00:00+00:00"
-        },
-        {
-          "name": "Morningstar",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdWtRcWl6UURrWTh6NkdCZUYzUk5ST19nZVlkc2dfNGxxM19VQ19iYklEdnQwSUlzRjB3RzVxOFU2aWtabno5VGJLYjg3ODdBNzRobnRUcGxTc2JVVldTdWhwU2tpYngxZ2VBMEg5VzYyd20zcFU2UmNiWXdtQlZFQ2QydVN4ODdMZHVoNFRZbmpGWFZrbTduaDYxMElxcEhHc09MRVlrT1l5RXNyT3haV1BXZTdYZU1uWmRPdGdaclY2NXBlMFFpd05fOU80VzN5d0E?oc=5",
-          "domain": "morningstar.com",
-          "published_at": "2026-09-30T12:30:00+00:00"
-        },
-        {
-          "name": "AOL.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGtYLTAxbC1zSG9RVnFIV3FEZVV0RURLV091LUN2STlBT2xZM1c1cXZnd2t5OU9xcDloZG56TElfeGFoRUtScVlDdlNKRTZDblBHR1NMaDZ1VEJZTXVpN2NhMzdOMUZMVHpfNURrbDBmaFM1a2ZqeFVRdVNuVXZNc1pXcDMxQQ?oc=5",
-          "domain": "aol.com",
-          "published_at": "2026-09-30T12:30:23+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUENnU0Z1cjR0RWlGY0JGZGcyZndmSnV1OXBrN1pobzB5cjRHNDg2dHFWM1VENGhQUFBpdHdYMjE4QWxQbkg5QW1hU096SGlsSlByUnhGcUZKaFJYSV9BYnVHMVhwM1pwWmgwWGhMdVRCTlA3NE9KOVJQa1B3LVkyaXZrbTh4ZzN6Y3ZKNlVzN3B5bUpaekp6LS13UDdrWmszaGg4QjlfNU42X044NFpMaFhoMXRpOUJrRGJWcE9jd1VvT3pEVTlFc0Y4NkMtazgtdlg0endB?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-30T12:43:01+00:00"
-        },
-        {
-          "name": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNFJpV19adDM3cGFCT2ZORDhuNVl5azk0LVJ2Z09rdkdnS0xSZW5ZT21NSGYxM296UllwUzZHX29IVG5jTGp4RFhJUjA0bnR0dXlMN0czWDcwZ3FzYnZqWmVab3FjcXRPYW5mWUFPVEM3emZtei1ibG5YVnByM3BtTVRMWDRDM2ZDR0ZpeUg1V3lkNFczall4bEM4Q2NCbklwbDJramZ0SzFGcGk3WktuUA?oc=5",
-          "domain": "moomoo.com",
-          "published_at": "2026-09-30T12:30:00+00:00"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc0RBYVIwNEJSaW4xdTlIcXRJMEc0U09xaFF4aDZwVU14MjBfWmhyUVVFRVZqcEIwRTN1LVQ4VWd4OHFVa01XbkhoemhCaGJvdVdyYUowSDhVajNtaVVVTmtiU3QzVjNDUU8wdUpMLTlweDkwSUNCdTZLeEhyQjFjemVuUTdpazY4YkMwcEVoc3RCc2hxbDlOUXkybW9mY3Z4THdEcXFWN0NyZ01oRENVZmFLOF9jM2tOdEVYVEJLLURhTTk5aDJSZ3ZUV21jbU84b2c?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-09-30T12:30:00+00:00"
-        },
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT2pBcTFnOWNxTFJ1V1ZGSDRFMllLZDY3a3BNelBjeFIyeGJkUjQ0aGdjYU9KUl8wa1J0dVJpZzFBUVd2eVpYR2pJWlpuVFRSSUZmdFRCX3BIS0FnZTBfM1AtSDduX2o1dm45TUlGNVk1dnZEV2dVelF2Ym10U1RVWS11Z2RhS3hNdjlaMUJ2YlhfakZhQlBTdmZqbm8?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-09-30T20:32:45+00:00"
-        },
-        {
-          "name": "Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMFNZa19aVUxPZGsydnpNSFJXdWhTdDhNb3JKR2c4aUdlQzlPRVkydjhheXRGdnB3b0dFOFpzN0VjRGxDMXI0eTZ2d2ZIS2Q1T00zUktIS09MZ3l2T1ZNdHItVHFhNHhWdnJqSzJPUENUQURVWktBSWpzZ1BlVXU3dEZEZGdadlE0c3l0c1pJMFNrR0g2d01JQ0JKRFVLM3hDRHV6TFFDdw?oc=5",
-          "domain": "barchart.com",
-          "published_at": "2026-10-08T12:00:45+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcVk5c1RneUVhdmtNWnZRRDJURVRydVA4RkVlWW1VX1ZZOFpjOWJicmRWLWRnanNxajNoTTZldTNPLTFtOUcwMmZGWDFmQ0JqQWI1Y3dkRlZ0TngtMzZkSnJMVTg2YmM0cmJBeW92RkYySlVCbkZOb1BOZFozLUp2WVBHaDRzckduY3JwcmJWZ0pKel9ZM2xB?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-08T12:00:45+00:00"
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOXzV0bUllYk1NTHVhLVA3bzhxTFdKcDBDVnRaV1lVNHdIbGtlWXBjZHBmWGNUUXhEX2xBX0FDN01YT1kycEtsUE1TdjFyTXVyenQ5eDRfd1J3T0NudmdUeXJHeUI0dXpLNm9uTXZqbDM5U253Vl9pMXFKaDV6VnNVeldFaVRlSHlicWNxWkhzOU11TmFaZ1RaSXhJYnZCOFlzb1hzVzdnMDFZYzdlWjB6elNLM2lPUGhMcExCRXJXdlBZZWU3UE9j?oc=5",
-          "domain": "marketscreener.com",
-          "published_at": "2026-09-30T12:31:13+00:00"
-        },
-        {
-          "name": "AOL.ca",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOXQ1Y0xQdWF0MzlrZGxMTjNneGZNWjhUZnJWNjUwSF9adW50NHlGOHlaSFlMZXFibk9aR2k5S2otUHRYNFVLSmhhSFpTSEY3X3RhNjFtV1czUC12cjVVbVRMRUd5Nm9vWEEzZmYyT3pZOUtlcGwwaG5oLWItWXNnU194ZlQ?oc=5",
-          "domain": "aol.ca",
-          "published_at": "2026-09-30T12:30:23+00:00"
-        },
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFJvN1JSQm9zaWNTM1E2S3hqQ3JpM0lJeFY3c2pHZTFYQzF5QmM0VmctbUx2U0o3SkRlbkJGaHRkT2NwczR1dkVYcm15U0hFc2xZV1hVdVN2RVRWdnFVR3FxdEdLZ2p0SXdlWFlJY2ljREMzVXVIZ0ZzbDZDUXlCNjFlcmk4ZXpva09VejYxUE1fclIxYVdDT3FQeVZ4QmhiUV9yMEFYTGFKdw?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-09-30T13:04:02+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZGNEWFJweWFKSTBySUpocVhnWFBCSGU5UXI1Tk1MbG1icjZnVnB2cDBwYm9FeWVWLTNSWjRqSllXREdjOG5kRVpaUGJsY3ZzQmNvaTAtdWx3N3Y0b0Z1S1ZKWmphTURnbW5kYjZ3enlIZDdXblNkYlJPR2dFdXVSTWUxcVYxTzhTcHhSYXpvMGtuemxfWG1ReUVzdFg?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-09-30T07:00:00+00:00"
-        }
-      ],
-      "coverage_count": 13,
-      "event_signature": "2026 earnings oct release"
     }
   ],
-  "low_value_items_removed": 0,
-  "post_prune_financial_duplicates_merged": 0,
+  "low_value_items_removed": 47,
+  "post_prune_financial_duplicates_merged": 23,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-29T06:17:00+05:30",
-  "next_update_display": "29 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-29T18:17:00+05:30",
+  "next_update_display": "29 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }

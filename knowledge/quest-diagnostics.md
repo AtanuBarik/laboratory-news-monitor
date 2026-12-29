@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 29 Dec 2026, 4:31 AM IST
+- **Repository generated:** 29 Dec 2026, 1:12 PM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -1177,7 +1177,7 @@
 - **Sources:**
   - Mugglehead Investment Magazine: https://news.google.com/rss/articles/CBMigwFBVV95cUxPME4xYVZENmVqLWdlYXhfNW9EU2NQd1JOX3duLXZxUjM1WVlXQld0dFJpY0dldkQxU2JOelhsWTQ2R0t3OFJ6Y2VkTUdHWW1URjRSYzZHeUJlN3hjM1BLbjV3eHBCVDJqbWZDVFJnRTUyLTJsVUJzRWRjMjhpX0lxOHpVaw?oc=5
 
-**Feed description:** Quest Diagnostics (DGX) test found tumour DNA before relapse Mugglehead Investment Magazine
+**Feed description:** Quest Diagnostics test detected tumour DNA 66.7 months before a breast cancer relapse Mugglehead Investment Magazine
 
 ## 93. Quest Diagnostics CEO sells $29.5M in stock under trading plan
 
