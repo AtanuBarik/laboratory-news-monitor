@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 29 Dec 2026, 1:12 PM IST
+- **Repository generated:** 30 Dec 2026, 1:59 AM IST
 - **Distinct events in this file:** 154
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T13:12:18.229305+05:30",
-  "generated_at_display": "29 Dec 2026, 1:12 PM IST",
+  "generated_at": "2026-12-30T01:59:19.611802+05:30",
+  "generated_at_display": "30 Dec 2026, 1:59 AM IST",
   "item_count": 498,
-  "raw_relevant_item_count": 688,
-  "duplicates_merged": 120,
+  "raw_relevant_item_count": 658,
+  "duplicates_merged": 115,
   "failures": [],
   "items": [
     {
@@ -841,30 +841,6 @@
       "event_signature": "45m breach exposed lab patients quanum results ssns system test"
     },
     {
-      "id": "f42738fe45b962bf0b19",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdXd2lMdXlUZ2J2X29aWHJDbjlrdUhybzk4by0tVjNJWmc5aDd0WjNjc2dpM213amFuNS1xZlVZMGNydTZodkhLZHQwMFB1QVFWak1FZ3ZxbkxBVUpJWnJLbkctWm9wQl9oQ0M5Qk1wVU5ycVFZMW5MUDRsSmV0bUhRNVhUUURRUWRoNQ?oc=5",
-      "description": "Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised FrenchBreaches",
-      "source": "FrenchBreaches",
-      "source_url": "https://frenchbreaches.com",
-      "source_domain": "frenchbreaches.com",
-      "published_at": "2026-12-19T21:18:00+00:00",
-      "published_display": "19 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "FrenchBreaches",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdXd2lMdXlUZ2J2X29aWHJDbjlrdUhybzk4by0tVjNJWmc5aDd0WjNjc2dpM213amFuNS1xZlVZMGNydTZodkhLZHQwMFB1QVFWak1FZ3ZxbkxBVUpJWnJLbkctWm9wQl9oQ0M5Qk1wVU5ycVFZMW5MUDRsSmV0bUhRNVhUUURRUWRoNQ?oc=5",
-          "domain": "frenchbreaches.com",
-          "published_at": "2026-12-19T21:18:00+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "compromised data hacked medical million people personal"
-    },
-    {
       "id": "dd42f13fd2046f874ff7",
       "company": "Quest Diagnostics",
       "title": "Intrusion at Quest Diagnostics reportedly exposed data from 2.45 million people, Mario Nawfal says",
@@ -995,6 +971,30 @@
       ],
       "coverage_count": 2,
       "event_signature": "breach exposed have information may october patient"
+    },
+    {
+      "id": "6101d90d42726ffc8463",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdXd2lMdXlUZ2J2X29aWHJDbjlrdUhybzk4by0tVjNJWmc5aDd0WjNjc2dpM213amFuNS1xZlVZMGNydTZodkhLZHQwMFB1QVFWak1FZ3ZxbkxBVUpJWnJLbkctWm9wQl9oQ0M5Qk1wVU5ycVFZMW5MUDRsSmV0bUhRNVhUUURRUWRoNQ?oc=5",
+      "description": "Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised French Breaches",
+      "source": "French Breaches",
+      "source_url": "https://frenchbreaches.com",
+      "source_domain": "frenchbreaches.com",
+      "published_at": "2026-12-19T08:00:00+00:00",
+      "published_display": "19 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "French Breaches",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdXd2lMdXlUZ2J2X29aWHJDbjlrdUhybzk4by0tVjNJWmc5aDd0WjNjc2dpM213amFuNS1xZlVZMGNydTZodkhLZHQwMFB1QVFWak1FZ3ZxbkxBVUpJWnJLbkctWm9wQl9oQ0M5Qk1wVU5ycVFZMW5MUDRsSmV0bUhRNVhUUURRUWRoNQ?oc=5",
+          "domain": "frenchbreaches.com",
+          "published_at": "2026-12-19T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "compromised data hacked medical million people personal"
     },
     {
       "id": "8d88a70401a4344516fd",
@@ -1139,48 +1139,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "45m breach customers data impacts"
-    },
-    {
-      "id": "4b5e419d40be1adbb6d9",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5",
-      "description": "Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide Hoodline",
-      "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com",
-      "source_domain": "bleepingcomputer.com",
-      "published_at": "2026-12-18T22:41:27+00:00",
-      "published_display": "18 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "BleepingComputer",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5",
-          "domain": "bleepingcomputer.com",
-          "published_at": "2026-12-18T22:41:27+00:00"
-        },
-        {
-          "name": "news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdndQOWl2eGhHYlJJNUNWdklUX1VTeEIzZlpyaUlOLVd0V2tXcEJUUkNYeEkwWUNWOUZFN3EwczZHYnNIS1NzWHhzXzU2ZS1qS2pCWkdEaGVFSWxKZkZDZXo4S3BrMjF3Z2h1ZDN3S01FcldndUhYb0ZvU2MwVWZNczVFZC1uclQwdTdKa0tucExCWGktMlNJVXFHQlIzYVU?oc=5",
-          "domain": "news.lavx.hu",
-          "published_at": "2026-12-20T17:15:38+00:00"
-        },
-        {
-          "name": "eSecurity Planet",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmVkSXNOZ19PVDNFRUh4UHA2ZjNKTDZ1SWZSTHVIcW5sMGZYWjR4SVRDYldaVmQ5MVpRTm5IbDlHUWRqYzJwUzBNWnNsOW5QamtOUmJhWUY5MVhNWFBuN3lzOWZHcjdRZEZmTXlaZTJDWHBSaXE0Y3Bld0I0M1JlZDhTRFhZdw?oc=5",
-          "domain": "esecurityplanet.com",
-          "published_at": "2026-12-21T08:00:00+00:00"
-        },
-        {
-          "name": "Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5",
-          "domain": "hoodline.com",
-          "published_at": "2026-12-24T20:21:10+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "breach data exposes health million patients"
     },
     {
       "id": "923ee126da94382cee81",
@@ -1633,6 +1591,48 @@
       "event_signature": "about after breach data million notifying patient people"
     },
     {
+      "id": "4b5e419d40be1adbb6d9",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5",
+      "description": "Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide Hoodline",
+      "source": "BleepingComputer",
+      "source_url": "https://www.bleepingcomputer.com",
+      "source_domain": "bleepingcomputer.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5",
+          "domain": "bleepingcomputer.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
+          "name": "news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdndQOWl2eGhHYlJJNUNWdklUX1VTeEIzZlpyaUlOLVd0V2tXcEJUUkNYeEkwWUNWOUZFN3EwczZHYnNIS1NzWHhzXzU2ZS1qS2pCWkdEaGVFSWxKZkZDZXo4S3BrMjF3Z2h1ZDN3S01FcldndUhYb0ZvU2MwVWZNczVFZC1uclQwdTdKa0tucExCWGktMlNJVXFHQlIzYVU?oc=5",
+          "domain": "news.lavx.hu",
+          "published_at": "2026-12-20T17:15:38+00:00"
+        },
+        {
+          "name": "eSecurity Planet",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmVkSXNOZ19PVDNFRUh4UHA2ZjNKTDZ1SWZSTHVIcW5sMGZYWjR4SVRDYldaVmQ5MVpRTm5IbDlHUWRqYzJwUzBNWnNsOW5QamtOUmJhWUY5MVhNWFBuN3lzOWZHcjdRZEZmTXlaZTJDWHBSaXE0Y3Bld0I0M1JlZDhTRFhZdw?oc=5",
+          "domain": "esecurityplanet.com",
+          "published_at": "2026-12-21T08:00:00+00:00"
+        },
+        {
+          "name": "Hoodline",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5",
+          "domain": "hoodline.com",
+          "published_at": "2026-12-24T20:21:10+00:00"
+        }
+      ],
+      "coverage_count": 4,
+      "event_signature": "breach data exposes health million patients"
+    },
+    {
       "id": "f048d479c74774852120",
       "company": "Sonic Healthcare",
       "title": "Sonic Healthcare: ASX 100 Pathology Group Keeps Service Demand and Product Delivery in Focus",
@@ -1939,30 +1939,6 @@
       "event_signature": "119 app apple brings health lab panel test"
     },
     {
-      "id": "3aebcbf7708040c31acb",
-      "company": "Quest Diagnostics",
-      "title": "Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5",
-      "description": "Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide Securities.io",
-      "source": "Securities.io",
-      "source_url": "https://www.securities.io",
-      "source_domain": "securities.io",
-      "published_at": "2026-12-15T14:16:01+00:00",
-      "published_display": "15 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Securities.io",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5",
-          "domain": "securities.io",
-          "published_at": "2026-12-15T14:16:01+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "119 adds apple health lab nationwide testing"
-    },
-    {
       "id": "a3015465bcb8340df435",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App",
@@ -2123,6 +2099,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "119 apple health launches panel test"
+    },
+    {
+      "id": "3aebcbf7708040c31acb",
+      "company": "Quest Diagnostics",
+      "title": "Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5",
+      "description": "Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide Securities.io",
+      "source": "Securities.io",
+      "source_url": "https://www.securities.io",
+      "source_domain": "securities.io",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Securities.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5",
+          "domain": "securities.io",
+          "published_at": "2026-12-15T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "119 adds apple health lab nationwide testing"
     },
     {
       "id": "dbea3895f9765337cbfa",
@@ -15135,10 +15135,10 @@
       "event_signature": "2026 call earnings transcript"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 45,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-29T18:17:00+05:30",
-  "next_update_display": "29 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-30T06:17:00+05:30",
+  "next_update_display": "30 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

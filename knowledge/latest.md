@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 29 Dec 2026, 1:12 PM IST
+- **Repository generated:** 30 Dec 2026, 1:59 AM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -400,19 +400,7 @@
 
 **Feed description:** Quest Diagnostics Says Quanum Lab System Breach Exposed SSNs and Test Results of 2.45M Patients AI Weekly
 
-## 33. Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 19 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - FrenchBreaches: https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdXd2lMdXlUZ2J2X29aWHJDbjlrdUhybzk4by0tVjNJWmc5aDd0WjNjc2dpM213amFuNS1xZlVZMGNydTZodkhLZHQwMFB1QVFWak1FZ3ZxbkxBVUpJWnJLbkctWm9wQl9oQ0M5Qk1wVU5ycVFZMW5MUDRsSmV0bUhRNVhUUURRUWRoNQ?oc=5
-
-**Feed description:** Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised FrenchBreaches
-
-## 34. Intrusion at Quest Diagnostics reportedly exposed data from 2.45 million people, Mario Nawfal says
+## 33. Intrusion at Quest Diagnostics reportedly exposed data from 2.45 million people, Mario Nawfal says
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 19 Dec 2026
@@ -424,7 +412,7 @@
 
 **Feed description:** Intrusion at Quest Diagnostics reportedly exposed data from 2.45 million people, Mario Nawfal says Traders Union
 
-## 35. Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients
+## 34. Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 19 Dec 2026
@@ -437,7 +425,7 @@
 
 **Feed description:** Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients The 420.in
 
-## 36. Quest Diagnostics Tokenized Stock (Reality) (RDGX) Price, MarketCap, Charts and Fundamentals Info
+## 35. Quest Diagnostics Tokenized Stock (Reality) (RDGX) Price, MarketCap, Charts and Fundamentals Info
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 19 Dec 2026
@@ -449,7 +437,7 @@
 
 **Feed description:** Quest Diagnostics Tokenized Stock (Reality) (RDGX) Price, MarketCap, Charts and Fundamentals Info BeInCrypto
 
-## 37. 2.45 Million Hit by Quest Diagnostics Hack: Medical Test Results, Social Security Numbers Exposed
+## 36. 2.45 Million Hit by Quest Diagnostics Hack: Medical Test Results, Social Security Numbers Exposed
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 19 Dec 2026
@@ -461,7 +449,7 @@
 
 **Feed description:** 2.45 Million Hit by Quest Diagnostics Hack: Medical Test Results, Social Security Numbers Exposed International Business Times, Singapore Edition
 
-## 38. Quest Diagnostics says October breach may have exposed patient information
+## 37. Quest Diagnostics says October breach may have exposed patient information
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 19 Dec 2026
@@ -473,6 +461,18 @@
   - Pluang: https://news.google.com/rss/articles/CBMilAFBVV95cUxOdHBLMXdOZzFUbHVvam1RRDFmTEdZc1c3ZHNMMFp3Y2haTi0wUHZ5VmhsNElwMEdQS0lNaGFNbjYtVHpOcEMyeW9lbTk4UkVMd29TMUhvTnZaa25SbndMYlZfbThHUXk2RkwxaGJENEpFM2hWUnJzOVV0THRQVDRycDVuY1p5Y25KY1V0bXc5RVdrUHQy?oc=5
 
 **Feed description:** Quest Diagnostics says October breach may have exposed patient information Yahoo
+
+## 38. Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 19 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - French Breaches: https://news.google.com/rss/articles/CBMijAFBVV95cUxQcDdXd2lMdXlUZ2J2X29aWHJDbjlrdUhybzk4by0tVjNJWmc5aDd0WjNjc2dpM213amFuNS1xZlVZMGNydTZodkhLZHQwMFB1QVFWak1FZ3ZxbkxBVUpJWnJLbkctWm9wQl9oQ0M5Qk1wVU5ycVFZMW5MUDRsSmV0bUhRNVhUUURRUWRoNQ?oc=5
+
+**Feed description:** Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised French Breaches
 
 ## 39. Analysts Offer Insights on Healthcare Companies: Quest Diagnostics and Medtronic (MDT)
 
@@ -546,22 +546,7 @@
 
 **Feed description:** Quest Diagnostics data breach impacts 2.45M customers TradingView
 
-## 45. Quest Diagnostics breach exposes health data of 2.45 million patients
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 18 Dec 2026
-- **Category:** Other
-- **Coverage count:** 4
-- **Official source involved:** No
-- **Sources:**
-  - BleepingComputer: https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5
-  - news.lavx.hu: https://news.google.com/rss/articles/CBMinwFBVV95cUxQdndQOWl2eGhHYlJJNUNWdklUX1VTeEIzZlpyaUlOLVd0V2tXcEJUUkNYeEkwWUNWOUZFN3EwczZHYnNIS1NzWHhzXzU2ZS1qS2pCWkdEaGVFSWxKZkZDZXo4S3BrMjF3Z2h1ZDN3S01FcldndUhYb0ZvU2MwVWZNczVFZC1uclQwdTdKa0tucExCWGktMlNJVXFHQlIzYVU?oc=5
-  - eSecurity Planet: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmVkSXNOZ19PVDNFRUh4UHA2ZjNKTDZ1SWZSTHVIcW5sMGZYWjR4SVRDYldaVmQ5MVpRTm5IbDlHUWRqYzJwUzBNWnNsOW5QamtOUmJhWUY5MVhNWFBuN3lzOWZHcjdRZEZmTXlaZTJDWHBSaXE0Y3Bld0I0M1JlZDhTRFhZdw?oc=5
-  - Hoodline: https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5
-
-**Feed description:** Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide Hoodline
-
-## 46. Quest Diagnostics notifies about 2.45 million people that breach may have exposed data
+## 45. Quest Diagnostics notifies about 2.45 million people that breach may have exposed data
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -575,7 +560,7 @@
 
 **Feed description:** Quest Diagnostics notifies about 2.45 million people that breach may have exposed data NewsBreak: Local News & Alerts
 
-## 47. Quest Diagnostics says over 2 million people hit by October data breach
+## 46. Quest Diagnostics says over 2 million people hit by October data breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -595,7 +580,7 @@
 
 **Feed description:** Quest Diagnostics says over 2 million people hit by October data breach www.marketscreener.com
 
-## 48. Quest Diagnostics says breach has not materially disrupted business operations
+## 47. Quest Diagnostics says breach has not materially disrupted business operations
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -607,7 +592,7 @@
 
 **Feed description:** Quest Diagnostics says breach has not materially disrupted business operations TipRanks
 
-## 49. Are Quest Diagnostics Prices Unfair?
+## 48. Are Quest Diagnostics Prices Unfair?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -619,7 +604,7 @@
 
 **Feed description:** Are Quest Diagnostics Prices Unfair? Top Class Actions
 
-## 50. Quest Diagnostics says lab system hack exposed 2.45 million patients
+## 49. Quest Diagnostics says lab system hack exposed 2.45 million patients
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -649,7 +634,7 @@
 
 **Feed description:** Quest Diagnostics breach exposes 2.45 million patients’ health data NewsBreak: Local News & Alerts
 
-## 51. Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System
+## 50. Quest Diagnostics Discloses Security Incident Affecting Quanum Lab Services Manager System
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -661,7 +646,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated Discloses Security Incident Affecting Quanum Lab Services Manager System Nasdaq
 
-## 52. Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women
+## 51. Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -676,7 +661,7 @@
 
 **Feed description:** Quest Diagnostics Lab in Lenexa set to release at-home HPV screening test for women NewsBreak: Local News & Alerts
 
-## 53. Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people
+## 52. Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -690,7 +675,7 @@
 
 **Feed description:** Quest Diagnostics says October cyberattack may have exposed data of 2.45 million people Crypto Briefing
 
-## 54. Quest Diagnostics is notifying about 2.45 million people after a patient-data breach
+## 53. Quest Diagnostics is notifying about 2.45 million people after a patient-data breach
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 18 Dec 2026
@@ -707,6 +692,21 @@
   - teiss: https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFJuY2t0UHRGWDQwME5SMV9vMzNBbXc1dXI2cDVkRXQwbEJ3YkcyZ2dScTI0eDhqMl9DT2VwQ2MxLUV6aUlTdks0U1lvaHNaMVBGSTlhSWxHTWpSMGdNajJ0dDJBcFg4RExWSmVnMVBVNDVEVlZ4VFdwTFc1VkxxMUVhTGxQaXlTVVFNdm1XckhXem5xdjRZ?oc=5
 
 **Feed description:** Quest Diagnostics notifies 2.45 million people after laboratory data breach www.razonysaber.com
+
+## 54. Quest Diagnostics breach exposes health data of 2.45 million patients
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 18 Dec 2026
+- **Category:** Other
+- **Coverage count:** 4
+- **Official source involved:** No
+- **Sources:**
+  - BleepingComputer: https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTUtVkZ1dWFpajY1SUdhMXhWQ2VsQk91SF9fS2g4TUZPdEQxNlY2THJCdVVLMjhPRlc1SnRxaVkxWFgtelhnZEc5aHR4WG1LUEU1QktuMnpRalVFcGhOdGlKY0lUcjRhZGVRTklSY0tpRTF1bzdQV1gwSHZXLXgtc2M2eVUxR3N5WlJCdUZQRHh2RVo1MDNRNG0taFM2ZTlDa2tzYTE2VG9GYkZtLVNGUWdOaEk5eGs?oc=5
+  - news.lavx.hu: https://news.google.com/rss/articles/CBMinwFBVV95cUxQdndQOWl2eGhHYlJJNUNWdklUX1VTeEIzZlpyaUlOLVd0V2tXcEJUUkNYeEkwWUNWOUZFN3EwczZHYnNIS1NzWHhzXzU2ZS1qS2pCWkdEaGVFSWxKZkZDZXo4S3BrMjF3Z2h1ZDN3S01FcldndUhYb0ZvU2MwVWZNczVFZC1uclQwdTdKa0tucExCWGktMlNJVXFHQlIzYVU?oc=5
+  - eSecurity Planet: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmVkSXNOZ19PVDNFRUh4UHA2ZjNKTDZ1SWZSTHVIcW5sMGZYWjR4SVRDYldaVmQ5MVpRTm5IbDlHUWRqYzJwUzBNWnNsOW5QamtOUmJhWUY5MVhNWFBuN3lzOWZHcjdRZEZmTXlaZTJDWHBSaXE0Y3Bld0I0M1JlZDhTRFhZdw?oc=5
+  - Hoodline: https://news.google.com/rss/articles/CBMirgFBVV95cUxNSnRsSFdUQ2JRMzJudmZ2WGxOeGpCUllLU2tqT3ZoYldoZDIzbEZtaW5VbW1TdGhBc0JsTVBGUnBFLXU1VU44ZnllWjhaaHA2OVhPdnlSSTE0TFJGSGdaWlc5cEdxcUZKUXROXzNlbzE5dElPSWJpeGVBUFFlbC1sZW5OU0ZPTlZxbHRySEJnNUpmV3hMa0FRbmEtMXpDWFotQ08tcDcwWU9NdnJZcGc?oc=5
+
+**Feed description:** Quest Diagnostics Breach Exposes Data of 212,000 Texans, 2.45 Million Nationwide Hoodline
 
 ## 55. Sonic Healthcare: ASX 100 Pathology Group Keeps Service Demand and Product Delivery in Focus
 
@@ -855,19 +855,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Brings $119 Lab Test Panel to Apple Health App GuruFocus
 
-## 67. Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 15 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Securities.io: https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5
-
-**Feed description:** Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide Securities.io
-
-## 68. Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App
+## 67. Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -880,7 +868,7 @@
 
 **Feed description:** Quest Diagnostics Launches 50-Biomarker Panel in Apple Health App Clinical Lab Products
 
-## 69. Quest Diagnostics Labs Now Available in the Apple Health App Nationwide
+## 68. Quest Diagnostics Labs Now Available in the Apple Health App Nationwide
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -894,7 +882,7 @@
 
 **Feed description:** Quest Diagnostics Labs Now Available in the Apple Health App Nationwide Yahoo Finance
 
-## 70. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
+## 69. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -910,7 +898,7 @@
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
 
-## 71. Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent
+## 70. Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -922,7 +910,7 @@
 
 **Feed description:** Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News
 
-## 72. Quest Diagnostics Launches $119 Test Panel in Apple Health
+## 71. Quest Diagnostics Launches $119 Test Panel in Apple Health
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 15 Dec 2026
@@ -933,6 +921,18 @@
   - TradingView: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWnpsdkhRbFVSYXp5cFlUMWdwSEc5c29McV84d1NZZ0hZQ2loMTZfQUhLc3BpRV9kU1Zra2FoTWxTTXA1RUxIaW5rU21VdWd0SkRHQXFXTnJvNU5aMS05TDBfVEZ4UUVFY1BLX3dMMFhRVEw5VjBXM0EtcFpuSHNFUjVzeWJTNUZzNmRyX0hIeHJNZS1kNXk5eldla2RvTDFoMjNfQ1p1VG8wWjRvY3MyMHMtVURMY2FEVzlwS0dyUU8?oc=5
 
 **Feed description:** Quest Diagnostics (DGX) Launches $119 Test Panel in Apple Health TradingView
+
+## 72. Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 15 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Securities.io: https://news.google.com/rss/articles/CBMikwFBVV95cUxPLUxjZC1PRVctS3NuazV1VnJQRlhrc1JzdWlES0tLVWZuVjhDOUJXN29LLXlaeUZJX3dWTldUdVRRcTI4VW53MnYzNXRCZ1V0ZEwwUFJhNGJRaG9IUUc1WF93aUpEWW9qdkVDejJBYkZ0WlFMNDRLbldxR3lHS09hYWVZdXJoRFk3N3JoQ0JsamkwdUk?oc=5
+
+**Feed description:** Apple Health Adds $119 Quest Diagnostics Lab Testing Nationwide Securities.io
 
 ## 73. Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks
 
