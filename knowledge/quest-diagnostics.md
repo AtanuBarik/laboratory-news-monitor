@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 30 Dec 2026, 12:51 PM IST
+- **Repository generated:** 31 Dec 2026, 1:25 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -135,11 +135,12 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Dec 2026
 - **Category:** Other
-- **Coverage count:** 2
+- **Coverage count:** 3
 - **Official source involved:** No
 - **Sources:**
   - Yahoo: https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5
   - KHOU: https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5
+  - The Business Journals: https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5
 
 **Feed description:** More than 212,000 Texans affected by Quest Diagnostics data breach: What we know Yahoo
 
@@ -204,19 +205,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated Market Cap – BX:QDI TradingView
 
-## 17. Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 22 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Houston Chronicle: https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5
-
-**Feed description:** Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans Houston Chronicle
-
-## 18. N399SA - Pilatus PC-12/45 - Quest Diagnostics
+## 17. N399SA - Pilatus PC-12/45 - Quest Diagnostics
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Dec 2026
@@ -227,6 +216,18 @@
   - Flightradar24: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TzlLTVNWSXd0V1BRelFwNU4tNlljc1ZxSVRyZGJNS214UFB3Z0FWcEpYWm5Zemgtekk1bFJyUUEzVHRIbHRtNVMtVDZ4OVNBc3ZEc1lvbjF4VW5mNW9Z?oc=5
 
 **Feed description:** N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
+
+## 18. Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 22 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Houston Chronicle: https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5
+
+**Feed description:** Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans Houston Chronicle
 
 ## 19. Quest Diagnostics Data Breach Exposes Personal Information: Murphy Law Firm Investigates Legal Claims
 
@@ -276,20 +277,7 @@
 
 **Feed description:** Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people The Record from Recorded Future News
 
-## 23. Is Quest Diagnostics Stock Outperforming the Dow?
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 21 Dec 2026
-- **Category:** Other
-- **Coverage count:** 2
-- **Official source involved:** No
-- **Sources:**
-  - Yahoo Finance: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5
-  - Barchart.com: https://news.google.com/rss/articles/CBMilwFBVV95cUxPT05Dc3pQNVVDZWhXbXJnWlcyY1A5eHA2V1ZEMU5DRnBzcENHSjFLODVrVUtHanlJSTRzQWVXdXEzdGFnNi1ZRFFnaGt5TDRId1RDYlItTEItbkpXeW5XZDVVVGNJZlhYWm54T0xTY0VkNHpDWGNnVXlTbTFtSVFsLVRBRW5ORmxNckE1djNGWlRTYVhJSWVv?oc=5
-
-**Feed description:** Is Quest Diagnostics Stock Outperforming the Dow? Yahoo Finance
-
-## 24. 79-year-old female injured from fall at Quest Diagnostics, Setauket East Setauket NY
+## 23. 79-year-old female injured from fall at Quest Diagnostics, Setauket East Setauket NY
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -302,7 +290,7 @@
 
 **Feed description:** 79-year-old female injured from fall at Quest Diagnostics, Setauket East Setauket NY NewsBreak: Local News & Alerts
 
-## 25. Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident
+## 24. Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -314,7 +302,7 @@
 
 **Feed description:** Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident The HIPAA Journal
 
-## 26. Quest Diagnostics reveals scale of breach as 2.45 million patients are notified
+## 25. Quest Diagnostics reveals scale of breach as 2.45 million patients are notified
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -326,7 +314,7 @@
 
 **Feed description:** Quest Diagnostics reveals scale of breach as 2.45 million patients are notified Malwarebytes
 
-## 27. Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data
+## 26. Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -337,6 +325,19 @@
   - CEO Economy: https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5
 
 **Feed description:** Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data CEO Economy
+
+## 27. Is Quest Diagnostics Stock Outperforming the Dow?
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 21 Dec 2026
+- **Category:** Other
+- **Coverage count:** 2
+- **Official source involved:** No
+- **Sources:**
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5
+  - Barchart.com: https://news.google.com/rss/articles/CBMilwFBVV95cUxPT05Dc3pQNVVDZWhXbXJnWlcyY1A5eHA2V1ZEMU5DRnBzcENHSjFLODVrVUtHanlJSTRzQWVXdXEzdGFnNi1ZRFFnaGt5TDRId1RDYlItTEItbkpXeW5XZDVVVGNJZlhYWm54T0xTY0VkNHpDWGNnVXlTbTFtSVFsLVRBRW5ORmxNckE1djNGWlRTYVhJSWVv?oc=5
+
+**Feed description:** Is Quest Diagnostics Stock Outperforming the Dow? Yahoo Finance
 
 ## 28. Quest Diagnostics Says Quanum Lab System Breach Exposed SSNs and Test Results of 2.45M Patients
 
@@ -857,19 +858,7 @@
 
 **Feed description:** Quest Diagnostics Collaborates With Delve Bio Further Access to Delve Detect Testing Platform marketscreener.com
 
-## 67. Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 14 Dec 2026
-- **Category:** Partnership, M&A
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - ROI-NJ: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5
-
-**Feed description:** Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ
-
-## 68. Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis
+## 67. Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 14 Dec 2026
@@ -883,7 +872,7 @@
 
 **Feed description:** Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis Yahoo Finance
 
-## 69. Quest Diagnostics to Offer Delve Bio’s Metagenomic Test for Meningitis and Encephalitis
+## 68. Quest Diagnostics to Offer Delve Bio’s Metagenomic Test for Meningitis and Encephalitis
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 14 Dec 2026
@@ -895,7 +884,7 @@
 
 **Feed description:** Quest Diagnostics to Offer Delve Bio’s Metagenomic Test for Meningitis and Encephalitis Clinical Lab Products
 
-## 70. Delve Bio, Quest Diagnostics Partner to Expand Access to Metagenomic Infectious Disease Testing
+## 69. Delve Bio, Quest Diagnostics Partner to Expand Access to Metagenomic Infectious Disease Testing
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 14 Dec 2026
@@ -906,6 +895,18 @@
   - GenomeWeb: https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVdYZVNoWEZ3T1JhQWkxa0doQW4wZm1vU2tBeE5XbV9vbk03SDF6MXFkM1IzUkNwb1RvZXF2WjZOYTQwaDR5ejh5a2djZHhRUEV4TGxUSjQ5WGFSY25YRUZkVDBQbjJUU0tsZ1o0UlBDazVTZ0N4X2pXaWJpb09Sb0pIeVd2UGJET2o2cVJzRQ?oc=5
 
 **Feed description:** Delve Bio, Quest Diagnostics Partner to Expand Access to Metagenomic Infectious Disease Testing GenomeWeb
+
+## 70. Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 14 Dec 2026
+- **Category:** Partnership, M&A
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - ROI-NJ: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5
+
+**Feed description:** Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ
 
 ## 71. Quest Diagnostics (0KSX.L) Seasonal returns chart
 

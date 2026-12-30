@@ -1,13 +1,35 @@
 {
-  "generated_at": "2026-12-30T12:51:00.236478+05:30",
-  "generated_at_display": "30 Dec 2026, 12:51 PM IST",
+  "generated_at": "2026-12-31T01:25:30.812948+05:30",
+  "generated_at_display": "31 Dec 2026, 1:25 AM IST",
   "item_count": 496,
-  "raw_relevant_item_count": 637,
-  "duplicates_merged": 110,
-  "failures": [
-    "Sonic Healthcare: HTTP Error 429: Too Many Requests"
-  ],
+  "raw_relevant_item_count": 654,
+  "duplicates_merged": 112,
+  "failures": [],
   "items": [
+    {
+      "id": "58d05e135cac3cc5518c",
+      "company": "Labcorp",
+      "title": "Heavy Volume in OPKO Health (NASDAQ:OPK) Stock: Third Quarter 2026 Results, BioReference Sale to Labcorp and Guidance",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNHZYY0wwS1Fwb1kycEdRcElITDE3WXc2LUI4RjhMUF9hZFdPNXJheE1SVUFaSXJmU05mZ25tdEl3bm5PZTJEb1R5ei05dll6VjgwMTNLVkg2RENlc0hOblRDZmxIN1Z6OEpvY3AtTWZ0bU1vUW9iMWc5ajRpcGFTYTdwalo3S1JwYmh0cm9xaWdxdTVWNXhWWmo3cG8yR21lMmZjdU9ObEx6dXB5ZTlTa3Z5VjV2QVdGaG9icHZNSXkxeWFncEtRMlZXQmFoMm41eHkxUmJBd0FOdFZkWjJ1QmhB?oc=5",
+      "description": "Heavy Volume in OPKO Health (NASDAQ:OPK) Stock: Third Quarter 2026 Results, BioReference Sale to Labcorp and Guidance kalkine.com",
+      "source": "kalkine.com",
+      "source_url": "https://kalkine.com",
+      "source_domain": "kalkine.com",
+      "published_at": "2026-12-30T18:40:00+00:00",
+      "published_display": "30 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNHZYY0wwS1Fwb1kycEdRcElITDE3WXc2LUI4RjhMUF9hZFdPNXJheE1SVUFaSXJmU05mZ25tdEl3bm5PZTJEb1R5ei05dll6VjgwMTNLVkg2RENlc0hOblRDZmxIN1Z6OEpvY3AtTWZ0bU1vUW9iMWc5ajRpcGFTYTdwalo3S1JwYmh0cm9xaWdxdTVWNXhWWmo3cG8yR21lMmZjdU9ObEx6dXB5ZTlTa3Z5VjV2QVdGaG9icHZNSXkxeWFncEtRMlZXQmFoMm41eHkxUmJBd0FOdFZkWjJ1QmhB?oc=5",
+          "domain": "kalkine.com",
+          "published_at": "2026-12-30T18:40:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 bioreference guidance health heavy opk opko quarter results sale stock third volume"
+    },
     {
       "id": "9cb76b038d90660faaca",
       "company": "Quest Diagnostics",
@@ -55,6 +77,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "annual confirms full meeting outlook year"
+    },
+    {
+      "id": "3376eac2ad5620ced877",
+      "company": "Labcorp",
+      "title": "LabCorp FACTA Class Action Settlement Checks Mailed",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaUwwMW96cGQtbVZoYVhIM2FnVlNhYXRGVGsyaXZfRWJvS1pfQmFJaldKc191czlzbEh5S0p6Q3R2czlKT1ZPNmhweFRBeGVKS2lXaEFsTy00cXg1LVBNQUhkM1d0ZEpGMTNXdHNSOEtFZnc1cndQdzB1bG1QcnFybGg3ZC1ucldzZmpRcFhtSVdBZTlaVG5uSkR0dEpTR0JiaklkSEwxeUpLSDdnZ3JCRl9ydw?oc=5",
+      "description": "LabCorp FACTA Class Action Settlement Checks Mailed Top Class Actions",
+      "source": "Top Class Actions",
+      "source_url": "https://topclassactions.com",
+      "source_domain": "topclassactions.com",
+      "published_at": "2026-12-28T18:28:33+00:00",
+      "published_display": "28 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaUwwMW96cGQtbVZoYVhIM2FnVlNhYXRGVGsyaXZfRWJvS1pfQmFJaldKc191czlzbEh5S0p6Q3R2czlKT1ZPNmhweFRBeGVKS2lXaEFsTy00cXg1LVBNQUhkM1d0ZEpGMTNXdHNSOEtFZnc1cndQdzB1bG1QcnFybGg3ZC1ucldzZmpRcFhtSVdBZTlaVG5uSkR0dEpTR0JiaklkSEwxeUpLSDdnZ3JCRl9ydw?oc=5",
+          "domain": "topclassactions.com",
+          "published_at": "2026-12-28T18:28:33+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "action checks class facta mailed settlement"
     },
     {
       "id": "bf21b66c42330618027f",
@@ -375,9 +421,15 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5",
           "domain": "khou.com",
           "published_at": "2026-12-23T18:40:45+00:00"
+        },
+        {
+          "name": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
+          "domain": "bizjournals.com",
+          "published_at": "2026-12-30T13:38:00+00:00"
         }
       ],
-      "coverage_count": 2,
+      "coverage_count": 3,
       "event_signature": "000 212 affected breach data know more texans than what"
     },
     {
@@ -537,30 +589,6 @@
       "event_signature": "cap market qdi"
     },
     {
-      "id": "2b8983d51564d2130736",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
-      "description": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans Houston Chronicle",
-      "source": "Houston Chronicle",
-      "source_url": "https://www.houstonchronicle.com",
-      "source_domain": "houstonchronicle.com",
-      "published_at": "2026-12-22T17:17:51+00:00",
-      "published_display": "22 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Houston Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
-          "domain": "houstonchronicle.com",
-          "published_at": "2026-12-22T17:17:51+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "000 212 affected breach including million people texans"
-    },
-    {
       "id": "32da3ca3ba41ef8df8fc",
       "company": "Quest Diagnostics",
       "title": "N399SA - Pilatus PC-12/45 - Quest Diagnostics",
@@ -583,6 +611,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "n399sa pilatus"
+    },
+    {
+      "id": "2b8983d51564d2130736",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
+      "description": "Quest Diagnostics breach affected 2.45 million people, including 212,000 Texans Houston Chronicle",
+      "source": "Houston Chronicle",
+      "source_url": "https://www.houstonchronicle.com",
+      "source_domain": "houstonchronicle.com",
+      "published_at": "2026-12-22T08:00:00+00:00",
+      "published_display": "22 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Houston Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2VadFJaeHIyVEdDRjNoQVYxUVp2Qi1iYllrTVRLdkpCbmdCaWVWS1l2SkVaZWxtenV3MjQxdU9mTWFmV0lQZmt6bzVvcS1nNVl4clMxaVBTVnNYWXFWRzNIVThCNE5YcmRORDVPWHcyWXltbVFBMDFwRkw0ZGlZREo1dkJkczFJZmRsSklReHM5OUMwNlNnbXpIbWlQNFEtQUhXS25UcmxKdTFkbUhVRQ?oc=5",
+          "domain": "houstonchronicle.com",
+          "published_at": "2026-12-22T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "000 212 affected breach including million people texans"
     },
     {
       "id": "e3e857f8ad191dcf0114",
@@ -711,36 +763,6 @@
       "event_signature": "commissions hub pathology processing sample testing"
     },
     {
-      "id": "52c12f9a2af0aa74cfeb",
-      "company": "Quest Diagnostics",
-      "title": "Is Quest Diagnostics Stock Outperforming the Dow?",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5",
-      "description": "Is Quest Diagnostics Stock Outperforming the Dow? Yahoo Finance",
-      "source": "Yahoo Finance",
-      "source_url": "https://finance.yahoo.com",
-      "source_domain": "finance.yahoo.com",
-      "published_at": "2026-12-21T14:17:27+00:00",
-      "published_display": "21 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-12-21T14:17:27+00:00"
-        },
-        {
-          "name": "Barchart.com",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT05Dc3pQNVVDZWhXbXJnWlcyY1A5eHA2V1ZEMU5DRnBzcENHSjFLODVrVUtHanlJSTRzQWVXdXEzdGFnNi1ZRFFnaGt5TDRId1RDYlItTEItbkpXeW5XZDVVVGNJZlhYWm54T0xTY0VkNHpDWGNnVXlTbTFtSVFsLVRBRW5ORmxNckE1djNGWlRTYVhJSWVv?oc=5",
-          "domain": "barchart.com",
-          "published_at": "2026-12-21T14:17:27+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "dow outperforming stock"
-    },
-    {
       "id": "2d25231e5813f3c7b634",
       "company": "Quest Diagnostics",
       "title": "79-year-old female injured from fall at Quest Diagnostics, Setauket East Setauket NY",
@@ -841,6 +863,36 @@
       ],
       "coverage_count": 1,
       "event_signature": "accessed data discloses hackers health million patients sec that"
+    },
+    {
+      "id": "52c12f9a2af0aa74cfeb",
+      "company": "Quest Diagnostics",
+      "title": "Is Quest Diagnostics Stock Outperforming the Dow?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5",
+      "description": "Is Quest Diagnostics Stock Outperforming the Dow? Yahoo Finance",
+      "source": "Yahoo Finance",
+      "source_url": "https://finance.yahoo.com",
+      "source_domain": "finance.yahoo.com",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVF5U2ZpcjBoQktka3h5b1ZkQnBrWnMxNnc0VkswSFNUZTJ2ZDhvTE1fN1lUQnJQUmFicEFGT05rQXVMYzl4Qm1xTnpoSWl0T2R2LXFya0JlRENYMkJZbTJLRXl6cW5zaHhfcW1Hd2FKVC1nbFZfNTJLNWNOdUNGbWhNYzBHd2lGamg0ZEhQbUJYbEZpVGJncDZFZTdxSXlzaTZxWUs4d1hCdw?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-21T08:00:00+00:00"
+        },
+        {
+          "name": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT05Dc3pQNVVDZWhXbXJnWlcyY1A5eHA2V1ZEMU5DRnBzcENHSjFLODVrVUtHanlJSTRzQWVXdXEzdGFnNi1ZRFFnaGt5TDRId1RDYlItTEItbkpXeW5XZDVVVGNJZlhYWm54T0xTY0VkNHpDWGNnVXlTbTFtSVFsLVRBRW5ORmxNckE1djNGWlRTYVhJSWVv?oc=5",
+          "domain": "barchart.com",
+          "published_at": "2026-12-21T14:17:27+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "dow outperforming stock"
     },
     {
       "id": "1879e0703a94a4ab1094",
@@ -2157,6 +2209,30 @@
       "event_signature": "119 adds apple health lab nationwide testing"
     },
     {
+      "id": "d48d40af3780a1f27c0d",
+      "company": "Labcorp",
+      "title": "Which Healthcare Services Names Sit in a Tight Band: McKesson (NYSE:MCK), Labcorp or ResMed (NYSE:RMD)?",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkdYWXVncXN6LUJ6bjFqUG9TV2NTZVRQbXlkSU5KUG4xbHN0cHdrMkdRUUNMS1VWeVFfVEJ3QnpSYmwxYUFnaWhwQW1JSTliS2Q3X3lFZjJVWTBabEFyOExVaThJV0EzNnlUMHlNNHljU2wyX0sxMTl1UGM5MTkwSWhHeTNtT1IyWHo5NUUxc01BRDVBcVV5TExpd1ltUXFVc3lhQWFiby10cWN2Z3B5em5BXzZEdU9wQ3JTWnVUWW1lWDVsdHFPbm9BMVZHNlVzZnc?oc=5",
+      "description": "Which Healthcare Services Names Sit in a Tight Band: McKesson (NYSE:MCK), Labcorp (NYSE:LH) or ResMed (NYSE:RMD)? kalkine.ca",
+      "source": "kalkine.ca",
+      "source_url": "https://kalkine.ca",
+      "source_domain": "kalkine.ca",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkdYWXVncXN6LUJ6bjFqUG9TV2NTZVRQbXlkSU5KUG4xbHN0cHdrMkdRUUNMS1VWeVFfVEJ3QnpSYmwxYUFnaWhwQW1JSTliS2Q3X3lFZjJVWTBabEFyOExVaThJV0EzNnlUMHlNNHljU2wyX0sxMTl1UGM5MTkwSWhHeTNtT1IyWHo5NUUxc01BRDVBcVV5TExpd1ltUXFVc3lhQWFiby10cWN2Z3B5em5BXzZEdU9wQ3JTWnVUWW1lWDVsdHFPbm9BMVZHNlVzZnc?oc=5",
+          "domain": "kalkine.ca",
+          "published_at": "2026-12-15T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "band mck mckesson names resmed rmd services sit tight which"
+    },
+    {
       "id": "dbea3895f9765337cbfa",
       "company": "Quest Diagnostics",
       "title": "Legal Brief: Quest Diagnostics Pays $13 Million to Settle Allegations of Illegal Kickbacks",
@@ -2289,9 +2365,15 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclpMczc5UkZwZEN1WlNRSEZVZDRkSFBMWjVsZzBTMnRCT1MzWloya3MxdE12YVdNX1NLR2JaaHdRcjdXR0RpV3pHN3MwdzBNbE9VX3VHZ1BGSmF0RlY5YTZSQjVJU05EdGJhQzQxRW5nb0Q1SXJkNkFRWmg5TkhxczFFUzZXdTh5Mjc3bmQwYnlLZWlFZXFVYjByRmowX3l5d25EXzV1M1JOOWJ5eGRZ?oc=5",
           "domain": "finance.yahoo.com",
           "published_at": "2026-12-14T15:21:00+00:00"
+        },
+        {
+          "name": "Newswise",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUlYzTkw3UUwyY2tBZW9mckJlSG9jNFVFZGRmZUhsbDc1S0VUNlNJcFlSUHRqQTJ2TWdqM2F0dVZTV1hNQ3VfN0RkRDJoMC05WGl5RENkQVBNeDhiazk2bXU5XzBiTlRTYVJoMlBkOEtSTjV0Y2Q2Z2x5SFkwNHIyMWFtWmw2R1VVMmNjWkpWQ2V1REJ0d3BJOWxUV092dWFRcks3Z2F6dVYwLVRrdnRjUDJ6TlJ6MWpwMUtvVkF5aEFlQ1RMQktSdW9UbWdCM2hwWkFZOG1KWm05a2dUSGNqSdIB4AFBVV95cUxNUlYzTkw3UUwyY2tBZW9mckJlSG9jNFVFZGRmZUhsbDc1S0VUNlNJcFlSUHRqQTJ2TWdqM2F0dVZTV1hNQ3VfN0RkRDJoMC05WGl5RENkQVBNeDhiazk2bXU5XzBiTlRTYVJoMlBkOEtSTjV0Y2Q2Z2x5SFkwNHIyMWFtWmw2R1VVMmNjWkpWQ2V1REJ0d3BJOWxUV092dWFRcks3Z2F6dVYwLVRrdnRjUDJ6TlJ6MWpwMUtvVkF5aEFlQ1RMQktSdW9UbWdCM2hwWkFZOG1KWm05a2dUSGNqSQ?oc=5",
+          "domain": "newswise.com",
+          "published_at": "2026-12-14T15:35:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "acclinate cardiometabolic clinical collaboration patient recruitment support trials"
     },
     {
@@ -2365,30 +2447,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "approach chatgpt health openai plans prenatal recap teams testing weekly"
-    },
-    {
-      "id": "78479acaa317a805489e",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
-      "description": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ",
-      "source": "ROI-NJ",
-      "source_url": "https://www.roi-nj.com",
-      "source_domain": "roi-nj.com",
-      "published_at": "2026-12-14T10:52:48+00:00",
-      "published_display": "14 Dec 2026",
-      "category": "Partnership, M&A",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "ROI-NJ",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
-          "domain": "roi-nj.com",
-          "published_at": "2026-12-14T10:52:48+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "access chatgpt expand lab partners patient results scheduling"
     },
     {
       "id": "989b7d3db5946cd7bae1",
@@ -2473,6 +2531,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "access bio delve disease expand infectious metagenomic partner testing"
+    },
+    {
+      "id": "78479acaa317a805489e",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
+      "description": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ",
+      "source": "ROI-NJ",
+      "source_url": "https://www.roi-nj.com",
+      "source_domain": "roi-nj.com",
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "published_display": "14 Dec 2026",
+      "category": "Partnership, M&A",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "ROI-NJ",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEt6VjB5VXRTRVZYWDhRRHlVa3ltT09ucGxiZzJidXlhRFVRbjU5OUdyc0htVGE2SXRHaGxWWkUteEdEWXA1Sk9aMUtDVk5hZEFnNmV5N0t0SVAzT0FFeHNLVUU3UzlBTDN1TU9OampaWk9kY1Z2Q1RhRmN1TktMVHNHb3EyOE5SRC04UzllWnRoRXoxTDVPekFQRU52SWdyN0xqOFY2RGdnWUtLWFJKd1Y4aGFSOWtRNW5BeWJOX1Z1MnpOeS0zVGlsbWZhbzg?oc=5",
+          "domain": "roi-nj.com",
+          "published_at": "2026-12-14T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "access chatgpt expand lab partners patient results scheduling"
     },
     {
       "id": "f8cc24c710316d4bd239",
@@ -4137,30 +4219,6 @@
       "event_signature": "access early hbsag opens roche test"
     },
     {
-      "id": "ab82fee19888d767e237",
-      "company": "Labcorp",
-      "title": "Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnNqazR3VENSdnV1VHNNQWplUkc1QjJBY091WHdSWGFPcHZBTHZDNE50X2JPZGFCUW82cFJGOU5xMmhqT3JUZEZzUkNkN1pYMjlaVXBaZHl2Si1IaFEtQVlQMlFZUjdDZ3ZEdk5ZbHRnY2JMOFk4OFRHTG1ZQ0xwME5taFN2TWxhMlIxQmZ3b01XQ1F0TmpqenV6dU1SYlJUU0RMbEhxanlZUnVqUXY1cg?oc=5",
-      "description": "Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt Platform Times",
-      "source": "Platform Times",
-      "source_url": "https://platformtimes.com.ng",
-      "source_domain": "platformtimes.com.ng",
-      "published_at": "2026-12-07T18:50:24+00:00",
-      "published_display": "07 Dec 2026",
-      "category": "Product & Services",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Platform Times",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnNqazR3VENSdnV1VHNNQWplUkc1QjJBY091WHdSWGFPcHZBTHZDNE50X2JPZGFCUW82cFJGOU5xMmhqT3JUZEZzUkNkN1pYMjlaVXBaZHl2Si1IaFEtQVlQMlFZUjdDZ3ZEdk5ZbHRnY2JMOFk4OFRHTG1ZQ0xwME5taFN2TWxhMlIxQmZ3b01XQ1F0TmpqenV6dU1SYlJUU0RMbEhxanlZUnVqUXY1cg?oc=5",
-          "domain": "platformtimes.com.ng",
-          "published_at": "2026-12-07T18:50:24+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "alleged bills debt final giwa issues ita medical over scandal warning"
-    },
-    {
       "id": "bdd2cd0257f92e3d2e54",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock hits all-time high at 272.42 USD",
@@ -4195,6 +4253,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "272 all high hits stock time usd"
+    },
+    {
+      "id": "ab82fee19888d767e237",
+      "company": "Labcorp",
+      "title": "Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnNqazR3VENSdnV1VHNNQWplUkc1QjJBY091WHdSWGFPcHZBTHZDNE50X2JPZGFCUW82cFJGOU5xMmhqT3JUZEZzUkNkN1pYMjlaVXBaZHl2Si1IaFEtQVlQMlFZUjdDZ3ZEdk5ZbHRnY2JMOFk4OFRHTG1ZQ0xwME5taFN2TWxhMlIxQmZ3b01XQ1F0TmpqenV6dU1SYlJUU0RMbEhxanlZUnVqUXY1cg?oc=5",
+      "description": "Medical Bills Scandal: Labcorp Issues Final Warning Over Ita-Giwa’s Alleged US Debt Platform Times",
+      "source": "Platform Times",
+      "source_url": "https://platformtimes.com.ng",
+      "source_domain": "platformtimes.com.ng",
+      "published_at": "2026-12-07T08:00:00+00:00",
+      "published_display": "07 Dec 2026",
+      "category": "Product & Services",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Platform Times",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnNqazR3VENSdnV1VHNNQWplUkc1QjJBY091WHdSWGFPcHZBTHZDNE50X2JPZGFCUW82cFJGOU5xMmhqT3JUZEZzUkNkN1pYMjlaVXBaZHl2Si1IaFEtQVlQMlFZUjdDZ3ZEdk5ZbHRnY2JMOFk4OFRHTG1ZQ0xwME5taFN2TWxhMlIxQmZ3b01XQ1F0TmpqenV6dU1SYlJUU0RMbEhxanlZUnVqUXY1cg?oc=5",
+          "domain": "platformtimes.com.ng",
+          "published_at": "2026-12-07T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "alleged bills debt final giwa issues ita medical over scandal warning"
     },
     {
       "id": "1f175273b56052603c38",
@@ -13631,36 +13713,6 @@
       "event_signature": "can far how margins rebuild"
     },
     {
-      "id": "f71acb9fdf247d332889",
-      "company": "Labcorp",
-      "title": "Q2 Earnings Outperformers: Labcorp And The Rest Of The Testing & Diagnostics Services Stocks",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOWhCWHBTZzRxRmtLTGhvS014eS0tOUprQUpWU3JMczJVMWtzT0dvR1JIZ2NRVVBZbkR4M2ljYjBxMWJ3azh4dlhISXVPVU5pd1YwM2J6cS1Xamc0Wmp5WVBsN25zOHhnU05DTnc3NF9xS1A5Z2gzMDZxU29MLXhVZnc2cXktV1drUkxwVjRtNDFOY29wcGN5eXpYcjQ1eFRldDgtZUNoZW5kamctclRtZ21keFA4VzNNaF95RmktdDdVWWEzaXZWaUVkNURFcG5KaUw4X0l3ME1wR1RXTk9MTDNBbFgzMXprMmd1UTd3?oc=5",
-      "description": "Q2 Earnings Outperformers: Labcorp (NYSE:LH) And The Rest Of The Testing & Diagnostics Services Stocks Yahoo Finance",
-      "source": "StockStory",
-      "source_url": "https://stockstory.org",
-      "source_domain": "stockstory.org",
-      "published_at": "2026-10-14T07:00:00+00:00",
-      "published_display": "14 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "StockStory",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOWhCWHBTZzRxRmtLTGhvS014eS0tOUprQUpWU3JMczJVMWtzT0dvR1JIZ2NRVVBZbkR4M2ljYjBxMWJ3azh4dlhISXVPVU5pd1YwM2J6cS1Xamc0Wmp5WVBsN25zOHhnU05DTnc3NF9xS1A5Z2gzMDZxU29MLXhVZnc2cXktV1drUkxwVjRtNDFOY29wcGN5eXpYcjQ1eFRldDgtZUNoZW5kamctclRtZ21keFA4VzNNaF95RmktdDdVWWEzaXZWaUVkNURFcG5KaUw4X0l3ME1wR1RXTk9MTDNBbFgzMXprMmd1UTd3?oc=5",
-          "domain": "stockstory.org",
-          "published_at": "2026-10-14T07:00:00+00:00"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVLQ0VfQkdMZ0FfV2xZbzd6cU5LMERUQ0pfUWdaeW1NN29vY0xzcnRMd2M2R3Uwb2xBRm9oZW1pQzAxNUo0Z0g5U2VhOHV6YmJSUVlTSElBcmJaTXQxZzQwdmdSZzFpcnVnT05FV3NsVTVRRjVnOEJKV3RCM1AtaWJXTVI1MEF6bDRsVzZjVGZvTTBiNFNURnF6dHgzdGlh?oc=5",
-          "domain": "finance.yahoo.com",
-          "published_at": "2026-10-15T16:08:27+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "earnings outperformers rest services stocks testing"
-    },
-    {
       "id": "c4c6a9b86f4535b76d89",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics stock underperforms Wednesday when compared to competitors despite daily gains",
@@ -13833,6 +13885,36 @@
       ],
       "coverage_count": 2,
       "event_signature": "asia expand genomic invests pathology regional testing"
+    },
+    {
+      "id": "f71acb9fdf247d332889",
+      "company": "Labcorp",
+      "title": "Q2 Earnings Outperformers: Labcorp And The Rest Of The Testing & Diagnostics Services Stocks",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOWhCWHBTZzRxRmtLTGhvS014eS0tOUprQUpWU3JMczJVMWtzT0dvR1JIZ2NRVVBZbkR4M2ljYjBxMWJ3azh4dlhISXVPVU5pd1YwM2J6cS1Xamc0Wmp5WVBsN25zOHhnU05DTnc3NF9xS1A5Z2gzMDZxU29MLXhVZnc2cXktV1drUkxwVjRtNDFOY29wcGN5eXpYcjQ1eFRldDgtZUNoZW5kamctclRtZ21keFA4VzNNaF95RmktdDdVWWEzaXZWaUVkNURFcG5KaUw4X0l3ME1wR1RXTk9MTDNBbFgzMXprMmd1UTd3?oc=5",
+      "description": "Q2 Earnings Outperformers: Labcorp (NYSE:LH) And The Rest Of The Testing & Diagnostics Services Stocks Yahoo Finance",
+      "source": "StockStory",
+      "source_url": "https://stockstory.org",
+      "source_domain": "stockstory.org",
+      "published_at": "2026-10-14T07:00:00+00:00",
+      "published_display": "14 Oct 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "StockStory",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOWhCWHBTZzRxRmtLTGhvS014eS0tOUprQUpWU3JMczJVMWtzT0dvR1JIZ2NRVVBZbkR4M2ljYjBxMWJ3azh4dlhISXVPVU5pd1YwM2J6cS1Xamc0Wmp5WVBsN25zOHhnU05DTnc3NF9xS1A5Z2gzMDZxU29MLXhVZnc2cXktV1drUkxwVjRtNDFOY29wcGN5eXpYcjQ1eFRldDgtZUNoZW5kamctclRtZ21keFA4VzNNaF95RmktdDdVWWEzaXZWaUVkNURFcG5KaUw4X0l3ME1wR1RXTk9MTDNBbFgzMXprMmd1UTd3?oc=5",
+          "domain": "stockstory.org",
+          "published_at": "2026-10-14T07:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVLQ0VfQkdMZ0FfV2xZbzd6cU5LMERUQ0pfUWdaeW1NN29vY0xzcnRMd2M2R3Uwb2xBRm9oZW1pQzAxNUo0Z0g5U2VhOHV6YmJSUVlTSElBcmJaTXQxZzQwdmdSZzFpcnVnT05FV3NsVTVRRjVnOEJKV3RCM1AtaWJXTVI1MEF6bDRsVzZjVGZvTTBiNFNURnF6dHgzdGlh?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-10-15T16:08:27+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "earnings outperformers rest services stocks testing"
     },
     {
       "id": "bcb6c6d277ea111e38e6",
@@ -15039,84 +15121,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "diagnostic facility open southaven"
-    },
-    {
-      "id": "640d7786d2461333b199",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics’ Haystack MRD shows efficacy in colorectal cancer detection",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdGtBdWFnYXV4OHVEWklHRm9ibnNMSFJka08zWk44RmJfaGt5UHlJY0k2Z0c5MmxOTVBwajdBZUVYajdqNXFpRlZnUlVyc1JzZ1ZjVk5NZWh6NV82aXhiLU1PWTR5cGFaTUx2UnlMWnVneXhUUzNGN0FQWXhJYm5tMlU5QU85TFlDbGEweHJKVlNDeVVVbmV0SldSaG1ZT2ZxVEVqS3VYazJqYmJIN2FrQ3F0MmY3X0VVMDdpN2R5X09zNkctUEhSRi1VLTdHUWN0N0VJTUZWS3JvQWpHVXhmWjBaTVJ5QXE5Q1N4RnZ6NTk3aUlLNXhZWlJETk1SVWtmbGt3?oc=5",
-      "description": "Quest Diagnostics’ Haystack MRD shows efficacy in colorectal cancer detection TipRanks",
-      "source": "TipRanks",
-      "source_url": "https://www.tipranks.com",
-      "source_domain": "tipranks.com",
-      "published_at": "2026-10-01T17:49:50+00:00",
-      "published_display": "01 Oct 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdGtBdWFnYXV4OHVEWklHRm9ibnNMSFJka08zWk44RmJfaGt5UHlJY0k2Z0c5MmxOTVBwajdBZUVYajdqNXFpRlZnUlVyc1JzZ1ZjVk5NZWh6NV82aXhiLU1PWTR5cGFaTUx2UnlMWnVneXhUUzNGN0FQWXhJYm5tMlU5QU85TFlDbGEweHJKVlNDeVVVbmV0SldSaG1ZT2ZxVEVqS3VYazJqYmJIN2FrQ3F0MmY3X0VVMDdpN2R5X09zNkctUEhSRi1VLTdHUWN0N0VJTUZWS3JvQWpHVXhmWjBaTVJ5QXE5Q1N4RnZ6NTk3aUlLNXhZWlJETk1SVWtmbGt3?oc=5",
-          "domain": "tipranks.com",
-          "published_at": "2026-10-01T17:49:50+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "cancer colorectal detection efficacy haystack mrd shows"
-    },
-    {
-      "id": "67b952286720b5fd0c66",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Highlights Haystack MRD Test Accuracy in Colorectal Cancer Trials",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNE9VcjJxaW5WVnhmZTlIblUyZzJFZmw2RnlHQjZqVDViWmQya0x0bW5BR2NtMVBBVjVDV09uZnQ5SEJqbGFEcVBFVldqRWNxQVd5Mk1WVnBvcmtGZHlMMlpzYV9MT3BzTFZWUXJQWUdaTmZuUnMzcHFwNy0tTTEzUzgwcC1mbUZ3YXdpR3J3VjlqNUwwYVRTYWZ4SkxJNWl1ZGNtekVkeG85dVJQbUllSFhkZDJiRGJMblRiLXBDaTI3MzBI?oc=5",
-      "description": "Quest Diagnostics (DGX) Highlights Haystack MRD Test Accuracy in Colorectal Cancer Trials gurufocus.com",
-      "source": "GuruFocus",
-      "source_url": "https://www.gurufocus.com",
-      "source_domain": "gurufocus.com",
-      "published_at": "2026-10-01T14:03:24+00:00",
-      "published_display": "01 Oct 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNE9VcjJxaW5WVnhmZTlIblUyZzJFZmw2RnlHQjZqVDViWmQya0x0bW5BR2NtMVBBVjVDV09uZnQ5SEJqbGFEcVBFVldqRWNxQVd5Mk1WVnBvcmtGZHlMMlpzYV9MT3BzTFZWUXJQWUdaTmZuUnMzcHFwNy0tTTEzUzgwcC1mbUZ3YXdpR3J3VjlqNUwwYVRTYWZ4SkxJNWl1ZGNtekVkeG85dVJQbUllSFhkZDJiRGJMblRiLXBDaTI3MzBI?oc=5",
-          "domain": "gurufocus.com",
-          "published_at": "2026-10-01T14:03:24+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "accuracy cancer colorectal haystack highlights mrd test trials"
-    },
-    {
-      "id": "5437036cf7acc46fe7d6",
-      "company": "Labcorp",
-      "title": "Labcorp Q2 2026 Earnings Call Transcript",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWnZMZVhibGZXOFYxZ2xlYi1OSTRpOFRsaHB6R002eXUtRmJuWVFTRkZJTnZlVjRFdTVacVZpdnVEYlVibTRrZ0UxUmlENlZLc2lCbjNZUG5LWlJhSVhLcElucks3VXNqUC1MMmZlRnJkcV9neXhfc2RYZ3k?oc=5",
-      "description": "Labcorp Holdings (LH) Q2 2026 Earnings Call Transcript fortune.com",
-      "source": "Fortune",
-      "source_url": "https://fortune.com",
-      "source_domain": "fortune.com",
-      "published_at": "2026-10-01T12:00:34+00:00",
-      "published_display": "01 Oct 2026",
-      "category": "Financials",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xWnZMZVhibGZXOFYxZ2xlYi1OSTRpOFRsaHB6R002eXUtRmJuWVFTRkZJTnZlVjRFdTVacVZpdnVEYlVibTRrZ0UxUmlENlZLc2lCbjNZUG5LWlJhSVhLcElucks3VXNqUC1MMmZlRnJkcV9neXhfc2RYZ3k?oc=5",
-          "domain": "fortune.com",
-          "published_at": "2026-10-01T12:00:34+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 call earnings transcript"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 46,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-30T18:17:00+05:30",
-  "next_update_display": "30 Dec 2026, 6:17 PM IST",
+  "next_update_at": "2026-12-31T06:17:00+05:30",
+  "next_update_display": "31 Dec 2026, 6:17 AM IST",
   "display_timezone": "IST"
 }

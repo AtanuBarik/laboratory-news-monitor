@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T14:04:15.110125+05:30",
-  "generated_at_display": "30 Dec 2026, 2:04 PM IST",
+  "generated_at": "2026-12-31T01:25:36.032027+05:30",
+  "generated_at_display": "31 Dec 2026, 1:25 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
@@ -133,7 +133,7 @@
       "published_at": "2026-12-14T15:21:00+00:00",
       "published_display": "14 Dec 2026",
       "official_source": false,
-      "coverage_count": 3,
+      "coverage_count": 4,
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM2lqNVNJOW5DRkhsUUp1cFc2dnB2bjdUcDlFQm5pRkpXLUkxNm1ZdHBQMktpaGRRUTBBZWhDLWVUSFRxVlJYZ1NTVUV6OTV0X0FGTHRzbWlxVFphY19VOUtEeXl4dXVlVEpkSWpYWjB6d0FLQ0JnUFBoRVd5WmxPMEhXR0FMU01tRk1sMzlWbnduR1JLYTlwYzVFa2tPZW1vUEJwMmMtYmRQcFVwckwtdjV2TTdiYzZLTGh4Zm5nYTRpMTNLTjhuQlpXYWVSUkZfZ3dpN3pEVm1BWVdUUlI1azF5N0VtOElwRkR4enNzc3ZjVlBqa1p0cUFJSzBFZw?oc=5",
       "sources": [
         {
@@ -147,6 +147,10 @@
         {
           "name": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNclpMczc5UkZwZEN1WlNRSEZVZDRkSFBMWjVsZzBTMnRCT1MzWloya3MxdE12YVdNX1NLR2JaaHdRcjdXR0RpV3pHN3MwdzBNbE9VX3VHZ1BGSmF0RlY5YTZSQjVJU05EdGJhQzQxRW5nb0Q1SXJkNkFRWmg5TkhxczFFUzZXdTh5Mjc3bmQwYnlLZWlFZXFVYjByRmowX3l5d25EXzV1M1JOOWJ5eGRZ?oc=5"
+        },
+        {
+          "name": "Newswise",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUlYzTkw3UUwyY2tBZW9mckJlSG9jNFVFZGRmZUhsbDc1S0VUNlNJcFlSUHRqQTJ2TWdqM2F0dVZTV1hNQ3VfN0RkRDJoMC05WGl5RENkQVBNeDhiazk2bXU5XzBiTlRTYVJoMlBkOEtSTjV0Y2Q2Z2x5SFkwNHIyMWFtWmw2R1VVMmNjWkpWQ2V1REJ0d3BJOWxUV092dWFRcks3Z2F6dVYwLVRrdnRjUDJ6TlJ6MWpwMUtvVkF5aEFlQ1RMQktSdW9UbWdCM2hwWkFZOG1KWm05a2dUSGNqSdIB4AFBVV95cUxNUlYzTkw3UUwyY2tBZW9mckJlSG9jNFVFZGRmZUhsbDc1S0VUNlNJcFlSUHRqQTJ2TWdqM2F0dVZTV1hNQ3VfN0RkRDJoMC05WGl5RENkQVBNeDhiazk2bXU5XzBiTlRTYVJoMlBkOEtSTjV0Y2Q2Z2x5SFkwNHIyMWFtWmw2R1VVMmNjWkpWQ2V1REJ0d3BJOWxUV092dWFRcks3Z2F6dVYwLVRrdnRjUDJ6TlJ6MWpwMUtvVkF5aEFlQ1RMQktSdW9UbWdCM2hwWkFZOG1KWm05a2dUSGNqSQ?oc=5"
         }
       ]
     },
@@ -195,7 +199,7 @@
       "title": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling",
       "source": "ROI-NJ",
       "description": "Quest Diagnostics partners with ChatGPT to expand access to lab results and patient scheduling ROI-NJ",
-      "published_at": "2026-12-14T10:52:48+00:00",
+      "published_at": "2026-12-14T08:00:00+00:00",
       "published_display": "14 Dec 2026",
       "official_source": false,
       "coverage_count": 1,
