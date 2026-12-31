@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T01:25:30.812948+05:30",
-  "generated_at_display": "31 Dec 2026, 1:25 AM IST",
+  "generated_at": "2026-12-31T12:56:07.763511+05:30",
+  "generated_at_display": "31 Dec 2026, 12:56 PM IST",
   "item_count": 496,
-  "raw_relevant_item_count": 654,
-  "duplicates_merged": 112,
+  "raw_relevant_item_count": 655,
+  "duplicates_merged": 117,
   "failures": [],
   "items": [
     {
@@ -29,6 +29,54 @@
       ],
       "coverage_count": 1,
       "event_signature": "2026 bioreference guidance health heavy opk opko quarter results sale stock third volume"
+    },
+    {
+      "id": "cdb4e268bfa549646eb5",
+      "company": "Quest Diagnostics",
+      "title": "N88QD - Pilatus PC-12/45 - Quest Diagnostics",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQdjRWQzdqY0ZIQ3dBazZGVGtuUTVNcWQ5Q3ZtaHZHbDV5a2k5akQ1ZnVQSHJ5aXYtWml3RjAxdWRxOENsbDI1VXZRYUppdy1RZzhDblYxMDJhSDlGQ0E?oc=5",
+      "description": "N88QD - Pilatus PC-12/45 - Quest Diagnostics Flightradar24",
+      "source": "Flightradar24",
+      "source_url": "https://www.flightradar24.com",
+      "source_domain": "flightradar24.com",
+      "published_at": "2026-12-30T14:19:27+00:00",
+      "published_display": "30 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Flightradar24",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQdjRWQzdqY0ZIQ3dBazZGVGtuUTVNcWQ5Q3ZtaHZHbDV5a2k5akQ1ZnVQSHJ5aXYtWml3RjAxdWRxOENsbDI1VXZRYUppdy1RZzhDblYxMDJhSDlGQ0E?oc=5",
+          "domain": "flightradar24.com",
+          "published_at": "2026-12-30T14:19:27+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "n88qd pilatus"
+    },
+    {
+      "id": "081720e90d8b76abdbda",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics (GEM) Statistics – EURONEXT:1QDX",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUtDaW9mLTFicFkzYm1SSTRVT3JrZ1lFOHdxcmd5SldIUC12TDZPZVlVSVktdm9MLU9hUzRPS2x0anNsZ1NuVVV5MHgtX0p1d0VETXNxRXRhVEQ4OUMxLWIxNEJuMzhMck9weW9GWHlteXJORF82c2JFSmxrMTFCRWlYd0k3eDgza2lB?oc=5",
+      "description": "Quest Diagnostics Incorporated (GEM) Statistics – EURONEXT:1QDX TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-30T10:42:35+00:00",
+      "published_display": "30 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMUtDaW9mLTFicFkzYm1SSTRVT3JrZ1lFOHdxcmd5SldIUC12TDZPZVlVSVktdm9MLU9hUzRPS2x0anNsZ1NuVVV5MHgtX0p1d0VETXNxRXRhVEQ4OUMxLWIxNEJuMzhMck9weW9GWHlteXJORF82c2JFSmxrMTFCRWlYd0k3eDgza2lB?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-30T10:42:35+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "1qdx euronext gem statistics"
     },
     {
       "id": "9cb76b038d90660faaca",
@@ -145,9 +193,15 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1ZtOUpFSkZpcUp5bGhISkpVczV1WkhtUHc1VHh3ZEtDbGJZeGVjYThfb1pZSEhFNzRHT25PYVlqZ3dpcC14VTQxM2hnaldzTkw0S3dndVdaN2FvV3JTajUtRnd3Qm1kWHN5dExLb1lOTXpIbEY1WGVVdkJWcWpXZnRRckl4amhPb28yU2hyMno3MDV1MWFLWmRKVjhmMmFMYThwNmExbkEtTGoxMHppZno0S28?oc=5",
           "domain": "breitbart.com",
           "published_at": "2026-12-27T22:01:00+00:00"
+        },
+        {
+          "name": "Digital Boom",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdWI3SHBFNVQ5UFc4Y3lVa3pGdUdOWWI0c3k3RXJ6TnJkS2V4elQxM2hLcFpfUjdXSlFBTTNwcjhjOURuTWJXaUJPa2FHbTVLOWZObEJsTU1kWWtrVjB3bnhjQm1fSTV3WEpjTg?oc=5",
+          "domain": "adigitalboom.com",
+          "published_at": "2026-12-29T10:00:56+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "breach data exposed information million patients"
     },
     {
@@ -709,30 +763,6 @@
       "event_signature": "compared competitors monday stock underperforms when"
     },
     {
-      "id": "a9a2a1ab56ad7800093f",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
-      "description": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people The Record from Recorded Future News",
-      "source": "The Record from Recorded Future News",
-      "source_url": "https://therecord.media",
-      "source_domain": "therecord.media",
-      "published_at": "2026-12-21T16:11:03+00:00",
-      "published_display": "21 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "The Record from Recorded Future News",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
-          "domain": "therecord.media",
-          "published_at": "2026-12-21T16:11:03+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "affects cyberattack data million more people stolen than"
-    },
-    {
       "id": "6d41439ef5f918fd665f",
       "company": "Sonic Healthcare",
       "title": "Sonic Healthcare UK commissions new pathology testing and sample processing hub",
@@ -893,6 +923,30 @@
       ],
       "coverage_count": 2,
       "event_signature": "dow outperforming stock"
+    },
+    {
+      "id": "a9a2a1ab56ad7800093f",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
+      "description": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people The Record from Recorded Future News",
+      "source": "The Record from Recorded Future News",
+      "source_url": "https://therecord.media",
+      "source_domain": "therecord.media",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The Record from Recorded Future News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xM0dTMHBjc1Z6OTRCYmE5RDRHZmpmZWlCU0I0ZEZRVjctNVpsS0FlT2x2ekFoWWFhWkdYSlc5b0ZHd2o2clN0TUUwbXprU2dER29kYUJRSVlBbU4yelQ4?oc=5",
+          "domain": "therecord.media",
+          "published_at": "2026-12-21T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "affects cyberattack data million more people stolen than"
     },
     {
       "id": "1879e0703a94a4ab1094",
@@ -15067,66 +15121,12 @@
       ],
       "coverage_count": 1,
       "event_signature": "backed breakout rating setup technical"
-    },
-    {
-      "id": "0ed5f8f37d0851e15131",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics stock after-hours at EUR 207.45, last at Lang & Schwarz on October 2, 2026",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMUN5WUVJOTh3MnEweUJGS0luMFYyakF3SG04cFlOTHRkaTI3N3U4UjBfZ2N4QVBlUkhSSDdHLUZ0cmVIclV0NE1NaVpBTFhWWDBIUEFNTHBEX2NmQ2ltejhuaHJDOG9vZzJXdjJaNjJhNHVBNEdxWElsSUFJSVR5VHEwcjNTeFJuOHJZUkpoazE1Ny15U3NnaWRITklnblhTc1pmZ1VDQnh6VmxVUnhPODRmczJyTjZmZXlPTzYyUXVyVnQzWklTOHdKbk1uUE9TRDVvSWd0bHl5bGJNUWFaX0FmVVhtQQ?oc=5",
-      "description": "Quest Diagnostics stock after-hours at EUR 207.45, last at Lang & Schwarz on October 2, 2026 ad-hoc-news.de",
-      "source": "AD HOC NEWS",
-      "source_url": "https://www.ad-hoc-news.de",
-      "source_domain": "ad-hoc-news.de",
-      "published_at": "2026-10-02T07:00:00+00:00",
-      "published_display": "02 Oct 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMUN5WUVJOTh3MnEweUJGS0luMFYyakF3SG04cFlOTHRkaTI3N3U4UjBfZ2N4QVBlUkhSSDdHLUZ0cmVIclV0NE1NaVpBTFhWWDBIUEFNTHBEX2NmQ2ltejhuaHJDOG9vZzJXdjJaNjJhNHVBNEdxWElsSUFJSVR5VHEwcjNTeFJuOHJZUkpoazE1Ny15U3NnaWRITklnblhTc1pmZ1VDQnh6VmxVUnhPODRmczJyTjZmZXlPTzYyUXVyVnQzWklTOHdKbk1uUE9TRDVvSWd0bHl5bGJNUWFaX0FmVVhtQQ?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-10-02T07:00:00+00:00"
-        },
-        {
-          "name": "AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWsycWNmNG5ibGYtNmFJU1lCMWotRW1Xbk4zM0JqeHlNZzB6NXluRENUZk5iY3NDdm5jRDE3aEN4LTRTV1NpbkF0elFUYy1mMmhMR3pXbmQ3LXgzdFZacFR3S1Z2TUFudlpqdi1HZWZFaTJpSDR2NXRTQ183alJuTGl3emJvaUlfUVJVXzhXRDN1OFVhZk1QOE9sUzYtd1VjZnlGbWkwWFZBWGVm?oc=5",
-          "domain": "ad-hoc-news.de",
-          "published_at": "2026-10-02T19:52:49+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "2026 207 after eur hours lang last october schwarz stock"
-    },
-    {
-      "id": "7434e119ed9017f487f0",
-      "company": "Mayo Clinic Laboratories",
-      "title": "Mayo Clinic Laboratories to Open Diagnostic Facility in Southaven",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDlqbVVmLWgzcTdJUGptdm9iNmVZeHlJSF9OcHFsUGNvR3J3ZHAzR3ZmMGNsbmpJLW1wMHlPUDN5NlRGUWVJSUxGUHJFYlk0ZWZ2Y0dKSGFiQWNJbTd6dnhETmg5Vzhob0RCeUh6TGZEZktsdEtrOEtJME10YXJtQzNwMjFGeXI4OEpzZnUzd1lLdDZjZkxmSE1kS1o?oc=5",
-      "description": "Mayo Clinic Laboratories to Open Diagnostic Facility in Southaven Mississippi Business Journal",
-      "source": "Mississippi Business Journal",
-      "source_url": "https://msbusinessjournal.com",
-      "source_domain": "msbusinessjournal.com",
-      "published_at": "2026-10-02T06:16:22+00:00",
-      "published_display": "02 Oct 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Mississippi Business Journal",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDlqbVVmLWgzcTdJUGptdm9iNmVZeHlJSF9OcHFsUGNvR3J3ZHAzR3ZmMGNsbmpJLW1wMHlPUDN5NlRGUWVJSUxGUHJFYlk0ZWZ2Y0dKSGFiQWNJbTd6dnhETmg5Vzhob0RCeUh6TGZEZktsdEtrOEtJME10YXJtQzNwMjFGeXI4OEpzZnUzd1lLdDZjZkxmSE1kS1o?oc=5",
-          "domain": "msbusinessjournal.com",
-          "published_at": "2026-10-02T06:16:22+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "diagnostic facility open southaven"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 42,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2026-12-31T06:17:00+05:30",
-  "next_update_display": "31 Dec 2026, 6:17 AM IST",
+  "next_update_at": "2026-12-31T18:17:00+05:30",
+  "next_update_display": "31 Dec 2026, 6:17 PM IST",
   "display_timezone": "IST"
 }

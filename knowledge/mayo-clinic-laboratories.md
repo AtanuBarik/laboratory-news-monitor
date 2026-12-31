@@ -1,7 +1,7 @@
 # Mayo Clinic Laboratories News
 
-- **Repository generated:** 31 Dec 2026, 1:25 AM IST
-- **Distinct events in this file:** 3
+- **Repository generated:** 31 Dec 2026, 12:56 PM IST
+- **Distinct events in this file:** 2
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
 
@@ -29,15 +29,3 @@
   - The Sun Malaysia: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeFlLR2QwSTg3TnlYS0JpYnlXTjFwa2VKalRXaGYwcFI4MGJ5Zl9nNU9SV09IckRHNDFKLURNSmNjWmIyd0I3d292SUgzSEZLQlVKalFUZlhVT2FZYXpzSVVSMnpLSDlJSTB4WkZseHRjdmJBTnhnQmRnZldwa3Z1YnlJTGFzV1RHRnJUNk55NnVWbDZSb19WTnQ1TEQ4QmQ0cDVSeXJCMDIxUlFEclpqblktY3dPSjdzTGlSbDFaVTI5N0RuZGdKRlBrbm9lVFdsS0VIX2ZCb3JjRUJJZS05aERjZnRnZXVmZVE?oc=5
 
 **Feed description:** Mayo Clinic Laboratories Invests in Pathology Asia Holdings and LifeStrands Genomics to Advance Diagnostics and Precision Medicine The Sun Malaysia
-
-## 3. Mayo Clinic Laboratories to Open Diagnostic Facility in Southaven
-
-- **Company:** Mayo Clinic Laboratories
-- **Publication date:** 02 Oct 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Mississippi Business Journal: https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDlqbVVmLWgzcTdJUGptdm9iNmVZeHlJSF9OcHFsUGNvR3J3ZHAzR3ZmMGNsbmpJLW1wMHlPUDN5NlRGUWVJSUxGUHJFYlk0ZWZ2Y0dKSGFiQWNJbTd6dnhETmg5Vzhob0RCeUh6TGZEZktsdEtrOEtJME10YXJtQzNwMjFGeXI4OEpzZnUzd1lLdDZjZkxmSE1kS1o?oc=5
-
-**Feed description:** Mayo Clinic Laboratories to Open Diagnostic Facility in Southaven Mississippi Business Journal
