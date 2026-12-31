@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T14:02:35.426181+05:30",
-  "generated_at_display": "31 Dec 2026, 2:02 PM IST",
+  "generated_at": "2027-01-01T01:45:00.323981+05:30",
+  "generated_at_display": "01 Jan 2027, 1:45 AM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 495,
+  "remaining_unsummarized_count": 496,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -82,25 +82,25 @@
       ]
     },
     {
-      "id": "f187c6c5687e452eec94",
+      "id": "42aaace74ac20349da98",
       "company": "Labcorp",
       "category": "Partnership, M&A",
       "title": "Ballad Health, Labcorp expand partnership to enhance laboratory services",
       "source": "Elizabethton Star",
       "description": "Ballad Health, Labcorp expand partnership to enhance laboratory services Elizabethton Star",
-      "published_at": "2026-12-17T14:04:52+00:00",
+      "published_at": "2026-12-17T08:00:00+00:00",
       "published_display": "17 Dec 2026",
       "official_source": false,
       "coverage_count": 2,
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjB0U2F3TTl1WjZ5UE1Qak5TMkQ3VGUtZEVoREpNaUlJZG40TU1VOU9iVHViaTA0WUdxWU1fcmxtTlJyM3c0WGVSdTNyM3JrMlVGQTQzbTJUR0VVMTZLQm1zbFBoWVdDLVpiVzdZeFU0bnhWMnlMeXNRQ0xjdzhyR2dybG1ZVmptSTBXNlVlUkQ0eDRTOU9VU2RnMldrTWNXcVhLVl8xMXNHVUpuN2NpVkZoXzJaZWNYLWFmUXktQ3hfckdNQndoN3hLendFc0RxSlNvVjA0aE9WclFqYjlYZVoxRE8tZnFvenNEaUJ4UFZQVU9aRU41NVNacmFqQTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5",
       "sources": [
         {
           "name": "Elizabethton Star",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjB0U2F3TTl1WjZ5UE1Qak5TMkQ3VGUtZEVoREpNaUlJZG40TU1VOU9iVHViaTA0WUdxWU1fcmxtTlJyM3c0WGVSdTNyM3JrMlVGQTQzbTJUR0VVMTZLQm1zbFBoWVdDLVpiVzdZeFU0bnhWMnlMeXNRQ0xjdzhyR2dybG1ZVmptSTBXNlVlUkQ0eDRTOU9VU2RnMldrTWNXcVhLVl8xMXNHVUpuN2NpVkZoXzJaZWNYLWFmUXktQ3hfckdNQndoN3hLendFc0RxSlNvVjA0aE9WclFqYjlYZVoxRE8tZnFvenNEaUJ4UFZQVU9aRU41NVNacmFqQTg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5"
         },
         {
           "name": "Elizabethton Star",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEViYVJLclNuQlozQ3VkdEY3UTNSNktyalZDLU1DWFUxOFVuamNjeHR2QmNNWWFVbnpucTFFblRqVEtnVWd3SHd0QjlLM1Z5dnFMTWxGdUtWMUZTQ21tczFYMk4yTVFnQmE1YkpBUV83aWZqYmlQX1M5bFhhOVk5YTNLVHZ3bl81d2V1NXlJdnJHSlZmYjExVmhUaGxleG0wQTk4ek82V0RaU3Vw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdjB0U2F3TTl1WjZ5UE1Qak5TMkQ3VGUtZEVoREpNaUlJZG40TU1VOU9iVHViaTA0WUdxWU1fcmxtTlJyM3c0WGVSdTNyM3JrMlVGQTQzbTJUR0VVMTZLQm1zbFBoWVdDLVpiVzdZeFU0bnhWMnlMeXNRQ0xjdzhyR2dybG1ZVmptSTBXNlVlUkQ0eDRTOU9VU2RnMldrTWNXcVhLVl8xMXNHVUpuN2NpVkZoXzJaZWNYLWFmUXktQ3hfckdNQndoN3hLendFc0RxSlNvVjA0aE9WclFqYjlYZVoxRE8tZnFvenNEaUJ4UFZQVU9aRU41NVNacmFqQTg?oc=5"
         }
       ]
     },
