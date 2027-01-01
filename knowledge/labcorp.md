@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 01 Jan 2027, 1:44 AM IST
+- **Repository generated:** 01 Jan 2027, 1:10 PM IST
 - **Distinct events in this file:** 155
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -301,7 +301,7 @@
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Product & Services
-- **Coverage count:** 6
+- **Coverage count:** 7
 - **Official source involved:** No
 - **Sources:**
   - Nasdaq: https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5
@@ -310,8 +310,9 @@
   - Wisevoter: https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWwtRTVHSDgzN2Rrek1ySGdkR3BBSlBjXzhXTWd4VktHUHZiampZWmRDQjdzMmwtS3dNUUxqOGh0cFRrMGVpTmRLTFNSdVZOdHZuZ3ltMklOcVZkZWtfR3d5SXI1QUJWV2gwdkRKMzVYdy13WEt5OEl2TU55akxjWUJpU1N5c2pDZmc3Y0k3d0dJX0ZoYlE?oc=5
   - Morningstar: https://news.google.com/rss/articles/CBMijAJBVV95cUxPWV9RM2VETVBQTDQtbjQ2WmlTY2UtbXVWS3NNbmIycnhUUXl6OWQzX004THFVT1Z2RlFZVmZ6UTljWEVVVi11M0QxOGoxTXdYdVlDZXNJbWRabmRmUEhNVVBTLXdZY0hTS2ZZQkNrX3FZQ0RyeEtxdjR6RFlXRHFZXzhncmdEWkFvZTZTV2NkN2JGeUdXZjk1Z3VxblA4S3BQTkNPRFlkLW5WQ0NjdGpOQVRycGZCSWhQUlpqS3lCZXJJalh4M05Ha29JTTlxdlBDNWpqMm0wTGRWWTB4TWdqbDRRODFYZWRTRGVreVNIZzg4eG4weW5CSjQ0UFA2YWRVZW9iVm13ZnFvOTJI?oc=5
   - TMCnet: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZm5rN0lIZDV0WDBIZ1BGZ1RBdHRkSi1TOTdXdXNSWndNeVRfaEFuM0ZMcTNDZXJBdXltV09uYURSaHU4cUxsaFJ2VHhBLXdXOG9HY2NseXNDel9acUR5SW9RdEM?oc=5
+  - Yahoo Finance: https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2ZqWlcwbmc5V0tfamtNb0FQalpfYTVNN3AyVmdpQTRUajBaQnNwc1h4ZGREY3JReGRaSUpiZ3dISjlhaHl0SEJaYWkyZWF2WkxzNmpHQWV0YTNOV2EwaFFKOFEyM0Q4SGNjaVhoYnVfUWpLMjZ5elRrRGtQUzdILVlKSzc5Z2FTWG5iMXZZbjZyeEd4NEwtamM2bG1oSm5hVUt3OFNn?oc=5
 
-**Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire
+**Feed description:** Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents Yahoo Finance
 
 ## 25. Labcorp to Commercialize Non-Invasive Fetal Exome Sequencing Test
 
@@ -330,12 +331,13 @@
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Partnership, M&A
-- **Coverage count:** 3
+- **Coverage count:** 4
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance: https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5
   - StreetInsider: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5
   - BioSpace: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZW44RS0teEREN19ETmlOS3hSV0pMOS1zQXJCeG5rWEFLMVMxaHg4Vnlhdk1Pb2llSWZuNWstdzFpV21zQkRvTFp3cVJxMWdxY1l1b20tU2FkMG1CSlNhbExoQXFFNGhrNnNQV0hsU0MySXpDTXo0eFBHdzZWcG1veWViZjdBc1BCdDNiaVliT1E5S1JsLUN0eE5Ic09Wck9aal9OOUdWdldKU0tDZHQyU3JJR2xjTndabHAxcjF2eC0yRjdMUVpvNDVGT2VHc0xjbE1sVURGS0lXV1FWM3c?oc=5
+  - PR Newswire: https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcWZjWi1TS2V2YlY3YWdRWXpXeXNkNi1PcVY3QXIybk03Q1pfeXAxdG9jbF9qZkNLZ0dEU0NCcVphSUdEakdMdUd1RlU2Z0Z0Nm1jbkZrOFAxazJ2VHdTQ2dsQlFjNGIyc1ZqMHlncFFBQVlVd1hJMXNNLTFZc2owSzhFUjBYMXhVX1d2dXoxRXNsYmNTR0ZIY3hqYWlOa3poS1VlX0kteFEyelNnRTFmS3dNNGE1dmdBZGZfVVFGb2JoRWU3cGIwNzRESWV0VWtZZE1SOGRXVkl1bUZWY295b2pzaVF1SkFlWjc0RGhRM0FPdw?oc=5
 
 **Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
 

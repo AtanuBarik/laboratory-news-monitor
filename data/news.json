@@ -1,11 +1,35 @@
 {
-  "generated_at": "2027-01-01T01:44:55.573176+05:30",
-  "generated_at_display": "01 Jan 2027, 1:44 AM IST",
-  "item_count": 497,
-  "raw_relevant_item_count": 654,
+  "generated_at": "2027-01-01T13:10:59.064032+05:30",
+  "generated_at_display": "01 Jan 2027, 1:10 PM IST",
+  "item_count": 499,
+  "raw_relevant_item_count": 657,
   "duplicates_merged": 116,
   "failures": [],
   "items": [
+    {
+      "id": "6dccc1b8d69db63a099a",
+      "company": "Quest Diagnostics",
+      "title": "Form 424B5 Quest Diagnostics orporated For: 31 December By Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHV3amNuN2xSdHhyM0VBRVpaQ0ktYVR1NjlnUl9lZUwtNkl2OGVaNWhLSHhXcjhzdmZUOVhkdkgzc1c2VWJzUVJXOTZIX0tOTEp6OURkZHNFUU5nTm55a0hHV21IZ2NuUHJIZmhiTlVvTEdWaHN2bjByaVNrSnByT1g5ZEtfQThWV0Fra2x5QUlsMVpXamx2THFjU0pnaVNyMHpCUC1wZGFKUUVUMF9WNDg4S2tjdw?oc=5",
+      "description": "Form 424B5 Quest Diagnostics orporated For: 31 December By Investing.com Investing.com UK",
+      "source": "Investing.com UK",
+      "source_url": "https://uk.investing.com",
+      "source_domain": "uk.investing.com",
+      "published_at": "2026-12-31T21:32:00+00:00",
+      "published_display": "31 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Investing.com UK",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHV3amNuN2xSdHhyM0VBRVpaQ0ktYVR1NjlnUl9lZUwtNkl2OGVaNWhLSHhXcjhzdmZUOVhkdkgzc1c2VWJzUVJXOTZIX0tOTEp6OURkZHNFUU5nTm55a0hHV21IZ2NuUHJIZmhiTlVvTEdWaHN2bjByaVNrSnByT1g5ZEtfQThWV0Fra2x5QUlsMVpXamx2THFjU0pnaVNyMHpCUC1wZGFKUUVUMF9WNDg4S2tjdw?oc=5",
+          "domain": "uk.investing.com",
+          "published_at": "2026-12-31T21:32:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "424b5 com december form investing orporated"
+    },
     {
       "id": "8cb7f633e6e409f6f3a1",
       "company": "Quest Diagnostics",
@@ -107,6 +131,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "n88qd pilatus"
+    },
+    {
+      "id": "2afdb54a19ab4004a408",
+      "company": "Quest Diagnostics",
+      "title": "More than 200K Texans affected by Quest Diagnostics data breach",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
+      "description": "More than 200K Texans affected by Quest Diagnostics data breach The Business Journals",
+      "source": "The Business Journals",
+      "source_url": "https://www.bizjournals.com",
+      "source_domain": "bizjournals.com",
+      "published_at": "2026-12-30T13:38:00+00:00",
+      "published_display": "30 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
+          "domain": "bizjournals.com",
+          "published_at": "2026-12-30T13:38:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "200k affected breach data more texans than"
     },
     {
       "id": "081720e90d8b76abdbda",
@@ -493,46 +541,16 @@
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHJJQVhTbV9JV3h2eWtJWlJJeGxBYjFPOUZRNG1KSDRCc3Nsb0doOHZQQ0p2b2pULVNpNkJ6T3NUb2JXMUhiOVVNOG9md0FWX2VMWVcxelJoQ2I0THdkTnJIQUNud1ZLVHRxZ0VoSUQtTFJzMUMtTTVFZkNhaXpQeDVSX1d0LUxxRzBBSzlybmExb3JHMUx5enNBOE1HSkVwcWIzejU0dTlpcjc5ZVZiZG8wUU1KV0tZbDlpOEVhRy1CM0Ez?oc=5",
           "domain": "newsbreak.com",
           "published_at": "2026-12-23T22:59:46+00:00"
+        },
+        {
+          "name": "KY3",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNQVowWFBZR0V2b2Z2NC0xRGNlZ25tVG5vTERJV282VVBKSGJ1U3RIWk5SUUktTGF5UTZjcVVJOXBSNk1KWnNrZnFIREpvc29JLUZuaXZuQi1hVGU0X1pNck9VZ1lSOW5vczZEVEZOV1Y4UEcwSEpiclJzTE1kcFdsZzFTNE9Lc1d0eDV2N2ZDUTl3a1NtdWZoQVZvRkJwNjdjWkgxTkxFaUxhVEE?oc=5",
+          "domain": "ky3.com",
+          "published_at": "2026-12-23T22:59:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "about data exposure patients possible side warns your"
-    },
-    {
-      "id": "42edc54c467769ec7738",
-      "company": "Quest Diagnostics",
-      "title": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
-      "description": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know Yahoo",
-      "source": "Yahoo",
-      "source_url": "https://www.yahoo.com",
-      "source_domain": "yahoo.com",
-      "published_at": "2026-12-23T18:37:49+00:00",
-      "published_display": "23 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
-          "domain": "yahoo.com",
-          "published_at": "2026-12-23T18:37:49+00:00"
-        },
-        {
-          "name": "KHOU",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5",
-          "domain": "khou.com",
-          "published_at": "2026-12-23T18:40:45+00:00"
-        },
-        {
-          "name": "The Business Journals",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
-          "domain": "bizjournals.com",
-          "published_at": "2026-12-30T13:38:00+00:00"
-        }
-      ],
-      "coverage_count": 3,
-      "event_signature": "000 212 affected breach data know more texans than what"
     },
     {
       "id": "18fa720ee8c70c1054a6",
@@ -617,6 +635,42 @@
       ],
       "coverage_count": 2,
       "event_signature": "disclosure exhibits filed financial form regulation sec statements"
+    },
+    {
+      "id": "99744011f03ec0891f95",
+      "company": "Quest Diagnostics",
+      "title": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5",
+      "description": "More than 212,000 Texans affected by Quest Diagnostics data breach: What we know Yahoo",
+      "source": "KHOU",
+      "source_url": "https://www.khou.com",
+      "source_domain": "khou.com",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "KHOU",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQm1sVmhXRzl1VHp1aGVWUlR1d2JmaVd5alNaSHJlc2NaODBKWWhjcXd2Zkp6cGEzZ0x4TnZTUV8zOFNHMEhrR0U4TzJ3ZGtpU2hyV0pMbTRscU5DRjloNDI3S283VEFrSVBxTHQ4Y05pUFlhYmdEVzJ2OUNMaUdLdTBTRjBoX1pUMFJEeURRb2NGNzY5MFVtSUk5dUhWem5tRFh6QzBmNjFDM0tDQmEtZS1hOGJPbUZCem94V2ZoYw?oc=5",
+          "domain": "khou.com",
+          "published_at": "2026-12-23T08:00:00+00:00"
+        },
+        {
+          "name": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNN3pPbG83Y0VENi1Vdk5aUVVJUnhpd2RzVTV2UGdfTlpsd3VGZ3pFTGE2R2hPTFdXZTBpRFowWk03VGJkdWRFVXpoWnJWdm83ZXdaam9xdFZISzZmT0V2cWZZaHFCT0IxdUVGZ1lBb1lzM0RvTWVQb3dtaVF1c25rcFExUlFQcWpfSkE?oc=5",
+          "domain": "yahoo.com",
+          "published_at": "2026-12-23T18:37:49+00:00"
+        },
+        {
+          "name": "The Business Journals",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5",
+          "domain": "bizjournals.com",
+          "published_at": "2026-12-30T13:38:00+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "000 212 affected breach data know more texans than what"
     },
     {
       "id": "c0b00247047a9bde27af",
@@ -1309,30 +1363,6 @@
       "event_signature": "data leaked medical million out patients watch what"
     },
     {
-      "id": "0d67c7d03d745ce05228",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics data breach impacts 2.45M customers",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5",
-      "description": "Quest Diagnostics data breach impacts 2.45M customers TradingView",
-      "source": "TradingView",
-      "source_url": "https://www.tradingview.com",
-      "source_domain": "tradingview.com",
-      "published_at": "2026-12-18T22:49:40+00:00",
-      "published_display": "18 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5",
-          "domain": "tradingview.com",
-          "published_at": "2026-12-18T22:49:40+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "45m breach customers data impacts"
-    },
-    {
       "id": "0b483b4c2a86f562181f",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics says breach has not materially disrupted business operations",
@@ -1829,6 +1859,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "about breach data exposed have may million notifies people that"
+    },
+    {
+      "id": "0d67c7d03d745ce05228",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics data breach impacts 2.45M customers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5",
+      "description": "Quest Diagnostics data breach impacts 2.45M customers TradingView",
+      "source": "TradingView",
+      "source_url": "https://www.tradingview.com",
+      "source_domain": "tradingview.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDVxbE10M21idFpvV2FFNE9zb2RUWjN0RjVHbjNQYjJMN3JzR1BYcnhDWXRvbTlUVEVWckdQblBBQWJWeHFzdVZybVp1UmZTLXkzMEZMdk1qd3FqTW4xTHI0b2tZV3psOWhKLXBjM0tRSTNreDVWOFhYRktpbUFuRENHLU1tN0F1Z2kyRDhhcU1vZjBLM0xxSjNVVTdFekFEdlZWSHMwX2N3eWRCZ25WTGtYbDBYejA?oc=5",
+          "domain": "tradingview.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "45m breach customers data impacts"
     },
     {
       "id": "f048d479c74774852120",
@@ -3191,7 +3245,7 @@
       "company": "Labcorp",
       "title": "Labcorp, First Genomic Insights Join To Develop Next-Generation Of Prenatal Genetic Screening",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3Z6ZnJzaVJhOGxjTWszTDk2d0h2UHNzeWIyenBMTTQ5ZEpRYjIzVGw4eE9nRmU3Sk9xcEkzdGxyUm9sanM2ZXRsMEhMdmZJSXJvenltcmktV0ZqR0Z0aldrV0E0SERWeXN6NUNrMEJXQXJTLUdIclhaclR1YUhxd25QTDNTRWlEczdiQjJuLTZFRVpHWlNfLUVIcnBZU1hCN0IwTXlXS1ZiWTktNUd5aTBrTmU3TURNdVE?oc=5",
-      "description": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents PR Newswire",
+      "description": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents Yahoo Finance",
       "source": "Nasdaq",
       "source_url": "https://www.nasdaq.com",
       "source_domain": "nasdaq.com",
@@ -3235,9 +3289,15 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qZm5rN0lIZDV0WDBIZ1BGZ1RBdHRkSi1TOTdXdXNSWndNeVRfaEFuM0ZMcTNDZXJBdXltV09uYURSaHU4cUxsaFJ2VHhBLXdXOG9HY2NseXNDel9acUR5SW9RdEM?oc=5",
           "domain": "tmcnet.com",
           "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2ZqWlcwbmc5V0tfamtNb0FQalpfYTVNN3AyVmdpQTRUajBaQnNwc1h4ZGREY3JReGRaSUpiZ3dISjlhaHl0SEJaYWkyZWF2WkxzNmpHQWV0YTNOV2EwaFFKOFEyM0Q4SGNjaVhoYnVfUWpLMjZ5elRrRGtQUzdILVlKSzc5Z2FTWG5iMXZZbjZyeEd4NEwtamM2bG1oSm5hVUt3OFNn?oc=5",
+          "domain": "finance.yahoo.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "coverage_count": 6,
+      "coverage_count": 7,
       "event_signature": "develop first generation genetic genomic insights join next prenatal screening"
     },
     {
@@ -3295,9 +3355,15 @@
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZW44RS0teEREN19ETmlOS3hSV0pMOS1zQXJCeG5rWEFLMVMxaHg4Vnlhdk1Pb2llSWZuNWstdzFpV21zQkRvTFp3cVJxMWdxY1l1b20tU2FkMG1CSlNhbExoQXFFNGhrNnNQV0hsU0MySXpDTXo0eFBHdzZWcG1veWViZjdBc1BCdDNiaVliT1E5S1JsLUN0eE5Ic09Wck9aal9OOUdWdldKU0tDZHQyU3JJR2xjTndabHAxcjF2eC0yRjdMUVpvNDVGT2VHc0xjbE1sVURGS0lXV1FWM3c?oc=5",
           "domain": "biospace.com",
           "published_at": "2026-12-10T08:00:00+00:00"
+        },
+        {
+          "name": "PR Newswire",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcWZjWi1TS2V2YlY3YWdRWXpXeXNkNi1PcVY3QXIybk03Q1pfeXAxdG9jbF9qZkNLZ0dEU0NCcVphSUdEakdMdUd1RlU2Z0Z0Nm1jbkZrOFAxazJ2VHdTQ2dsQlFjNGIyc1ZqMHlncFFBQVlVd1hJMXNNLTFZc2owSzhFUjBYMXhVX1d2dXoxRXNsYmNTR0ZIY3hqYWlOa3poS1VlX0kteFEyelNnRTFmS3dNNGE1dmdBZGZfVVFGb2JoRWU3cGIwNzRESWV0VWtZZE1SOGRXVkl1bUZWY295b2pzaVF1SkFlWjc0RGhRM0FPdw?oc=5",
+          "domain": "prnewswire.com",
+          "published_at": "2026-12-10T13:15:00+00:00"
         }
       ],
-      "coverage_count": 3,
+      "coverage_count": 4,
       "event_signature": "advance collaborates fetal first genomic insights invasive nifs non sequencing"
     },
     {
@@ -15165,10 +15231,10 @@
       "event_signature": "growth heads now october results stock view"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 42,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2027-01-01T06:17:00+05:30",
-  "next_update_display": "01 Jan 2027, 6:17 AM IST",
+  "next_update_at": "2027-01-01T18:17:00+05:30",
+  "next_update_display": "01 Jan 2027, 6:17 PM IST",
   "display_timezone": "IST"
 }
