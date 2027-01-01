@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T13:10:59.064032+05:30",
-  "generated_at_display": "01 Jan 2027, 1:10 PM IST",
+  "generated_at": "2027-01-02T02:01:57.924460+05:30",
+  "generated_at_display": "02 Jan 2027, 2:01 AM IST",
   "item_count": 499,
   "raw_relevant_item_count": 657,
-  "duplicates_merged": 116,
+  "duplicates_merged": 118,
   "failures": [],
   "items": [
     {
@@ -511,48 +511,6 @@
       "event_signature": "000 212 affect breach data may more texans than"
     },
     {
-      "id": "2afeafb8e67f6fa16b66",
-      "company": "Quest Diagnostics",
-      "title": "On Your Side: Quest Diagnostics warns patients about possible data exposure",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
-      "description": "On Your Side: Quest Diagnostics warns patients about possible data exposure NewsBreak: Local News & Alerts",
-      "source": "KY3",
-      "source_url": "https://www.ky3.com",
-      "source_domain": "ky3.com",
-      "published_at": "2026-12-23T19:55:00+00:00",
-      "published_display": "23 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "KY3",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
-          "domain": "ky3.com",
-          "published_at": "2026-12-23T19:55:00+00:00"
-        },
-        {
-          "name": "KY3",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn0gG6AUFVX3lxTE1NV3RPSGJQN0dzRTlObUtzYmZEVGZfZlhsR0lKSExId2JLWk9jYVR4MDBDbUtkOU96bGRVVFFYMzZYTTZUV0hxZ21uVDZFdjJncTBKdkh0TVVVc3c4MmRweThDcVdfdEtOVG9iUVAzWG43ZFlzelMtUGxsMURaM1o3YUpxR0FhdkVOSWVmeUZyNk5EZWdyazA0Z3YwNF8yWjNFaURaZkpWUlJ0QjJsODdzV2wtclBOSV93UQ?oc=5",
-          "domain": "ky3.com",
-          "published_at": "2026-12-23T19:55:00+00:00"
-        },
-        {
-          "name": "NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHJJQVhTbV9JV3h2eWtJWlJJeGxBYjFPOUZRNG1KSDRCc3Nsb0doOHZQQ0p2b2pULVNpNkJ6T3NUb2JXMUhiOVVNOG9md0FWX2VMWVcxelJoQ2I0THdkTnJIQUNud1ZLVHRxZ0VoSUQtTFJzMUMtTTVFZkNhaXpQeDVSX1d0LUxxRzBBSzlybmExb3JHMUx5enNBOE1HSkVwcWIzejU0dTlpcjc5ZVZiZG8wUU1KV0tZbDlpOEVhRy1CM0Ez?oc=5",
-          "domain": "newsbreak.com",
-          "published_at": "2026-12-23T22:59:46+00:00"
-        },
-        {
-          "name": "KY3",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNQVowWFBZR0V2b2Z2NC0xRGNlZ25tVG5vTERJV282VVBKSGJ1U3RIWk5SUUktTGF5UTZjcVVJOXBSNk1KWnNrZnFIREpvc29JLUZuaXZuQi1hVGU0X1pNck9VZ1lSOW5vczZEVEZOV1Y4UEcwSEpiclJzTE1kcFdsZzFTNE9Lc1d0eDV2N2ZDUTl3a1NtdWZoQVZvRkJwNjdjWkgxTkxFaUxhVEE?oc=5",
-          "domain": "ky3.com",
-          "published_at": "2026-12-23T22:59:00+00:00"
-        }
-      ],
-      "coverage_count": 4,
-      "event_signature": "about data exposure patients possible side warns your"
-    },
-    {
       "id": "18fa720ee8c70c1054a6",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Form 144: Proposed Insider Sale of 109,005 Shares",
@@ -673,6 +631,48 @@
       "event_signature": "000 212 affected breach data know more texans than what"
     },
     {
+      "id": "fe648c5ee8cca3ba8216",
+      "company": "Quest Diagnostics",
+      "title": "On Your Side: Quest Diagnostics warns patients about possible data exposure",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn0gG6AUFVX3lxTE1NV3RPSGJQN0dzRTlObUtzYmZEVGZfZlhsR0lKSExId2JLWk9jYVR4MDBDbUtkOU96bGRVVFFYMzZYTTZUV0hxZ21uVDZFdjJncTBKdkh0TVVVc3c4MmRweThDcVdfdEtOVG9iUVAzWG43ZFlzelMtUGxsMURaM1o3YUpxR0FhdkVOSWVmeUZyNk5EZWdyazA0Z3YwNF8yWjNFaURaZkpWUlJ0QjJsODdzV2wtclBOSV93UQ?oc=5",
+      "description": "On Your Side: Quest Diagnostics warns patients about possible data exposure NewsBreak: Local News & Alerts",
+      "source": "KY3",
+      "source_url": "https://www.ky3.com",
+      "source_domain": "ky3.com",
+      "published_at": "2026-12-23T08:00:00+00:00",
+      "published_display": "23 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "KY3",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn0gG6AUFVX3lxTE1NV3RPSGJQN0dzRTlObUtzYmZEVGZfZlhsR0lKSExId2JLWk9jYVR4MDBDbUtkOU96bGRVVFFYMzZYTTZUV0hxZ21uVDZFdjJncTBKdkh0TVVVc3c4MmRweThDcVdfdEtOVG9iUVAzWG43ZFlzelMtUGxsMURaM1o3YUpxR0FhdkVOSWVmeUZyNk5EZWdyazA0Z3YwNF8yWjNFaURaZkpWUlJ0QjJsODdzV2wtclBOSV93UQ?oc=5",
+          "domain": "ky3.com",
+          "published_at": "2026-12-23T08:00:00+00:00"
+        },
+        {
+          "name": "KY3",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5",
+          "domain": "ky3.com",
+          "published_at": "2026-12-23T19:55:00+00:00"
+        },
+        {
+          "name": "NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHJJQVhTbV9JV3h2eWtJWlJJeGxBYjFPOUZRNG1KSDRCc3Nsb0doOHZQQ0p2b2pULVNpNkJ6T3NUb2JXMUhiOVVNOG9md0FWX2VMWVcxelJoQ2I0THdkTnJIQUNud1ZLVHRxZ0VoSUQtTFJzMUMtTTVFZkNhaXpQeDVSX1d0LUxxRzBBSzlybmExb3JHMUx5enNBOE1HSkVwcWIzejU0dTlpcjc5ZVZiZG8wUU1KV0tZbDlpOEVhRy1CM0Ez?oc=5",
+          "domain": "newsbreak.com",
+          "published_at": "2026-12-23T22:59:46+00:00"
+        },
+        {
+          "name": "KY3",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNQVowWFBZR0V2b2Z2NC0xRGNlZ25tVG5vTERJV282VVBKSGJ1U3RIWk5SUUktTGF5UTZjcVVJOXBSNk1KWnNrZnFIREpvc29JLUZuaXZuQi1hVGU0X1pNck9VZ1lSOW5vczZEVEZOV1Y4UEcwSEpiclJzTE1kcFdsZzFTNE9Lc1d0eDV2N2ZDUTl3a1NtdWZoQVZvRkJwNjdjWkgxTkxFaUxhVEE?oc=5",
+          "domain": "ky3.com",
+          "published_at": "2026-12-23T22:59:00+00:00"
+        }
+      ],
+      "coverage_count": 4,
+      "event_signature": "about data exposure patients possible side warns your"
+    },
+    {
       "id": "c0b00247047a9bde27af",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Data Breach Affects 246,000+ Individuals",
@@ -763,9 +763,15 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TzlLTVNWSXd0V1BRelFwNU4tNlljc1ZxSVRyZGJNS214UFB3Z0FWcEpYWm5Zemgtekk1bFJyUUEzVHRIbHRtNVMtVDZ4OVNBc3ZEc1lvbjF4VW5mNW9Z?oc=5",
           "domain": "flightradar24.com",
           "published_at": "2026-12-22T08:00:00+00:00"
+        },
+        {
+          "name": "Flightradar24",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qMjFGLWlkVHNkOUFsaVNPU2ItLW1xTDJFU3djYjNscmhRcS1NWkpLaG1lbDc3RTdtTG9LY0xrREtXelB6ejdGZXhOdlIwLVhnak1fdEN0TkdVaWFqWFJn?oc=5",
+          "domain": "flightradar24.com",
+          "published_at": "2026-12-29T08:00:00+00:00"
         }
       ],
-      "coverage_count": 1,
+      "coverage_count": 2,
       "event_signature": "n399sa pilatus"
     },
     {
@@ -949,30 +955,6 @@
       "event_signature": "2026 affected incident individuals million october security"
     },
     {
-      "id": "a295d869f9a03b4d2bfe",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5",
-      "description": "Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data CEO Economy",
-      "source": "CEO Economy",
-      "source_url": "https://ceoeconomy.com",
-      "source_domain": "ceoeconomy.com",
-      "published_at": "2026-12-21T11:35:22+00:00",
-      "published_display": "21 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5",
-          "domain": "ceoeconomy.com",
-          "published_at": "2026-12-21T11:35:22+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "accessed data discloses hackers health million patients sec that"
-    },
-    {
       "id": "52c12f9a2af0aa74cfeb",
       "company": "Quest Diagnostics",
       "title": "Is Quest Diagnostics Stock Outperforming the Dow?",
@@ -1061,6 +1043,30 @@
       ],
       "coverage_count": 3,
       "event_signature": "breach million notified patients"
+    },
+    {
+      "id": "a295d869f9a03b4d2bfe",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5",
+      "description": "Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data CEO Economy",
+      "source": "CEO Economy",
+      "source_url": "https://ceoeconomy.com",
+      "source_domain": "ceoeconomy.com",
+      "published_at": "2026-12-21T08:00:00+00:00",
+      "published_display": "21 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5",
+          "domain": "ceoeconomy.com",
+          "published_at": "2026-12-21T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "accessed data discloses hackers health million patients sec that"
     },
     {
       "id": "1879e0703a94a4ab1094",
@@ -15231,10 +15237,10 @@
       "event_signature": "growth heads now october results stock view"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 40,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2027-01-01T18:17:00+05:30",
-  "next_update_display": "01 Jan 2027, 6:17 PM IST",
+  "next_update_at": "2027-01-02T06:17:00+05:30",
+  "next_update_display": "02 Jan 2027, 6:17 AM IST",
   "display_timezone": "IST"
 }

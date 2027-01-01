@@ -1,6 +1,6 @@
 # Quest Diagnostics News
 
-- **Repository generated:** 01 Jan 2027, 1:10 PM IST
+- **Repository generated:** 02 Jan 2027, 2:01 AM IST
 - **Distinct events in this file:** 180
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -189,22 +189,7 @@
 
 **Feed description:** Quest Diagnostics data breach may affect more than 212,000 Texans NewsBreak: Local News & Alerts
 
-## 16. On Your Side: Quest Diagnostics warns patients about possible data exposure
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 23 Dec 2026
-- **Category:** Other
-- **Coverage count:** 4
-- **Official source involved:** No
-- **Sources:**
-  - KY3: https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5
-  - KY3: https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn0gG6AUFVX3lxTE1NV3RPSGJQN0dzRTlObUtzYmZEVGZfZlhsR0lKSExId2JLWk9jYVR4MDBDbUtkOU96bGRVVFFYMzZYTTZUV0hxZ21uVDZFdjJncTBKdkh0TVVVc3c4MmRweThDcVdfdEtOVG9iUVAzWG43ZFlzelMtUGxsMURaM1o3YUpxR0FhdkVOSWVmeUZyNk5EZWdyazA0Z3YwNF8yWjNFaURaZkpWUlJ0QjJsODdzV2wtclBOSV93UQ?oc=5
-  - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHJJQVhTbV9JV3h2eWtJWlJJeGxBYjFPOUZRNG1KSDRCc3Nsb0doOHZQQ0p2b2pULVNpNkJ6T3NUb2JXMUhiOVVNOG9md0FWX2VMWVcxelJoQ2I0THdkTnJIQUNud1ZLVHRxZ0VoSUQtTFJzMUMtTTVFZkNhaXpQeDVSX1d0LUxxRzBBSzlybmExb3JHMUx5enNBOE1HSkVwcWIzejU0dTlpcjc5ZVZiZG8wUU1KV0tZbDlpOEVhRy1CM0Ez?oc=5
-  - KY3: https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNQVowWFBZR0V2b2Z2NC0xRGNlZ25tVG5vTERJV282VVBKSGJ1U3RIWk5SUUktTGF5UTZjcVVJOXBSNk1KWnNrZnFIREpvc29JLUZuaXZuQi1hVGU0X1pNck9VZ1lSOW5vczZEVEZOV1Y4UEcwSEpiclJzTE1kcFdsZzFTNE9Lc1d0eDV2N2ZDUTl3a1NtdWZoQVZvRkJwNjdjWkgxTkxFaUxhVEE?oc=5
-
-**Feed description:** On Your Side: Quest Diagnostics warns patients about possible data exposure NewsBreak: Local News & Alerts
-
-## 17. Quest Diagnostics Form 144: Proposed Insider Sale of 109,005 Shares
+## 16. Quest Diagnostics Form 144: Proposed Insider Sale of 109,005 Shares
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Dec 2026
@@ -216,7 +201,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Form 144: Proposed Insider Sale of 109,005 Shares Minichart
 
-## 18. Quest Diagnostics stock price, news, quote and history
+## 17. Quest Diagnostics stock price, news, quote and history
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Dec 2026
@@ -229,7 +214,7 @@
 
 **Feed description:** Quest Diagnostics Incorporated (DGX) Stock Price, News, Quote & History Yahoo! Finance Canada
 
-## 19. More than 212,000 Texans affected by Quest Diagnostics data breach: What we know
+## 18. More than 212,000 Texans affected by Quest Diagnostics data breach: What we know
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 23 Dec 2026
@@ -242,6 +227,21 @@
   - The Business Journals: https://news.google.com/rss/articles/CBMijwFBVV95cUxQZzB6VjZNSU9JVExUSmNuTXc3MGpzbDVmLU9KV2pkY3JhR01XajVocV9MQmR3NWVNQjRyM3hBU0JmVXFtTDJzZG01RUppeWUtUERhUG5RejRVaGpkejVhWEFEYzNzczJkUlZ0bkhZSjhvQi1oQXl5TFZXWF9sTlRldzVzckFuMERmR3Z3MmhkWQ?oc=5
 
 **Feed description:** More than 212,000 Texans affected by Quest Diagnostics data breach: What we know Yahoo
+
+## 19. On Your Side: Quest Diagnostics warns patients about possible data exposure
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 23 Dec 2026
+- **Category:** Other
+- **Coverage count:** 4
+- **Official source involved:** No
+- **Sources:**
+  - KY3: https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn0gG6AUFVX3lxTE1NV3RPSGJQN0dzRTlObUtzYmZEVGZfZlhsR0lKSExId2JLWk9jYVR4MDBDbUtkOU96bGRVVFFYMzZYTTZUV0hxZ21uVDZFdjJncTBKdkh0TVVVc3c4MmRweThDcVdfdEtOVG9iUVAzWG43ZFlzelMtUGxsMURaM1o3YUpxR0FhdkVOSWVmeUZyNk5EZWdyazA0Z3YwNF8yWjNFaURaZkpWUlJ0QjJsODdzV2wtclBOSV93UQ?oc=5
+  - KY3: https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGlDSEp5UHNPV3FGRS1wYjljTGN1anJ0U0hSWDBicDR3aGRMY2wtMEN5MlZISFcwTDlMckdaaGNpaGY5bVR2OTcwblBOUno0YnhCZ2VlMTUwVWRkRU1uMmFzejlxLUZaY0g5dEtLNjFlUUNaQmtOYTctempjYzdDMld6VkFZNTk1bXlTMmxITUJoSUNsTUI1VEtxcVlBaXVydHdZWmZn?oc=5
+  - NewsBreak: Local News & Alerts: https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHJJQVhTbV9JV3h2eWtJWlJJeGxBYjFPOUZRNG1KSDRCc3Nsb0doOHZQQ0p2b2pULVNpNkJ6T3NUb2JXMUhiOVVNOG9md0FWX2VMWVcxelJoQ2I0THdkTnJIQUNud1ZLVHRxZ0VoSUQtTFJzMUMtTTVFZkNhaXpQeDVSX1d0LUxxRzBBSzlybmExb3JHMUx5enNBOE1HSkVwcWIzejU0dTlpcjc5ZVZiZG8wUU1KV0tZbDlpOEVhRy1CM0Ez?oc=5
+  - KY3: https://news.google.com/rss/articles/CBMirgFBVV95cUxPSlpNQVowWFBZR0V2b2Z2NC0xRGNlZ25tVG5vTERJV282VVBKSGJ1U3RIWk5SUUktTGF5UTZjcVVJOXBSNk1KWnNrZnFIREpvc29JLUZuaXZuQi1hVGU0X1pNck9VZ1lSOW5vczZEVEZOV1Y4UEcwSEpiclJzTE1kcFdsZzFTNE9Lc1d0eDV2N2ZDUTl3a1NtdWZoQVZvRkJwNjdjWkgxTkxFaUxhVEE?oc=5
+
+**Feed description:** On Your Side: Quest Diagnostics warns patients about possible data exposure NewsBreak: Local News & Alerts
 
 ## 20. Quest Diagnostics Data Breach Affects 246,000+ Individuals
 
@@ -284,10 +284,11 @@
 - **Company:** Quest Diagnostics
 - **Publication date:** 22 Dec 2026
 - **Category:** Other
-- **Coverage count:** 1
+- **Coverage count:** 2
 - **Official source involved:** No
 - **Sources:**
   - Flightradar24: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3TzlLTVNWSXd0V1BRelFwNU4tNlljc1ZxSVRyZGJNS214UFB3Z0FWcEpYWm5Zemgtekk1bFJyUUEzVHRIbHRtNVMtVDZ4OVNBc3ZEc1lvbjF4VW5mNW9Z?oc=5
+  - Flightradar24: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qMjFGLWlkVHNkOUFsaVNPU2ItLW1xTDJFU3djYjNscmhRcS1NWkpLaG1lbDc3RTdtTG9LY0xrREtXelB6ejdGZXhOdlIwLVhnak1fdEN0TkdVaWFqWFJn?oc=5
 
 **Feed description:** N399SA - Pilatus PC-12/45 - Quest Diagnostics Flightradar24
 
@@ -364,19 +365,7 @@
 
 **Feed description:** Quest Diagnostics: 2.45 Million Individuals Affected by October 2026 Security Incident The HIPAA Journal
 
-## 30. Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 21 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - CEO Economy: https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5
-
-**Feed description:** Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data CEO Economy
-
-## 31. Is Quest Diagnostics Stock Outperforming the Dow?
+## 30. Is Quest Diagnostics Stock Outperforming the Dow?
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -389,7 +378,7 @@
 
 **Feed description:** Is Quest Diagnostics Stock Outperforming the Dow? Yahoo Finance
 
-## 32. Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people
+## 31. Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -401,7 +390,7 @@
 
 **Feed description:** Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people The Record from Recorded Future News
 
-## 33. Quest Diagnostics breach: 2.45 million patients notified
+## 32. Quest Diagnostics breach: 2.45 million patients notified
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 21 Dec 2026
@@ -414,6 +403,18 @@
   - Digital Boom: https://news.google.com/rss/articles/CBMibEFVX3lxTFBGdWI3SHBFNVQ5UFc4Y3lVa3pGdUdOWWI0c3k3RXJ6TnJkS2V4elQxM2hLcFpfUjdXSlFBTTNwcjhjOURuTWJXaUJPa2FHbTVLOWZObEJsTU1kWWtrVjB3bnhjQm1fSTV3WEpjTg?oc=5
 
 **Feed description:** Quest Diagnostics reveals scale of breach as 2.45 million patients are notified Malwarebytes
+
+## 33. Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 21 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - CEO Economy: https://news.google.com/rss/articles/CBMiogFBVV95cUxONXlxcjlEZWd1YllRMWMyVmtzdVlyNmYtUElLME50VVhCRTAyY21haTJvMWx4MXdsNWY0ckRENWQ4RzRpbWlCdEo4RERiRFlRZFViN3ZaaFk5VGNBN3Z2elRCV1lZeGMtbFFTNDQ0WWtNQkw4UnpmVEpJN0t4b0pNbGVMU0dROTIycmVKamYxTGxjd3NOcTk2RlYxR1dveGdZV3c?oc=5
+
+**Feed description:** Quest Diagnostics discloses to SEC that hackers accessed 2.45 million patients' health data CEO Economy
 
 ## 34. Quest Diagnostics Says Quanum Lab System Breach Exposed SSNs and Test Results of 2.45M Patients
 
