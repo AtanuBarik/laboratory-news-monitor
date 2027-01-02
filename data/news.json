@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T12:43:18.606577+05:30",
-  "generated_at_display": "02 Jan 2027, 12:43 PM IST",
+  "generated_at": "2027-01-03T00:14:52.338350+05:30",
+  "generated_at_display": "03 Jan 2027, 12:14 AM IST",
   "item_count": 502,
-  "raw_relevant_item_count": 654,
-  "duplicates_merged": 114,
+  "raw_relevant_item_count": 651,
+  "duplicates_merged": 112,
   "failures": [],
   "items": [
     {
@@ -2983,30 +2983,6 @@
       "event_signature": "appointment brings chatgpt lab results scheduling"
     },
     {
-      "id": "1159287dbc84613c0eec",
-      "company": "Quest Diagnostics",
-      "title": "List of Investments by Quest Diagnostics (Dec, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
-      "description": "List of Investments by Quest Diagnostics (Dec, 2026) Tracxn",
-      "source": "Tracxn",
-      "source_url": "https://tracxn.com",
-      "source_domain": "tracxn.com",
-      "published_at": "2026-12-11T17:34:07+00:00",
-      "published_display": "11 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Tracxn",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
-          "domain": "tracxn.com",
-          "published_at": "2026-12-11T17:34:07+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "2026 dec investments list"
-    },
-    {
       "id": "b748c077a6c5662e149f",
       "company": "Labcorp",
       "title": "How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story",
@@ -3125,6 +3101,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "2027 dkd kidneyintelx launch national renalytix testing track"
+    },
+    {
+      "id": "1159287dbc84613c0eec",
+      "company": "Quest Diagnostics",
+      "title": "List of Investments by Quest Diagnostics (Dec, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
+      "description": "List of Investments by Quest Diagnostics (Dec, 2026) Tracxn",
+      "source": "Tracxn",
+      "source_url": "https://tracxn.com",
+      "source_domain": "tracxn.com",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "published_display": "11 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Tracxn",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5",
+          "domain": "tracxn.com",
+          "published_at": "2026-12-11T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 dec investments list"
     },
     {
       "id": "4682007cb645172a31a1",
@@ -15327,10 +15327,10 @@
       "event_signature": "growth heads now october results stock view"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 37,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2027-01-02T18:17:00+05:30",
-  "next_update_display": "02 Jan 2027, 6:17 PM IST",
+  "next_update_at": "2027-01-03T00:17:00+05:30",
+  "next_update_display": "03 Jan 2027, 12:17 AM IST",
   "display_timezone": "IST"
 }

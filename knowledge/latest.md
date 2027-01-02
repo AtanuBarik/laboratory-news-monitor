@@ -1,6 +1,6 @@
 # Laboratory Market News - Latest Events
 
-- **Repository generated:** 02 Jan 2027, 12:43 PM IST
+- **Repository generated:** 03 Jan 2027, 12:14 AM IST
 - **Distinct events in this file:** 250
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -1325,19 +1325,7 @@
 
 **Feed description:** Quest Diagnostics brings lab results, appointment scheduling to ChatGPT RamaOnHealthcare
 
-## 104. List of Investments by Quest Diagnostics (Dec, 2026)
-
-- **Company:** Quest Diagnostics
-- **Publication date:** 11 Dec 2026
-- **Category:** Other
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Tracxn: https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5
-
-**Feed description:** List of Investments by Quest Diagnostics (Dec, 2026) Tracxn
-
-## 105. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
+## 104. How Prenatal Testing Deal At Labcorp Has Changed Its Investment Story
 
 - **Company:** Labcorp
 - **Publication date:** 11 Dec 2026
@@ -1349,7 +1337,7 @@
 
 **Feed description:** How Prenatal Testing Deal At Labcorp Holdings (LH) Has Changed Its Investment Story Yahoo Finance
 
-## 106. Quest Diagnostics Lab Results Now Connect With ChatGPT Health
+## 105. Quest Diagnostics Lab Results Now Connect With ChatGPT Health
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -1361,7 +1349,7 @@
 
 **Feed description:** Quest Diagnostics (DGX) Lab Results Now Connect With ChatGPT Health GuruFocus
 
-## 107. Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics
+## 106. Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics
 
 - **Company:** Labcorp
 - **Publication date:** 11 Dec 2026
@@ -1373,7 +1361,7 @@
 
 **Feed description:** Labcorp Partners With First Genomic Insights Partner to Scale Non-invasive Prenatal Diagnostics Femtech Insider
 
-## 108. Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling
+## 107. Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -1385,7 +1373,7 @@
 
 **Feed description:** Quest Diagnostics Expands ChatGPT Integration to Lab Results, Blood Test Scheduling marketscreener.com
 
-## 109. Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027
+## 108. Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027
 
 - **Company:** Quest Diagnostics
 - **Publication date:** 11 Dec 2026
@@ -1396,6 +1384,18 @@
   - TradingView: https://news.google.com/rss/articles/CBMi_gFBVV95cUxPUk91dUtzYkJDMjVIbkNTbHlQMTJTMXVhSUE2NGRKbndUY1BjQjBMTmRHTzJKd2RPWUZhM25lcWFHUWhLOW5xeW8tYmJSSnZQUmh6MHU2ZnJXNllsNWdaOXZ3aXJINVNha0RjMVJlY1JBWUMwM0pBdnpmRTFoYXRKQVlyeVVvZ291d2JlRHRTblJWOC14R014cEFQNFZpdEg4VjlUYzc3b1lfTGk3VFlXdk51NFQ3NGhzb1NSV0NMNWJXX3E4cEsySjFQM3gzS2c1c284OUFBMW9OR21DeFFXR0pnalFRUV9IQWtpdXJrVVExeUJwRHhfSlB2Yk80Zw?oc=5
 
 **Feed description:** Renalytix Says Kidneyintelx.dkd National Testing Launch With Quest Diagnostics On Track For Q1 2027 TradingView
+
+## 109. List of Investments by Quest Diagnostics (Dec, 2026)
+
+- **Company:** Quest Diagnostics
+- **Publication date:** 11 Dec 2026
+- **Category:** Other
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Tracxn: https://news.google.com/rss/articles/CBMivgFBVV95cUxPUEhKbGRacTh4a3NVbE9ISXpGa3FMNmJlcVBOVE5vcjh4c014Tnp0aDJIUHA4Z3QzLVFHZU1TUmhEQjF4SDhFeTNnR2VwR3BfSy01Q1d1WFNsT1NpXzJUX1JfdlFkU3lCaklTWV9Eb1lUQ3pBZzJHYlEwWVh5anRldUNWckkzVmU2ZzI5YWEyWDRfTFVSajNWRDJhTTdGRmRteFNFcDg2VjFERGRrbUpqWlVQWEVhTWNPU0dyVmNR?oc=5
+
+**Feed description:** List of Investments by Quest Diagnostics (Dec, 2026) Tracxn
 
 ## 110. Quest Diagnostics Announces Collaboration With OpenAI To Empower People In The United States To Connect Quest Lab Data To Health In ChatGPT
 
