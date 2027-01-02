@@ -1,6 +1,6 @@
 # Labcorp News
 
-- **Repository generated:** 02 Jan 2027, 2:01 AM IST
+- **Repository generated:** 02 Jan 2027, 12:43 PM IST
 - **Distinct events in this file:** 155
 - **Scope:** Relevant public updates where the monitored company is the main subject or an active party.
 - **De-duplication:** Similar coverage is merged and all identified source links are retained.
@@ -79,19 +79,7 @@
 
 **Feed description:** Ballad Health, Labcorp enhancing regional laboratory services The Bristol Herald Courier
 
-## 7. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
-
-- **Company:** Labcorp
-- **Publication date:** 15 Dec 2026
-- **Category:** Clinical, R&D
-- **Coverage count:** 1
-- **Official source involved:** No
-- **Sources:**
-  - Applied Clinical Trials Online: https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5
-
-**Feed description:** Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online
-
-## 8. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
+## 7. Is Labcorp Stock Worth Keeping in Your Portfolio Now?
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -107,7 +95,7 @@
 
 **Feed description:** Is Labcorp Stock Worth Keeping in Your Portfolio Now? Zacks Investment Research
 
-## 9. Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent
+## 8. Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -119,7 +107,7 @@
 
 **Feed description:** Labcorp, Ravgen Argue Over Breadth of Fetal Blood Test Patent Bloomberg Law News
 
-## 10. Which Healthcare Services Names Sit in a Tight Band: McKesson (NYSE:MCK), Labcorp or ResMed (NYSE:RMD)?
+## 9. Which Healthcare Services Names Sit in a Tight Band: McKesson (NYSE:MCK), Labcorp or ResMed (NYSE:RMD)?
 
 - **Company:** Labcorp
 - **Publication date:** 15 Dec 2026
@@ -130,6 +118,18 @@
   - kalkine.ca: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkdYWXVncXN6LUJ6bjFqUG9TV2NTZVRQbXlkSU5KUG4xbHN0cHdrMkdRUUNMS1VWeVFfVEJ3QnpSYmwxYUFnaWhwQW1JSTliS2Q3X3lFZjJVWTBabEFyOExVaThJV0EzNnlUMHlNNHljU2wyX0sxMTl1UGM5MTkwSWhHeTNtT1IyWHo5NUUxc01BRDVBcVV5TExpd1ltUXFVc3lhQWFiby10cWN2Z3B5em5BXzZEdU9wQ3JTWnVUWW1lWDVsdHFPbm9BMVZHNlVzZnc?oc=5
 
 **Feed description:** Which Healthcare Services Names Sit in a Tight Band: McKesson (NYSE:MCK), Labcorp (NYSE:LH) or ResMed (NYSE:RMD)? kalkine.ca
+
+## 10. Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment
+
+- **Company:** Labcorp
+- **Publication date:** 15 Dec 2026
+- **Category:** Clinical, R&D
+- **Coverage count:** 1
+- **Official source involved:** No
+- **Sources:**
+  - Applied Clinical Trials Online: https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5
+
+**Feed description:** Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online
 
 ## 11. Labcorp Announces Dividend of RUSD 0.7024 per BDR
 
@@ -331,15 +331,16 @@
 - **Company:** Labcorp
 - **Publication date:** 10 Dec 2026
 - **Category:** Partnership, M&A
-- **Coverage count:** 4
+- **Coverage count:** 5
 - **Official source involved:** No
 - **Sources:**
   - Yahoo Finance: https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5
   - StreetInsider: https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ1FDTkF0VFBVNEZaanJzeGpSTF9Gd2c0UmhlNmY2N3lwMzBPRl80SmpLX0gwYnhhc05SMWVETXhiXzFLeURrUDljNldUdHJ1THdhSEI0MWxOYXl1c0IwcFRIVUpQdXFqeTBzT2E5UVpzYUJ3ZDBRUldtRm5YYzM4YTlyTDNtWGR4amNoeVBWVDRGWVpJTHYyVkNXSDN5S3NOaGJyVTdSSzhFRnIyUmlVMzlmX2MxRHBxRm5pQUQyLW9Ya2h3VEJjR0VhNEN0TlhXX2tmODV6Y2dmcmo4OXNnRDF5aXg3SnhRNTZWWTFHUW1PclVmZzRaT2I5dFFoWUl5?oc=5
   - BioSpace: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZW44RS0teEREN19ETmlOS3hSV0pMOS1zQXJCeG5rWEFLMVMxaHg4Vnlhdk1Pb2llSWZuNWstdzFpV21zQkRvTFp3cVJxMWdxY1l1b20tU2FkMG1CSlNhbExoQXFFNGhrNnNQV0hsU0MySXpDTXo0eFBHdzZWcG1veWViZjdBc1BCdDNiaVliT1E5S1JsLUN0eE5Ic09Wck9aal9OOUdWdldKU0tDZHQyU3JJR2xjTndabHAxcjF2eC0yRjdMUVpvNDVGT2VHc0xjbE1sVURGS0lXV1FWM3c?oc=5
   - PR Newswire: https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcWZjWi1TS2V2YlY3YWdRWXpXeXNkNi1PcVY3QXIybk03Q1pfeXAxdG9jbF9qZkNLZ0dEU0NCcVphSUdEakdMdUd1RlU2Z0Z0Nm1jbkZrOFAxazJ2VHdTQ2dsQlFjNGIyc1ZqMHlncFFBQVlVd1hJMXNNLTFZc2owSzhFUjBYMXhVX1d2dXoxRXNsYmNTR0ZIY3hqYWlOa3poS1VlX0kteFEyelNnRTFmS3dNNGE1dmdBZGZfVVFGb2JoRWU3cGIwNzRESWV0VWtZZE1SOGRXVkl1bUZWY295b2pzaVF1SkFlWjc0RGhRM0FPdw?oc=5
+  - Eastern Progress: https://news.google.com/rss/articles/CBMikAJBVV95cUxPN1ZFbkhNZlVrSFhKVkQ1blNYNG9uaWZpbjhTS1lkQTVwNldBU1kzYXZtSVdGUWNWMFF2dzlUdmJreVR5SzFScnZBdDVsMTFycGJhajhVWXE3SXA1ekRpS0tIYXFXS1FGdUlFNUVtMGp2WXdyYnkydHhEMmtuekNIWkU5M1hsU2hObFdFQ080ZWtaM2NPdERQbHpNQXNVc29uNEx5U2plNlM5MGpRRmg2eHpMaUxNTV9IUHg2aGdzUlRKMmZwdUs1SFJoZXBubXdBMEg4QzFLMXpJQVRab0VPQkRMVWhpUU5xR3BMbS1wdGZrSDJuNzh5VWVSblJKSVZBVW9tSVllUzFrSmpkR0F4QQ?oc=5
 
-**Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance
+**Feed description:** First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Eastern Progress
 
 ## 27. First Genomic Insights Licenses Noninvasive Fetal Sequencing Test to Labcorp
 

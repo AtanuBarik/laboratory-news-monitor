@@ -1,17 +1,41 @@
 {
-  "generated_at": "2027-01-02T02:01:57.924460+05:30",
-  "generated_at_display": "02 Jan 2027, 2:01 AM IST",
-  "item_count": 499,
-  "raw_relevant_item_count": 657,
-  "duplicates_merged": 118,
+  "generated_at": "2027-01-02T12:43:18.606577+05:30",
+  "generated_at_display": "02 Jan 2027, 12:43 PM IST",
+  "item_count": 502,
+  "raw_relevant_item_count": 654,
+  "duplicates_merged": 114,
   "failures": [],
   "items": [
+    {
+      "id": "988678a9a4e83b83be7c",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
+      "description": "Quest Diagnostics Incorporated (DGX) stock price, news, quote and history Yahoo Finance UK",
+      "source": "Yahoo Finance UK",
+      "source_url": "https://uk.finance.yahoo.com",
+      "source_domain": "uk.finance.yahoo.com",
+      "published_at": "2027-01-01T00:59:32+00:00",
+      "published_display": "01 Jan 2027",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45RUxxaWJ6T2VPNFJEUTh2MjNidnB0Z1RHRTFkeG5MSDluX3V4bUJnOUdVTjN2NFNJUE9JYXZKcTBCYWR0TW5YTWZFaVpuaWlI?oc=5",
+          "domain": "uk.finance.yahoo.com",
+          "published_at": "2027-01-01T00:59:32+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "history price quote stock"
+    },
     {
       "id": "6dccc1b8d69db63a099a",
       "company": "Quest Diagnostics",
       "title": "Form 424B5 Quest Diagnostics orporated For: 31 December By Investing.com",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHV3amNuN2xSdHhyM0VBRVpaQ0ktYVR1NjlnUl9lZUwtNkl2OGVaNWhLSHhXcjhzdmZUOVhkdkgzc1c2VWJzUVJXOTZIX0tOTEp6OURkZHNFUU5nTm55a0hHV21IZ2NuUHJIZmhiTlVvTEdWaHN2bjByaVNrSnByT1g5ZEtfQThWV0Fra2x5QUlsMVpXamx2THFjU0pnaVNyMHpCUC1wZGFKUUVUMF9WNDg4S2tjdw?oc=5",
-      "description": "Form 424B5 Quest Diagnostics orporated For: 31 December By Investing.com Investing.com UK",
+      "description": "Form 424B5 Quest Diagnostics orporated For: 31 December By Investing.com Investing.com India",
       "source": "Investing.com UK",
       "source_url": "https://uk.investing.com",
       "source_domain": "uk.investing.com",
@@ -25,10 +49,40 @@
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNHV3amNuN2xSdHhyM0VBRVpaQ0ktYVR1NjlnUl9lZUwtNkl2OGVaNWhLSHhXcjhzdmZUOVhkdkgzc1c2VWJzUVJXOTZIX0tOTEp6OURkZHNFUU5nTm55a0hHV21IZ2NuUHJIZmhiTlVvTEdWaHN2bjByaVNrSnByT1g5ZEtfQThWV0Fra2x5QUlsMVpXamx2THFjU0pnaVNyMHpCUC1wZGFKUUVUMF9WNDg4S2tjdw?oc=5",
           "domain": "uk.investing.com",
           "published_at": "2026-12-31T21:32:00+00:00"
+        },
+        {
+          "name": "Investing.com India",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0RlZzF5STJINkVVVkhKYlJEREx2YmowRjNVT0ZuakVteGFYY2Z5QklNZVZaZ1FlRHlOY1YxcGRXZ2dPcFJkYlR2Q0FPYXA1bTJuX2oxVFR5WDhWcjFxS0JKNzRPUEhtQmpDMnB2c3pRT0JLR0NyYkJ6TUxRTU42NUNQekVBMjVpdWpTbGJuUl9SMVl0SmtGc2Y2MlNyS1JTQk1jOTkwWkVNRFVYZkxTZkI4WWEwUQ?oc=5",
+          "domain": "in.investing.com",
+          "published_at": "2026-12-31T21:41:14+00:00"
+        }
+      ],
+      "coverage_count": 2,
+      "event_signature": "424b5 com december form investing orporated"
+    },
+    {
+      "id": "c1de873174c4233c1609",
+      "company": "Quest Diagnostics",
+      "title": "Patient Pays More Than Insurance Companies Pay for Quest Diagnostics Blood Test",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVJXNUNtYUtVVGt2T1VBOUctVlF6NmtZNHlqT0EtWmpiOU5IT09odzM4WGVGbHR5dnNfWjZkT3NQLVRWaTE5cl9NTEtoWDQ1WnhKR01fdURmd1NrcnM4eEkxS2FSZEluTjVGbFdaR3FDWVZmNEdvc0wwY0hyblFNNXNaZlBPd2Z4bmVHSUE4bVVaOC1ueEg4aE1ocDJ4c1VNbFZIcENHQXZIU2hhWXFiQmptUF94STBYNTJvcWQ1YTExU3RGY1E?oc=5",
+      "description": "Patient Pays More Than Insurance Companies Pay for Quest Diagnostics Blood Test Top Class Actions",
+      "source": "Top Class Actions",
+      "source_url": "https://topclassactions.com",
+      "source_domain": "topclassactions.com",
+      "published_at": "2026-12-31T17:46:43+00:00",
+      "published_display": "31 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Top Class Actions",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcVJXNUNtYUtVVGt2T1VBOUctVlF6NmtZNHlqT0EtWmpiOU5IT09odzM4WGVGbHR5dnNfWjZkT3NQLVRWaTE5cl9NTEtoWDQ1WnhKR01fdURmd1NrcnM4eEkxS2FSZEluTjVGbFdaR3FDWVZmNEdvc0wwY0hyblFNNXNaZlBPd2Z4bmVHSUE4bVVaOC1ueEg4aE1ocDJ4c1VNbFZIcENHQXZIU2hhWXFiQmptUF94STBYNTJvcWQ1YTExU3RGY1E?oc=5",
+          "domain": "topclassactions.com",
+          "published_at": "2026-12-31T17:46:43+00:00"
         }
       ],
       "coverage_count": 1,
-      "event_signature": "424b5 com december form investing orporated"
+      "event_signature": "blood companies insurance more patient pay pays test than"
     },
     {
       "id": "8cb7f633e6e409f6f3a1",
@@ -83,6 +137,30 @@
       ],
       "coverage_count": 2,
       "event_signature": "now portfolio retain should stock you your"
+    },
+    {
+      "id": "11399f75226a2bcf7bee",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Stock Forecast & Price Prediction 2026–2030",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yeWxsVUNPeHlaNEVRTldXRzJiQmFNTXdnQnNhYVc0YlNQYklXRGRvQ1NBb1prZkhqNENGWHJ2SE9zWTViTENUUklCYzFzQ0NZNUhmNU9XYVdqT1ItX3c?oc=5",
+      "description": "Quest Diagnostics Incorporated (DGX) Stock Forecast & Price Prediction 2026–2030 CoinCodex",
+      "source": "CoinCodex",
+      "source_url": "https://coincodex.com",
+      "source_domain": "coincodex.com",
+      "published_at": "2026-12-30T21:04:00+00:00",
+      "published_display": "30 Dec 2026",
+      "category": "Financials",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "CoinCodex",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yeWxsVUNPeHlaNEVRTldXRzJiQmFNTXdnQnNhYVc0YlNQYklXRGRvQ1NBb1prZkhqNENGWHJ2SE9zWTViTENUUklCYzFzQ0NZNUhmNU9XYVdqT1ItX3c?oc=5",
+          "domain": "coincodex.com",
+          "published_at": "2026-12-30T21:04:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "2026 2030 forecast prediction price stock"
     },
     {
       "id": "58d05e135cac3cc5518c",
@@ -1117,36 +1195,6 @@
       "event_signature": "data exposed intrusion mario million nawfal people reportedly"
     },
     {
-      "id": "6cceb05d17743d524a10",
-      "company": "Quest Diagnostics",
-      "title": "Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5",
-      "description": "Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients The 420.in",
-      "source": "The 420.in",
-      "source_url": "https://the420.in",
-      "source_domain": "the420.in",
-      "published_at": "2026-12-19T12:10:39+00:00",
-      "published_display": "19 Dec 2026",
-      "category": "Other",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "The 420.in",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5",
-          "domain": "the420.in",
-          "published_at": "2026-12-19T12:10:39+00:00"
-        },
-        {
-          "name": "SC Media",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5",
-          "domain": "scworld.com",
-          "published_at": "2026-12-21T02:21:35+00:00"
-        }
-      ],
-      "coverage_count": 2,
-      "event_signature": "affecting breach confirms data million patients"
-    },
-    {
       "id": "4e1abe6f4d137e3ca339",
       "company": "Quest Diagnostics",
       "title": "Quest Diagnostics Tokenized Stock (Reality) (RDGX) Price, MarketCap, Charts and Fundamentals Info",
@@ -1891,6 +1939,42 @@
       "event_signature": "45m breach customers data impacts"
     },
     {
+      "id": "e6010360578bf66fcc24",
+      "company": "Quest Diagnostics",
+      "title": "Quest Diagnostics Discloses LSM Data Breach Affecting 2.45 Million",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTdGdGVlOWRVV1pFa3FiaHN3dGxtWE9ZWG55VkRYMnhXc1JpOW00LW0yTFRINjNKb0dSVmY5YXBzT2Y4M2RQUEl2dmRjR0ZGejhjYURxeEhHUDBqNTUxQVFZcnNwcnhmU0JUelVPbDByeDFHNHh3ck8wUEJsTjkxdWEwSEQzYmRaY0FieThEVm5ERjVyMFg2WWZyVkZCLWRiNEhCNzJJbw?oc=5",
+      "description": "Quest Diagnostics Confirms Data Breach Affecting 2.45 Million Patients The 420.in",
+      "source": "kalkine.com",
+      "source_url": "https://kalkine.com",
+      "source_domain": "kalkine.com",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_display": "18 Dec 2026",
+      "category": "Other",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "kalkine.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaTdGdGVlOWRVV1pFa3FiaHN3dGxtWE9ZWG55VkRYMnhXc1JpOW00LW0yTFRINjNKb0dSVmY5YXBzT2Y4M2RQUEl2dmRjR0ZGejhjYURxeEhHUDBqNTUxQVFZcnNwcnhmU0JUelVPbDByeDFHNHh3ck8wUEJsTjkxdWEwSEQzYmRaY0FieThEVm5ERjVyMFg2WWZyVkZCLWRiNEhCNzJJbw?oc=5",
+          "domain": "kalkine.com",
+          "published_at": "2026-12-18T08:00:00+00:00"
+        },
+        {
+          "name": "The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43YWpQVXJZSGZKbFJJS2NrMkNOLWo0a3otNTBGTENlanZ2Q1hkZnJ3emtPeXNjdTVzVUUtck1wU0REai1adDJtekdQdXhUNTRWVEpYanZvSzB0UzlCbWVNRjhjUkJRTVVmdElNamY1NklMUQ?oc=5",
+          "domain": "the420.in",
+          "published_at": "2026-12-19T12:10:39+00:00"
+        },
+        {
+          "name": "SC Media",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUVINUo0SUM4TDJCQ3JDenEzM0lmVW9IZWJXUmhnLXJxX3R2N05yNGhBYVdtSXUtMDBSTEd5TEUxWjVPUHhRU3lKckp1ZGxQUExodlBnUl9vcEZtX0tPRlRyRVNuRkMxZlBpTlgyd1ZPaGVGYm1TXzFwUl9ZLURLVGlLcXJIVEc2bERjZW40M0tjUTAxUUF5MWZWNVRRWXF6X2c?oc=5",
+          "domain": "scworld.com",
+          "published_at": "2026-12-21T02:21:35+00:00"
+        }
+      ],
+      "coverage_count": 3,
+      "event_signature": "affecting breach data discloses lsm million"
+    },
+    {
       "id": "f048d479c74774852120",
       "company": "Sonic Healthcare",
       "title": "Sonic Healthcare: ASX 100 Pathology Group Keeps Service Demand and Product Delivery in Focus",
@@ -2105,30 +2189,6 @@
       ],
       "coverage_count": 1,
       "event_signature": "chatgpt insights integrates lab powered results"
-    },
-    {
-      "id": "892e90a52d8b78e28594",
-      "company": "Labcorp",
-      "title": "Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5",
-      "description": "Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online",
-      "source": "Applied Clinical Trials Online",
-      "source_url": "https://www.appliedclinicaltrialsonline.com",
-      "source_domain": "appliedclinicaltrialsonline.com",
-      "published_at": "2026-12-15T19:33:47+00:00",
-      "published_display": "15 Dec 2026",
-      "category": "Clinical, R&D",
-      "official_source": false,
-      "sources": [
-        {
-          "name": "Applied Clinical Trials Online",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5",
-          "domain": "appliedclinicaltrialsonline.com",
-          "published_at": "2026-12-15T19:33:47+00:00"
-        }
-      ],
-      "coverage_count": 1,
-      "event_signature": "acclinate cardiometabolic launch pilot recruitment support trial"
     },
     {
       "id": "8f47dc95fe2a900123b3",
@@ -2411,6 +2471,30 @@
       ],
       "coverage_count": 1,
       "event_signature": "bring chatgpt lab openai results team"
+    },
+    {
+      "id": "892e90a52d8b78e28594",
+      "company": "Labcorp",
+      "title": "Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5",
+      "description": "Acclinate and Labcorp Launch Pilot to Support Cardiometabolic Trial Recruitment Applied Clinical Trials Online",
+      "source": "Applied Clinical Trials Online",
+      "source_url": "https://www.appliedclinicaltrialsonline.com",
+      "source_domain": "appliedclinicaltrialsonline.com",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "published_display": "15 Dec 2026",
+      "category": "Clinical, R&D",
+      "official_source": false,
+      "sources": [
+        {
+          "name": "Applied Clinical Trials Online",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcE5xWjk2MXRXTU1nQWFiX0NPcG5iU1JTTzltQmUyeWxQWEpTVi1wWmJRcHp6RjVTeWc3TTB2aUJ6YlBpbV9QRFRYYlpqRHdHUXVmRFk3R05sakFHOFJLZ3JQbDR0OVRSa0VFMEw3QjdxTFpMczVyVGppT1BSWHlsZGVKUTNpWVJPeldaQmhPU0RPeE9DTU43bnFGZ2tWZGdKaThJOWE2QllPbFZ4b0h4aXlFbEFPaHFuNENsd0tn?oc=5",
+          "domain": "appliedclinicaltrialsonline.com",
+          "published_at": "2026-12-15T08:00:00+00:00"
+        }
+      ],
+      "coverage_count": 1,
+      "event_signature": "acclinate cardiometabolic launch pilot recruitment support trial"
     },
     {
       "id": "dbea3895f9765337cbfa",
@@ -3335,7 +3419,7 @@
       "company": "Labcorp",
       "title": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
-      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance",
+      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Eastern Progress",
       "source": "Yahoo Finance",
       "source_url": "https://finance.yahoo.com",
       "source_domain": "finance.yahoo.com",
@@ -3367,9 +3451,15 @@
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcWZjWi1TS2V2YlY3YWdRWXpXeXNkNi1PcVY3QXIybk03Q1pfeXAxdG9jbF9qZkNLZ0dEU0NCcVphSUdEakdMdUd1RlU2Z0Z0Nm1jbkZrOFAxazJ2VHdTQ2dsQlFjNGIyc1ZqMHlncFFBQVlVd1hJMXNNLTFZc2owSzhFUjBYMXhVX1d2dXoxRXNsYmNTR0ZIY3hqYWlOa3poS1VlX0kteFEyelNnRTFmS3dNNGE1dmdBZGZfVVFGb2JoRWU3cGIwNzRESWV0VWtZZE1SOGRXVkl1bUZWY295b2pzaVF1SkFlWjc0RGhRM0FPdw?oc=5",
           "domain": "prnewswire.com",
           "published_at": "2026-12-10T13:15:00+00:00"
+        },
+        {
+          "name": "Eastern Progress",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPN1ZFbkhNZlVrSFhKVkQ1blNYNG9uaWZpbjhTS1lkQTVwNldBU1kzYXZtSVdGUWNWMFF2dzlUdmJreVR5SzFScnZBdDVsMTFycGJhajhVWXE3SXA1ekRpS0tIYXFXS1FGdUlFNUVtMGp2WXdyYnkydHhEMmtuekNIWkU5M1hsU2hObFdFQ080ZWtaM2NPdERQbHpNQXNVc29uNEx5U2plNlM5MGpRRmg2eHpMaUxNTV9IUHg2aGdzUlRKMmZwdUs1SFJoZXBubXdBMEg4QzFLMXpJQVRab0VPQkRMVWhpUU5xR3BMbS1wdGZrSDJuNzh5VWVSblJKSVZBVW9tSVllUzFrSmpkR0F4QQ?oc=5",
+          "domain": "easternprogress.com",
+          "published_at": "2026-12-10T08:00:00+00:00"
         }
       ],
-      "coverage_count": 4,
+      "coverage_count": 5,
       "event_signature": "advance collaborates fetal first genomic insights invasive nifs non sequencing"
     },
     {
@@ -15237,10 +15327,10 @@
       "event_signature": "growth heads now october results stock view"
     }
   ],
-  "low_value_items_removed": 0,
+  "low_value_items_removed": 38,
   "post_prune_financial_duplicates_merged": 0,
   "filter_policy": "Excludes valuation articles, stock-price/trading-day commentary, investment listicles, and multi-company market roundups without a direct transaction or partnership. Quarterly earnings/results/guidance coverage for the same company and quarter is consolidated into one event with multiple source links.",
-  "next_update_at": "2027-01-02T06:17:00+05:30",
-  "next_update_display": "02 Jan 2027, 6:17 AM IST",
+  "next_update_at": "2027-01-02T18:17:00+05:30",
+  "next_update_display": "02 Jan 2027, 6:17 PM IST",
   "display_timezone": "IST"
 }

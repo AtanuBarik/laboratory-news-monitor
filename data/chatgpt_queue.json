@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T02:29:18.013177+05:30",
-  "generated_at_display": "02 Jan 2027, 2:29 AM IST",
+  "generated_at": "2027-01-02T12:43:22.556185+05:30",
+  "generated_at_display": "02 Jan 2027, 12:43 PM IST",
   "provider": "ChatGPT Scheduled Task",
   "instructions_version": "2026-08-07.2",
   "queue_limit": 30,
   "item_count": 30,
-  "remaining_unsummarized_count": 498,
+  "remaining_unsummarized_count": 501,
   "priority_policy": "Unnotified first, then official sources, substantive categories, and recency; stock/valuation commentary excluded.",
   "items": [
     {
@@ -343,11 +343,11 @@
       "category": "Partnership, M&A",
       "title": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S.",
       "source": "Yahoo Finance",
-      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Yahoo Finance",
+      "description": "First Genomic Insights Collaborates with Labcorp to Advance Non-Invasive Fetal Sequencing (NIFS) in the U.S. Eastern Progress",
       "published_at": "2026-12-10T08:00:00+00:00",
       "published_display": "10 Dec 2026",
       "official_source": false,
-      "coverage_count": 4,
+      "coverage_count": 5,
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONmczVHdqZFMwRTVLSUVSX1ZQTC1Sd2VLaVNORTJ4eTNtY281SVotV2lKSGg1Y3V4RHVIX2JWSldTYlBxb011Z0huSldWbUpuU1AxZkFhdkl5Qkh2aFEyNGFVTlB0OXBtSE52dHgyOVZrRm45cFI0SVc0MVgyU0dhUnE1U1N3ZkFOeVhkMTFRdWI3dldRaDhnMl9JZlktR0IyNi1uNDVPZw?oc=5",
       "sources": [
         {
@@ -365,6 +365,10 @@
         {
           "name": "PR Newswire",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcWZjWi1TS2V2YlY3YWdRWXpXeXNkNi1PcVY3QXIybk03Q1pfeXAxdG9jbF9qZkNLZ0dEU0NCcVphSUdEakdMdUd1RlU2Z0Z0Nm1jbkZrOFAxazJ2VHdTQ2dsQlFjNGIyc1ZqMHlncFFBQVlVd1hJMXNNLTFZc2owSzhFUjBYMXhVX1d2dXoxRXNsYmNTR0ZIY3hqYWlOa3poS1VlX0kteFEyelNnRTFmS3dNNGE1dmdBZGZfVVFGb2JoRWU3cGIwNzRESWV0VWtZZE1SOGRXVkl1bUZWY295b2pzaVF1SkFlWjc0RGhRM0FPdw?oc=5"
+        },
+        {
+          "name": "Eastern Progress",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPN1ZFbkhNZlVrSFhKVkQ1blNYNG9uaWZpbjhTS1lkQTVwNldBU1kzYXZtSVdGUWNWMFF2dzlUdmJreVR5SzFScnZBdDVsMTFycGJhajhVWXE3SXA1ekRpS0tIYXFXS1FGdUlFNUVtMGp2WXdyYnkydHhEMmtuekNIWkU5M1hsU2hObFdFQ080ZWtaM2NPdERQbHpNQXNVc29uNEx5U2plNlM5MGpRRmg2eHpMaUxNTV9IUHg2aGdzUlRKMmZwdUs1SFJoZXBubXdBMEg4QzFLMXpJQVRab0VPQkRMVWhpUU5xR3BMbS1wdGZrSDJuNzh5VWVSblJKSVZBVW9tSVllUzFrSmpkR0F4QQ?oc=5"
         }
       ]
     },
